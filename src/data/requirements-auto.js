@@ -2927,4 +2927,162 @@ export const autoRequirements = {
     ],
   },
 
+// Checked 2026-11-28 against each call’s official page.
+  "globe-erasmus-mundus-joint-master-in-global-change-ecology-and-biodiversity-management-2027-29": {
+    eligibility: [
+      "You can come from a range of subjects, but you must show academic excellence and interest in environmental change",
+      "You need a bachelor’s degree (higher-education degree) when the programme starts",
+      "English at level B2 or higher (for example IELTS 5.5)",
+      "A passport that stays valid for the full two-year programme",
+      "If your bachelor’s degree is from outside the European Higher Education Area, you need a Postgraduate Eligibility Certificate from your university",
+    ],
+    documents: [
+      "Online application",
+      "Passport copy",
+      "Authenticated copies of all your degrees, with official seal or apostille (sworn translation if not in English)",
+      "Transcripts in English showing courses, grades and credits",
+      "CV in Europass format, with work experience and any research record",
+      "Language certificate (B2 or higher)",
+      "Declaration of veracity, using the template on the application platform",
+      "Postgraduate Eligibility Certificate, signed by your university, if your bachelor’s is from outside the European Higher Education Area",
+    ],
+  },
+
+  "ista-phd-programme-2027-institute-of-science-and-technology-austria": {
+    eligibility: [
+      "A bachelor’s or master’s degree in a science subject (a Higher National Diploma does not count as a bachelor’s)",
+      "Final-year students can apply if the first degree is finished by August, before the PhD starts on 15 September",
+      "There is no fixed grade cut-off, but successful candidates are usually in the top quarter of their field and university",
+      "No English test is required",
+      "There is no application fee and no quota for international students",
+    ],
+    documents: [
+      "Online application through the ISTA portal, with answers to its extra questions",
+      "CV",
+      "Statement of purpose",
+      "Transcripts and diplomas for every degree programme, in English and in the original language",
+      "Contact details of three referees (academic referees are preferred)",
+      "All uploads must be PDF files",
+    ],
+  },
+
+  "erasmus-mundus-journalism-media-and-globalisation-2027-29": {
+    eligibility: [
+      "A bachelor’s degree based on at least three years of full-time study, in a relevant subject (arts, humanities and social sciences count by default)",
+      "You can apply before you graduate, but you must show your bachelor’s degree by 1 August",
+      "An above-average bachelor’s degree",
+      "At least three months of full-time journalistic work (internships and unpaid work count)",
+      "English at CEFR C1 or higher, unless you are a native speaker",
+      "For the Erasmus Mundus scholarship: you must not already hold a two-year master’s after a three-year bachelor’s, or have had an Erasmus Mundus scholarship before",
+    ],
+    documents: [
+      "Online application form, including the Application Reflection section (this replaces a motivation letter)",
+      "CV of no more than 2 pages",
+      "Official graduation certificates (if you have graduated) and transcripts from all your university studies, translated into English if needed",
+      "Three samples of your journalistic work, preferably in English (with a short English summary if not)",
+      "English test result, with its verification code in the online form",
+      "Two signed references addressed to the consortium: one academic and one professional",
+    ],
+  },
+
+  "afdb-japan-africa-dream-scholarship-afdb-jads-at-apu-september-2027-entry": {
+    eligibility: [
+      "You must be a national of an African Development Bank (AfDB) member country",
+      "You must be 35 years old or younger",
+      "A bachelor’s degree or equivalent in a qualifying field",
+      "At least one year of paid work after your degree, completed within the past three years",
+      "You must not already be enrolled in a graduate degree programme",
+      "You must agree to return home after your studies",
+      "AfDB Group staff and their close relatives cannot apply",
+    ],
+    documents: [
+      "Research proposal (APU advises linking it to the AfDB’s “High 5s”)",
+      "Curriculum vitae (CV)",
+      "APU graduate application, as described in the 2027 Graduate Application Handbook",
+    ],
+  },
+
+  "knight-science-journalism-academic-year-fellowship-2027-28-mit": {
+    eligibility: [
+      "You must be a full-time journalist, on staff or freelance (part-time journalists cannot apply)",
+      "At least three years in a row covering science, health, technology or the environment",
+      "You must not have done a residential fellowship of four months or more in the last two years",
+      "You must be able to get a US visa for the fellowship year (usually a J-1)",
+      "International journalists are encouraged to apply",
+    ],
+    documents: [
+      "Statement of Purpose (500 words or fewer)",
+      "Career Summary (200 words or fewer)",
+      "A 30-second video introduction",
+    ],
+  },
+
+  "atlantic-fellows-for-social-and-economic-equity-lse-2027-28": {
+    eligibility: [
+      "At least 7 years of experience working on social change or inequality",
+      "You must meet LSE’s English language requirements (no English test is needed before you apply)",
+      "Residential track: you must also qualify for LSE’s MSc in Inequalities and Social Science",
+      "The programme is for mid-career leaders working to challenge inequalities",
+      "Both a residential and a non-residential track are open",
+    ],
+    documents: [
+      "Online application through LSE’s Graduate Application System",
+      "Transcripts (or a statement if you do not have an undergraduate degree)",
+      "Statement of academic purpose",
+      "CV",
+      "Evidence of English language proficiency",
+    ],
+  },
+
+  "queen-elizabeth-commonwealth-scholarships-2027-28-cycle-1": {
+    eligibility: [
+      "You must be a citizen of a Commonwealth country, or a refugee in one",
+      "You cannot apply to study in your home country",
+      "A 2:1 or equivalent undergraduate degree",
+      "You must have already graduated when you apply (final-year students cannot apply)",
+      "There is no age limit",
+    ],
+    documents: [
+      "Online QECS application form (paper forms are not accepted)",
+      "Separate university admission application for the same course",
+      "Final transcript and degree certificate",
+      "Two references, ideally one academic, uploaded by your referees",
+      "Three statements: your study plan, your development impact and your professional networks",
+      "National ID or an expired passport (a valid passport is needed only if you are selected)",
+      "Everything must be in English",
+    ],
+  },
+
+  "south-west-dtp-esrc-studentships-2027-entry-social-sciences": {
+    eligibility: [
+      "Your research must be at least 50% social science (interdisciplinary work is allowed)",
+      "You must be accepted onto a PhD programme at the university you apply through",
+      "You can make only one application to the South West DTP each year",
+      "You cannot be on a PhD now, or have been on one in the last three years, or already hold a doctorate",
+      "International students are accepted, but are funded only at the home fee and stipend rate",
+      "Full-time employment rules you out (part-time work may allow a part-time award)",
+    ],
+    documents: [
+      "Research proposal",
+      "Studentship Application Form (Annex A)",
+      "Supervisor Supporting Statement from your prospective supervisor (Annex B)",
+    ],
+  },
+
+  "sciences-po-emile-boutmy-scholarship-2027-undergraduate-entry": {
+    eligibility: [
+      "You must be admitted to an undergraduate or master’s programme at Sciences Po",
+      "You must be a first-time applicant from outside the EU",
+      "Your household must not pay taxes in the EU (Sciences Po checks your parents’ tax residence)",
+      "Swiss and Norwegian applicants, and dual citizens with an EU nationality, cannot apply",
+      "The scholarship cannot be combined with other Sciences Po scholarships",
+    ],
+    documents: [
+      "Sciences Po application with the scholarship selected in the “Financial information” section",
+      "Transcripts in the original language (with a translation into English or French if needed)",
+      "Language test results, if they apply to you",
+      "References and all other documents the application asks for (incomplete files are not assessed)",
+    ],
+  },
+
 }
