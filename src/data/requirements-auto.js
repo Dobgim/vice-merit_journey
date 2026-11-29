@@ -3085,4 +3085,148 @@ export const autoRequirements = {
     ],
   },
 
+  // Checked 2026-11-29 against each call’s official page.
+
+  "swedish-institute-scholarships-for-global-professionals-2027": {
+    eligibility: [
+      "You must be a woman according to your official identification documents (the scholarship is currently open only to women)",
+      "You must be a citizen of an eligible country (the full list is on the SI page)",
+      "You must have at least 3,000 hours of work or leadership experience by February 2027 (employment, freelancing or running your own business all count)",
+      "You must apply to a master’s programme on SI’s list of eligible programmes for 2027/2028",
+      "You need two reference letters, and at least one must come from your work experience",
+    ],
+    documents: [
+      "CV on SI’s 2027/2028 template (three pages at most)",
+      "Proof of work and leadership experience on SI’s template, signed by your referee and stamped by the organisation or a notary, uploaded as one PDF",
+      "Two reference letters on SI’s template (missing letters make the application ineligible)",
+      "Copy of a valid passport or national ID",
+    ],
+  },
+
+  "kaist-international-undergraduate-admission-with-kaist-scholarship-fall-2027": {
+    eligibility: [
+      "You must hold foreign citizenship (Korean citizens, including dual citizens, cannot apply as international students)",
+      "Neither of your parents may be a Korean citizen, or, if you are of Korean origin, you must have studied outside Korea from elementary school to high school",
+      "You must have graduated from high school, or graduate by 31 August 2027",
+      "International schools inside Korea do not count as foreign schools",
+      "You need at least one standardised test result (SAT, ACT, AP, IB, A-Level or a national exam), ideally strong in maths and science",
+      "You need proof of English: a test score such as TOEFL iBT, IELTS, TOEIC or TEPS, or a school letter saying lessons were taught in English",
+    ],
+    documents: [
+      "Online application form, including the essays",
+      "High school transcripts covering your last two or three years (and university transcripts if you are already at university)",
+      "Copy of your passport or national ID showing your number, dates and photo",
+      "At least one standardised test score report (SAT, ACT, AP, IB, GCE A-Level or a national exam); SAT, AP and ACT scores are sent directly by the testing agency",
+      "English proficiency test score, or a school letter confirming English-medium teaching",
+      "Optional: up to two recommendation letters, honours and awards, a high school profile and a school report",
+      "Korean-origin applicants also need an entry and exit certificate from Korean Immigration and proof that they lost Korean nationality",
+    ],
+  },
+
+  "ku-leuven-scholarship-for-africa-2027-28": {
+    eligibility: [
+      "You must be a citizen of an eligible African country and live there when you apply",
+      "You must apply to an eligible master’s programme at KU Leuven (bridging and distance-learning programmes are excluded)",
+      "You need excellent study results, shown by the GPA on your transcript",
+      "Your earlier degree must come from an institution outside Flanders",
+      "You must not already be enrolled at a Flemish university (one exception for some preparatory programmes)",
+      "You need to prove your English unless you are a native speaker or studied in the UK, US, Ireland, Canada, Australia or New Zealand; the test must be taken before 15 January and results can be added later",
+      "You cannot combine it with another KU Leuven, Belgian government or European Commission scholarship",
+    ],
+    documents: [
+      "A complete application for an eligible master’s programme, submitted by 15 January 2027 (23:59 CET)",
+      "KU Leuven Scholarships & Master Mind Candidacy Form, uploaded under the document type “Annexe”",
+      "English language test result, if you need one",
+    ],
+  },
+
+  "ku-leuven-inspiring-the-outstanding-scholarship-2027-28": {
+    eligibility: [
+      "You must apply to an eligible master’s programme at KU Leuven",
+      "You need excellent grades and strong potential, shown on your transcript",
+      "Your earlier degree must come from an institution outside Flanders",
+      "You must not already be enrolled at a Flemish university (one exception for some preparatory programmes)",
+      "You need to prove your English unless you studied in an English-taught programme in the UK, US, Ireland, Canada, Australia or New Zealand; the test must be taken before 15 January and results can be added later",
+      "You cannot combine it with another full scholarship from KU Leuven, the Belgian government or the European Commission",
+    ],
+    documents: [
+      "A complete application for an eligible master’s programme, submitted by 15 January 2027 (23:59 CET)",
+      "KU Leuven Scholarships & Master Mind Candidacy Form, uploaded under the document type “Annexe”",
+      "English language test result, if you need one",
+    ],
+  },
+
+  "mads-vlisen-phd-scholarships-in-art-history-and-practice-based-artistic-research-2027": {
+    eligibility: [
+      "You need a master’s degree or equivalent before you apply",
+      "For practice-based research, you must show a strong, well-documented artistic or curatorial practice",
+      "Citizens of any country can apply, but the project must take place mainly in Denmark (more than half of it if you live outside Denmark)",
+      "You must be enrolled at a Danish or other doctorate-awarding institution and based at a Danish host institution; the host can also be a museum or art academy",
+      "You must enrol within one year of receiving the award",
+      "The project must not have started yet, and you can send only one application per call",
+      "Applications can be written in Danish or English",
+    ],
+    documents: [
+      "Online application with your project description",
+      "Hosting letter from the Danish host institution",
+      "Preliminary enrolment agreement with the institution that will award your PhD",
+      "Research plan showing that more than 50% of the project takes place in Denmark (only if you live outside Denmark)",
+      "Evidence of your artistic or curatorial practice (practice-based applicants only)",
+    ],
+  },
+
+  "mads-vlisen-postdoc-fellowships-2027": {
+    eligibility: [
+      "You need a PhD or equivalent (a master’s plus substantial research activity); there is no limit on years since your PhD",
+      "If you have no PhD, you must show that your research matches PhD level; the fellowship starts only once the PhD is awarded",
+      "You must be linked to a university, museum or other knowledge institution in Denmark during the fellowship",
+      "If you live outside Denmark, more than half of the project must take place in Denmark",
+      "The project must not have started yet, and you can send only one application per call",
+      "Grants are for one person and cannot be shared",
+    ],
+    documents: [
+      "Online application with your project description",
+      "Hosting letter from the Danish host institution",
+      "Research plan showing that more than 50% of the project takes place in Denmark (only if you live outside Denmark)",
+      "Documentation that your research matches PhD level (only if you have no PhD)",
+      "Supervisor’s statement, due by 29 March 2027 (only if your PhD thesis is not yet approved by the deadline)",
+    ],
+  },
+
+  "euroculture-erasmus-mundus-joint-master-scholarship-2027-29": {
+    eligibility: [
+      "You need an academic bachelor’s degree in a subject relevant to Euroculture, such as European studies, history or international relations",
+      "For the scholarship you must finish your bachelor’s degree by 15 January 2027 and show official proof",
+      "You need proof of English: TOEFL, IELTS (overall 6.5, no part under 5.5, writing at least 6.0) or CAE/CPE, or a university statement that your studies were in English",
+      "You need two referees, and at least one must be an academic",
+      "Shortlisted candidates are interviewed",
+    ],
+    documents: [
+      "Application through the Euroculture Online Application Tool (there is no separate scholarship form)",
+      "Official proof that you completed your bachelor’s degree",
+      "English test result, or a university statement confirming English as the language of instruction",
+      "Contact details for two referees, at least one academic",
+      "The other application documents listed in the online tool",
+    ],
+  },
+
+  "animator-2027-international-animated-film-festival-competitions-poznan": {
+    eligibility: [
+      "Open to arts and film schools, production companies, film institutions, and individuals or others who hold the rights to the film",
+      "Four competitions: International Short Film, International Feature Film (over 40 minutes), Polish Animated Film and International Animated Series",
+      "Short films must be 40 minutes or less and finished within the last 20 years",
+      "Any animation technique is allowed, but at least 51% of the film must be animated",
+      "Series, trailers, commercials and intros cannot enter the short-film competition",
+      "Entry is free",
+    ],
+    documents: [
+      "Entry through FilmFreeway by 12 January 2027",
+      "The film in Full HD (1920 × 1080), as an MP4 or MOV file",
+      "Three stills from the film",
+      "Synopsis of up to 1,000 characters",
+      "Director’s biography",
+      "Photograph of the director",
+    ],
+  },
+
 }
