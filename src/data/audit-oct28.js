@@ -8,7 +8,10 @@ export const retired = {}
 const opensOn = (date, deadlineNote) => ({ opensOn: date, posted: date, deadlineNote })
 
 export const fixes = {
-  'stipendium-hungaricum-2027-28': opensOn('2026-11-17', 'Applications are expected to open on 17 November 2026 and close at 14:00 CET on 15 January 2027. You also need a nomination from your country’s Sending Partner.'),
+  // Checked 30 Nov 2026: the official site still says the 2027/28 application "will open soon"
+  // (news post of 26 Nov 2026) and gives no dates. Hidden until the call is published: then set
+  // the real opening date here and the real deadline on the row in listings-verified-oct17-2026.js.
+  'stipendium-hungaricum-2027-28': opensOn('2099-12-31', 'The 2027/28 call has not been published yet. You also need a nomination from your country’s Sending Partner.'),
   'turkiye-scholarships-turkiye-burslar-2027': opensOn('2027-01-10', 'Applications open on 10 January 2027 and close on 20 February 2027 (Turkish time).'),
   'swe-golden-gate-section-scholarships': opensOn('2026-12-01', 'Applications open on 1 December 2026.'),
   'wenner-gren-wadsworth-african-fellowship-2027': opensOn('2026-11-01', 'The application portal opens on 1 November 2026. Apply in the first year of your doctorate.'),
