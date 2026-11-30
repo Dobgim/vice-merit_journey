@@ -3229,4 +3229,183 @@ export const autoRequirements = {
     ],
   },
 
+  // Checked 2026-11-30 against each call’s official page.
+
+  "vanderbilt-university-phd-in-epidemiology-fall-2027-funded": {
+    eligibility: [
+      "Open to international and US applicants applying to the PhD in Epidemiology",
+      "A master’s degree in a quantitative field (epidemiology or biostatistics preferred), or equivalent, is what the programme looks for",
+      "Research experience and experience analysing data on your own",
+      "Skill in at least one analysis package: SAS, Stata or R",
+      "If English is not your first language: TOEFL iBT 89, IELTS 7.0 or Duolingo 130 (some degree backgrounds are exempt)",
+      "The GRE is optional and is not used to judge applicants",
+    ],
+    documents: [
+      "Online application through the Vanderbilt Graduate School portal (choose Biomedical and Biological Sciences, then Epidemiology)",
+      "Transcripts (unofficial copies are fine when you apply; official ones are needed if you are admitted)",
+      "Personal statement written in your own voice",
+      "English test score, if English is not your first language",
+      "Application submitted by 15 December 2026",
+    ],
+  },
+
+  "global-schools-prize-2027": {
+    eligibility: [
+      "Open to schools anywhere in the world",
+      "Government-run and privately funded schools can both apply",
+      "The school must teach students up to age 18 and be one that students of compulsory age must attend under local law",
+      "Pre-schools and universities cannot apply",
+      "Schools with entry criteria, faith-based schools and special schools can apply",
+      "The school should be going beyond the norm to deliver a quality education",
+      "A school can apply to more than one category",
+    ],
+    documents: [
+      "Online application form on the Global Schools Prize platform, submitted by 16 December 2026",
+    ],
+  },
+
+  "mozilla-foundation-fellowship-2027-2028": {
+    eligibility: [
+      "Individuals only; teams and organisations cannot apply",
+      "No need to be a US citizen, permanent resident or to hold US work authorisation",
+      "You must be able to receive funding through a US-based 501(c)(3) non-profit",
+      "You can be a student or have a job, as long as you can finish the project and join fellowship events",
+      "Projects should be mainly technical (the Creative Advocacy stream is the exception)",
+      "An early idea is fine if it can become a prototype or working tool by the end of the fellowship",
+      "The programme runs in English, but you do not need to be a native speaker",
+    ],
+    documents: [
+      "Letter of intent, submitted online by 17 December 2026 (11:59 pm Pacific); late letters are not accepted",
+      "Full application, only if you are invited after the letter of intent (due 12 March 2027)",
+    ],
+  },
+
+  "learning-planet-youth-design-challenge-2026-27": {
+    eligibility: [
+      "Aged 15 to 26",
+      "Project idea that fits one of the challenge themes: community impact, flourishing (well-being), or sustainability",
+      "Entries are made online",
+    ],
+    documents: [
+      "Online project entry submitted by 7 January 2027 (23:59 CET)",
+    ],
+  },
+
+  "grenfin-erasmus-mundus-joint-master-in-greening-energy-market-and-finance-2027-29": {
+    eligibility: [
+      "A good first-cycle (bachelor’s) degree in mathematics, physics, economics, statistics, IT or engineering",
+      "English at level B2 or above, shown by a certificate",
+      "A suitable profile, judged on your academic record and CV",
+      "Open to EU and non-EU candidates",
+    ],
+    documents: [
+      "Application for the 2027–2028 intake, submitted by 7 January 2027",
+      "Academic record (degree and transcripts)",
+      "Curriculum vitae",
+      "English language certificate (level B2 or above)",
+    ],
+  },
+
+  "ku-leuven-asean-scholarship-2027-28": {
+    eligibility: [
+      "Nationality of one of the eleven eligible Southeast Asian countries, and living in one of them when you apply",
+      "For a master’s programme only (bridging and distance-learning programmes are excluded)",
+      "Strong academic results; your earlier degree must come from outside Flanders",
+      "English proof if English is not your first language (the test must be taken before the deadline)",
+      "Not a current student at a Flemish higher-education institution",
+      "Cannot be combined with another full scholarship",
+    ],
+    documents: [
+      "Complete application to an eligible KU Leuven master’s programme",
+      "KU Leuven Scholarships & Master Mind Candidacy Form, attached to that application",
+      "Scholarship candidacy registered in the online tool, by 15 January 2027 (23:59 CET)",
+      "English test result, if needed",
+      "One-minute motivational video by 16 March 2027, only if you are nominated",
+    ],
+  },
+
+  "university-of-reading-international-phd-studentships-2027": {
+    eligibility: [
+      "Classed as an international student for fee purposes",
+      "Applying for a PhD starting in September 2027",
+      "Any PhD subject; professional doctorates (such as the Henley DBA and the EdD) are not eligible",
+      "You must have applied for admission by 15 January 2027, but you do not need an offer yet",
+      "You can apply before you send proof of English",
+      "Off-campus or distance applicants get tuition fees and a training allowance but no stipend",
+    ],
+    documents: [
+      "PhD admissions application on the University of Reading online portal, with “International Research Studentship Competition” in the scholarships box",
+      "Short International PhD Studentship Application Form",
+      "Research proposal of up to 700 words, only if you are shortlisted",
+      "Proof of English, which can follow after you apply",
+    ],
+  },
+
+  "eui-doctoral-programme-in-law-2027-28": {
+    eligibility: [
+      "Open to graduates applying for the EUI PhD in Law starting in September 2027",
+      "You must meet the minimum degree level by 31 August 2027 (the exact rule depends on the funding country)",
+      "English at level C1 (for example IELTS 7.5 or TOEFL iBT 110)",
+      "Two academic referees who will send letters",
+      "Research proposals must be your own work; the department is not interested in proposals drafted by AI",
+    ],
+    documents: [
+      "Online application, closing 15 January 2027 at 14:00 CET",
+      "CV of one or two pages",
+      "Research proposal of up to 2,500 words, in English or French, with a short abstract of up to 1,000 characters",
+      "Degree transcripts, including from earlier degrees",
+      "English language certificate (C1)",
+      "Copy of an identity document (JPG)",
+      "Two academic reference letters, sent by the referees before the deadline",
+    ],
+  },
+
+  "eui-doctoral-programme-in-political-and-social-sciences-2027-28": {
+    eligibility: [
+      "Open to graduates applying for the EUI PhD in Political and Social Sciences starting 1 September 2027",
+      "You must meet the minimum degree level by 31 August 2027 (the exact rule depends on the funding country)",
+      "English at level C1 (for example IELTS 7.5 or TOEFL iBT 110)",
+      "Two academic referees who will send letters",
+      "The programme is residential at the Badia Fiesolana in Italy",
+    ],
+    documents: [
+      "Online application, closing 15 January 2027 at 14:00 CET",
+      "CV of one or two pages",
+      "Research proposal of up to 2,500 words, with a short abstract of up to 1,000 characters",
+      "Degree transcripts",
+      "English language certificate (C1), or a personal declaration if you cannot supply one by the deadline",
+      "Copy of an identity document",
+      "Two academic reference letters, sent by the referees before the deadline",
+    ],
+  },
+
+  "freedom-prize-2027-prix-liberte-nominate-a-freedom-fighter": {
+    eligibility: [
+      "Open to young people aged 15 to 25, in France and abroad",
+      "You nominate a person or an organisation that fights for freedom; they can be famous or unknown",
+      "The nominee must have taken at least one concrete action in the last three years",
+      "You must be able to speak and write in French or English",
+      "Entries are made as a group",
+    ],
+    documents: [
+      "Online nomination form, submitted by 12 January 2027",
+    ],
+  },
+
+  "emabg-erasmus-mundus-joint-master-2027-29-animal-biodiversity-and-genomics": {
+    eligibility: [
+      "A background in animal sciences, biology or a related field (other bachelor’s degrees need knowledge of basic agricultural sciences and animal production)",
+      "English test: TOEFL iBT at least 92 (23 in speaking) or Academic IELTS 7.0 (6.5 in speaking); some English-medium degrees are accepted instead",
+      "Applicants who already hold an MSc in a similar field cannot be accepted at the University of Göttingen",
+      "Deadlines: 15 January for scholarship applicants; 15 February for non-EU self-paying; 15 April for EU self-paying",
+    ],
+    documents: [
+      "Complete online application on the EMABG application database (all files as PDF)",
+      "Degree certificate issued by your university, dated, signed and stamped, with an English translation if needed",
+      "Transcript covering all years of study, dated, signed and stamped, uploaded as one file",
+      "English language certificate",
+      "Proof of residence (for example a residence certificate, dated national ID or employer letter issued within 12 months before the scholarship deadline)",
+    ],
+  },
+
 }
