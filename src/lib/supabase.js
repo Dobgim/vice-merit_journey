@@ -80,7 +80,7 @@ export async function submitConsultation(payload) {
       Email: row.email,
       Phone: row.phone ?? '—',
       'Study level': row.study_level,
-      'Country of residence': row.country,
+      'Country of interest': row.country,
       Message: row.message,
     },
     row.email
