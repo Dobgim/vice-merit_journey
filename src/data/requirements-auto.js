@@ -3408,4 +3408,156 @@ export const autoRequirements = {
     ],
   },
 
+  // Checked 2026-12-01 against each call’s official page.
+  'dorothy-marchus-senesh-fellowship-2027-28-peace-and-development-studies': {
+    eligibility: [
+      'Women from Global South countries',
+      'You have finished a bachelor’s degree',
+      'You have been accepted to an in-person graduate programme (online programmes are not accepted)',
+      'Your graduate work is on issues linked to the peace-research goals of the IPRA Foundation',
+      'Awards are based on need, so students with a lot of other funding are less likely to be chosen',
+      'Men, undergraduates and people outside the Global South should not apply',
+    ],
+    documents: [
+      'Application form (in English, Spanish or French)',
+      'Letter of acceptance to an in-person graduate programme (a PDF is fine)',
+      'Three recommendation letters, emailed directly by the recommenders; each must name you and say how the recommender knows you',
+    ],
+  },
+
+  'rotterdam-school-of-management-erim-full-time-phd-in-management-2027': {
+    eligibility: [
+      'A four-year university degree (MSc or MA) or an international equivalent; an MBA can qualify but does not guarantee a place',
+      'GMAT or GRE score around the 85th percentile is preferred; without one you can still apply if you show other strong evidence, such as top grades, research experience or publications',
+      'English test for non-native speakers: IELTS 7.5 overall with at least 6.5 in each part, or TOEFL iBT (the required score depends on the test date); scores must be under two years old',
+      'You must choose up to two PhD projects from the vacancies listed on the programme page',
+    ],
+    documents: [
+      'Online application (applications sent by email are not accepted)',
+      'CV in English',
+      'Certified degree diplomas and transcripts, with certified translations if not in English or Dutch',
+      'Two academic reference letters (only academic referees are accepted)',
+      'GMAT/GRE and English test scores, sent to ERIM directly by the test provider',
+      'Statement of purpose (motivation letter)',
+      'Research statement of up to two pages describing research questions and methods',
+      'Optional: publications or other evidence of research work',
+    ],
+  },
+
+  'kth-scholarship-2027-master-s-tuition-fee-waiver': {
+    eligibility: [
+      'You must pay tuition fees (usually students from outside the EU/EEA and Switzerland); the scholarship is not open to fee-free students',
+      'You must apply to a KTH master’s programme through universityadmissions.se; most two-year programmes qualify',
+      'Selection is based on academic excellence and drive to contribute to sustainable development',
+      'The scholarship covers tuition fees only, not living costs',
+      'To keep it in the second year, your first-year results must be satisfactory',
+    ],
+    documents: [
+      'Application to a KTH master’s programme on universityadmissions.se, with the application fee (SEK 900 for fee-paying applicants)',
+      'The admission documents you upload to University Admissions by the document deadline (1 February); the scholarship committee reads these, so no extra scholarship documents are needed',
+      'The KTH Scholarship form on the KTH page',
+    ],
+  },
+
+  'axel-adler-scholarship-2027-university-of-gothenburg': {
+    eligibility: [
+      'You have applied to an international bachelor’s or master’s programme at the University of Gothenburg and must pay tuition fees',
+      'The programme must be your first choice, and it must be taught on campus in Gothenburg (online programmes are not eligible)',
+      'You cannot combine it with another scholarship that covers tuition; you may apply for several but receive only one',
+      'Selection is mainly based on your qualifications for the programme',
+      'To keep it, you must complete at least 75% of the credits each semester',
+    ],
+    documents: [
+      'Study application at universityadmissions.se by 15 January 2027',
+      'Application fee and admission documents sent to University Admissions by 1 February 2027',
+      'CV and letter of motivation, written directly in the scholarship system (uploads are not accepted; each can be up to 3,000 characters). You get an email with instructions around 10 February 2027',
+    ],
+  },
+
+  'spacemaster-erasmus-mundus-joint-master-in-space-science-and-technology-2027-28': {
+    eligibility: [
+      'A bachelor’s degree, basic engineering programme or Swedish kandidatexamen of at least 180 ECTS credits',
+      'Your degree is in physics, space science, astronomy, remote sensing, or an engineering field such as mechanical, electrical, aerospace, space, robotics, electronics or control',
+      'At least 22.5 ECTS credits of university-level mathematics',
+      'If your diploma will not be ready by the deadline, you can be admitted conditionally with an official statement from your registrar or examinations office that you are likely to graduate during the programme',
+      'Study grades count most in ranking, then practical experience',
+    ],
+    documents: [
+      'Online application (the cover sheet is created automatically)',
+      'Motivation letter naming your preferred second-year university and track',
+      'Certificates and diplomas from your previous education',
+      'Transcripts of completed courses and grades',
+      'Copy of your passport identity page or another ID document',
+      'CV covering your studies and work experience',
+      'Two recommendation letters in English from senior experts in your field',
+    ],
+  },
+
+  'american-university-emerging-global-leader-scholarship-fall-2027': {
+    eligibility: [
+      'International students who need a non-immigrant visa; US citizens, permanent residents and dual US citizens are not eligible',
+      'You have not already started a post-secondary programme, and you finished secondary school in 2024 or later (or will graduate by June 2027)',
+      'Open to all majors at American University',
+      'Preference goes to students who have overcome obstacles, show leadership and community service, and meet the English requirement',
+      'The full award covers tuition, room and board for four years if grades stay satisfactory',
+    ],
+    documents: [
+      'Common Application with all supporting documents, submitted first by 15 January 2027',
+      'Separate EGLS application and essays in the applicant portal',
+      'Bank letter and signed AU Declaration of Finances Form, each confirming at least US$4,000',
+      'Official English test scores sent directly by the testing agency',
+      'Finalists may be asked for an interview and extra essays',
+    ],
+  },
+
+  'durham-university-transformative-humanities-phd-studentships-october-2027-entry': {
+    eligibility: [
+      'You must be applying for a PhD at Durham with a supervisory team led from Arts and Humanities or Social Sciences',
+      'Supervision must cover at least two departments',
+      'Up to nine awards for home students and up to two for overseas students in this round',
+      'You normally need a solid master’s degree in a relevant subject, and non-native English speakers must meet Durham’s English requirement',
+      'Contacting a possible supervisor before applying is recommended',
+    ],
+    documents: [
+      'Online PhD application through the lead supervisor’s department, entering “Transformative Humanities” in the funding question',
+      'Research proposal of up to 1,000 words including footnotes, covering your questions, methods, link to the scheme and fit with Durham',
+      'CV of no more than two pages',
+      'Equal opportunities monitoring form (keep the code you receive as proof of submission)',
+      'Contact details for two referees',
+    ],
+  },
+
+  'ceu-doctoral-scholarship-and-stipend-2027-central-european-university': {
+    eligibility: [
+      'A bachelor’s degree and a master’s degree in a related field, or equivalent (a five-year master’s is enough on its own)',
+      'CEU master’s graduates need a GPA of 3.3 or higher in their master’s courses',
+      'Proof of English, unless your degree was taught fully in English',
+      'Everyone who applies to a doctoral programme is considered for the CEU Doctoral Scholarship automatically; no separate form',
+      'The scholarship covers tuition, medical insurance and a monthly stipend, and you must keep a minimum GPA of 2.66 to keep it',
+    ],
+    documents: [
+      'Online application form with all materials, and the EUR 30 application fee',
+      'Official bachelor’s and master’s transcripts and diplomas, in English',
+      'English proficiency test score (or proof of exemption)',
+      'CV including a publication list if you have one',
+      'Academic writing: a statement of purpose or research proposal',
+      'Two or three confidential recommendation letters, depending on the programme',
+    ],
+  },
+
+  'ulster-university-department-for-the-economy-phd-studentships-2027-annual-phd-studentships-competition': {
+    eligibility: [
+      'A First or Upper Second Class Honours degree in a relevant subject (or a Lower Second plus a master’s with distinction)',
+      'You must not already hold a doctorate or have been on a full-time PhD for more than one year',
+      'Open to UK and overseas applicants, but the Department for the Economy terms require ordinary residence in Northern Ireland on the first day of the first academic year, so check the current terms',
+      'A relevant English language qualification',
+      'Closing date: 4pm on 8 January 2027; interviews are in February 2027',
+    ],
+    documents: [
+      'Online application through the Ulster PhD Finder',
+      'Supporting documents uploaded by the closing date; these typically include degree certificates, a research proposal, your CV and examples of academic writing (late documents mean the application is treated as late)',
+      'English language qualification',
+    ],
+  },
+
 }
