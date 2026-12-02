@@ -3560,4 +3560,265 @@ export const autoRequirements = {
     ],
   },
 
+  // Checked 2026-12-02 against each call’s official page.
+  'lions-scholarship-for-cannes-lions-2027': {
+    eligibility: [
+      'You must have been born on or after 25 June 1996 (under 30) and be at least 18',
+      'You need at least two years of work experience in a role',
+      'The programme is taught in English, so you should be good at English',
+      'Ten places go to people from ten different countries, in the Brand Marketers Academy or the Creative Academy',
+      'Applications close 4 December 2026 at 00:01 GMT',
+    ],
+    documents: [
+      'Online application through the “Apply for our 2027 cohort” link on the Cannes Lions site',
+      'Proof of your age',
+      'Extra material for the shortlist stage, if the jury asks for it',
+    ],
+  },
+
+  'harvard-program-on-u-s-japan-relations-postdoctoral-fellowship-2027-28': {
+    eligibility: [
+      'You must have received your PhD in 2022 or later',
+      'Your PhD should be in a field linked to the programme, such as anthropology, economics, history, international relations, law, political science, public policy or sociology',
+      'Your research should focus on Japan or Japan’s international role, from a comparative, historical or global view',
+      'You do not need to speak Japanese',
+      'Fellows work full-time on one major research project at Harvard and cannot work elsewhere during the fellowship',
+    ],
+    documents: [
+      'Online application form with answers to the supplemental questions',
+      'CV',
+      'One or two publications (drafts of articles or dissertation chapters are also accepted)',
+      'Three letters of recommendation, sent by your recommenders by 8 January 2027',
+    ],
+  },
+
+  'sony-world-photography-awards-2027-single-image-and-youth-competitions': {
+    eligibility: [
+      'Single Image is open to all members of the public',
+      'Youth is for photographers aged 19 or under on the closing date',
+      'Photos must have been taken or published between 1 January 2026 and the closing date',
+      'You may edit a photo, but you must say so, and the work must start from a real photograph; computer-generated images are not allowed',
+      'Every person shown must have agreed to be photographed, and animals must not be harmed',
+      'Entries close 5 January 2027 at 16:00 GMT',
+    ],
+    documents: [
+      'Online entry on the World Photography Organisation website',
+      'Your images as JPEG files of 1MB to 5MB each, in sRGB colour with the EXIF data kept',
+      'Title and description of each image (and a note on any editing)',
+      'A high-resolution file of at least 5MB at 300ppi if your image is shortlisted',
+      'Youth entry is free for up to three images; extra images need an image bundle',
+    ],
+  },
+
+  'sony-world-photography-awards-2027-series-competition': {
+    eligibility: [
+      'Open to photographers over 18',
+      'Each entry is a series of 5 to 10 images that work together',
+      'Work can be unpublished, or published between 1 January 2026 and 12 January 2027',
+      'You may enter many categories, but one series per category and no series can be reused',
+      'Real names only; pseudonyms are not accepted',
+      'Entries close 12 January 2027 at 16:00 GMT',
+    ],
+    documents: [
+      'Online entry on the World Photography Organisation website',
+      'Your series of 5 to 10 images as JPEG files of 1MB to 5MB each',
+      'Title and description of the series (and a note on any editing)',
+      'A high-resolution file of at least 5MB at 300ppi for each shortlisted image',
+    ],
+  },
+
+  'heinz-heinen-fellowships-2027-28-university-of-bonn-slavery-and-dependency-studies': {
+    eligibility: [
+      'Open to doctoral students, postdocs and senior scholars, and to alternative knowledge producers',
+      'Your research should be about slavery and dependency before 1900',
+      'Doctoral fellows stay up to 6 months; postdocs up to 12 months',
+      'Junior postdocs finished their PhD no more than four years ago',
+      'Senior fellows are full professors',
+      'Everything must be in English and arrive by 10 January 2027; late or incomplete applications are not considered',
+    ],
+    documents: [
+      'Personal statement (up to 9,000 characters without spaces for doctoral fellows, 6,000 for other categories)',
+      'CV of no more than 2 pages',
+      'List of publications or work samples, depending on your category',
+      'Degree certificates',
+      'Two letters of recommendation, sent directly by your referees to the BCDSS application address',
+      'All documents combined into one PDF, in English',
+    ],
+  },
+
+  'branco-weiss-fellowship-society-in-science-2027': {
+    eligibility: [
+      'You must have finished your PhD by 15 January 2027, and not more than five years before',
+      'Only parental leave or illness count as reasons for a longer gap, up to one year in total',
+      'You must not hold a permanent or faculty-equivalent academic post (postdocs are fine)',
+      'Your project must be unconventional and outside mainstream research, in any field',
+      'You need a record of outstanding scientific achievement',
+      'Your project should engage with social, cultural, political or economic issues',
+    ],
+    documents: [
+      'Letter of motivation (1 page) explaining how your research differs from the mainstream',
+      'Research project description (up to 5 pages, with timeline, milestones and references)',
+      'CV (up to 4 pages)',
+      'Invitation letter from your host, signed by the host professor',
+      'Copies of your three best peer-reviewed publications',
+      'Five suggested reviewers, entered online',
+      'Scan of your PhD certificate or proof of successful defence',
+      'All files as PDF, up to 5MB each and 15MB in total',
+    ],
+  },
+
+  'svri-early-career-research-fellowships-2027': {
+    eligibility: [
+      'You must be a citizen of a low- or middle-income country and enrolled full-time at an accredited in-person institution in such a country',
+      'Your research must focus on violence against women and children',
+      'PhD applicants need a defended or approved dissertation proposal',
+      'Postdoc applicants must have finished their PhD within the last three years',
+      'Women, and applicants from under-represented regions or groups, are preferred',
+      'Applications can be in English, French or Spanish; the deadline is 15 January 2027, 11:59pm South African time',
+    ],
+    documents: [
+      'Online application on Proposal Central',
+      'Career objectives (up to 6,000 characters) and community impact statement (up to 3,000 characters)',
+      'Research proposal in the SVRI format, with your ethics approval status',
+      'Letter from your institution confirming your status and nationality',
+      'Academic transcripts from the last two years',
+      'Two reference letters, one ideally from your academic advisor',
+    ],
+  },
+
+  'max-planck-first-research-article-fellowship-2027-28-mpiwg-berlin': {
+    eligibility: [
+      'You must be a doctoral student at an institution in Asia, Africa or Latin America',
+      'Students at US, European or Australian institutions are not eligible',
+      'You should already have finished the archival research for your thesis',
+      'You must stay enrolled in your doctoral programme to the end of the fellowship',
+      'You must be willing to live in Berlin and write an English journal article during six months',
+      'Applications are in English, deadline 15 January 2027',
+    ],
+    documents: [
+      'Cover letter explaining how your research fits one department’s themes',
+      'Official proof of enrolment, and confirmation that you stay enrolled during the fellowship',
+      'Description of your dissertation (500 words)',
+      'CV and list of publications',
+      'Title, abstract and outline of the planned article (up to 750 words)',
+      'English writing sample (up to 8,000 words), written without AI or outside editing',
+      'One recommendation letter from your supervisor',
+    ],
+  },
+
+  'holohil-grant-program-for-conservation-research-january-2027-cutoff': {
+    eligibility: [
+      'Open to scientists and non-scientists anywhere in the world',
+      'Your project must make major use of Holohil radio transmitters',
+      'It should advance scientific knowledge and help conservation',
+      'It should teach or involve the public, and study an under-studied species of high value (bats and raptors are the main focus)',
+      'One project per applicant each quarter; you may reapply later if unsuccessful',
+    ],
+    documents: [
+      'Holohil grant application form (Word or fillable PDF), one page, with project summaries of up to 500 words in total',
+      'Email the form to grantprogram@holohil.com',
+    ],
+  },
+
+  'wayfinder-society-student-mini-grant-2027-plastic-pollution': {
+    eligibility: [
+      'You must be 11 to 25 years old on the application deadline, from anywhere in the world',
+      'You need your own individual account on the Wayfinder Society site (not a team account)',
+      'You must finish the two required Actions, The Story of Plastic (watch the film) and The Story of Plastic (System Mapping), before the deadline',
+      'Your project must be about plastic pollution',
+      'One application per person, in English; the deadline is 15 January 2027',
+    ],
+    documents: [
+      'Online application',
+      'Name of an adult advisor who is not a family member',
+      'Dollar amount you ask for and how you will spend it (each award is $500)',
+      'Short essays on your motivation, what you learned and the action you have taken',
+    ],
+  },
+
+  'nyu-school-of-law-global-fellows-program-2027-28': {
+    eligibility: [
+      'Open to non-US nationals, and to US or dual citizens who teach, work or study outside the US',
+      'Categories: Global Research Fellows (academics), Fellows from Practice and Government (officials, judges, lawyers) and Postdoctoral Global Fellows',
+      'Postdocs must have finished their PhD within the last four years and not hold a tenure-track post yet',
+      'You should plan to visit for the full academic year',
+      'Your research must fit one of the law school’s centres or institutes',
+      'You need good English',
+    ],
+    documents: [
+      'Online application form',
+      'Detailed CV',
+      'Personal statement (up to 500 words) on your intellectual and professional aspirations',
+      'Two recommendation letters, emailed directly by your recommenders to law.global@nyu.edu',
+      'Research proposal (research questions, method, expected results and contribution) with a one-page abstract',
+      'Funding statement',
+      'Proof of English: a degree from an English-speaking school, a native-language statement, or TOEFL/IELTS scores',
+      'One recent publication originally written in English (up to 20 pages)',
+    ],
+  },
+
+  'alliance-for-medical-access-2027-call-for-proposals': {
+    eligibility: [
+      'Your organisation must be legally registered in a country in Africa or Asia',
+      'It must work in health and have a real presence in the area of the project',
+      'Your project must fit one of two streams: maternal and child health, or digital health',
+      'Applications are accepted in English or French',
+      'The deadline is 15 January 2027',
+    ],
+    documents: [
+      'Online application on the call page (no separate form or email)',
+      'Project presentation',
+      'Planned activities and expected results',
+      'Provisional budget',
+      'Short description of your organisation',
+      'If shortlisted: registration certificate and financial statements for the last two years',
+    ],
+  },
+
+  'rji-professional-innovation-fellowship-2027': {
+    eligibility: [
+      'No formal requirements: open to anyone, anywhere, of any age or experience, working in journalism or not',
+      'Your project must be a free, open-source resource that meets a need or gap in journalism',
+      'Fellows are paid a $75,000 stipend ($100,000 for the emerging-technology track) over an 8-month remote term',
+      'Fellows write monthly articles, attend monthly meetings and visit RJI once',
+      'The first-round deadline is 8 January 2027',
+    ],
+    documents: [
+      'First-round online application on the RJI website',
+      'Second-round in-depth application through Submittable, if you are chosen (sent in early to mid February, with 2 to 3 weeks to finish)',
+      'Interview for finalists in April 2027',
+    ],
+  },
+
+  'south-coast-dtp-esrc-social-science-phd-studentships-2027-28': {
+    eligibility: [
+      'You need a first-class or upper second-class honours degree from a UK higher education institution',
+      'For the +3.5 route you need research training, usually a social science master’s',
+      'Home students are UK nationals or people with settled or pre-settled status, or indefinite leave to remain; others are international students',
+      'Pathways include human geography, linguistics, politics and international relations, psychology, and science and technology studies, depending on the university',
+      'Both applications must be in by 16:00 GMT on 15 January 2027 (the University of Brighton’s own deadline is 3 January)',
+    ],
+    documents: [
+      'Application form to your host university for your PhD programme',
+      'Second application form to the South Coast DTP for the studentship',
+      'Your student ID or the reference number from your host university application',
+    ],
+  },
+
+  'senss-esrc-student-led-studentships-2027-social-sciences-phd': {
+    eligibility: [
+      'You must meet ESRC academic and residence rules; home students are UK nationals or have settled or pre-settled status',
+      'International students can apply, but they may get at most 30% of awards',
+      'If you have already started a PhD, at least 50% of your study period must remain when the award starts',
+      'Awards last 3.5 to 4.5 years',
+      'You must name a main and a second supervisor',
+    ],
+    documents: [
+      'Online application through HEIApply (not the Word or PDF form)',
+      'Degree certificates or official award letters, as .doc, .docx, .pdf or .jpg files',
+      'Details of your undergraduate and master’s study, and whether you wrote a dissertation',
+      'Do not upload CVs, articles or reference letters; they are not read',
+    ],
+  },
+
 }
