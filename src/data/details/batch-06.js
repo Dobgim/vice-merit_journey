@@ -565,6 +565,142 @@ export const batch = {
       "Only one NNF postdoctoral application at a time; application and materials in English."
     ]
   },
+  "kurzfilm-festival-hamburg-2027-competitions": {
+    "about": [
+      "Kurzfilm Festival Hamburg is one of Europe’s established short film festivals, and its 43rd edition runs 1–6 June 2027. The call for entries covers the International and German Competitions, with further strands for younger audiences and the Triple Axel Competition.",
+      "Films of any genre are welcome, up to 30 minutes long and produced no earlier than January 2026. The younger-audience Mo&Friese strand and the Triple Axel Competition accept films produced after January 2025. An earlybird deadline of 31 October 2026 applies, and the final deadline is 31 January 2027."
+    ],
+    "howToApply": [
+      "Check that your film runs 30 minutes or less and was completed no earlier than January 2026 (January 2025 for Mo&Friese and Triple Axel).",
+      "Submit through one of the two accepted platforms only: Short Film Depot (shortfilmdepot.com) or FilmFreeway (filmfreeway.com).",
+      "Choose the competition strand that fits your film and complete the online form.",
+      "Submit by the earlybird deadline of 31 October 2026 to benefit from the lower fee, or by the final deadline of 31 January 2027.",
+      "Pay the submission fee on the platform."
+    ],
+    "benefits": [
+      "Competition prizes totalling €15,500",
+      "Screening at the 43rd Kurzfilm Festival Hamburg, 1–6 June 2027",
+      "No screening fees are paid for films selected in the competitions"
+    ],
+    "eligibility": [
+      "Films of all genres with a maximum running time of 30 minutes",
+      "International and German Competitions: film produced no earlier than January 2026",
+      "Mo&Friese and Triple Axel Competition: film produced after January 2025",
+      "Entries must go through Short Film Depot or FilmFreeway only"
+    ]
+  },
+  "hong-kong-photobook-dummy-award-2027": {
+    "about": [
+      "The Hong Kong Photobook Festival runs this international award for unpublished and self-published photobook dummies. It is open to photographers, artists, designers and other creatives worldwide, with no age or nationality limit, and entries may be in any language.",
+      "Your dummy must be original and created on or after 1 January 2024, and each applicant may submit one entry. The application fee is waived this year; you cover your own shipping. The deadline is 31 January 2027 at 18:00 Hong Kong time, and late entries are rejected.",
+      "The jury shortlists no more than 15 dummies in March 2027, announces finalists in April and names three winners in May 2027."
+    ],
+    "howToApply": [
+      "Register online first through the Award’s registration step on the festival website.",
+      "Print your registration proof and place it with your physical dummy in a sealed envelope marked “Hong Kong Photobook Dummy Award 2027”.",
+      "Post the package or drop it off in person during opening hours, so that it arrives by 31 January 2027, 18:00 Hong Kong time.",
+      "Pay your own shipping costs; these are non-refundable, and no application fee is charged this year.",
+      "If shortlisted (announced April 2027), send a second physical copy within 21 days of the announcement for the touring exhibitions."
+    ],
+    "benefits": [
+      "First-prize winner can receive up to HKD 20,000 toward attending an international photobook festival or self-publishing",
+      "Three winners selected from the shortlist",
+      "Shortlisted dummies of up to 15 are shown in touring exhibitions"
+    ]
+  },
+  "merck-innovation-cup-2027-postgraduate-innovation-competition": {
+    "about": [
+      "The Merck Innovation Cup is an annual life-science innovation competition run by Merck KGaA. Participants work in teams during a one-week summer camp near Frankfurt, Germany, from 14 to 20 August 2027.",
+      "It is aimed at postgraduates: master’s and PhD students, postdocs, MBA students and young professionals with a life-science background and a real interest in pharma. Healthcare professionals are excluded. You apply as an individual, not as a team.",
+      "Applications close on 31 January 2027. The process has two stages, and all applicants hear about next steps in March, after which only selected applicants submit ideas in the second stage."
+    ],
+    "howToApply": [
+      "Apply as an individual through the Innovation Cup application page on Merck’s website before 31 January 2027.",
+      "You may apply for more than one team, so review the team topics and show relevant experience, interest in pharma and clear motivation.",
+      "Wait for notification in March 2027; applicants are told then whether they proceed.",
+      "If selected, submit your ideas in the second stage of the process.",
+      "Attend the summer camp, 14–20 August 2027, near Frankfurt."
+    ],
+    "benefits": [
+      "€25,000 shared prize for the winning team",
+      "€10,000 for the runner-up team",
+      "€5,000 for third place",
+      "Selected top performers may be offered permanent employment at Merck KGaA"
+    ]
+  },
+  "shanghai-ocean-university-csc-type-b-high-level-postgraduate-scholarship-2027-master-s-and-phd-english-taught": {
+    "about": [
+      "Shanghai Ocean University (SHOU) nominates international applicants to the China Scholarship Council’s Type B programme, known at SHOU as the High-level Postgraduate programme. It supports English-taught master’s and PhD study.",
+      "You need a supervisor who agrees to supervise you before you apply. Master’s applicants must hold a bachelor’s degree and be under 30. English-taught applicants must show IELTS 6.0 or TOEFL iBT 80 or above from the last two years, and native English speakers are exempt.",
+      "The deadline is 1 February 2027. CSC expert review runs April to June, and results arrive between July and August."
+    ],
+    "howToApply": [
+      "Contact a SHOU supervisor and secure their willingness to supervise you before applying.",
+      "Apply on the SHOU application portal (www.gjxssqxt.cn) for your English-taught master’s or PhD programme by 1 February 2027.",
+      "Also apply on the CSC portal (campuschina.org), choosing the Type B programme category and entering SHOU’s agency code, 10264.",
+      "Submit an English self-introduction video with your application, and include your IELTS or TOEFL certificate unless exempt.",
+      "Wait for CSC expert review (April–June); admission results follow in July–August."
+    ],
+    "benefits": [
+      "Full tuition coverage",
+      "Double-room accommodation",
+      "Living stipend",
+      "Comprehensive medical insurance"
+    ]
+  },
+  "st-gallen-symposium-global-ideas-competition-2027": {
+    "about": [
+      "The St. Gallen Symposium’s Global Ideas Competition invites graduate students worldwide to put forward solutions to global challenges. The 100 best entrants attend the 56th Symposium, 27–29 April 2027, as Leaders of Tomorrow.",
+      "You must be enrolled in a master’s or higher programme at a regular university, enrolment confirmed as of 1 February 2027, and born in 1997 or later. Bachelor students are excluded. Entries are individual work, and AI tools are allowed only if declared.",
+      "The deadline is 1 February 2027, 11:59 p.m. UTC-12, and winners are told by email by mid-March 2027."
+    ],
+    "howToApply": [
+      "Download the template and watch the instruction video from the competition page, then register through the link there.",
+      "Write a Solution Brief of up to 1,000 words in English on the template, with no name in the file, file name or metadata.",
+      "Enter a short abstract of 200–300 words directly in the registration form.",
+      "Upload the brief, a passport or other official government ID (not a driver’s licence) and your confirmation of matriculation.",
+      "Submit by 1 February 2027, 11:59 p.m. UTC-12; the three-minute video explainer is reviewed only in the second round.",
+      "Declare any AI tools used and cite all sources, or the entry is disqualified."
+    ],
+    "benefits": [
+      "Top 100 entrants attend the 56th St. Gallen Symposium, 27–29 April 2027, as Leaders of Tomorrow"
+    ]
+  },
+  "edinburgh-doctoral-college-scholarship-2027-28-school-of-social-and-political-science": {
+    "about": [
+      "The University of Edinburgh’s School of Social and Political Science offers this scholarship for PhD study in 2027/28. It is open to all nationalities, for full-time or part-time PhD study only, not MSc by Research.",
+      "Only one award is available for 2027/28, so competition is intense, and last year’s round drew 224 applications. Applicants with conditional offers can apply.",
+      "It is a two-step process. The PhD application must be in at least five working days before the scholarship deadline, by 25 January 2027, and the scholarship form closes at 23:59 GMT on 2 February 2027."
+    ],
+    "howToApply": [
+      "Identify potential supervisors and get their agreement in principle before applying.",
+      "Submit your PhD application through EUCLID by 25 January 2027; you then receive a University Username (UUN) and MyEd access.",
+      "Complete the separate scholarship form in the EUCLID applicant hub; you do not need to wait for a study offer.",
+      "Write a research proposal of up to four A4 pages (12pt Times, excluding references) and a personal statement of up to 500 words tailored to this award.",
+      "Submit before 23:59 GMT on 2 February 2027; late applications are not accepted. Your proposal and references carry over from the PhD application."
+    ],
+    "benefits": [
+      "Full tuition fees covered"
+    ]
+  },
+  "bridge-postdoctoral-fellowships-in-translational-medicine-2027-university-of-copenhagen": {
+    "about": [
+      "BRIDGE is the University of Copenhagen’s Translational Excellence Programme, run by the Faculty of Health and Medical Sciences. It seeks 14 postdoctoral fellows to start on 1 September 2027 for a two-year appointment.",
+      "Applicants need an MD with a PhD or equivalent, or an MSc with a PhD in a relevant field, with the PhD awarded within the last eight years. Those with more than two years of previous postdoc employment at the University of Copenhagen are not eligible. PhD students may apply if their supervisor confirms the defence will be before the start date.",
+      "The deadline is 9 February 2027. Selection weighs track record, potential for scientific independence and translational impact."
+    ],
+    "howToApply": [
+      "Build a mentor team and email the mentors’ CVs to bridge@sund.ku.dk for pre-approval well before 9 February 2027.",
+      "Develop the project description together with your mentors.",
+      "Write your project abstract and CV yourself in English, maximum five pages including figures and tables.",
+      "Assemble a signed budget, a CV for each mentor, two recommendation letters and your degree certificates.",
+      "Submit the full package by 9 February 2027; an appointment committee assesses applications afterwards."
+    ],
+    "benefits": [
+      "Two-year postdoctoral appointment starting 1 September 2027",
+      "Annual allowance of DKK 40,000 for costs such as conferences and courses"
+    ]
+  },
   "southwestern-university-of-finance-and-economics-chinese-government-scholarship-2027-type-b": {
     "about": [
       "Southwestern University of Finance and Economics (SWUFE) in Chengdu offers Chinese Government Scholarship Type B places for its 2027 “High Level Postgraduate Program”, for international students who want to study a master’s or doctoral degree in China with full funding.",
