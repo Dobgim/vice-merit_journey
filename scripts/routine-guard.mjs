@@ -22,6 +22,10 @@ const LISTINGS = new URL('src/data/listings-auto.js', root)
 // Targets per run kind. `minutes` is the time limit after which the run may always stop:
 // the daily run starts at 23:00 UTC and must finish before the UTC date changes, and the
 // subject runs start an hour apart.
+// Claude Code allows 200 WebSearch calls per run. Once they are used up the run cannot
+// check new calls, so it may finish instead of waiting out the time limit.
+const SEARCH_BUDGET = 195
+
 const KINDS = {
   daily: { minutes: 50, searches: 90, newRows: 0 },
   subject: { minutes: 45, searches: 55, newRows: 8 },
@@ -144,7 +148,8 @@ if (cmd === 'stop') {
   }
 
   const owed = missing(marker, input.transcript_path)
-  if (!owed.length) {
+  const used = searches(input.transcript_path)
+  if (!owed.length || (used !== null && used >= SEARCH_BUDGET)) {
     fs.rmSync(MARKER, { force: true })
     process.exit(0)
   }

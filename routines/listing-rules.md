@@ -187,6 +187,16 @@ Don't skip a call just because a search summary was vague: open the official pag
 
 Only publish a URL on the funder's own domain.
 
+**Search budget: 200 WebSearch calls per run, then searching stops for good.** The 3 December test
+run used all 200 in 28 minutes and spent its last 20 minutes unable to add anything. So:
+- Use WebFetch (no limit) to read aggregator list pages directly, for example
+  `https://opportunitydesk.org/category/fellowships-and-scholarships/`, the scholars4dev and
+  opportunitiesforafricans home pages, and `https://www.scholarshipsads.com/` latest posts. One
+  fetched page lists 10–30 calls; that is far cheaper than one search per call.
+- Use WebFetch to read the funder's page once you know its address (from the aggregator post or
+  an earlier result). Use WebSearch only to find an official page you can't reach any other way.
+- Don't spend searches on calls `grep` shows we already have.
+
 ## How to add a listing
 
 Append rows to the right array in `src/data/listings-auto.js` (`scholarshipRows`, `fellowshipRows`,
