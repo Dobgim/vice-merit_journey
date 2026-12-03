@@ -3821,4 +3821,163 @@ export const autoRequirements = {
     ],
   },
 
+  // Checked 2026-12-03 against each call’s official page.
+
+  'ijp-federal-president-horst-kohler-fellowship-2027-southern-african-journalists': {
+    eligibility: [
+      'You must be a journalist from a SADC member state or Kenya',
+      'You must be between 25 and 40 years old',
+      'You must work regularly for a media organisation (freelancers can apply with a senior journalist’s reference)',
+      'You need strong English; German is an advantage but not required',
+      'Up to five people are funded, with a fixed bursary of €3,500',
+    ],
+    documents: [
+      'Full CV with a passport photo, showing education, work experience and languages',
+      'Language certificates such as Goethe-Institut or TOEFL, if you have them',
+      'An essay of about 800 words: why you want to work in Germany, three research topics, your future role at your media house, and how you would use the bursary',
+      'Two work samples (scripts or online links for TV and radio)',
+      'A reference from your editor-in-chief or head of department that clearly allows you leave for the programme',
+      'Everything sent by email only, in digital form, to office@ijp.org',
+    ],
+  },
+
+  'cega-fellowship-program-2027-2028-african-researchers-impact-evaluation': {
+    eligibility: [
+      'You must be from an East or West African country and have finished at least secondary school in an African institution',
+      'You need at least a master’s degree, or be enrolled in a PhD, or have finished a PhD within the last 8 years',
+      'Your field is economics, political science, statistics, public health or another social science',
+      'You must be fluent in written and spoken English',
+      'You must plan to return to an East or West African institution afterwards',
+      'Resident fellows must come from a J-1 visa-eligible country',
+    ],
+    documents: [
+      'Personal statement, up to 1 page (written by you, not by generative AI)',
+      'CV or résumé, up to 2 pages, including relevant quantitative coursework',
+      'Practitioner Track: policy statement, up to 2 pages',
+      'Academic Track: research proposal, up to 2 pages',
+      'Names and contact details of two referees',
+      'Leave approval or a letter of support from your supervisor or department chair',
+      'Optional: one working paper or publication',
+    ],
+  },
+
+  'mit-summer-research-program-msrp-2027': {
+    eligibility: [
+      'You must be an undergraduate at a US university or college other than MIT, enrolled full-time',
+      'You should be a sophomore, junior or non-graduating senior with at least two years of college done',
+      'You need a GPA of at least 3.5 out of 4.0 (overall or in your major)',
+      'You must not graduate before December 2027',
+      'International students can apply if they study at a US institution and will have work authorisation (CPT or OPT) by 15 May 2027',
+      'Study-abroad, hybrid or satellite campuses outside the US do not count',
+    ],
+    documents: [
+      'Online application with essays',
+      'CV of 1 to 2 pages',
+      'Unofficial transcript (it must not be locked or password-protected)',
+      'Two letters of recommendation, received by the deadline',
+      'A list of at least 3 MIT faculty members you would like to work with',
+    ],
+  },
+
+  'stowers-institute-summer-scholars-2027': {
+    eligibility: [
+      'You must be enrolled in, or recently graduated from, an undergraduate degree in biology, chemistry, physics, computing, engineering, mathematics or a similar field',
+      'You must have finished at least one year of undergraduate study',
+      'You must be at least 18 when the programme starts',
+      'You must be free full-time for the whole programme (7 June to 30 July 2027)',
+      'Domestic and international students can apply; past scholars can re-apply',
+      'You cannot be starting a master’s, medical or PhD programme in Fall 2027',
+    ],
+    documents: [
+      'Online application through the GradCAS portal, with your personal details',
+      'Essay about your previous lab experience',
+      'Statement of your interest in Stowers labs',
+      'Personal statement (optional)',
+      'Unofficial transcript (official transcripts are asked for only if you are accepted)',
+      'Two letters of recommendation, uploaded by your referees through GradCAS',
+    ],
+  },
+
+  'volvo-environment-prize-2027-nominations': {
+    eligibility: [
+      'Anyone can nominate a researcher, but you cannot nominate yourself',
+      'The nominee needs an outstanding research and publication record',
+      'The main criteria are scientific excellence and contribution to decision-making and policy',
+      'Nominations must be in English and use the official online form',
+      'For a shared prize (up to three people), send one nomination for each person',
+    ],
+    documents: [
+      'Nomination form on the prize website',
+      'Short motivation letter from the nominator',
+      'Detailed description of the nominee’s research, its main achievements and its impact on policy and sustainability',
+      'The nominee’s CV with a list of publications',
+      'Up to 3 reference letters written by people other than the nominator',
+      'A photo of the nominee (jpg, jpeg, gif, png or webp, up to 20 MB)',
+    ],
+  },
+
+  'geneva-academy-llm-and-mas-scholarships-2027-28': {
+    eligibility: [
+      'You need a full law degree (normally about four and a half years in Europe) or an equivalent that lets you sit the bar exam',
+      'You need English at C1 level, shown by a recognised test (not needed if English is your mother tongue, your degree was in English, or you have two years’ work or study in English)',
+      'Scholarships go to outstanding candidates based on merit and need',
+      'You must choose the scholarship track or the regular track, not both',
+    ],
+    documents: [
+      'Colour copy of your passport (not an ID card)',
+      'CV in English',
+      'Cover letter, no more than 2 pages',
+      'Two recommendation letters in English, signed, dated, on official letterhead and under 6 months old (at least one academic)',
+      'Copies of your degrees and transcripts',
+      'Career-plan and awards forms from the application guidelines',
+      'Scholarship form, plus proof of your current income and family financial information',
+      'Application fee of CHF 100',
+    ],
+  },
+
+  'mrc-professional-doctorate-clinical-research-training-fellowship-january-2027-round': {
+    eligibility: [
+      'You must be a healthcare professional registered with a UK statutory regulator (for example a doctor, dentist, nurse, midwife, pharmacist or allied health professional)',
+      'You must be at a suitable point in your clinical training for a PhD and want at least 24 months of full-time funding',
+      'You should plan to stay clinically active in the UK during or after the award',
+      'Doctors and dentists should be in specialty training with MRCP exams or equivalent',
+      'Other professionals need finished professional training and a research master’s or equivalent',
+      'You can apply if you have been on a full-time PhD for no more than one year by the start date',
+      'Non-UK applicants are welcome, but the fellowship must be at an eligible UK organisation',
+    ],
+    documents: [
+      'Online application on the UKRI Funding Service (not Je-S)',
+      'The application is checked by your research office, which submits it to UKRI',
+    ],
+  },
+
+  'wto-internship-programme-2027': {
+    eligibility: [
+      'You must be a national of a WTO member or of a territory negotiating to join the WTO',
+      'You must be at least 21 years old',
+      'You must be in a master’s degree with at least one year done, or be in a higher postgraduate programme after a master’s',
+      'Or you must have finished a master’s or PhD within the past two years',
+      'Internships last from 3 to 6 months',
+    ],
+    documents: [
+      'Online application form on the WTO jobs platform (only people chosen for interview are contacted)',
+    ],
+  },
+
+  'unfpa-global-internship-roster-2026': {
+    eligibility: [
+      'You must be in a first university degree and have finished one full academic year, or be in a postgraduate programme',
+      'Recent graduates can apply if the internship starts within one year of graduating',
+      'You need written and spoken English or French',
+      'You cannot apply if a parent, child, brother or sister works for UNFPA',
+      'You must have medical insurance for the whole internship; UNFPA does not provide it',
+      'The internship is unpaid; a stipend may be offered if no institution funds you',
+    ],
+    documents: [
+      'Application to the UNFPA Global Internship Roster through the UNFPA jobs page',
+      'Proof of medical insurance, before the internship starts',
+      'There is no application fee',
+    ],
+  },
+
 }
