@@ -1,4 +1,5 @@
 import { autoRequirements } from './requirements-auto.js'
+import { details } from './details/index.js'
 
 /**
  * Who can apply and what to prepare, for every listing that was imported with
@@ -402,5 +403,9 @@ const handwritten = {
 }
 
 // Lists written for the listings the daily runs added (data/requirements-auto.js), then
-// the hand-written ones above, which win if both cover the same listing.
-export const requirements = { ...autoRequirements, ...handwritten }
+// the hand-written ones above, which win if both cover the same listing. Details from the
+// backfill batches (data/details/) are newest, written from the official call, and are
+// merged per field on top.
+const merged = { ...autoRequirements, ...handwritten }
+for (const [slug, d] of Object.entries(details)) merged[slug] = { ...merged[slug], ...d }
+export const requirements = merged

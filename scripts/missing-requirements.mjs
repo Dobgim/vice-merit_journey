@@ -11,7 +11,19 @@
  */
 import { createServer } from 'vite'
 
-const limit = Number(process.argv[2]) || Infinity
+// `--batch k/n` keeps only the listings in batch k of n. A listing's batch comes from its
+// slug, so it never moves between batches while other batches finish their work.
+const args = process.argv.slice(2)
+const batchArg = args.find((a) => a.startsWith('--batch'))
+const batchSpec = batchArg?.includes('=') ? batchArg.split('=')[1] : batchArg ? args[args.indexOf(batchArg) + 1] : null
+const [batchK, batchN] = batchSpec ? batchSpec.split('/').map(Number) : [0, 0]
+const inBatch = (slug) => {
+  if (!batchN) return true
+  let h = 0
+  for (const ch of slug) h = (h * 31 + ch.charCodeAt(0)) >>> 0
+  return (h % batchN) + 1 === batchK
+}
+const limit = Number(args.find((a) => /^\d+$/.test(a) && a !== batchSpec)) || Infinity
 const GENERIC_STEP = 'Open the official call and read the eligibility rules and required documents.'
 const server = await createServer({ server: { middlewareMode: true }, appType: 'custom', logLevel: 'silent' })
 try {
@@ -35,6 +47,7 @@ try {
   const missing = Object.entries(kinds)
     .flatMap(([kind, c]) => c.items.map((item) => ({ kind, item })))
     .filter(({ item }) => !retiredSlugs.has(item.slug) && hasFixedDeadline(item) && isOpenYet(item) && item.deadline >= today)
+    .filter(({ item }) => inBatch(item.slug))
     .map((e) => ({ ...e, gaps: gaps(e.item) }))
     .filter((e) => e.gaps.length)
     .sort((a, b) => a.item.deadline.localeCompare(b.item.deadline))
