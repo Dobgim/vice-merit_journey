@@ -175,12 +175,17 @@ number of queries and candidates checked, per type.
 
 ## Checking official pages in the sandbox
 
-Direct web access (curl, WebFetch) to funder sites is usually blocked. Use WebSearch for everything.
+Since 3 December 2026 the routine environment has full network access, so **read the funder's own
+page with WebFetch** whenever a search summary doesn't give the deadline, amount or eligibility.
+Don't skip a call just because a search summary was vague: open the official page and check it.
 
-To check a call on the funder's site, run WebSearch with `allowed_domains` set to the funder's domain
-(for example `["tudelft.nl"]`). The result lists the official pages with their URLs and summarises
-them. That counts as checking the official page. Only use a URL that WebSearch returned from the
-funder's own domain.
+1. Find the official page with WebSearch, using `allowed_domains` set to the funder's domain (for
+   example `["tudelft.nl"]`).
+2. Open that page (or its PDF call) with WebFetch and read the deadline, funding and eligibility.
+3. If WebFetch fails for a site (some block automated readers), the WebSearch summary from the
+   funder's own domain still counts as checking the official page.
+
+Only publish a URL on the funder's own domain.
 
 ## How to add a listing
 
