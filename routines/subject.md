@@ -3,7 +3,9 @@
 Read `routines/listing-rules.md` first and follow it. The routine's prompt gives this run's subjects.
 Stay on those subjects. A separate daily run covers everything else.
 
-1. `git pull --rebase origin main`.
+1. `git pull --rebase origin main`, then **`node scripts/routine-guard.mjs start subject`**. This is
+   required: it holds the run open until it has added at least 8 listings and run 55 searches, or
+   45 minutes have passed. `node scripts/routine-guard.mjs status` shows what is still missing.
 2. Note today's UTC date with `date -u +%Y-%m-%d`.
 3. Run `node scripts/today-counts.mjs`.
 4. For each subject, one at a time:

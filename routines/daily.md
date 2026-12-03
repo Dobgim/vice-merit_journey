@@ -2,7 +2,9 @@
 
 Read `routines/listing-rules.md` first and follow it.
 
-1. `git pull --rebase origin main`.
+1. `git pull --rebase origin main`, then **`node scripts/routine-guard.mjs start daily`**. This is
+   required: it holds the run open until today's targets are met or 50 minutes have passed. Run
+   `node scripts/routine-guard.mjs status` at any time to see what is still missing.
 2. Note today's UTC date with `date -u +%Y-%m-%d`. Keep using it for the whole run.
 3. Run `node scripts/today-counts.mjs`. This is what today's earlier runs (the subject searches)
    already added.

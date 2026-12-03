@@ -126,7 +126,15 @@ scholarships 2027". For each scholarship they list:
 
 ## Run length: don't stop early
 
-Earlier runs stopped after about 4 minutes and 40 searches. That is not acceptable.
+Earlier runs stopped after about 4 minutes and 40 searches. That is not acceptable. Every listing
+run now starts `scripts/routine-guard.mjs` (see the run files), which sends the run back to work if
+it tries to finish before the targets below are met or its time limit is reached.
+
+**Stop re-checking famous programmes.** Most well-known scholarships (Chevening, Swedish Institute,
+KTH, EPFL, Pearson, Commonwealth, Erasmus Mundus flagships) are already listed. `grep` first, and
+spend the run on calls we don't have: the newest aggregator posts, named university scholarships
+country by country, faculty and department awards, government scholarships of smaller countries,
+and calls closing in January–March 2027.
 
 **Minimum effort per run:**
 - **Daily run:** at least 90 WebSearch queries: at least 50 for scholarships (including the

@@ -1,0 +1,159 @@
+// Keeps the listing routines working until they reach their targets.
+//
+// The cloud routines used to finish after 3–6 minutes with only a few listings added,
+// even though routines/listing-rules.md tells them not to stop early. This script is
+// a Claude Code Stop hook (see .claude/settings.json): when a routine run tries to
+// finish, it checks today's numbers and, if they are short, sends the run back to work
+// with the reason. It always lets the run stop once the time limit is reached.
+//
+// It does nothing unless the run has started it, so ordinary sessions in this repo are
+// never affected:
+//   node scripts/routine-guard.mjs start daily     (first step of the daily run)
+//   node scripts/routine-guard.mjs start subject   (first step of each subject run)
+//   node scripts/routine-guard.mjs status          (prints what is still missing)
+// The hook itself runs `node scripts/routine-guard.mjs stop`.
+import fs from 'fs'
+import { execSync } from 'child_process'
+
+const root = new URL('..', import.meta.url)
+const MARKER = new URL('.routine-run.json', root)
+const LISTINGS = new URL('src/data/listings-auto.js', root)
+
+// Targets per run kind. `minutes` is the time limit after which the run may always stop:
+// the daily run starts at 23:00 UTC and must finish before the UTC date changes, and the
+// subject runs start an hour apart.
+const KINDS = {
+  daily: { minutes: 50, searches: 90, newRows: 0 },
+  subject: { minutes: 45, searches: 55, newRows: 8 },
+}
+// Whole-day targets from routines/listing-rules.md (all runs together, UTC).
+const DAY = { scholarship: 25, fellowship: 5, grant: 5, internship: 5, competition: 5 }
+
+const today = () => new Date().toISOString().slice(0, 10)
+
+function counts(day) {
+  const text = fs.readFileSync(LISTINGS, 'utf8')
+  const types = { scholarship: 0, fellowship: 0, grant: 0, internship: 0, competition: 0 }
+  let type = null
+  for (const line of text.split('\n')) {
+    const head = line.match(/^const (\w+)Rows = \[/)
+    if (head) type = head[1]
+    if (type in types && line.includes(`added: '${day}`)) types[type]++
+  }
+  return types
+}
+
+const total = (c) => Object.values(c).reduce((a, b) => a + b, 0)
+
+// Counts WebSearch calls in this session's transcript (JSON lines written by Claude Code).
+function searches(transcriptPath) {
+  try {
+    const text = fs.readFileSync(transcriptPath, 'utf8')
+    return (text.match(/"type":"tool_use"[^{}]{0,80}"name":"WebSearch"/g) ?? []).length
+  } catch {
+    return null
+  }
+}
+
+function uncommitted() {
+  try {
+    const status = execSync('git status --porcelain -- src/data', { cwd: root, encoding: 'utf8' }).trim()
+    const ahead = execSync('git rev-list --count @{u}..HEAD', { cwd: root, encoding: 'utf8' }).trim()
+    return { status, ahead: Number(ahead) || 0 }
+  } catch {
+    return { status: '', ahead: 0 }
+  }
+}
+
+function readMarker() {
+  try {
+    return JSON.parse(fs.readFileSync(MARKER, 'utf8'))
+  } catch {
+    return null
+  }
+}
+
+/** What the run still owes, as plain sentences. Empty when it may stop. */
+function missing(marker, transcriptPath) {
+  const kind = KINDS[marker.kind]
+  const c = counts(marker.day)
+  const out = []
+  if (marker.kind === 'daily') {
+    for (const [t, need] of Object.entries(DAY)) if (c[t] < need) out.push(`${t}s: ${c[t]} today, target ${need}`)
+  } else {
+    const added = total(c) - marker.baseline
+    if (added < kind.newRows) out.push(`this run has added ${added} listings, target ${kind.newRows}`)
+  }
+  const n = searches(transcriptPath)
+  if (n !== null && n < kind.searches) out.push(`${n} WebSearch queries so far, minimum ${kind.searches}`)
+  return out
+}
+
+const [cmd, arg] = process.argv.slice(2)
+
+if (cmd === 'start') {
+  if (!KINDS[arg]) {
+    console.error('Usage: node scripts/routine-guard.mjs start daily|subject')
+    process.exit(1)
+  }
+  const day = today()
+  const marker = { kind: arg, day, started: Date.now(), baseline: total(counts(day)) }
+  fs.writeFileSync(MARKER, JSON.stringify(marker))
+  console.log(`Routine guard on: ${arg} run, ${KINDS[arg].minutes}-minute limit. You cannot finish before the targets are met or the limit is reached.`)
+  process.exit(0)
+}
+
+if (cmd === 'status') {
+  const marker = readMarker()
+  if (!marker) {
+    console.log('No routine run in progress.')
+    process.exit(0)
+  }
+  const left = Math.max(0, KINDS[marker.kind].minutes - (Date.now() - marker.started) / 60000)
+  const owed = missing(marker, null)
+  console.log(`${marker.kind} run, ${left.toFixed(0)} minutes left.`)
+  console.log(owed.length ? `Still missing: ${owed.join('; ')}.` : 'Listing targets met.')
+  process.exit(0)
+}
+
+if (cmd === 'stop') {
+  const marker = readMarker()
+  if (!marker) process.exit(0) // not a routine run: never interfere
+
+  let input = {}
+  try {
+    input = JSON.parse(fs.readFileSync(0, 'utf8') || '{}')
+  } catch {}
+
+  const minutes = (Date.now() - marker.started) / 60000
+  const limit = KINDS[marker.kind].minutes
+  const git = uncommitted()
+  const block = (reason) => {
+    process.stdout.write(JSON.stringify({ decision: 'block', reason }))
+    process.exit(0)
+  }
+
+  // Unpushed work is never left behind (allow 10 extra minutes to commit and push).
+  if ((git.status || git.ahead) && minutes < limit + 10) {
+    block('You have listing changes that are not committed and pushed. Run `node scripts/today-counts.mjs`, fix any warnings, commit src/data/listings-auto.js with the usual message, run `git pull --rebase origin main` and push. Then finish.')
+  }
+
+  if (minutes >= limit) {
+    fs.rmSync(MARKER, { force: true })
+    process.exit(0)
+  }
+
+  const owed = missing(marker, input.transcript_path)
+  if (!owed.length) {
+    fs.rmSync(MARKER, { force: true })
+    process.exit(0)
+  }
+
+  block(
+    `Do not finish yet: ${Math.round(limit - minutes)} minutes of this run remain and the targets are not met (${owed.join('; ')}). ` +
+      'Keep working. Change your search angle instead of repeating famous programmes that are already listed: ' +
+      'newest posts on the aggregator sites in routines/listing-rules.md, named university scholarships country by country, ' +
+      'government scholarships, Erasmus Mundus programmes, and calls closing in January–March 2027. ' +
+      'Add every call that meets the rules, commit and push after each type, then try to finish again.'
+  )
+}
