@@ -70,7 +70,7 @@ Choose professors who know your work well, not the most famous names. Give them 
 
 ## What happens if I do not get the fellowship?
 
-Keep your options open. Several other routes can fund a master's in Switzerland and across Europe, including the [Swiss Government Excellence Scholarship](https://www.meritleaders.com/blog/swiss-government-excellence-scholarship-2027), which runs on a separate application. You can also browse every call closing soon in our [fully funded scholarships 2027 calendar](https://www.meritleaders.com/fully-funded-scholarships-2027).
+Keep your options open. Several other routes can fund a master's in Switzerland and across Europe; see every open call on our [scholarships in Switzerland](https://www.meritleaders.com/study-in/switzerland) page. You can also browse every call closing soon in our [fully funded scholarships 2027 calendar](https://www.meritleaders.com/fully-funded-scholarships-2027).
 
 If you are awarded the fellowship, you must keep up your results to renew it for the second year: an average of at least 5.0 out of 6 and at least 50 ECTS credits.
 

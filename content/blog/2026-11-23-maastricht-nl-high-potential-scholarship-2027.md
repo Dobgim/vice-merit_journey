@@ -76,7 +76,7 @@ Your motivation letter should read as your own voice, honest and focused. Our gu
 
 ## What if I don't qualify or miss out?
 
-Dutch universities offer several other awards for international master's students, and many close in the same winter window. Our guide to the [Leiden University Excellence Scholarship](https://www.meritleaders.com/blog/leiden-excellence-scholarship-2027) is a good next read, and you can browse every open call on the [scholarships page](https://www.meritleaders.com/scholarships).
+Dutch universities offer several other awards for international master's students, and many close in the same winter window. See every open call in our [scholarships in the Netherlands](https://www.meritleaders.com/study-in/netherlands) list, or browse the full [scholarships page](https://www.meritleaders.com/scholarships).
 
 ## Next step
 

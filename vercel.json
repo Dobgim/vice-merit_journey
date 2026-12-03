@@ -1,6 +1,12 @@
 {
   "cleanUrls": true,
   "redirects": [
+    { "source": "/blog/swiss-government-excellence-scholarship-2027", "destination": "/study-in/switzerland", "permanent": true },
+    { "source": "/blog/mundus-mapp-2027-deadline", "destination": "/fully-funded-scholarships-2027", "permanent": true },
+    { "source": "/blog/tu-delft-van-effen-scholarship-2027", "destination": "/study-in/netherlands", "permanent": true },
+    { "source": "/blog/ernst-mach-grant-2027-deadline", "destination": "/study-in/austria", "permanent": true },
+    { "source": "/blog/leiden-excellence-scholarship-2027", "destination": "/study-in/netherlands", "permanent": true },
+    { "source": "/blog/hong-kong-phd-fellowship-scheme-2027", "destination": "/study-in/hong-kong", "permanent": true },
     {
       "source": "/scholarships/eth-zurich-excellence-scholarship-opportunity-programme",
       "destination": "/scholarships/eth-zurich-excellence-scholarship-opportunity-programme-esop-2027",
