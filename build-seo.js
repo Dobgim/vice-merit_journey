@@ -35,7 +35,7 @@ import { buildOverview } from './src/lib/overview.js'
 import { criteriaFor } from './src/data/criteria.js'
 import { requirements } from './src/data/requirements.js'
 import { retiredSlugs, withDirectLink } from './src/data/fixes-oct21-2026.js'
-import { hasFixedDeadline, isOpenYet } from './src/lib/deadline.js'
+import { deadlineKey, hasFixedDeadline, isListed, isOpenYet } from './src/lib/deadline.js'
 import { giveaway, isGiveawayOpen } from './src/data/giveaway.js'
 import { CHINA_PATH, CSC_COVER, CSC_GROUPS, CSC_STEPS, CSC_TIPS, chinaSeo, cscType, isChinaGov } from './src/lib/chinaGov.js'
 import { CALENDAR_PATH, byMonth, calendarSeo, isFullyFunded } from './src/lib/deadlineCalendar.js'
@@ -77,12 +77,13 @@ function allEntries() {
     k.items
       .filter((i) => i.slug && !retiredSlugs.has(i.slug))
       .map((i) => withRequirements(withDirectLink(i)))
-      .filter((i) => hasFixedDeadline(i) && isOpenYet(i))
+      .filter((i) => isListed(i) && isOpenYet(i))
       .map((item) => ({ kind: k.key, path: `${k.path}/${item.slug}`, item }))
       .filter((e) => !seen.has(e.path) && seen.add(e.path))
   )
 }
-const isOpen = (item) => (isoDay(item.deadline) ?? '') >= today()
+// A call with no single deadline counts as open while it is listed (recently checked).
+const isOpen = (item) => (hasFixedDeadline(item) ? (isoDay(item.deadline) ?? '') >= today() : isListed(item))
 
 /* ---------------------------------------------------------------- Sitemap */
 
@@ -205,7 +206,7 @@ function similar(entry, open) {
   const score = (i) => (i.level === s.level ? 2 : 0) + (i.country === s.country ? 1 : 0) + (i.funding === s.funding ? 1 : 0)
   return open
     .filter((e) => e.kind === entry.kind && e.item.slug !== s.slug)
-    .sort((a, b) => score(b.item) - score(a.item) || a.item.deadline.localeCompare(b.item.deadline))
+    .sort((a, b) => score(b.item) - score(a.item) || deadlineKey(a.item).localeCompare(deadlineKey(b.item)))
     .slice(0, 3)
 }
 
@@ -318,7 +319,7 @@ function staticPages({ open, landing, posts }) {
   const kindLinks = `<ul>${byKind.map(({ k, count }) => `<li><a href="${esc(k.path)}">${esc(k.title)}</a> — ${count} open now. ${esc(k.lede)}</li>`).join('')}</ul>`
   const postLinks = (list) => `<ul>${list.map((p) => `<li><a href="${esc(p.to)}">${esc(p.title)}</a> — ${esc(p.excerpt)}</li>`).join('')}</ul>`
   const newest = [...posts].sort((a, b) => (b.date ?? 0) - (a.date ?? 0))
-  const closing = [...open].sort((a, b) => a.item.deadline.localeCompare(b.item.deadline)).slice(0, 12)
+  const closing = [...open].sort((a, b) => deadlineKey(a.item).localeCompare(deadlineKey(b.item))).slice(0, 12)
   const studyIn = new Map(landing.filter((p) => p.type === 'study-in').map((p) => [p.label, p]))
   const whatsapp = `https://wa.me/${company.whatsapp}`
   const contact = `<p>${company.advisors.map((a, i) => `WhatsApp Advisor ${i + 1}: <a href="https://wa.me/${a.whatsapp}" rel="noopener">${esc(a.display)}</a>`).join(" · ")} · Email: <a href="mailto:${esc(company.email)}">${esc(company.email)}</a></p>`
@@ -411,7 +412,7 @@ function staticPages({ open, landing, posts }) {
       body: (() => {
         const china = open
           .filter((e) => e.kind === 'scholarships' && isChinaGov(e.item))
-          .sort((a, b) => a.item.deadline.localeCompare(b.item.deadline))
+          .sort((a, b) => deadlineKey(a.item).localeCompare(deadlineKey(b.item)))
         return `<p class="eb">Study in China · CSC</p><h1>Chinese Government Scholarships 2027</h1><p>${esc(chinaSeo.description)}</p><p>${esc(CSC_COVER)}</p>` +
           CSC_GROUPS.map((g) => {
             const list = china.filter((e) => cscType(e.item) === g.key)
@@ -437,7 +438,7 @@ function staticPages({ open, landing, posts }) {
       path: c.path,
       seo: c.seo,
       body: (() => {
-        const list = open.filter((e) => e.kind === 'scholarships' && c.test(e.item)).sort((a, b) => a.item.deadline.localeCompare(b.item.deadline))
+        const list = open.filter((e) => e.kind === 'scholarships' && c.test(e.item)).sort((a, b) => deadlineKey(a.item).localeCompare(deadlineKey(b.item)))
         const seen = new Set()
         // Each listing appears once, in the first group it fits (as on the page).
         const groups = (c.groups ?? [{ key: 'all', title: null, test: () => true }]).map((g) => {
@@ -658,8 +659,8 @@ export default function buildSeo() {
       const posted = (e) => isoDay(e.item.posted) ?? isoDay(e.item.verified) ?? ''
       const newest = [...open].sort((a, b) => posted(b).localeCompare(posted(a))).slice(0, 30)
       const soon = open
-        .filter((e) => (new Date(e.item.deadline) - new Date(today())) / 864e5 <= 14)
-        .sort((a, b) => a.item.deadline.localeCompare(b.item.deadline))
+        .filter((e) => hasFixedDeadline(e.item) && (new Date(e.item.deadline) - new Date(today())) / 864e5 <= 14)
+        .sort((a, b) => deadlineKey(a.item).localeCompare(deadlineKey(b.item)))
       const flyers = await makeFlyers(root, outDir, [...new Set([...newest, ...soon])])
       fs.writeFileSync(path.join(outDir, 'feeds', 'new.xml'), rss('Merit Leaders — new opportunities', 'Newly added scholarships, fellowships, grants and internships with fixed deadlines.', newest, flyers))
       fs.writeFileSync(path.join(outDir, 'feeds', 'closing-soon.xml'), rss('Merit Leaders — closing soon', 'Opportunities closing in the next 14 days.', soon, flyers))
@@ -685,7 +686,7 @@ export default function buildSeo() {
         }), listingKeywords(e)), isOpen(e.item) ? listingJsonLd(e) : null))
       }
       for (const k of Object.values(kinds)) {
-        const list = open.filter((e) => e.kind === k.key).sort((a, b) => a.item.deadline.localeCompare(b.item.deadline))
+        const list = open.filter((e) => e.kind === k.key).sort((a, b) => deadlineKey(a.item).localeCompare(deadlineKey(b.item)))
         write(k.path, page(template, {
           title: pageTitle(kindTitle(k, list.length)),
           description: kindDescription(k),
@@ -721,7 +722,7 @@ export default function buildSeo() {
           image: LOGO,
           body: `<nav><a href="/">Home</a> › <a href="/explore">Explore</a></nav><h1>${esc(p.heading.join(' '))}</h1><p>${esc(p.lede)} ${p.matches.length} open now, sorted by the nearest deadline.</p>` +
             (p.type === 'study-in' ? para(destinations[p.label] ?? []) : '') +
-            summaryList([...p.matches].sort((a, b) => a.item.deadline.localeCompare(b.item.deadline))) +
+            summaryList([...p.matches].sort((a, b) => deadlineKey(a.item).localeCompare(deadlineKey(b.item)))) +
             section('Related pages', `<ul>${neighbours(landing, p).map((q) => `<li><a href="${esc(q.path)}">${esc(q.title)}</a></li>`).join('')}</ul>`) +
             '<p><a href="/explore">Browse other countries, nationalities and levels</a> · <a href="/eligibility">Am I eligible?</a> · <a href="/book-consultation">Get expert help applying</a></p>',
         }))

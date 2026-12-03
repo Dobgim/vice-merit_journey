@@ -577,6 +577,8 @@ const rows = (kind, list) =>
     ...build(kind, { verified: added?.slice(0, 10), posted: added, ...o }, SOURCE),
     // Not open yet: hidden until `opensOn`, then shown as newly posted.
     ...(opensOn ? { opensOn } : {}),
+    // Open now with no single deadline (deadline null, timing in `note`): listed while recently checked.
+    ...(o.deadline == null ? { rolling: true } : {}),
   }))
 
 // Scholarship rows carry `funding`; every other type carries `category`. A scholarship

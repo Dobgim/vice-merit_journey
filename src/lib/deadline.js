@@ -14,8 +14,25 @@ export function parseDate(iso) {
   return new Date(y, m - 1, d)
 }
 
-/** The site lists only calls with a fixed closing date — rolling and "varies" calls are left out. */
 export const hasFixedDeadline = (item) => Boolean(parseDate(item?.deadline))
+
+/** How long a call with no single deadline stays listed after it was last checked. */
+export const ROLLING_DAYS = 90
+
+/**
+ * Whether the site lists a call: one with a fixed closing date, or one that is open
+ * now with no single date (`rolling`, set on routine-added rows with deadline null)
+ * and was checked in the last ROLLING_DAYS days. Older undated rows stay hidden.
+ */
+export const isListed = (item, now = new Date()) => {
+  if (hasFixedDeadline(item)) return true
+  if (!item?.rolling) return false
+  const checked = parseDate(item.verified)
+  return Boolean(checked) && (now - checked) / DAY <= ROLLING_DAYS
+}
+
+/** Sort key: fixed deadlines by date, then calls with no single deadline. */
+export const deadlineKey = (item) => (hasFixedDeadline(item) ? String(item.deadline).slice(0, 10) : '9999-12-31')
 
 /**
  * False while a call has not opened yet (`opensOn` in the future), so it stays

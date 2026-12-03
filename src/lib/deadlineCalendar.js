@@ -36,6 +36,6 @@ export function byMonth(list, getItem = (x) => x) {
     .map(([key, items]) => ({
       key,
       label: monthLabel(key),
-      items: items.sort((a, b) => getItem(a).deadline.localeCompare(getItem(b).deadline)),
+      items: items.sort((a, b) => String(getItem(a).deadline).localeCompare(String(getItem(b).deadline))),
     }))
 }
