@@ -83,7 +83,9 @@ export function make(kind, o) {
     eligibility: o.eligibility?.length ? o.eligibility : [who && `Open to: ${who}`, o.level && `Level: ${o.level}`].filter(Boolean),
     benefits: o.benefits?.length ? o.benefits : isFunding(coverage) ? [sentence(coverage)] : [],
     documents: o.documents ?? [],
-    howToApply: [
+    // Written from the official call when available (2–3 paragraphs about this call); else the template overview.
+    ...(o.about?.length ? { about: o.about } : {}),
+    howToApply: o.howToApply?.length ? o.howToApply : [
       'Open the official call and read the eligibility rules and required documents.',
       'Check that you meet every requirement — nationality, level, field and age limits.',
       'Prepare your documents and any essays or proposals the call asks for.',

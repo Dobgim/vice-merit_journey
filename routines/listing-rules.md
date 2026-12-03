@@ -204,7 +204,11 @@ Append rows to the right array in `src/data/listings-auto.js` (`scholarshipRows`
 
 **Fields:** `name`, `org`, `country`, `flag`, `level`, `funding` (scholarships) or `category` (others),
 `focus`, `who`, `amount`, `summary`, `deadline`, `opens` (only if known), `note`, `url`, `logoDomain`,
-`tags`, `added`, `eligibility`, `documents`.
+`tags`, `added`, `eligibility`, `documents`, `benefits`, `howToApply`, `about`.
+
+**Every listing must describe that specific call, from its official page.** The owner does not
+want generic text: without these fields the page falls back to the same template for every
+listing. Read the funder's page (WebFetch) and write all of them for every row you add.
 
 - **`funding`:** exactly `'Fully Funded'` or `'Partially Funded'`, spelled and capitalised like
   that. The site's filters and badges match this text exactly, so anything else (for example
@@ -224,7 +228,19 @@ Append rows to the right array in `src/data/listings-auto.js` (`scholarshipRows`
     "Scholarships without IELTS" page is built from this line. Only write an alternative the
     official call actually names.
 - **`documents`:** everything the call asks applicants to submit.
-- Write only what the official call states. Never guess.
+- **`benefits`:** what the award gives, one item each (tuition, monthly amount, flights, insurance,
+  housing, prize money), with the amounts the call states.
+- **`howToApply`:** 3 to 7 steps specific to this call, in order: where to apply (portal or
+  email), any separate scholarship form or box to tick, documents and who sends them (referees,
+  testing agencies), fees, interviews, result dates. Never the generic "read the call, check you
+  qualify, prepare documents, submit" steps.
+- **`about`:** 2 or 3 short paragraphs (40–90 words each) about this call: who runs it and why,
+  who it is for, what makes it different (field, region, selection), and the key dates. Plain,
+  confident adviser voice; no "we checked" or "the page says".
+- See the KAIST entry in `src/data/requirements-auto.js` for an example of `about`, `benefits` and
+  `howToApply` written from the official pages.
+- Write only what the official call states. Never guess. Leave out a fact you can't confirm
+  rather than writing a vague placeholder.
 - Use ’ or double quotes for apostrophes.
 - Do not edit any other data file.
 

@@ -9,7 +9,8 @@ import useNow from './useNow'
 const same = (a, b) => JSON.stringify(a ?? null) === JSON.stringify(b ?? null)
 
 /**
- * Fill in who-can-apply and documents from data/requirements.js, but only
+ * Fill in who-can-apply, documents, benefits, how-to-apply steps and the
+ * "about" paragraphs from data/requirements.js, but only
  * where a listing still has what it was imported with — anything edited in
  * the dashboard is left alone.
  */
@@ -18,7 +19,7 @@ function withRequirements(item, kind) {
   if (!req) return item
   const original = kinds[kind].items.find((i) => i.slug === item.slug)
   const out = { ...item }
-  for (const field of ['eligibility', 'documents']) {
+  for (const field of ['eligibility', 'documents', 'benefits', 'howToApply', 'about']) {
     if (req[field] && (!original || same(item[field], original[field]))) out[field] = req[field]
   }
   return out

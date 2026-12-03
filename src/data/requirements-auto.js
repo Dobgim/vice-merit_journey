@@ -3,7 +3,9 @@
  * only a one-line summary. Each entry is written from the official call
  * (the listing's own link) on the date in its comment.
  *
- * slug → { eligibility: [], documents: [] }. Merged into data/requirements.js;
+ * slug → { eligibility: [], documents: [], benefits?: [], howToApply?: [], about?: [] }.
+ * `about` (2–3 paragraphs) and `howToApply` (call-specific steps) replace the generic
+ * template text on the listing page. Merged into data/requirements.js;
  * a hand-written entry there wins if both cover the same listing.
  * scripts/missing-requirements.mjs lists the open listings that still need one.
  */
@@ -3120,6 +3122,26 @@ export const autoRequirements = {
       "English proficiency test score, or a school letter confirming English-medium teaching",
       "Optional: up to two recommendation letters, honours and awards, a high school profile and a school report",
       "Korean-origin applicants also need an entry and exit certificate from Korean Immigration and proof that they lost Korean nationality",
+    ],
+    // Checked 2026-12-04 against admission.kaist.ac.kr (application timeline and KAIST Scholarship pages).
+    about: [
+      "KAIST (Korea Advanced Institute of Science and Technology) admits international students to its bachelor’s programme in science and engineering every year, and every admitted international student is offered the KAIST Scholarship. There is no separate scholarship form: you tick “KAIST scholarship” in the Statement of Financial Resources section of the admission application, and selection for admission brings the scholarship with it.",
+      "The scholarship covers tuition for all eight semesters, pays KRW 350,000 a month towards living costs and includes medical health insurance. To keep it after your first year you must hold a KAIST GPA above 2.7 out of 4.3.",
+      "For the Fall 2027 intake, regular admission runs from 10 November 2026 to 14 January 2027 (6:00 PM Korea time). Recommendation letters are due a week later, some applicants are invited to an online interview in early March, and results are announced on 25 March 2027. Classes start at the end of August 2027.",
+    ],
+    benefits: [
+      "Full tuition for 8 semesters",
+      "KRW 350,000 a month for living expenses",
+      "Medical health insurance",
+    ],
+    howToApply: [
+      "Apply online through KAIST’s international undergraduate application portal (admission.kaist.ac.kr → Apply) between 10 November 2026 and 14 January 2027, 6:00 PM Korea time.",
+      "In the Statement of Financial Resources section, tick “KAIST scholarship”. This is the only step needed to be considered for the scholarship.",
+      "Upload your transcripts, passport, standardised test score and English proof, and arrange for SAT, AP or ACT scores to be sent directly by the testing agency.",
+      "Pay the application fee. After paying you cannot switch between Early and Regular admission.",
+      "Ask your referees to submit their recommendation letters by 21 January 2027, 6:00 PM Korea time.",
+      "Watch your email: if KAIST needs an online interview it will contact you (planned for 3 March 2027).",
+      "Check your result on 25 March 2027 at 10:00 AM Korea time and reply to the offer before May.",
     ],
   },
 

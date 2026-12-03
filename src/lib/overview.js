@@ -171,7 +171,8 @@ const TIPS = {
 
 /** [{ heading, paragraphs?, bullets? }] for the Overview section. */
 export function buildOverview(item, kind, config) {
-  const curated = overviews[item.slug]
+  // Hand-written overview first, then paragraphs written from the official call (`about`).
+  const curated = overviews[item.slug] ?? (item.about?.length ? { about: item.about } : null)
   const dest = DEST_VERB[kind] ? destinationFor(item.country) : null
   const sections = [
     { heading: `About this ${config.singular}`, paragraphs: [...(curated?.about ?? aboutFromData(item, config)), ...whoAndWhat(item, config)] },
