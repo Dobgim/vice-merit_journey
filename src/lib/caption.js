@@ -1,21 +1,22 @@
 /**
- * Social media caption for one opportunity, in Merit Leaders' house format:
- * headline, short intro, key facts, who should apply, documents, link,
- * contacts, sign-off and hashtags. Only the details change from post to post.
+ * Social media caption for one opportunity, in Merit Leaders' house format
+ * (the owner's VLIR-UOS post is the model): headline, hook, key facts,
+ * benefits, who it is for, link, guidance offer, contacts, sign-off and
+ * hashtags. Only the details change from post to post; they come from the
+ * same listing data as the flyer, so caption and flyer always agree.
  * Used for the RSS feeds that Make.com posts to Facebook, Instagram and LinkedIn.
  */
 import { SITE_URL, company } from '../data/site'
-import { formatDate } from './deadline'
 
 const MAX = 2150 // Instagram's caption limit is 2,200 characters
 
 const EMOJI = { scholarships: '🎓', fellowships: '🌟', grants: '💡', internships: '💼', competitions: '🏆' }
 const NOUN = {
-  scholarships: ['SCHOLARSHIP', 'SCHOLARSHIPS'],
-  fellowships: ['FELLOWSHIP', 'FELLOWSHIPS'],
-  grants: ['GRANT', 'GRANTS'],
-  internships: ['INTERNSHIP', 'INTERNSHIPS'],
-  competitions: ['COMPETITION', 'COMPETITIONS'],
+  scholarships: 'scholarship',
+  fellowships: 'fellowship',
+  grants: 'grant',
+  internships: 'internship',
+  competitions: 'competition',
 }
 const TAG = {
   scholarships: 'Scholarships',
@@ -25,22 +26,35 @@ const TAG = {
   competitions: 'Competitions',
 }
 
-const isFullyFunded = (item) => /fully[- ]funded|full funding|full scholarship/i.test(`${item.funding ?? ''} ${item.amount ?? ''}`)
+const isFullyFunded = (item) =>
+  /fully[- ]funded|full funding|full scholarship/i.test(`${item.funding ?? ''} ${item.amount ?? ''}`)
 
-/** A single place name for "IN GERMANY" / "#StudyInGermany"; empty for multi-country or global calls. */
+/** A single place name for "in Belgium" / "#StudyInBelgium"; empty for multi-country or global calls. */
 function place(country = '') {
   const first = country.split(/[,(/]| and | & /)[0].trim()
   return /global|worldwide|international|online|multiple|various|remote|africa$|europe$|asia$/i.test(first) ? '' : first
 }
 
-const tagWord = (s = '') => s.replace(/[^\p{L}\p{N}]+/gu, '')
+/** "environment and water" → "EnvironmentAndWater"; keeps acronyms such as "PhD" and "UK". */
+const tagWord = (s = '') =>
+  String(s)
+    .replace(/[’']/g, '')
+    .split(/[^\p{L}\p{N}]+/u)
+    .filter(Boolean)
+    .map((w) => w[0].toUpperCase() + w.slice(1))
+    .join('')
 
-function levelTag(level = '') {
-  if (/phd|doctor/i.test(level)) return 'PhD'
-  if (/master/i.test(level)) return 'Masters'
-  if (/undergrad|bachelor/i.test(level)) return 'Undergraduate'
-  if (/postdoc/i.test(level)) return 'Postdoc'
-  return ''
+/** "United Kingdom" → "the United Kingdom", as in "studying in the United Kingdom". */
+const withThe = (where) =>
+  /^(United |Netherlands|Philippines|Czech Republic|Gambia|Bahamas|UAE$|UK$|USA?$)/.test(where) ? `the ${where}` : where
+
+function levelTags(level = '') {
+  const tags = []
+  if (/undergrad|bachelor/i.test(level)) tags.push('Bachelors')
+  if (/master/i.test(level)) tags.push('Masters')
+  if (/phd|doctor/i.test(level)) tags.push('PhD')
+  if (/postdoc/i.test(level)) tags.push('Postdoc')
+  return tags
 }
 
 const shorten = (text = '', max) => {
@@ -50,89 +64,130 @@ const shorten = (text = '', max) => {
   return `${cut.slice(0, cut.lastIndexOf(' '))}…`
 }
 
-/** Lowercase the first letter unless it starts an acronym or name ("CV", "IELTS"). */
-const lowerFirst = (s) => (/^[A-Z][a-z]/.test(s) ? s[0].toLowerCase() + s.slice(1) : s)
+/** "2027-02-28" → "28 February 2027", as in the house format. */
+function longDate(iso) {
+  const d = iso && new Date(`${String(iso).slice(0, 10)}T12:00:00Z`)
+  if (!d || Number.isNaN(d.getTime())) return 'Rolling'
+  return d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })
+}
+
+/** The "Dreaming of …?" hook, worded for the kind of opportunity. */
+function hook(kind, country, funded) {
+  const where = country && withThe(country)
+  const inWhere = where ? ` in ${where}` : ' abroad'
+  const ff = funded ? 'a fully funded' : 'a'
+  switch (kind) {
+    case 'fellowships':
+      return `Looking for ${ff} fellowship${where ? ` in ${where}` : ''} to grow your career?`
+    case 'internships':
+      return `Looking for an international internship${where ? ` in ${where}` : ''}?`
+    case 'grants':
+      return `Looking for ${funded ? 'full funding' : 'funding'} for your project or research?`
+    case 'competitions':
+      return 'Ready to showcase your talent on an international stage?'
+    default:
+      return `Dreaming of studying${inWhere} with ${ff} scholarship?`
+  }
+}
 
 export function socialCaption(kind, item) {
-  const [one] = NOUN[kind] ?? NOUN.scholarships
   const where = place(item.country)
   const funded = isFullyFunded(item)
-  const lvl = levelTag(item.level)
+  const flag = item.flag ?? '🌍'
+  const funding = item.funding || (funded ? 'Fully Funded' : '')
 
-  const headline = [
-    `${item.flag ?? ''}${EMOJI[kind] ?? '🎓'}`,
-    [funded && 'FULLY FUNDED', lvl && lvl !== 'Undergraduate' ? lvl.toUpperCase().replace('PHD', 'PhD') : '', `${one} OPPORTUNITY`, where && `IN ${where.toUpperCase()}`]
-      .filter(Boolean)
-      .join(' ') + '!',
-  ].join('')
+  const headline = `${flag} ${String(item.name).toUpperCase()}${funding ? ` | ${funding.toUpperCase()}` : ''}`
 
-  const intro = shorten(
-    [item.summary, item.overview?.[0]].filter(Boolean).find((t) => t.length > 60) ?? item.summary ?? '',
-    320
-  )
-  const introLine = intro.toLowerCase().includes(String(item.name).toLowerCase().slice(0, 25)) ? intro : `${item.name}: ${intro}`
+  const intro = `${EMOJI[kind] ?? '🎓'} ${hook(kind, where, funded)} Applications are now open for the ${item.name}.`
 
   const facts = [
-    item.level && `📌 Level: ${item.level}`,
-    item.amount && `💰 Funding: ${item.amount}`,
-    item.deadline && `📅 Deadline: ${formatDate(item.deadline)}`,
-    item.country && `📍 ${kind === 'scholarships' ? 'Destination' : 'Location'}: ${item.country}`,
-  ].filter(Boolean)
-
-  const who = [
-    item.nationalities && `Open to: ${item.nationalities}`,
-    item.fields && `Fields: ${item.fields}`,
-    ...(item.eligibility ?? []).filter((e) => !/^(Open to|Level):/i.test(e)),
+    item.country && `🌍 Country: ${item.country} ${flag}`,
+    item.country && '\n\n', // same three empty lines as between sections
+    item.org && `🏫 Host Institution: ${item.org}`,
+    item.level && `🎓 Level: ${item.level}`,
+    funding && `💰 Funding: ${funding}`,
+    item.deadline && `📅 Deadline: ${longDate(item.deadline)}`,
   ]
-    .filter(Boolean)
-    .slice(0, 3)
-    .map((e) => `* ${shorten(e, 160)}`)
+    .filter((l) => l !== undefined && l !== false && l !== null)
+    .join('\n')
+    .replace(/^\n+|\n+$/g, '')
 
-  const docs = (item.documents ?? []).filter(Boolean).slice(0, 6).map((d) => lowerFirst(shorten(d, 60)))
-  const docsLine = docs.length
-    ? `📄 Prepare your ${docs.length > 1 ? `${docs.slice(0, -1).join(', ')} and ${docs.at(-1)}` : docs[0]}, as applicable.`
-    : ''
+  const benefitList = (item.benefits ?? []).filter(Boolean).length
+    ? item.benefits.filter(Boolean)
+    : String(item.amount ?? '')
+        .split(/;\s*|\s+plus\s+/)
+        .map((b) => b.trim().replace(/^./, (c) => c.toUpperCase()))
+        .filter(Boolean)
+  const benefits = (list) =>
+    list.length ? `🎁 Benefits: ${list.map((b) => `• ${shorten(b, 220)}`).join('\n')}` : ''
 
-  const hashtags = [
-    where && kind === 'scholarships' && `StudyIn${tagWord(where)}`,
-    lvl && `${lvl}${kind === 'scholarships' ? 'Scholarship' : TAG[kind].replace(/s$/, '')}`,
-    funded && 'FullyFunded',
-    TAG[kind],
-    'StudyAbroad',
-    'MeritLeaders',
-  ]
-    .filter(Boolean)
-    .map((t) => `#${t}`)
-    .join(' ')
+  const forWhom = item.nationalities || item.who || item.summary
+  const whoLine = forWhom ? `📌 Designed for: ${shorten(forWhom, 300)}` : ''
 
   const link = `${SITE_URL}/${kind}/${item.slug}`
-  const contact = [
-    '📲 Want to explore international scholarship opportunities with proper guidance? Contact Merit Leaders Scholarship & Education Consultancy.',
-    '',
-    `📞 WhatsApp: ${company.whatsappDisplay}`,
-    `📧 Email: ${company.email}`,
-    `🌐 Website: www.${company.domain}`,
-  ].join('\n')
-  const signOff = `🚀 Your next academic journey could begin${where ? ` in ${where}` : ' here'}. Explore the opportunity and check your eligibility!`
 
-  const build = (whoLines, docLine, introText) =>
+  const guidance = [
+    '🤝 NEED APPLICATION GUIDANCE?',
+    `${company.name.toUpperCase()} – ${company.tagline} can help you maximize your chances of success through:`,
+    '✅ Scholarship application guidance',
+    '✅ Motivation letter and study plan review',
+    '✅ Academic CV preparation',
+    '✅ University admission support',
+    '✅ Application document review',
+    '✅ Step-by-step application assistance',
+  ].join('\n')
+
+  const contacts = [
+    '📞 WhatsApp: +237 675 146 271',
+    `📧 ${company.email}`,
+    `🌐 www.${company.domain}`,
+    '📘 Facebook: Merit Leaders',
+    '💼 LinkedIn: Merit Leaders',
+  ].join('\n')
+
+  const tags = (count) =>
+    [
+      ...new Set(
+        [
+          tagWord(String(item.name).split(/[\s(]/)[0]).length >= 3 && tagWord(String(item.name).split(/[\s(]/)[0]),
+          where && `${tagWord(where)}${TAG[kind]}`,
+          where && kind === 'scholarships' && `StudyIn${tagWord(where)}`,
+          funded && `FullyFunded${NOUN[kind][0].toUpperCase()}${NOUN[kind].slice(1)}`,
+          ...levelTags(item.level).map((l) => `${l}${kind === 'scholarships' ? 'Scholarship' : TAG[kind].replace(/s$/, '')}`),
+          ...(item.tags ?? [])
+            .map(tagWord)
+            .filter((t) => t.length > 2 && t.length < 25 && !/^(PhD|Masters|Bachelors|FullyFunded|UK|USA)$/i.test(t)),
+          'InternationalStudents',
+          'StudyAbroad',
+          `${NOUN[kind][0].toUpperCase()}${NOUN[kind].slice(1)}Opportunity`,
+          'GlobalEducation',
+          'MeritLeaders',
+        ].filter(Boolean)
+      ),
+    ]
+      .slice(0, count)
+      .map((t) => `#${t}`)
+      .join(' ')
+
+  const build = (benefitItems, who, tagCount) =>
     [
       headline,
-      introText,
-      facts.join('\n'),
-      whoLines.length ? `✅ Who should apply?\n\n${whoLines.join('\n')}` : '',
-      docLine,
-      `🔗 Full details and application link: ${link}`,
-      contact,
-      signOff,
-      hashtags,
+      intro,
+      facts,
+      benefits(benefitItems),
+      who,
+      `🔗 APPLY: ${link}`,
+      guidance,
+      contacts,
+      `📢 Shared by ${company.name.toUpperCase()}`,
+      tags(tagCount),
     ]
       .filter(Boolean)
-      .join('\n\n')
+      .join('\n\n\n\n') // three empty lines between sections, as in the house format
 
   // Trim the optional parts until the caption fits Instagram's limit.
-  let text = build(who, docsLine, introLine)
-  if (text.length > MAX) text = build(who.slice(0, 2), docsLine, introLine)
-  if (text.length > MAX) text = build(who.slice(0, 2), '', shorten(introLine, 200))
+  let text = build(benefitList.slice(0, 5), whoLine, 15)
+  if (text.length > MAX) text = build(benefitList.slice(0, 3), shorten(whoLine, 180), 12)
+  if (text.length > MAX) text = build(benefitList.slice(0, 2), '', 10)
   return text
 }
