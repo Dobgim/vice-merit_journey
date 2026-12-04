@@ -26,8 +26,12 @@ const TAG = {
   competitions: 'Competitions',
 }
 
+// The listing's own funding label decides ("Partially Funded" wins over "full scholarships" in the amount);
+// the amount text is only consulted when there is no label.
 const isFullyFunded = (item) =>
-  /fully[- ]funded|full funding|full scholarship/i.test(`${item.funding ?? ''} ${item.amount ?? ''}`)
+  item.funding
+    ? /fully[- ]funded|full funding|full scholarship/i.test(item.funding)
+    : /fully[- ]funded|full funding|full scholarship/i.test(item.amount ?? '')
 
 /** A single place name for "in Belgium" / "#StudyInBelgium"; empty for multi-country or global calls. */
 function place(country = '') {
