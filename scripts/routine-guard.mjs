@@ -29,6 +29,20 @@ const SEARCH_BUDGET = 195
 const KINDS = {
   daily: { minutes: 50, searches: 90, newRows: 0 },
   subject: { minutes: 45, searches: 55, newRows: 8 },
+  // Listing-details backfill: write the call-specific `about` for 40 listings per run.
+  backfill: { minutes: 45, searches: 0, details: 40 },
+}
+
+// Listing details written so far: each finished entry carries an `about` list.
+const DETAIL_FILES = ['src/data/requirements-auto.js', ...['01', '02', '03', '04', '05', '06', '07', '08', '09', '10'].map((n) => `src/data/details/batch-${n}.js`)]
+function details() {
+  let n = 0
+  for (const f of DETAIL_FILES) {
+    try {
+      n += (fs.readFileSync(new URL(f, root), 'utf8').match(/["']?about["']?\s*:\s*\[/g) ?? []).length
+    } catch {}
+  }
+  return n
 }
 // Whole-day targets from routines/listing-rules.md (all runs together, UTC).
 const DAY = { scholarship: 25, fellowship: 5, grant: 5, internship: 5, competition: 5 }
@@ -84,6 +98,9 @@ function missing(marker, transcriptPath) {
   const out = []
   if (marker.kind === 'daily') {
     for (const [t, need] of Object.entries(DAY)) if (c[t] < need) out.push(`${t}s: ${c[t]} today, target ${need}`)
+  } else if (marker.kind === 'backfill') {
+    const written = details() - (marker.detailsBase ?? 0)
+    if (written < kind.details) out.push(`this run has written details for ${written} listings, target ${kind.details}`)
   } else {
     const added = total(c) - marker.baseline
     if (added < kind.newRows) out.push(`this run has added ${added} listings, target ${kind.newRows}`)
@@ -97,11 +114,11 @@ const [cmd, arg] = process.argv.slice(2)
 
 if (cmd === 'start') {
   if (!KINDS[arg]) {
-    console.error('Usage: node scripts/routine-guard.mjs start daily|subject')
+    console.error('Usage: node scripts/routine-guard.mjs start daily|subject|backfill')
     process.exit(1)
   }
   const day = today()
-  const marker = { kind: arg, day, started: Date.now(), baseline: total(counts(day)) }
+  const marker = { kind: arg, day, started: Date.now(), baseline: total(counts(day)), detailsBase: details() }
   fs.writeFileSync(MARKER, JSON.stringify(marker))
   console.log(`Routine guard on: ${arg} run, ${KINDS[arg].minutes}-minute limit. You cannot finish before the targets are met or the limit is reached.`)
   process.exit(0)
@@ -139,7 +156,11 @@ if (cmd === 'stop') {
 
   // Unpushed work is never left behind (allow 10 extra minutes to commit and push).
   if ((git.status || git.ahead) && minutes < limit + 10) {
-    block('You have listing changes that are not committed and pushed. Run `node scripts/today-counts.mjs`, fix any warnings, commit src/data/listings-auto.js with the usual message, run `git pull --rebase origin main` and push. Then finish.')
+    block(
+      marker.kind === 'backfill'
+        ? 'You have listing details that are not committed and pushed. Run `npm run build`, commit src/data/requirements-auto.js with the usual message, run `git pull --rebase origin main` and push. Then finish.'
+        : 'You have listing changes that are not committed and pushed. Run `node scripts/today-counts.mjs`, fix any warnings, commit src/data/listings-auto.js with the usual message, run `git pull --rebase origin main` and push. Then finish.'
+    )
   }
 
   if (minutes >= limit) {
@@ -152,6 +173,15 @@ if (cmd === 'stop') {
   if (!owed.length || (used !== null && used >= SEARCH_BUDGET)) {
     fs.rmSync(MARKER, { force: true })
     process.exit(0)
+  }
+
+  if (marker.kind === 'backfill') {
+    block(
+      `Do not finish yet: ${Math.round(limit - minutes)} minutes of this run remain and the target is not met (${owed.join('; ')}). ` +
+        'Take the next listings from `node scripts/missing-requirements.mjs 60`, read each official page with WebFetch and write its entry. ' +
+        'Skip a listing only if its official page cannot be found. Commit and push every 10 listings, then try to finish again. ' +
+        'If the script prints no listings at all, the backfill is complete: say so and finish.'
+    )
   }
 
   block(
