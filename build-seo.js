@@ -3,7 +3,7 @@
  * built it writes, from the same data the site renders:
  *
  *  - dist/sitemap.xml — every page, opportunity and landing page;
- *  - dist/feeds/new.xml and dist/feeds/closing-soon.xml — RSS feeds that
+ *  - dist/feeds/new.xml, whatsapp.xml and closing-soon.xml — RSS feeds that
  *    Make.com reads to post to Facebook, Instagram and LinkedIn: each item's
  *    description is the ready-to-post caption (lib/caption.js) and its
  *    enclosure the opportunity's flyer, drawn as dist/flyers/<kind>/<slug>.jpg;
@@ -27,7 +27,7 @@ import { destinations } from './src/data/destinations.js'
 import { legal } from './src/data/legal.js'
 import { photos } from './src/data/photos.js'
 import { buildLandingPages } from './src/lib/eligibility.js'
-import { socialCaption } from './src/lib/caption.js'
+import { socialCaption, whatsappCaption } from './src/lib/caption.js'
 import { drawFlyer } from './src/lib/flyerImage.js'
 import { parsePost, postJsonLd } from './src/lib/posts.js'
 import { kindDescription, kindTitle, landingDescription, listingSeo, pageTitle, staticSeo } from './src/lib/seo.js'
@@ -132,12 +132,12 @@ function feedTimes(entries) {
 }
 
 /** `flyers` maps a listing path to its flyer image URL; the description is the ready-to-post caption. */
-function rss(title, description, entries, flyers) {
+function rss(title, description, entries, flyers, caption = socialCaption) {
   const times = feedTimes(entries)
   const items = entries
     .map(({ kind, path: p, item }) => {
       const what = kinds[kind].singular
-      const text = socialCaption(kind, item)
+      const text = caption(kind, item)
       return `    <item>
       <title>${esc(`${item.name} (${what}) — deadline ${prettyDate(item.deadline)}`)}</title>
       <link>${esc(SITE_URL + p)}</link>
@@ -687,6 +687,7 @@ export default function buildSeo() {
       const flyers = await makeFlyers(root, outDir, [...new Set([...newest, ...soon])])
       fs.writeFileSync(path.join(outDir, 'feeds', 'new.xml'), rss('Merit Leaders — new opportunities', 'Newly added scholarships, fellowships, grants and internships with fixed deadlines.', newest, flyers))
       fs.writeFileSync(path.join(outDir, 'feeds', 'closing-soon.xml'), rss('Merit Leaders — closing soon', 'Opportunities closing in the next 14 days.', soon, flyers))
+      fs.writeFileSync(path.join(outDir, 'feeds', 'whatsapp.xml'), rss('Merit Leaders — new opportunities (WhatsApp)', 'The same listings as new.xml, written as WhatsApp messages.', newest, flyers, whatsappCaption))
 
       const template = fs.readFileSync(path.join(outDir, 'index.html'), 'utf8')
       const hashes = new Map()

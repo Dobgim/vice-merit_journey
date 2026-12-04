@@ -90,6 +90,54 @@ function hook(kind, country, funded) {
   }
 }
 
+const SMALL = new Set(['a', 'an', 'and', 'as', 'at', 'by', 'for', 'in', 'of', 'on', 'or', 'per', 'the', 'to', 'with'])
+
+/** "€1,400 monthly scholarship for up to 24 months" → "€1,400 Monthly Scholarship for Up to 24 Months". */
+const titleCase = (s = '') =>
+  String(s)
+    .split(' ')
+    .map((w, i) => (i && SMALL.has(w.toLowerCase()) ? w.toLowerCase() : w.replace(/(^|-)\p{Ll}/gu, (c) => c.toUpperCase())))
+    .join(' ')
+
+/** "Open to applicants worldwide" → "All Countries"; otherwise the listing's own wording. */
+function eligibleCountries(item) {
+  const who = String(item.nationalities ?? '').trim()
+  if (!who || /\b(any|all) (countr|nationalit)|worldwide|from any country|regardless of (citizenship|nationality)|all nationalities|open to all/i.test(who))
+    return 'All Countries'
+  return shorten(who, 140)
+}
+
+/**
+ * WhatsApp message for one opportunity, in the owner's short WhatsApp format:
+ * title, host country, eligible countries, benefits, link, deadline, sign-off
+ * and the WhatsApp group invitation.
+ */
+export function whatsappCaption(kind, item) {
+  const funding = item.funding || (isFullyFunded(item) ? 'Fully Funded' : '')
+  const host = [item.country, item.flag].filter(Boolean).join(' ')
+  // One short bullet per benefit: "Erasmus Mundus scholarship: fee waiver plus €1,400 a month" → two bullets.
+  const benefits = ((item.benefits ?? []).filter(Boolean).length ? item.benefits.filter(Boolean) : [item.amount ?? ''])
+    .flatMap((b) => String(b).replace(/^[^:]{3,40}:\s+/, '').split(/;\s*/))
+    .flatMap((b) => (b.includes('(') ? [b] : b.split(/,?\s+plus\s+/i)))
+    .map((b) => b.trim().replace(/[.,]$/, ''))
+    .filter(Boolean)
+    .slice(0, 4)
+    .map((b) => `- ${titleCase(shorten(b.trim(), 110))}`)
+
+  return [
+    `${item.name}${funding ? ` | ${funding}` : ''} 🌍`,
+    host && `Host Country: ${host}`,
+    `Eligible Countries: ${eligibleCountries(item)}`,
+    benefits.length ? `Benefits:\n${benefits.join('\n')}` : '',
+    `Click here to apply 📌:\n${SITE_URL}/${kind}/${item.slug}`,
+    item.deadline && `Deadline: ${longDate(item.deadline)}`,
+    `🔊 Shared by ${company.name}`,
+    `Join our WhatsApp channel for the fastest scholarship notifications and funding opportunities:\n${company.whatsappGroup}`,
+  ]
+    .filter(Boolean)
+    .join('\n\n')
+}
+
 export function socialCaption(kind, item) {
   const where = place(item.country)
   const funded = isFullyFunded(item)
