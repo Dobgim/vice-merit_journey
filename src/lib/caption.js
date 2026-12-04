@@ -102,7 +102,7 @@ export function socialCaption(kind, item) {
 
   const facts = [
     item.country && `🌍 Country: ${item.country} ${flag}`,
-    item.country && '\n\n', // same three empty lines as between sections
+    item.country && '', // one empty line, as between sections
     item.org && `🏫 Host Institution: ${item.org}`,
     item.level && `🎓 Level: ${item.level}`,
     funding && `💰 Funding: ${funding}`,
@@ -183,7 +183,7 @@ export function socialCaption(kind, item) {
       tags(tagCount),
     ]
       .filter(Boolean)
-      .join('\n\n\n\n') // three empty lines between sections, as in the house format
+      .join('\n\n') // one empty line between sections
 
   // Trim the optional parts until the caption fits Instagram's limit.
   let text = build(benefitList.slice(0, 5), whoLine, 15)
