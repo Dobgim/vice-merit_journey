@@ -813,6 +813,19 @@ export const autoRequirements = {
     ],
   },
   'neurasmus-erasmus-mundus-joint-master-in-neuroscience-2027-29-scholarship-round': {
+    // Checked 2026-12-04 against each call’s official page.
+    howToApply: [
+      "Open the online application via the Apply now button on the Neurasmus site.",
+      "Fill in your personal details, education and contact information.",
+      "Upload your CV, motivation letter, transcripts, English proof and any recommendation letters.",
+      "Submit before 12:00 CET on 15 December for the scholarship round. Late, paper or emailed applications are rejected.",
+      "Shortlisted candidates are interviewed in mid-February and results come in March.",
+    ],
+    about: [
+      "Neurasmus is an Erasmus Mundus Joint Master in Neuroscience coordinated through the University of Bordeaux. The 2027-29 cohort has a scholarship round and a later self-funded round.",
+      "It is for graduates in natural sciences or related fields with a strong base in biology, chemistry and maths. All courses are taught in English.",
+      "The scholarship round opens on 1 September and closes at 12:00 CET on 15 December. The self-funded round closes on 20 February 2027. Interviews are in mid-February and final results in March.",
+    ],
     eligibility: [
       'You hold a bachelor’s degree (or equivalent) in natural sciences or a related field',
       'You understand the basics of biology, chemistry and mathematics',
@@ -1398,6 +1411,24 @@ export const autoRequirements = {
     ],
   },
   "university-of-manchester-africa-futures-doctoral-scholar-awards-2027": {
+    // Checked 2026-12-04 against each call’s official page.
+    benefits: [
+      "Full international tuition fees for 3.5 years",
+      "Stipend at the UKRI minimum rate (£21,805 for 2026/27)",
+      "Research Training Support Grant of up to £2,500 per year",
+    ],
+    howToApply: [
+      "Write your own research proposal or choose an advertised project in the Faculty of Science and Engineering.",
+      "Contact a supervisor and make sure the supervisory team knows you want to be considered for the award.",
+      "Submit your PhD application by 4 December 2026 and pick the Africa Futures Scholarship in the funding section.",
+      "Your department nominates candidates, and nominees are invited to interview.",
+      "Join the Zoom interview, expected in the week of 22 February 2027, with a short verbal presentation and standard questions.",
+    ],
+    about: [
+      "The Africa Futures Doctoral Scholar Awards are run by the Faculty of Science and Engineering at the University of Manchester. They fund PhD students from Africa to carry out research with real impact, developed with African partners and focused on African contexts.",
+      "The award is for international students who live in an African country, including North and southern Africa. A faculty panel assesses nominations on project strengths such as links to the Sustainable Development Goals, African institutional support and co-design. Preference goes to candidates from Least Developed or Lower Middle Income Countries.",
+      "Applications close on 4 December 2026. Interviews are expected in the week of 22 February 2027. Recipients are asked to take part in a few promotional activities.",
+    ],
     eligibility: [
       "You are an international-fee student whose home is in an African country, where you mainly lived in the last five years",
       "Your PhD is supervised by staff in the Faculty of Science and Engineering",
@@ -1595,6 +1626,22 @@ export const autoRequirements = {
   },
 
   "newberry-library-short-term-fellowships-2027-28": {
+    // Checked 2026-12-04 against each call’s official page.
+    benefits: [
+      "$3,000 per month for housing, travel and living costs in Chicago",
+      "Most fellowships last 1 month; the Jody Enders Fellowship lasts 2 months; the Allen and Cappon fellowships last 1 to 2 months",
+    ],
+    howToApply: [
+      "Confirm your project needs Newberry collection items.",
+      "Use the Apply Now link on the Newberry short-term fellowships page before 4 December 2026.",
+      "Check the How to Apply page for the materials list, or email research@newberry.org with questions.",
+      "Plan your stay within the 15-month window from June 2027 to August 2028. The Newberry does not provide housing.",
+    ],
+    about: [
+      "The Newberry Library in Chicago offers Short-Term Fellowships for 2027–28 to researchers who need its collections. Fellows come to Chicago to work with the library’s rare materials.",
+      "The awards are open to PhD holders at any career stage and to PhD candidates who have reached ABD status. Curators, librarians and independent scholars are welcome. Any field can apply if the project needs specific Newberry items.",
+      "Fellows receive $3,000 per month, with most awards lasting one month. You can start at any point from June of the award year through the following August. Applications close on 4 December 2026.",
+    ],
     eligibility: [
       "You hold a PhD at any career stage, or you are a PhD candidate with all-but-dissertation status",
       "Curators, librarians and independent scholars can also apply",
@@ -1613,6 +1660,19 @@ export const autoRequirements = {
   },
 
   "ism-international-student-case-competition-2027": {
+    // Checked 2026-12-04 against each call’s official page.
+    howToApply: [
+      "Form a team of up to four full-time students and find a faculty advisor.",
+      "Submit your team’s interest form by 4 December 2026. Each university can have up to two teams.",
+      "Prepare your case analysis using only public-domain sources and make an 8–12 slide presentation deck.",
+      "Submit your case materials by 5 February 2027. No changes are allowed afterwards.",
+      "Finalists present at ISM World, 16–18 May 2027, with conference registration paid by ISM.",
+    ],
+    about: [
+      "The ISM International Student Case Competition is run by the Institute for Supply Management. It is held alongside the ISM World Conference, 16–18 May 2027. Teams solve a real supply management industry challenge.",
+      "It is open to teams of up to four full-time undergraduate or graduate students in supply chain, business, finance or related fields. Teams need a faculty advisor and can represent US or international universities. Each university can enter up to two teams.",
+      "Financial awards go to the first, second and third place teams. ISM pays the conference registration fees for students chosen for the final round. Entry closes on 4 December 2026.",
+    ],
     eligibility: [
       "You are a full-time student in supply chain management, business, finance or a related field",
       "Your team has up to four members; undergraduates and graduates can mix",
@@ -1628,6 +1688,23 @@ export const autoRequirements = {
   },
 
   "acumen-southeast-asia-fellowship-2027": {
+    // Checked 2026-12-04 against each call’s official page.
+    benefits: [
+      "Program costs covered, including lodging, food and travel for in-person immersives",
+      "Access to the Foundry community of 2,000+ social innovators",
+      "No stipend",
+    ],
+    howToApply: [
+      "Read the Application Toolkit before you start.",
+      "Submit your application between 5 October and 6 December 2026.",
+      "If shortlisted, attend the virtual Selection Conference on 27 February 2027.",
+      "If selected, start the Fellowship in April 2027.",
+    ],
+    about: [
+      "The Southeast Asia Acumen Fellowship is run by Malaysia Acumen Academy with the YTL Foundation, as an independent affiliate of Acumen. It supports social entrepreneurs and senior decision-makers scaling solutions to poverty.",
+      "You need at least five years of work experience, to work full-time, and to live in Southeast Asia. Your work should fit areas such as quality education, sustainable agriculture, dignified jobs or renewable energy. The program is hybrid and lasts eight months, with 100% attendance required.",
+      "Acumen covers program costs, including lodging, food and travel for in-person sessions. There is no stipend or guaranteed funding. Fellows join the Foundry, a global community of 2,000+ social innovators. Applications close on 6 December 2026.",
+    ],
     eligibility: [
       "You are a social entrepreneur or senior decision-maker working on poverty",
       "You have at least five years of work experience",
@@ -1658,6 +1735,19 @@ export const autoRequirements = {
   },
 
   "mrc-laboratory-of-molecular-biology-international-phd-programme-2027": {
+    // Checked 2026-12-04 against each call’s official page.
+    howToApply: [
+      "Start your application in the University of Cambridge Applicant Portal for the PhD in Biological Science (MRC LMB).",
+      "List up to three supervisors in the Research Supervisor box, in order of preference.",
+      "Write an LMB Statement of Interest for each supervisor or project and combine them into one PDF.",
+      "Upload your CV, transcripts, language certificate if needed and Statements of Interest as unprotected PDFs.",
+      "Enter two referees’ details in the portal so they get a link to submit, and submit by 8 December 2026. Interviews begin 18 January 2027.",
+    ],
+    about: [
+      "The MRC Laboratory of Molecular Biology in Cambridge runs this four-year, full-time PhD in Biological Science, starting in October 2027. Applications go through the University of Cambridge Applicant Portal.",
+      "It welcomes applicants of all nationalities. You need a relevant degree and two academic references. If English is not your first language, you need an IELTS-equivalent of 7.0 overall. You are automatically considered for MRC funding you are eligible for.",
+      "Applications close on 8 December 2026, and the lab advises applying at least two weeks early. Shortlisting begins on 14 December, interviews on 18 January 2027 and offers on 25 January. The lab recruited 22 students from over 460 applicants in 2026.",
+    ],
     eligibility: [
       "You hold, or are about to finish, a relevant degree",
       "If English is not your first language, you have a recent IELTS-equivalent score of at least 7.0 overall, 7.0 in speaking, listening and writing, and 6.5 in reading",
@@ -1672,6 +1762,20 @@ export const autoRequirements = {
   },
 
   "cambridge-trust-international-scholarships-2027-28-phd": {
+    // Checked 2026-12-04 against each call’s official page.
+    howToApply: [
+      "Choose an eligible PhD course and confirm its funding deadline. Your scholarship deadline is the same as the course’s funding deadline.",
+      "Apply for the course through the Cambridge Applicant Portal with overseas fee status. There are no extra scholarship questions in the portal.",
+      "Make sure your referees send their references on time, because references are part of the selection.",
+      "Wait for your department to rank you. Only highly ranked applicants are put forward for the scholarship.",
+      "Look out for results from mid-February to the end of July. Most are sent in February and March. If you have heard nothing by the end of July, assume you were unsuccessful.",
+      "For questions, email Cambridge.Trust@admin.cam.ac.uk.",
+    ],
+    about: [
+      "The Cambridge Trust International Scholarship backs PhD students from outside the UK and Ireland who want to study at Cambridge. It is open to full-time and part-time study at any College, in any subject except premium-rate courses, across 114 eligible courses. Around 60 awards are made.",
+      "Awards go to applicants whom their departments rank highly. Selection rests on academic ability, research potential, examination results and references. You do not fill in a separate scholarship form: there are no extra questions in the Applicant Portal, so your course application is what counts.",
+      "Your deadline is the funding deadline for your chosen course, so check it before you start. Most awards are made from mid-February to March, and some partner-funded awards are decided between April and June. If you have heard nothing by the end of July, treat the application as unsuccessful.",
+    ],
     eligibility: [
       "You are applying for a PhD and are from outside the UK and Ireland",
       "Awards are made on merit: research potential, exam results and references (money circumstances do not count)",
@@ -1685,6 +1789,27 @@ export const autoRequirements = {
   },
 
   "cambridge-biosciences-dtp-bbsrc-phd-studentships-2027-entry": {
+    // Checked 2026-12-04 against each call’s official page.
+    benefits: [
+      "Tuition fees paid in full",
+      "Stipend, currently £21,805 for 2026–27",
+      "Student visa and Immigration Health Surcharge costs covered for international students",
+      "About 25 studentships across the Targeted and iCASE routes",
+    ],
+    howToApply: [
+      "Apply through the University’s Applicant Portal for “BBSRC DTP PhD in Biological Sciences” by Tuesday 8 December 2026.",
+      "Pick up to two projects from the Targeted and/or iCASE lists. For each, enter the project reference and the exact project title, ideally copied from the advert.",
+      "Write a statement of interest for each project you choose.",
+      "Answer the short written questions on motivation, problem-solving, independence, recent developments, research process and technical skills.",
+      "Upload all supporting documents in the portal and complete the optional contextual information form about your undergraduate study if it applies. Do not email transcripts or CVs, as they will not be considered.",
+      "Ask two academic and/or professional referees to submit references by 8 December. Incomplete applications are withdrawn after the deadline.",
+      "If shortlisted by supervisors, join the online interview workshops (17 December, 7 January, and 11 February for second-stage invitees), all at 2 pm UK time.",
+    ],
+    about: [
+      "The Cambridge Biosciences Doctoral Training Partnership offers fully funded PhD places in biological sciences, paid through BBSRC Doctoral Landscape Awards. About 25 studentships are available across the Targeted and iCASE routes. Funding covers tuition fees and a stipend, currently £21,805 for 2026–27.",
+      "The programme suits applicants with a high upper second-class degree or equivalent, or a relevant Master’s. Up to 30% of the cohort may be international students, and the programme covers student visa and Immigration Health Surcharge costs for them.",
+      "Applications close on Tuesday 8 December 2026, and referees must send their references by the same date. Interviews are online, with workshops from 17 December and a second stage in February 2027. Everything must go through the Applicant Portal, so do not email documents.",
+    ],
     eligibility: [
       "You hold, or expect to get, a high upper second class (high 2:1) degree or international equivalent",
       "You apply for a project advertised on the programme website and can choose up to two",
@@ -1739,6 +1864,26 @@ export const autoRequirements = {
   },
 
   "um-social-justice-scholarship-globalisation-and-law-maastricht-2027-28": {
+    // Checked 2026-12-04 against each call’s official page.
+    benefits: [
+      "Living expenses of €20,150 over 13 months (about €1,550 a month)",
+      "Health and liability insurance (€700)",
+      "Tuition, visa costs, Pre-Academic Training and ISAP paid by UM",
+      "Room provided until July 2028. Air tickets and a cleaning fee (about €75) are not covered",
+    ],
+    howToApply: [
+      "Apply to the Globalisation and Law master’s via Studielink and submit a complete file by 10 December 2026.",
+      "Log in with your UM account and fill in the online scholarship form. You can apply only once.",
+      "Upload your CV (two A4 pages at most), the motivation letter on UM’s template, and proof of academic excellence (transcript and grade-system explanation).",
+      "Upload a personal statement of financial need and a reference letter from a professor, lecturer or employer (not a family member), dated no earlier than February 2026. Add contact details for one referee, with work phone number and institutional email.",
+      "In February 2027 the Law Faculty shortlists three candidates, who are interviewed online and asked for an action plan.",
+      "Look out for your status in April 2027, with final decisions by early May 2027.",
+    ],
+    about: [
+      "The UM NL Social Justice Scholarship is offered by Maastricht University for the one-year master’s in Globalisation and Law. One full scholarship is awarded each year, for students with a proven contribution to the rule of law and/or human rights.",
+      "It is open to non-EU/EEA, non-Swiss, non-Surinamese nationals aged 35 or younger on 1 September 2027, with a GPA of at least 7.5 out of 10. Candidates without a master’s degree are preferred. It covers 13 months, including living expenses of €20,150, tuition and insurance.",
+      "Apply to the master’s through Studielink and submit a complete file by 10 December 2026. In February 2027 the Law Faculty shortlists three candidates, who are interviewed online and submit an action plan. You hear your status in April, and final decisions come by early May 2027.",
+    ],
     eligibility: [
       "You are not from the EU, EEA, Switzerland or Suriname, and have no dual nationality from one of them",
       "You applied to the full-time master’s Globalisation and Law with a complete file before 10 December 2026",
@@ -1758,6 +1903,20 @@ export const autoRequirements = {
   },
 
   "sabanc-graduate-business-school-phd-in-management-spring-2027-term": {
+    // Checked 2026-12-04 against each call’s official page.
+    howToApply: [
+      "Apply through the online application system by 11 December 2026. Emailed applications are not evaluated.",
+      "Fill in the online form and enter your two referees’ contact details there. Letters you upload yourself are not valid.",
+      "Upload your official transcript, CV, one passport-sized photo, and your English statement of personal and professional purpose (no more than 2 pages).",
+      "Upload your admission test score report (GMAT 600, or 555 on Focus; ALES or e-ALES 82; GRE Quantitative 157; or GAT Subject Test 82) and your English proficiency score sheet.",
+      "Have your graduate diploma ready: master’s holders need a “Master with Thesis”, and BA holders need a GPA of at least 3.00/4.00.",
+      "Bring originals of all official documents if you are admitted. For questions, contact the programme coordinator, Didem Kocaer, at didem.kocaer@sabanciuniv.edu.",
+    ],
+    about: [
+      "Sabancı Graduate Business School runs a full-time PhD in Management, with a Spring 2027 intake. The programme is open to graduates in management, economics, social sciences, natural sciences or engineering, and all admitted doctoral students receive scholarships.",
+      "The Sabancı University Full Scholarship covers tuition, a monthly stipend, dormitory and transport, private health insurance, a laptop and conference support. You can also apply to TÜBİTAK BİDEB’s 2210 or 2211 programmes. The Işık İnselbağ Scholarship goes to a successful doctoral student in the programme.",
+      "Applications close on 11 December 2026 and must go through the online system. Emailed applications cannot be evaluated. If you are admitted you will need originals of all official documents.",
+    ],
     eligibility: [
       "You hold a bachelor’s or master’s degree in management, economics, social sciences, natural sciences or engineering",
       "With a bachelor’s only, you need at least 3.00 out of 4.00",
@@ -1779,6 +1938,29 @@ export const autoRequirements = {
   },
 
   "university-of-manchester-international-partnership-phd-studentships-2027-28-biology-medicine-and-health": {
+    // Checked 2026-12-04 against each call’s official page.
+    benefits: [
+      "Four years of full funding",
+      "Annual stipend at the UKRI rate",
+      "Tuition fees at the home or international rate",
+      "£5,000 per year Research Training Support Grant",
+      "£1,000 towards postgraduate research travel",
+      "Not covered: relocation, visas and health surcharges",
+    ],
+    howToApply: [
+      "Check you meet the entry requirements, including English language requirements for international applicants.",
+      "Choose a project. You can apply for up to two, each as a separate application with its own supporting statement.",
+      "Contact the potential supervisor before you apply.",
+      "Prepare your supporting statement, reference details, degree certificates and transcripts (or an offer letter if you are still doing a Master’s), English certificates if needed, and a CV. A research statement is not needed.",
+      "Apply online by Friday 11 December 2026, choosing Postgraduate Research, 2027/28 entry, September intake, funding type “Uni of Manchester scheme” and awarding body “International Partnership PhD Studentship”. Incomplete applications are not processed.",
+      "If nominated by a supervisor, attend a Teams interview in the week of 22 February 2027 with a panel of up to three academics and a presentation of up to 10 minutes.",
+      "Awards are made in the week of 8 March 2027, and studentships begin in October 2027.",
+    ],
+    about: [
+      "The International Partnership PhD Studentships are run by the University of Manchester’s Faculty of Biology, Medicine and Health with ten partner universities across Europe, including Leiden, Maastricht, Stockholm, Bergen, Vienna and Rome La Sapienza. They are fully funded four-year PhDs for exceptional international candidates.",
+      "Funding covers an annual stipend at the UKRI rate, tuition fees, a £5,000 a year research training support grant and £1,000 towards research travel. Relocation costs, such as visas and health surcharges, are not covered. You need at least an upper second-class degree or equivalent.",
+      "Projects were announced on 13 November 2026 and applications close on Friday 11 December 2026. Interviews are on Teams in the week of 22 February 2027, studentships are awarded in the week of 8 March, and they start in October 2027.",
+    ],
     eligibility: [
       "You hold, or are about to get, at least a UK upper second class honours degree or international equivalent in a relevant subject",
       "UK and international applicants can apply, but international awards go only to exceptional candidates",
@@ -1796,6 +1978,25 @@ export const autoRequirements = {
   },
 
   "tarbell-institutional-grants-for-ai-journalism-december-2026-round": {
+    // Checked 2026-12-04 against each call’s official page.
+    benefits: [
+      "Grants from $50K to $500K+",
+      "Mostly 1-year grants for now",
+      "Full editorial control stays with the grantee",
+    ],
+    howToApply: [
+      "Check your proposal mainly covers one or more of Tarbell’s eight focus areas, such as accountability reporting on frontier AI companies, AI policy or AI and labour.",
+      "Prepare your activity description, preferred duration, budget and any existing funding details.",
+      "Gather your team overview, audience figures and examples of the work you would produce.",
+      "Submit the Airtable application form linked on the Tarbell page by 11 December 2026.",
+      "Agree to disclose Tarbell funding; Tarbell must approve the wording and format in advance.",
+      "Send questions to grants@tarbellcenter.org.",
+    ],
+    about: [
+      "Tarbell Institutional Grants come from the Tarbell Center for AI Journalism. They fund media outlets, newsroom departments and series that want to cover artificial intelligence in depth. Donors pay for the programme but have no say in who is chosen.",
+      "The grants suit established outlets with an influential audience and a strong track record, and new media ventures too. Nonprofits and for-profits worldwide can apply. Tarbell favours work that would not happen otherwise, with a realistic chance of success and a mix of viewpoints.",
+      "Awards run from $50K to $500K+, mostly for one year. Tarbell aims to give out at least $10M by the end of 2027. This round closes on 11 December 2026. Tarbell says it will only formally assess proposals it is very likely to fund.",
+    ],
     eligibility: [
       "You are a media outlet or distribution platform, nonprofit or for-profit, anywhere in the world",
       "You can accept grant money",
@@ -1829,6 +2030,20 @@ export const autoRequirements = {
   },
 
   "chen-institute-science-prize-for-ai-accelerated-research-2026": {
+    // Checked 2026-12-04 against each call’s official page.
+    howToApply: [
+      "Check you hold an M.D., Ph.D. or M.D./Ph.D. earned in the last 10 years and work in an AI-related field.",
+      "Write your 1,000-word essay yourself, focused on your own contribution, and save it as a Word file.",
+      "Do not use AI tools to generate or edit the essay or figures without permission from the Science editors.",
+      "Prepare your CV with full citations and choose up to two recent publications.",
+      "Complete the Entry Form and upload everything through the prize management system by 13 December 2026.",
+      "Judging runs January to March 2027 and winners are announced in July 2027.",
+    ],
+    about: [
+      "The Chen Institute & Science Prize for AI-Accelerated Research is run with Science and rewards young scientists whose empirical work was made possible by AI techniques. It looks for a real advance in a science, not a paper about AI itself.",
+      "It is open to early career scientists in AI-related fields who hold an M.D., Ph.D. or both, earned within the last 10 years. You enter as one person, and your 1,000-word essay must explain your own part in the research.",
+      "The 2026 cycle closes on 13 December 2026. Entries are reviewed from January to March 2027, winners are announced in July 2027, and the ceremony is in October or November 2027.",
+    ],
     eligibility: [
       "You are an early-career scientist in an AI-related field",
       "You hold an MD, PhD or MD/PhD earned within the last 10 years (extensions for parental or medical leave must be flagged)",
@@ -1846,6 +2061,21 @@ export const autoRequirements = {
   },
 
   "wgsss-esrc-doctoral-training-partnership-general-studentships-2027-28-wales": {
+    // Checked 2026-12-04 against each call’s official page.
+    howToApply: [
+      "Choose the pathway at a partner university that fits your field; ask the Pathway Convenor if unsure.",
+      "Draft a general project outline and approach a suitable academic to be your supervisor.",
+      "Apply to your chosen university through the advert links on the WGSSS page, with all documents, by 14 December 2026 at 11:55pm. Some universities set earlier deadlines.",
+      "Make sure both referees send their references; missing documents mean you will not be shortlisted.",
+      "If shortlisted, attend an interview with the pathway panel; shortlists go to WGSSS on 18 February 2027.",
+      "Awards in Principle are sent 22 to 26 March 2027. Accept or decline a funding confirmation letter within two weeks, then agree your training needs with WGSSS.",
+      "Formal offers come from your university in June 2027.",
+    ],
+    about: [
+      "The Welsh Graduate School for the Social Sciences is a consortium of seven Welsh universities, funded by the ESRC and Medr. Its General Studentship Competition funds PhDs starting in 2027/28, across 15 training pathways.",
+      "Unlike the Collaborative Competition, you propose your own project here. You need a supervisor at a partner university. Applicants are judged as whole people: a first-class degree is not required, and experience and challenges you have faced count. One studentship is co-funded with Coleg Cymraeg Cenedlaethol for a PhD done entirely in Welsh.",
+      "Applications opened on 11 September 2026 and close on 14 December 2026 at 11:55pm, though some universities set earlier dates. Awards in Principle go out in late March 2027 and formal offers in June 2027.",
+    ],
     eligibility: [
       "You normally hold a first or upper second class degree in a relevant subject, or equal qualifications or experience",
       "Home and international applicants can apply",
@@ -1864,6 +2094,22 @@ export const autoRequirements = {
   },
 
   "lpi-summer-intern-program-in-planetary-science-2027": {
+    // Checked 2026-12-04 against each call’s official page.
+    benefits: [
+      "Stipend covering Houston living costs; housing is paid directly to the vendor",
+    ],
+    howToApply: [
+      "Check you have 50 semester hours of credit and are not a citizen of a designated ineligible country.",
+      "Ask two or three recommenders to write letters for you.",
+      "Prepare your official transcript and resume or CV.",
+      "Complete the online application form on the LPI intern site by 11:59 pm US Central Time on 14 December 2026.",
+      "Notifications go out in March 2027; the 10-week programme runs 7 June to 13 August 2027 in Houston.",
+    ],
+    about: [
+      "The LPI Summer Intern Program in Planetary Science is run by the Lunar and Planetary Institute in Houston. Interns spend 10 weeks working with research scientists on real planetary science projects.",
+      "It suits undergraduates and early graduate students, with 50 semester hours of credit needed. Physical and natural science, engineering, computer science and maths students are preferred. US citizens and most foreign nationals can apply.",
+      "The 2027 programme runs from 7 June to 13 August. Applications close at 11:59 pm Central Time on 14 December 2026, and notifications are sent in March 2027. Selected interns receive a stipend that also covers housing.",
+    ],
     eligibility: [
       "You are an undergraduate with at least 50 semester hours of credit",
       "You are enrolled in a bachelor’s degree in the semester before the programme",
@@ -1882,6 +2128,21 @@ export const autoRequirements = {
   },
 
   "p-e-o-international-peace-scholarship-2027-28": {
+    // Checked 2026-12-04 against each call’s official page.
+    benefits: [
+      "Need-based award of up to $12,500; smaller amounts possible",
+    ],
+    howToApply: [
+      "Confirm you meet the eligibility rules and read the IPS Policies and Procedures document.",
+      "Complete the IPS Form through the link on the P.E.O. page between 15 September and 15 December.",
+      "List your other funding, such as family funds, tuition waivers, work or assistantships, because the award does not cover all costs.",
+      "Awards are announced in May.",
+    ],
+    about: [
+      "The P.E.O. International Peace Scholarship Fund, run by P.E.O. International in Des Moines, Iowa, helps international women study at the graduate level in the United States or Canada. Awards are based on need.",
+      "It is for women outside the US and Canada who plan to return home and use their education to benefit their country and promote peace. You need at least a full year of formal coursework left and must live in the US or Canada for the whole school year.",
+      "Applications are accepted from 15 September to 15 December. The award is up to $12,500 and does not cover all expenses, so you must show your other funding. Decisions are announced in May.",
+    ],
     eligibility: [
       "You are a woman from outside the US and Canada",
       "You are not a citizen or permanent resident of the US or Canada",
@@ -1902,6 +2163,25 @@ export const autoRequirements = {
   },
 
   "ens-psl-international-selection-2027": {
+    // Checked 2026-12-04 against each call’s official page.
+    benefits: [
+      "Grant of 1,000 euros per year for 3 years (Arts and Humanities)",
+      "A room on an ENS-PSL campus",
+      "Study towards a master’s degree and the ENS diploma",
+    ],
+    howToApply: [
+      "Choose your track, Arts and Humanities or Sciences, and one discipline.",
+      "Apply on the OnePSL30 platform between 16 October and 15 December 2026, 14:00 Paris time.",
+      "Upload all documents; incomplete applications are not considered. Sciences applicants merge everything into one PDF.",
+      "Enter your referees’ emails on the platform to request 2 to 4 letters. Do not use @icloud.com addresses.",
+      "Shortlisted candidates are announced from 21 January (Arts and Humanities) or 27 January 2027 (Sciences).",
+      "Tests are by videoconference: 15 to 26 February (Arts and Humanities) or 3 to 19 March 2027 (Sciences). Results follow from 9 or 26 March.",
+    ],
+    about: [
+      "The International Selection is the route for students from abroad to join the École normale supérieure – PSL in Paris. It is run by the school’s competitions office, with an Arts and Humanities track and a Sciences track.",
+      "Successful candidates enter the third year of bachelor’s or first year of master’s. They get a grant, a room on campus, and study towards a master’s degree and the ENS diploma. Sciences students also get mentoring and lab internships.",
+      "Applications open on 16 October 2026 and close on 15 December at 14:00 Paris time. Interviews and tests take place by videoconference from February to March 2027.",
+    ],
     eligibility: [
       "You are under 26 on the day applications open (Arts and Humanities: not past your 26th birthday on 1 December)",
       "You have never applied to the International Selection before",
@@ -1920,6 +2200,27 @@ export const autoRequirements = {
 
 // Checked 2026-11-23 against each call’s official page.
   "wenner-gren-wadsworth-african-fellowship-2027": {
+    // Checked 2026-12-04 against each call’s official page.
+    benefits: [
+      "$20,000 a year",
+      "Covers travel, living costs, tuition, taxes, fees, insurance, books and research costs",
+      "Renewable for up to two more years",
+      "Separate application possible for one extra year of dissertation write-up support",
+    ],
+    howToApply: [
+      "Find a host sponsor at a South African university and a home sponsor, using the sponsor guidelines PDFs on the program page.",
+      "Make sure a doctoral admission application is pending at the South African university.",
+      "Complete the English-language online application, including the three questions and detailed budget.",
+      "Upload transcripts, language evidence and CVs for you and your host sponsor.",
+      "Ask both sponsors to send their letters directly to the Foundation by the deadline.",
+      "Submit by 15 December. Do not send extra materials, as they will not be reviewed.",
+      "Expect a decision by 15 January. Contact internationalprograms@wennergren.org with problems.",
+    ],
+    about: [
+      "The Wenner-Gren Foundation’s Wadsworth African Fellowship supports African anthropology and archaeology students from underrepresented groups to do doctoral training at a South African university. Anthropology includes socio-cultural, linguistic and biological anthropology and archaeology.",
+      "The fellowship pays $20,000 a year and can be renewed for up to two more years. Funds can cover travel, living costs, tuition, insurance and research costs. Overhead is not covered.",
+      "The portal opens 1 November and the deadline is 15 December. Decisions come by 15 January. You can apply once per season, with one resubmission allowed if unsuccessful.",
+    ],
     eligibility: [
       "You are an African citizen and live in an African country when you apply",
       "You belong to a group that is under-represented in anthropology and archaeology",
@@ -2050,6 +2351,25 @@ export const autoRequirements = {
     ],
   },
   "politecnico-di-milano-merit-based-international-scholarships-2027-28": {
+    // Checked 2026-12-04 against each call’s official page.
+    benefits: [
+      "Platinum: 10,000 euros gross, Milan",
+      "Gold: 8,000 euros gross in Milan; 5,000 euros gross at Piacenza",
+      "All awards include a tuition fee waiver for the academic year",
+      "Renewable for 2028-29 if you reach the required points by 10 August 2028",
+    ],
+    howToApply: [
+      "Submit the application form online from 1 October until 12:00 noon Italian time on 15 December 2026.",
+      "Pay the application fee between 1 October and 1 December 2026 to be in the early bird period.",
+      "Submit a valid English certificate by 4 March 2027.",
+      "Check the call document for your campus and award level.",
+      "If you win, an acceptance fee is payable (about 170 to 190 euros; confirm the current amount).",
+    ],
+    about: [
+      "Politecnico di Milano offers merit-based scholarships to international students starting a master’s programme in 2027/28. Awards come in Platinum, Gold, Silver and Bronze levels, depending on campus.",
+      "Platinum awards are worth 10,000 euros gross, Gold 8,000 euros in Milan and 5,000 at Piacenza. Every award includes a tuition waiver, and awards can be renewed for 2028-29 if you earn enough points.",
+      "The application window runs from 1 October to 12:00 noon on 15 December 2026. Pay the application fee by 1 December for the early bird period, and send an English certificate by 4 March 2027.",
+    ],
     eligibility: [
       "You are an international student applying to the first year of an English-taught Master of Science at Politecnico di Milano",
       "You submit your admission application and pay the application fee between 1 October and 1 December 2026",
@@ -2465,6 +2785,24 @@ export const autoRequirements = {
   },
 
   'sichuan-university-chinese-government-scholarship-2027-type-b-round-1': {
+    // Checked 2026-12-04 against each call’s official page.
+    benefits: [
+      "Full scholarship from the China Scholarship Council",
+      "Covers tuition, accommodation, a living allowance and comprehensive medical insurance",
+    ],
+    howToApply: [
+      "Apply on the China Scholarship Council portal at www.campuschina.org.",
+      "Also apply on the Sichuan University portal at global.scu.edu.cn/oso.",
+      "Enter agency code 10610 when you apply online.",
+      "Use the CGSIS instructions and application materials PDFs linked on the call page to prepare your documents.",
+      "Submit both applications by 15 December 2026 for Round 1.",
+      "Questions go to the Overseas Students Office at nic8203@scu.edu.cn.",
+    ],
+    about: [
+      "Sichuan University offers Chinese Government Scholarships (Type B) through the Chinese University Program. The awards are funded by the China Scholarship Council and are meant for distinguished young students whom the university selects and enrols directly.",
+      "The scholarship is for master’s and doctoral study only. It is a full award that pays tuition, accommodation, a living allowance and medical insurance, so it can remove most of the cost of studying in Chengdu.",
+      "Round 1 runs from 1 November to 15 December 2026. Round 2 runs from 16 December 2026 to 28 February 2027, but it will not open if all seats are filled in Round 1. Apply early.",
+    ],
     eligibility: [
       "You must not be a Chinese citizen and must be in good physical and mental health",
       "Master’s applicants must hold a bachelor’s degree and be under 35",
@@ -3254,6 +3592,26 @@ export const autoRequirements = {
   // Checked 2026-11-30 against each call’s official page.
 
   "vanderbilt-university-phd-in-epidemiology-fall-2027-funded": {
+    // Checked 2026-12-04 against each call’s official page.
+    benefits: [
+      "Full tuition scholarship, stipend, health insurance and fee coverage for every admitted PhD student",
+      "Stipend of $40,000 a year for 2026-2027",
+      "University Graduate Fellowship adds up to $5,000 a year for up to three years",
+      "Provost’s Graduate Fellowship adds $10,000 for up to three years (US citizens and permanent residents)",
+      "VICTR Scholars Program gives full tuition, stipend and travel funds (US citizens and permanent residents)",
+    ],
+    howToApply: [
+      "Read the Admissions page and Application FAQs on the Vanderbilt Epidemiology PhD site first.",
+      "Apply through the “Apply Now” link to the Graduate School application.",
+      "Complete your whole application file by 15 December to be considered for the University Graduate Fellowship.",
+      "Fellowship nominations are made by the department, so you do not apply separately for them.",
+      "Expect decisions in early March.",
+    ],
+    about: [
+      "Vanderbilt University’s Epidemiology PhD funds every admitted student. Domestic and international students get the same package: a full tuition scholarship, a stipend, health insurance and fees.",
+      "The 2026-2027 stipend is $40,000 a year. Extra fellowships can raise it. The University Graduate Fellowship adds up to $5,000 a year for up to three years, and the department nominates applicants for it.",
+      "To be considered for the University Graduate Fellowship, your application file must be complete by 15 December. Decisions are announced in early March. Some fellowships are limited to US citizens and permanent residents, so check which ones fit you.",
+    ],
     eligibility: [
       "Open to international and US applicants applying to the PhD in Epidemiology",
       "A master’s degree in a quantitative field (epidemiology or biostatistics preferred), or equivalent, is what the programme looks for",
@@ -3272,6 +3630,24 @@ export const autoRequirements = {
   },
 
   "global-schools-prize-2027": {
+    // Checked 2026-12-04 against each call’s official page.
+    benefits: [
+      "$500,000 for the overall winning school to scale its impact",
+      "$50,000 for each of ten category winners",
+      "Longlisted schools get a Global Schools Prize Badge and join the Global Schools Network",
+    ],
+    howToApply: [
+      "Read the Eligibility and Categories page on the Global Teacher Prize site.",
+      "Use the “Apply” link to open the Varkey Foundation awards platform, or “Nominate” to put forward a school.",
+      "Complete the application for your chosen category.",
+      "Submit by 16 December 2026.",
+      "Finalists are announced in March 2027 and the winner in May 2027.",
+    ],
+    about: [
+      "The Global Schools Prize is run by the Varkey Foundation. Founded in 2025 by Sunny Varkey, it is part of a trilogy with the Global Teacher Prize and the Global Student Prize. It is worth US $1 million in total.",
+      "Ten category winners each receive $50,000, and one school wins the Global Schools Prize and $500,000 to scale its impact. Longlisted schools receive a badge and join the Global Schools Network for partnerships, professional development and collaboration.",
+      "Applications for 2027 open on 16 September 2026 and close on 16 December 2026. The top 50 finalists are announced in March 2027 and the winner in May 2027.",
+    ],
     eligibility: [
       "Open to schools anywhere in the world",
       "Government-run and privately funded schools can both apply",
@@ -3584,6 +3960,24 @@ export const autoRequirements = {
 
   // Checked 2026-12-02 against each call’s official page.
   'lions-scholarship-for-cannes-lions-2027': {
+    // Checked 2026-12-04 against each call’s official page.
+    benefits: [
+      "Fully funded trip to Cannes Lions 2027 with accommodation and travel",
+      "Allowance for the trip",
+      "Young Lions Festival pass with classes, hands-on learning and coaching",
+    ],
+    howToApply: [
+      "Read the Entry Kit and FAQs on the Cannes Lions site.",
+      "Apply through the Cannes Lions competitions site between 29 October and midnight GMT on 4 December 2026, with proof of age.",
+      "A jury of over 40 creatives reviews the applications and builds a shortlist.",
+      "Shortlisted applicants go on to the second stage of selection.",
+      "Everyone is told the outcome on 1 February 2027.",
+    ],
+    about: [
+      "The LIONS Scholarship is run by Cannes Lions, the creativity festival organised by Informa Events. It gives young marketing and creative talent a fully funded place at the festival, with accommodation, travel and an allowance.",
+      "Ten places are on offer from ten countries: five in the Creative Academy and five in the Brand Marketing Academy. You must be under 30, have at least two years’ work experience and work in English.",
+      "Scholars also get a Young Lions Festival pass for classes, hands-on learning and coaching. Applications opened on 29 October and close at midnight GMT on 4 December 2026. Results come on 1 February 2027.",
+    ],
     eligibility: [
       'You must have been born on or after 25 June 1996 (under 30) and be at least 18',
       'You need at least two years of work experience in a role',
@@ -3999,6 +4393,530 @@ export const autoRequirements = {
       'Application to the UNFPA Global Internship Roster through the UNFPA jobs page',
       'Proof of medical insurance, before the internship starts',
       'There is no application fee',
+    ],
+  },
+
+  // Checked 2026-12-04 against each call’s official page.
+  "nbcuniversal-summer-2027-internship-program-us": {
+    howToApply: [
+      "Open the Summer 2027 internships page on the NBCUniversal careers site and choose the roles that fit you.",
+      "Submit your application between 9 November and 4 December 2026. The site warns it may close early because of volume.",
+      "If shortlisted, complete a first-round video interview, held from mid-November to late December.",
+      "Second-round interviews follow in mid to late January.",
+      "Offers go out from late January into February.",
+    ],
+    about: [
+      "NBCUniversal runs a paid Summer 2027 internship program across its businesses in the United States. Interns do real work on a team and gain a view into media and entertainment careers.",
+      "The program is for current students. The Media Tech stream asks for sophomore standing or above (30 credits), enrolment in a degree program, and US work authorisation with no need for sponsorship now or later. Locations include New York, Los Angeles, Dry Creek and Stamford.",
+      "All internships are paid and do not require course credit. Applications open 9 November and close 4 December 2026. Interviews run from mid-November to late January, with offers from late January to February.",
+    ],
+  },
+
+  // Checked 2026-12-04 against each call’s official page.
+  "imf-economist-program": {
+    howToApply: [
+      "Apply online through the IMF careers site during the annual window, which opens in September and closes in December.",
+      "If shortlisted, take a preliminary interview where you give an overview of your research and discuss it.",
+      "Send the IMF your research paper, academic transcript and three academic references.",
+      "Attend panel interviews and a written assessment at IMF headquarters, held December to January.",
+      "Offers are made in February, and the program starts the following September.",
+    ],
+  },
+
+  // Checked 2026-12-04 against each call’s official page.
+  "andlinger-center-distinguished-postdoctoral-fellows-2027-princeton": {
+    eligibility: [
+      "Doctorate in a related field awarded no more than three years before the start date",
+      "Plan to work with two or more Princeton faculty or senior researchers, including one primary mentor",
+      "Preference for candidates not currently at Princeton",
+      "Must pass the University’s background check",
+    ],
+    documents: [
+      "Cover letter",
+      "CV including publications",
+      "Research plan (maximum 2 pages)",
+      "Personal statement (1–2 pages), including possible additional mentors",
+      "Letters from 2–3 references",
+      "Contact details for your prospective Princeton primary mentor(s)",
+    ],
+    benefits: [
+      "$75,000 salary as a postdoctoral research associate",
+      "$3,500 per year for conference travel and career development",
+      "Two-year appointment, renewed after year one on satisfactory performance",
+      "Access to University benefits for eligible employees",
+    ],
+    howToApply: [
+      "Find a Princeton primary mentor, and ideally a second, whose work fits your research.",
+      "Prepare your cover letter, CV, research plan, personal statement and mentor contact details.",
+      "Ask 2–3 referees to send letters.",
+      "Apply through the Interfolio portal by 11:59 p.m. ET on 4 December 2026.",
+      "Your mentor must send a letter assessing you and commit part of the funding. Start is as early as June 2027.",
+    ],
+    about: [
+      "The Distinguished Postdoctoral Fellows program is run by the Andlinger Center for Energy and the Environment at Princeton University. It supports early-career scholars tackling energy and environment challenges through interdisciplinary research.",
+      "It is for people with a recent doctorate, awarded within three years of the start date. Fellows must work with at least two Princeton faculty or senior researchers. Candidates from outside Princeton are preferred.",
+      "The appointment lasts two years with a $75,000 salary and $3,500 a year for travel and development. Start is as early as June 2027. Applications close at 11:59 p.m. ET on 4 December 2026.",
+    ],
+  },
+
+  // Checked 2026-12-04 against each call’s official page.
+  "aacr-june-l-biedler-prize-for-cancer-journalism": {
+    benefits: [
+      "$5,000 unrestricted cash prize per award",
+      "Recognition at the AACR Annual Meeting 2027 in Orlando",
+    ],
+    howToApply: [
+      "Check your story was first published or broadcast between 1 December 2025 and 30 November 2026.",
+      "Choose your category: Print/Online, Audio, Video or Multimedia.",
+      "Read the Application Instructions on the AACR prize page for what to include.",
+      "Use “Submit a story” on the myAACR platform by Monday 7 December 2026.",
+      "Winners are honoured at the AACR Annual Meeting 2027 in Orlando, 2–7 April.",
+    ],
+    about: [
+      "The June L. Biedler Prize for Cancer Journalism is run by the American Association for Cancer Research (AACR), funded by a bequest from former board member June L. Biedler. A steering committee of journalists, professors, researchers and patient advocates picks the winners.",
+      "It is for professional print, broadcast or online journalists whose work reaches a general audience. Entries must be in English or accurately translated. There are four categories: Print/Online, Audio, Video and Multimedia.",
+      "Each award carries a $5,000 unrestricted cash prize. Work must first appear between 1 December 2025 and 30 November 2026. Submit by 7 December 2026 through myAACR.",
+    ],
+  },
+
+  // Checked 2026-12-04 against each call’s official page.
+  "commonwealth-shared-scholarships-2027": {
+    eligibility: [
+      "Citizen of, or refugee in, an eligible Commonwealth country and permanently resident there",
+      "Able to start UK study by September 2027",
+      "First degree of 2:1 or higher, or a 2:2 plus a relevant postgraduate qualification, by September 2027",
+      "Not studied or worked for a year or more in a high-income country",
+      "Unable to afford UK study without the scholarship",
+    ],
+    documents: [
+      "Valid passport or national ID showing photo, date of birth and citizenship",
+      "Full transcripts for all higher education qualifications, with certified translations if not in English",
+      "At least two signed references in PDF, on letterhead or from an email showing the sender’s details",
+    ],
+    benefits: [
+      "Full tuition fees",
+      "Approved return airfare",
+      "Monthly stipend of £1,712 (£2,000 for London-area universities)",
+      "Thesis grant, study travel grant and a contribution to a TB test where needed",
+    ],
+    howToApply: [
+      "Choose an approved Master’s course at a participating UK university and apply to that university for admission.",
+      "Complete the CSC Central online application by 16:00 GMT on 8 December 2026. The CSC accepts nothing sent any other way.",
+      "Fill in your qualifications, study plan, career plans, personal statement and three referees. Save often, as submitted forms cannot be edited.",
+      "Upload your passport or ID, full transcripts and at least two signed references before the deadline.",
+      "Universities nominate candidates in March 2027 and the CSC then checks eligibility. Study starts in September or October 2027.",
+    ],
+    about: [
+      "The Commonwealth Shared Scholarships are run by the Commonwealth Scholarship Commission in the UK, a UK government scheme with development aims. They are jointly funded with participating UK universities.",
+      "They fund one-year Master’s study for skilled professionals and academics from eligible Commonwealth countries who could not otherwise afford UK study. The focus is on Least Developed and middle-income countries, including fragile and conflict-affected states.",
+      "Universities run their own recruitment and nominate candidates. Selection looks at your merit, study plan and potential development impact at home. Applications close at 16:00 GMT on 8 December 2026. There is no application fee.",
+    ],
+  },
+
+  // Checked 2026-12-04 against each call’s official page.
+  "lshtm-commonwealth-shared-scholarship-msc-public-health-for-eye-care-2027-28": {
+    howToApply: [
+      "Apply for the MSc Public Health for Eye Care at LSHTM and tick the Commonwealth Shared Scholarship (CSS) box in the Funding section.",
+      "Also submit the scholarship application through the Commission’s online system.",
+      "Finish both applications before 16:00 GMT on Tuesday 8 December 2026.",
+      "Meet the English language requirement by 17 March 2027, or you may not receive an offer.",
+      "Wait for the outcome. The page gives only an end-of-July date, so confirm the timing on the official notice.",
+    ],
+    about: [
+      "The Commonwealth Shared Scholarship is funded by the Commonwealth Scholarship Commission and LSHTM. For 2027–28 it offers two awards for the MSc Public Health for Eye Care, under the theme “Strengthening health systems and capacity”. It is aimed at people from eligible Commonwealth countries who could not otherwise afford to study in the UK.",
+      "The course suits applicants with at least three years of clinical experience after graduating, who work in blindness prevention research or in eye health programme management. You need a 2:1 or higher, or a 2:2 plus a relevant Master’s by September 2027. Work experience cannot replace this academic minimum.",
+      "The deadline is 16:00 GMT on Tuesday 8 December 2026. Applications run in two parts, one to LSHTM and one to the Commission, and you must meet the English language requirement by 17 March 2027 or you may not receive an offer.",
+    ],
+  },
+
+  // Checked 2026-12-04 against each call’s official page.
+  "capes-pipd-postdoctoral-fellowship-overseas-round-2": {
+    documents: [
+      "The CAPES notice on applying for an overseas postdoctoral stay under PIPD (Ofício nº 12/2026)",
+      "Declaração de Anuência (consent declaration)",
+      "Model declaration for an overseas co-supervisor",
+      "All mandatory documentation uploaded through the CAPES online system",
+    ],
+    howToApply: [
+      "Read CAPES notice Ofício nº 12/2026 on overseas postdoctoral stays under PIPD.",
+      "Arrange an overseas co-supervisor and ask them to complete the model declaration.",
+      "Get the Declaração de Anuência (consent declaration) completed.",
+      "Complete the online form and upload all mandatory documents at inscricao.capes.gov.br between 13 November and 9 December 2026.",
+      "Plan for your overseas stay to start in March or April 2027, and email pipd@capes.gov.br with any questions.",
+    ],
+    about: [
+      "The Programa Institucional de Pós-Doutorado (PIPD) is run by CAPES, the Brazilian federal agency for postgraduate education. It gives each eligible graduate programme one postdoctoral fellowship, paid in monthly instalments to the researcher. This second call is for postdoctoral stays overseas.",
+      "Programmes qualify if CAPES rates them 6 or 7 anywhere in Brazil, or 5 in the North region, or 5 in a municipality with an IDHM below 0.750 in the Northeast, Centre-West, South or Southeast. Overseas stays follow rules set by CAPES’s international relations office, and awards depend on budget.",
+      "Online applications run from 13 November to 9 December 2026. Overseas stays are planned to start in March and April 2027, so prepare your co-supervisor’s declaration and consent forms early.",
+    ],
+  },
+
+  // Checked 2026-12-04 against each call’s official page.
+  "um-nl-global-studies-scholarship-2027-28-maastricht": {
+    eligibility: [
+      "Citizen of an OECD aid-eligible country (Suriname excluded) who can meet Dutch visa and residence permit rules",
+      "No dual nationality with an EU/EEA country, Switzerland or Suriname",
+      "Applied for and conditionally admitted to the Global Studies bachelor’s for 2027–28",
+      "Demonstrable financial need and strong personal development potential",
+      "No prior higher education degree equivalent to a bachelor’s",
+      "Aged 35 or younger on 1 September 2027",
+      "Willing to be an active Global Studies and UM ambassador",
+    ],
+    documents: [
+      "CV (maximum two A4 pages)",
+      "Motivation letter on the provided template",
+      "Latest transcript showing at least 75% of the maximum grade",
+      "Personal statement of financial need",
+      "Reference letter from a non-family referee, dated no earlier than 1 February 2025",
+      "Contact details of one referee, with work phone number and institutional email",
+    ],
+    benefits: [
+      "Full coverage of the 36-month bachelor’s programme",
+      "Living expenses of €20,150 per academic year (about €1,550 a month)",
+      "Tuition fee waiver, health and liability insurance, visa costs, Pre-Academic Training and the first block of ISAP, paid by UM",
+      "Not covered: air tickets and a cleaning fee of about €75",
+    ],
+    howToApply: [
+      "Apply to the Global Studies bachelor’s through Studielink. Submit a complete file, and pay any programme handling fee, by 10 December 2026. This gives you a UM student ID.",
+      "Log in with your UM account and open the scholarship application form. You can submit it only once, so have every document ready first.",
+      "Upload your CV (two A4 pages at most), the motivation letter on the UM template, your latest transcript showing at least 75% of the maximum grade, and a personal statement of financial need.",
+      "Upload a reference letter from a qualifying referee who is not a family member, following the official guidelines and dated no earlier than 1 February 2025. Add the referee’s contact details, including a work phone number and institutional email.",
+      "After 1 February 2027, UM checks your file is complete. In March a committee shortlists the top five, who have an online interview.",
+      "Look out for your status in April and your final result by early June 2027. If selected, sign and return the award letter to accept.",
+    ],
+    about: [
+      "The UM NL Global Studies Scholarship is run by Maastricht University for talented students from developing countries who want to do the Global Studies bachelor’s. It covers all 36 months of the programme, so students can focus on their studies and personal growth.",
+      "It is for applicants under 35 who show financial need and strong potential, who hold no previous degree equivalent to a bachelor’s, and who come from an OECD aid-eligible country. Awardees agree to act as ambassadors for Global Studies and the university, including at least one information session.",
+      "Your Global Studies application must be complete by 10 December 2026, and the scholarship window runs from 1 October 2026 to 1 February 2027. Interviews follow in March for the top five. You hear your status in April, with final results by early June 2027.",
+    ],
+  },
+
+  // Checked 2026-12-04 against each call’s official page.
+  "warwick-chancellor-s-international-scholarships-2027-phd": {
+    eligibility: [
+      "Apply for an eligible Warwick PGR course (PhD, MPhil/PhD, EngD or PhD stage of a Masters+PhD) starting October 2027",
+      "Open to any nationality or fee status",
+      "Current postgraduate research students are not eligible",
+      "The scholarship cannot be deferred",
+      "Interdisciplinary Chancellors: propose an interdisciplinary project and complete the extra statement",
+    ],
+    documents: [
+      "Course application for an eligible Warwick PGR course, submitted by 7 December 2026",
+      "Scholarship application with any required supporting documents, via the scholarships portal, by 10 December 2026",
+      "References, due by 21 December 2026",
+      "7-digit applicant ID, sent by email after your course application, and an ITS applicant account",
+      "For Interdisciplinary Chancellors only: the Interdisciplinary Chancellors statement",
+    ],
+    benefits: [
+      "Full payment of academic fees",
+      "Tax-free maintenance stipend at the UKRI rate for 3.5 years",
+      "£5,000 Research Training and Support Grant",
+      "Support towards UK visa and immigration costs for eligible international applicants",
+      "Up to 8 weeks of annual leave a year and paid family and medical leave",
+    ],
+    howToApply: [
+      "Read the assessment criteria and applicant guidance notes.",
+      "Submit your course application for an eligible Warwick PGR course by 16:59 GMT on 7 December 2026.",
+      "Wait for your 7-digit applicant ID by email (allow at least 48 hours) and register your ITS applicant account.",
+      "Submit your scholarship application and supporting documents in the scholarships portal by 16:59 GMT on 10 December 2026. Allow at least 36 hours.",
+      "For Interdisciplinary Chancellors, tick that you want to be considered, propose a project aligned to a Research Spotlight or Research Centre, and complete the statement.",
+      "Make sure your referees send references by 21 December 2026.",
+      "Expect mid-stage notification on 25 January 2027 and offers on 5 March 2027.",
+    ],
+    about: [
+      "Warwick’s Chancellors scholarships are part of its 2027 postgraduate research scholarship competition. There are up to 30 Faculty Chancellors awards and up to 12 Interdisciplinary Chancellors awards. They are open to any nationality or fee status and are for new PhD, MPhil/PhD or EngD students starting in October 2027.",
+      "The package is generous. It pays full academic fees, a tax-free stipend at the UKRI rate for 3.5 years and a £5,000 Research Training and Support Grant. International applicants who are eligible also get support towards UK visa and immigration costs.",
+      "Timing is tight. Submit your course application by 7 December 2026, then your scholarship application by 10 December, both at 16:59 GMT. References are due by 21 December. Mid-stage news comes on 25 January 2027 and offers are released on 5 March 2027.",
+    ],
+  },
+
+  // Checked 2026-12-04 against each call’s official page.
+  "ueg-research-fellowship-2027": {
+    documents: [
+      "Project outline (max. 3 pages): 250-word abstract; background, aims, methods and relevance; why you chose the host PI and why you cannot do the project at home",
+      "CV (max. 2 pages): indexed articles, Web of Science H-index, PubMed publication count, language skills",
+      "Research environment statement from the host PI (max. 1 page), confirming willingness to host and to cover space and consumables",
+      "Motivation letter (max. 1 page)",
+      "Agreement with UEG’s terms and conditions, signed also by the host PI (template in myUEG Applications)",
+      "Letter of support from the head of your home department (max. 1 page), confirming you may leave for 12 months",
+      "Optional: declaration for main carers of children asking for an extension of the five-year limit",
+    ],
+    benefits: [
+      "€50,000 for a 12-month fellowship, paid to the host institution to cover the fellow’s salary, insurance and taxes",
+      "Two fellowships awarded in 2027",
+      "Free registration to a later UEG Week after the fellowship",
+    ],
+    howToApply: [
+      "Become a myUEG Associate, as you must be one at the time you apply.",
+      "Find a host principal investigator yourself. UEG does not match applicants with hosts. The host centre must be in Europe or the Mediterranean area, but not in your country of residence.",
+      "Download the official 2027 call and criteria from the UEG fellowships page.",
+      "Prepare the project outline, CV, motivation letter, host PI’s research environment statement and your department head’s letter of support.",
+      "Download the terms and conditions agreement template from myUEG Applications and have your host PI sign it.",
+      "Submit the full application through the UEG portal (my.ueg.eu) by 10 December 2026.",
+      "The Research Committee reviews all applications. Fellowships start by October 2027 and last 12 months.",
+    ],
+    about: [
+      "The UEG Research Fellowship is run by United European Gastroenterology to help early-career digestive health researchers work with a leading European principal investigator. The fellowship supports a basic or clinical research project, not clinical skills training. Two fellowships of €50,000 each are awarded for 2027.",
+      "It suits UEG Associates who finished a PhD in the last five years, or are in or recently completed gastroenterology, hepatology or surgery training, and who do not hold a permanent academic post. You must find your own host centre, in Europe or the Mediterranean area but not in your country of residence.",
+      "Applications close on 10 December 2026. The 12-month fellowship must start by October 2027. The grant is paid to the host institution to cover your salary, insurance and taxes, and fellows get free registration to a later UEG Week.",
+    ],
+  },
+
+  // Checked 2026-12-04 against each call’s official page.
+  "nfte-world-series-of-innovation-2026-27-impact-and-imagination-leagues": {
+    eligibility: [
+      "Young people aged 5 to 24",
+      "Educators, parents, mentors, community leaders and sponsors can join in supporting roles",
+    ],
+    howToApply: [
+      "Go to innovation.nfte.com and pick a challenge linked to a UN Sustainable Development Goal.",
+      "Work with your team through the design thinking steps: empathise, define, ideate, prototype and test.",
+      "Enter your team’s solution on the site by 11:59 PM EST on 13 December 2026.",
+      "Judging and announcements run from February to April 2027.",
+    ],
+    about: [
+      "The World Series of Innovation is a free online global competition run by NFTE, the Network for Teaching Entrepreneurship, based in New York. Teams design solutions to big issues, and each challenge is tied to a UN Sustainable Development Goal and backed by sponsoring companies.",
+      "It is open to young people aged 5 to 24, with roles for educators, parents, mentors and sponsors who support them. Teams use the design thinking process to develop and refine their ideas.",
+      "The 2026-27 challenges launched on 9 September 2026. Submissions close on 13 December 2026 at 11:59 PM EST, and judging and announcements run from February to April 2027.",
+    ],
+  },
+
+  // Checked 2026-12-04 against each call’s official page.
+  "mbzuai-scholarship": {
+    eligibility: [
+      "STEM bachelor’s degree from a recognised university",
+      "Minimum CGPA of 3.0 or 3.5 out of 4.0, depending on the programme",
+      "Only one application per admission cycle",
+    ],
+    documents: [
+      "Online application form",
+      "CV",
+      "Bachelor’s transcript and degree certificate, or an expected graduation letter",
+      "Two referee recommendations for MSc",
+      "Statement of purpose as a PDF",
+    ],
+    howToApply: [
+      "Pick your MSc programme; most close on 15 December 2026.",
+      "Complete the online application form on the MBZUAI portal.",
+      "Upload your CV, transcript, degree certificate or expected graduation letter, and statement of purpose as a PDF.",
+      "Ask two referees to submit recommendations.",
+      "Submit one application only; multiple submissions are not processed.",
+      "Some applicants are invited to a technical interview with the admissions committee.",
+    ],
+    about: [
+      "Mohamed bin Zayed University of Artificial Intelligence in Abu Dhabi offers its MSc and PhD programmes in areas like machine learning, computer vision, NLP and robotics with fully funded scholarships. Scholars must keep good academic standing and meet progress requirements.",
+      "The MSc is for graduates with a STEM bachelor’s degree and a CGPA of at least 3.0 or 3.5 out of 4.0, depending on the programme. Admission is highly competitive and places are limited.",
+      "Most MSc programmes close on 15 December 2026. The Master in Applied AI is fee-based with no scholarships, and has a later deadline.",
+    ],
+  },
+
+  // Checked 2026-12-04 against each call’s official page.
+  "boise-state-international-undergraduate-merit-scholarships-fall-2027": {
+    eligibility: [
+      "Apply to an eligible major (Construction Management, Nursing, Pre-Nursing, Radiological Science, Pre-Radiological Science and self-supported or fully online programs are excluded)",
+      "First-time Boise State degree-seeking undergraduate (exchange, second-degree, non-degree and Pathway students are excluded)",
+      "Unweighted cumulative GPA of 3.100 or higher",
+      "Idaho non-resident for tuition purposes",
+      "Attended a school accredited in the US or an accredited school outside the US",
+    ],
+    benefits: [
+      "$5,000 to $17,000 a year, by GPA: 3.100-3.299 gets $5,000, 3.300-3.499 gets $10,000, 3.500-3.749 gets $15,000, 3.750-3.999 gets $16,000, 4.000+ gets $17,000",
+      "Ridgeline $5,000, Summit $10,000 and Global $5,000-$7,000 for first-year students",
+      "First-year awards renew for up to four years; transfer awards for two years",
+    ],
+    howToApply: [
+      "Apply for admission to Boise State as an international undergraduate for Fall 2027.",
+      "Pay the application fee.",
+      "Send English proficiency test scores, transcripts and a copy of your passport photo page.",
+      "Submit anything else International Admissions asks for, and complete your file by 15 December 2026, earlier if you can.",
+      "You are considered automatically. Your offer appears in your admission letter.",
+      "Questions go to interntl@boisestate.edu.",
+    ],
+    about: [
+      "Boise State automatically considers international undergraduate applicants for merit scholarships worth $5,000 to $17,000 a year. There is no separate scholarship form for these admissions-based awards.",
+      "The amount depends on your cumulative GPA, calculated by International Admissions or a NACES-member credential evaluator. You must apply to an eligible major and be a first-time Boise State undergraduate. No fully funded awards are offered.",
+      "Fall 2027 applications close on 15 December 2026. Global Scholarships depend on available funds and go in the order files are completed, so apply early. Offers arrive with your admission letter.",
+    ],
+  },
+
+  // Checked 2026-12-04 against each call’s official page.
+  "ai-and-the-workforce-faculty-research-grants": {
+    eligibility: [
+      "Academic scholars researching how AI affects employment, productivity, occupational change, economic opportunity or innovation",
+      "Interdisciplinary proposals are especially welcome",
+    ],
+    benefits: [
+      "Up to $20,000 per scholar; larger awards may be considered for exceptional projects",
+      "Covers research travel, research assistants, datasets, LLM subscriptions, journal fees and manuscript or book publication costs",
+    ],
+    howToApply: [
+      "Check that your planned costs are eligible, using the Funding FAQ if unsure.",
+      "Click “Apply Now” on the IHS page to open the online application form.",
+      "Describe your research on AI and the workforce and your budget within the allowed expenses.",
+      "Submit by 15 December 2026.",
+      "Expect a decision on 15 January 2027.",
+    ],
+    about: [
+      "The Institute for Humane Studies funds faculty research on how artificial intelligence changes work. Topics include employment, productivity, occupational change, economic opportunity and innovation over time.",
+      "Grants go up to $20,000 per scholar, with larger awards possible for exceptional projects. Money can pay for conference and archival travel, research assistants, datasets, LLM subscriptions, journal submission fees and manuscript preparation. It cannot cover living costs, hardware, past expenses or overhead.",
+      "The deadline is 15 December 2026 and decisions are announced on 15 January 2027. IHS expects outputs such as peer-reviewed papers, policy white papers or shareable research databases.",
+    ],
+  },
+
+  // Checked 2026-12-04 against each call’s official page.
+  "eea-civil-society-fund-greece-organisational-grants-call-3": {
+    eligibility: [
+      "Civil society organisation legally established in Greece by 15 December 2023",
+      "Financial data for the two completed years 2024 and 2025",
+      "Average annual turnover of at least €200,000 over those two years",
+      "Applies alone: only one project promoter may implement each grant",
+      "Project must include capacity building",
+    ],
+    documents: [
+      "Open Call 3 text (English and Greek)",
+      "Integrity declaration for the implementing body",
+    ],
+    benefits: [
+      "€100,000 to €200,000 per project",
+      "€2,200,000 available in total",
+    ],
+    howToApply: [
+      "Download the Open Call 3 text in English or Greek and read the eligibility and assessment rules.",
+      "Check you meet the founding date, financial-year and turnover requirements.",
+      "Complete the integrity declaration for your organisation.",
+      "Apply on the online funding portal linked from the call page (Greek interface).",
+      "Submit by 15 December 2026.",
+    ],
+    about: [
+      "The EEA Civil Society Fund Greece backs organisations that promote democracy, the rule of law and human rights. Call 3 offers organisational grants of €100,000 to €200,000, from a total of €2,200,000.",
+      "It is open to Greek civil society organisations set up by 15 December 2023 with two completed financial years (2024 and 2025) and average annual turnover of at least €200,000. One organisation implements each grant alone, and every project must include capacity building.",
+      "The call was published on 16 September 2026. Questions closed on 1 December 2026 and applications close on 15 December 2026.",
+    ],
+  },
+
+  // Checked 2026-12-04 against each call’s official page.
+  "mopga-visiting-fellowship-program": {
+    eligibility: [
+      "PhD defended between December 2021 and December 2026 (maternity leave can extend this)",
+      "Foreign national; French nationals are not eligible",
+      "Applying to carry out international mobility to France",
+      "Not living and working professionally in France at the time of application",
+      "Never held a MOPGA fellowship",
+      "Project fits the themes: Earth system sciences, climate change and sustainability, energy transition, environmental societal challenges, One Health",
+    ],
+    documents: [
+      "CV with publication list (4 pages maximum)",
+      "Doctoral degree certificate or official proof of defence",
+      "Host supervisor’s CV (2 pages maximum)",
+      "Support letter from the supervisor, co-signed by the lab director or with the director’s letter of commitment",
+      "1 to 3 letters of recommendation",
+      "Copy of passport or national ID",
+    ],
+    benefits: [
+      "€2,500 a month for 12 months (not renewable)",
+      "One-off €500 settling-in allowance",
+      "Health insurance, civil liability insurance and repatriation assistance",
+      "International travel is not covered",
+    ],
+    howToApply: [
+      "Read the official call at campusfrance.org/en/mopga-2027 and check your project against the research themes.",
+      "Read the application guide and FAQ on the portal.",
+      "Agree your host lab and supervisor in France and get their CV and support letter.",
+      "Register or log in on the Campus France SMApply portal and click “Apply”.",
+      "Write your project in English or French within each section’s character limit, and upload your documents. Emailed applications are not accepted.",
+      "Ask your referees for their letters, then submit by 15 December 2026, 23:59 CET.",
+      "Results are announced in May to June 2027.",
+    ],
+    about: [
+      "MOPGA is run by Campus France for the French government. It brings early-career researchers from abroad to French labs for 12 months to work on environmental and sustainability challenges.",
+      "It is for foreign nationals who defended their PhD between December 2021 and December 2026. Eligible themes are Earth system sciences, climate change, energy transition, environmental societal challenges and One Health. Fellows receive €2,500 a month plus a €500 settling-in allowance and health cover.",
+      "Applications open 15 September 2026 and close 15 December 2026 at 23:59 CET. Results come in May to June 2027, and fellows arrive between September and December 2027.",
+    ],
+  },
+
+  // Checked 2026-12-04 against each call’s official page.
+  "rsf-berlin-fellowship-2027-reporters-without-borders": {
+    eligibility: [
+      "Journalists from countries with restricted press freedom and freedom of information",
+      "Able to commit about 20 to 25 hours a week; not compatible with a full-time editorial schedule",
+      "Willing to run at least one digital security workshop in your country of residence afterwards",
+    ],
+    benefits: [
+      "Hands-on digital security training with individual risk assessments and mentoring",
+      "Safety and resilience workshops and psychosocial support",
+      "Peer exchange with journalists from other regions",
+      "Networking with German media and civil society",
+    ],
+    howToApply: [
+      "Open the 2027 call for applications on the RSF Germany website and read the eligibility and requirements.",
+      "Apply online between 15 November and 15 December 2026.",
+      "Plan to be in Berlin from May to October 2027 for about 20 to 25 hours a week of activities.",
+      "Send questions to service@reporter-ohne-grenzen.de.",
+    ],
+    about: [
+      "Reporters Without Borders (RSF) Germany runs a fellowship in Berlin for journalists from countries where press freedom is restricted. It aims to improve their safety through training, international visibility and networking.",
+      "Fellows get digital security training with individual risk assessments, safety and resilience workshops, psychosocial support and peer exchange with colleagues from other regions. They also meet German media and civil society.",
+      "The 2027 programme runs from May to October 2027 in Berlin. Applications are open from 15 November to 15 December 2026. Fellows must then run at least one digital security workshop in their home country.",
+    ],
+  },
+
+  // Checked 2026-12-04 against each call’s official page.
+  "qnx-global-hackathon-2026": {
+    eligibility: [
+      "Project must run on or target QNX 8.0",
+      "Public repository with an open-source license showing it builds for or runs on QNX 8.0",
+    ],
+    documents: [
+      "Public open-source repository",
+      "Demo video under three minutes, public on YouTube",
+      "Build and run instructions",
+    ],
+    benefits: [
+      "$50,000 prize pool",
+      "$10,000 Grand Prize",
+      "$4,000 for category winners",
+      "$3,500 each for Best Codelab/Tutorial and Best use of QNX-specific Technologies",
+      "Runner-up and honorable mention prizes, plus a Community Choice award",
+    ],
+    howToApply: [
+      "Register for the hackathon on its Devpost page.",
+      "Build a project that runs on or targets QNX 8.0.",
+      "Publish your code in a public repository with an open-source license, and add build and run instructions.",
+      "Record a demo video under three minutes and upload it publicly to YouTube.",
+      "Choose one category on the submission form and submit on Devpost before 2:00pm EST on 15 December 2026.",
+    ],
+    about: [
+      "The QNX Global Hackathon is run on Devpost and challenges developers to build projects on the QNX 8.0 real-time operating system. Entries pick one category, such as Robotics and Medical or Automotive and Mobility.",
+      "The prize pool is $50,000, including a $10,000 Grand Prize, $4,000 category prizes and $3,500 bonus prizes for the best codelab and best use of QNX technology. Check the rules page for the final prize table.",
+      "The submission deadline is 15 December 2026 at 2:00pm EST. Your code must be public and open source, and you must show it works on QNX 8.0.",
+    ],
+  },
+
+  // Checked 2026-12-04 against each call’s official page.
+  "aries-nerc-phd-studentships-environmental-science-for-october-2027-entry": {
+    eligibility: [
+      "Must meet UKRI eligibility criteria for a fully funded studentship",
+      "A limited number of places are open to international applicants",
+      "Full-time or part-time study; international applicants should check visa conditions first",
+    ],
+    benefits: [
+      "Fees, maintenance stipend and research training support grant",
+      "Stipend of £21,805 a year at the 2026/27 rate (2027/28 rate to be confirmed)",
+      "Extra £2,500 for external training, travel and conferences",
+      "International applicants: home and international fee difference waived; visa and health surcharge costs not covered",
+    ],
+    howToApply: [
+      "Choose up to three ARIES projects from the project list.",
+      "Contact the project’s primary supervisor, or the contacts named on the page, with project questions.",
+      "Use the online link in each project advert and follow its instructions.",
+      "Submit a separate application for each project.",
+      "Submit by 16 December 2026, 23:59 GMT.",
+      "General questions go to aries.dtp@uea.ac.uk.",
+    ],
+    about: [
+      "ARIES is a NERC-funded doctoral training partnership for environmental science. Its partners are the University of East Anglia, Royal Holloway, Essex, Kent and Plymouth. This call lists Plymouth projects in biological and marine sciences, and in geography, earth and environmental sciences.",
+      "Funded studentships cover fees, a stipend of £21,805 a year at the 2026/27 rate and a research training grant. Each researcher gets an extra £2,500 for training, travel and conferences. A limited number of places are open to international applicants.",
+      "Applications for October 2027 entry close on 16 December 2026 at 23:59 GMT. You can apply to up to three projects, with a separate application for each.",
     ],
   },
 
