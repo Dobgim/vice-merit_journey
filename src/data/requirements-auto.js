@@ -2255,6 +2255,21 @@ export const autoRequirements = {
     ],
   },
   "emmir-erasmus-mundus-migration-and-intercultural-relations-2027-29-edition-14": {
+    // Checked 2026-12-04 against each call’s official page.
+    howToApply: [
+      "Check the Entry Requirements page, as the team does not run eligibility checks.",
+      "Register on the eMundus platform with your name and a non-Outlook email address.",
+      "Complete the online form in English. You can save it but cannot edit after submitting.",
+      "Upload PDFs: passport, CV, statement of purpose (1 to 2 pages), diploma and transcripts, language proof, other documents, and the 480-character knowledge in the field section. Give your referees’ emails but do not upload reference letters.",
+      "Submit by 20 December 2026, 23:59 CET, ideally 48 hours early. Wait for the confirmation email.",
+      "If you get a notification letter, post hard copies within 10 days: signed application printout, passport copy and certified diploma and transcripts. Email proof of dispatch.",
+      "The Selection Board meets in late March 2027. Scholarship notifications follow in April 2027.",
+    ],
+    about: [
+      "EMMIR is a 2-year Erasmus Mundus joint master’s degree run by a consortium of 8 partner institutions in Europe, Africa and Asia. The University of Oldenburg coordinates applications, and a Selection Board from all partners makes the final decision.",
+      "Edition 14 starts on 1 September 2027. Scholarship and non-fee-paying places close on 20 December 2026 at 23:59 CET. Fee-paying places stay open until filled, and no later than 15 July 2027.",
+      "The team does not give preliminary eligibility checks, so read the Entry Requirements page first. Costs and funding are on the Cost and Funding page.",
+    ],
     eligibility: [
       "You have a first degree in a related field such as social sciences, history, cultural studies, education, law, economics, development studies or journalism",
       "You finished your degree by the 20 December 2026 deadline (needed for a scholarship)",
@@ -2276,6 +2291,27 @@ export const autoRequirements = {
     ],
   },
   "lumiere-scholars-essay-award-fall-2026-high-school": {
+    // Checked 2026-12-04 against each call’s official page.
+    benefits: [
+      "Gold (1): $1,000 cash plus $3,390 Lumiere programme tuition reduction",
+      "Silver (2): $500 cash plus $2,500 tuition reduction each",
+      "Bronze (3): $300 cash plus $2,000 tuition reduction each",
+      "Lower honours carry tuition reductions of $500 to $1,500 (High Honors, Honorable Mention, Excellence, Distinction, Rising Scholar)",
+      "Top essayists are invited to the Oxford symposium and gala on 9 July 2027",
+    ],
+    howToApply: [
+      "Register on the Lumiere essay award page. Free registration closes 30 November 2026 (11:59 PM EST).",
+      "Choose one of the five essay prompts.",
+      "Write an essay of up to 2,000 words in formal academic English with MLA 8 citations. Do not use personal anecdotes as evidence.",
+      "Add the email of an academic referee who may be contacted to verify your work.",
+      "Submit by 20 December 2026 (11:59 PM EST). Submitting by the 25 October early-bird date earned a $100 bonus, so that date has passed.",
+      "Shortlist is announced 4 January 2027 and the virtual award ceremony is on 10 January 2027.",
+    ],
+    about: [
+      "The Lumiere Scholars Essay Award is run by Lumiere Education for high school students worldwide. It rewards strong research-based argument with cash prizes and tuition reductions on Lumiere research programmes.",
+      "Entry is free and you choose one of five prompts, from economic inequality to cancer research. Essays are judged double-blind by a panel from Oxford, Cambridge, Brown, Dartmouth and Cornell on originality, analysis, evidence, structure and presentation.",
+      "Submissions close 20 December 2026. The shortlist follows on 4 January 2027, and top entrants are invited to an Oxford symposium and gala in July 2027. Tuition reductions apply only after acceptance into a Lumiere programme.",
+    ],
     eligibility: [
       "You are a student from any country who will be enrolled in high school on 31 December 2026",
       "You submit only one essay, written by you alone, with no outside writing services",
@@ -2321,6 +2357,25 @@ export const autoRequirements = {
     ],
   },
   "planthealth-erasmus-mundus-joint-master-2027-29-plant-health-in-sustainable-cropping-systems": {
+    // Checked 2026-12-04 against each call’s official page.
+    benefits: [
+      "Erasmus Mundus scholarship: 100% of tuition, insurance and mandatory academic costs, plus €1,400 per month for up to 24 months",
+      "Erasmus+ mobility grant in Year 2: about €350 per month plus about €300 travel",
+      "PlantHealth consortium scholarships: fee waiver (amount not stated)",
+    ],
+    howToApply: [
+      "Create an account on the online application form (username, password, email).",
+      "Complete the application form in English.",
+      "Upload all documents and translations. Nothing is accepted by post or email.",
+      "State your preferred mobility pathway. The Board assigns pathways, so it may not be granted.",
+      "Submit before the first call closes on 1 January 2027 at 00:00 CET (open from 1 October 2026).",
+      "Wait for the confirmation email. Results are published at the end of February 2027. Only your latest application counts.",
+    ],
+    about: [
+      "PlantHealth is an Erasmus Mundus Joint Master in Plant Health in Sustainable Cropping Systems. It is run by five universities in four countries: Universitat Politècnica de València, Padova, Göttingen, AgroParisTech and L’Institut Agro.",
+      "It suits agronomy and crop-science graduates. You study in two countries, complete internships, field trips and a thesis, and receive a double diploma.",
+      "The first call for the 2027–29 intake runs from 1 October to 31 December 2026. Results are due at the end of February 2027. A second round in May to June 2027 is for self-funded candidates only.",
+    ],
     eligibility: [
       "You have a bachelor’s degree of 180 ECTS in agronomy, agricultural sciences or a related field",
       "Your studies include at least 4 ECTS in plant health or crop protection, or the equivalent",
@@ -2512,6 +2567,20 @@ export const autoRequirements = {
   },
 
   'university-of-sydney-international-stipend-scholarship-2027-research-periods-3-4': {
+    // Checked 2026-12-04 against each call’s official page.
+    howToApply: [
+      "Commencing students: apply for HDR admission through Sydney Courses before the deadline.",
+      "Currently enrolled HDR students: make sure your enrolment is in place.",
+      "Read the HDR scholarship selection process PDF and the FAQs on the scholarship page.",
+      "Complete the research experience evidence template and the information and appendix guide, as the page directs.",
+      "Submit the scholarship application form through the Formstack link by 18 December 2026.",
+      "Watch for outcomes, issued from 26 February 2027.",
+    ],
+    about: [
+      "The University of Sydney Scholarships office runs the Research Training Program (RTP) international stipend and the University of Sydney International Scholarship (USYDIS). Both back international students doing a higher degree by research (HDR), and both are competitive.",
+      "Preference may go to applicants who plan to enrol, or are enrolled, in a PhD. It also favours those with no earlier Australian Government or University scholarship at the same level, and no completed HDR at that level.",
+      "Applications close on 18 December 2026 for Research Periods 3 and 4 of 2027. Outcomes are issued from 26 February 2027. Check the scholarship page for the later dates listed for offshore and onshore applicants.",
+    ],
     eligibility: [
       "You are an international student when the scholarship is awarded",
       "You are applying to a research degree (PhD or similar) at the University of Sydney",
@@ -2599,6 +2668,25 @@ export const autoRequirements = {
   },
 
   'european-youth-assembly-2027-funded-seats-amsterdam': {
+    // Checked 2026-12-04 against each call’s official page.
+    benefits: [
+      "Fully funded (30 seats): round-trip international airfare, Amsterdam hotel, breakfast, visa invitation and support, meals and coffee breaks, full Assembly access, certificate and merchandise",
+      "Partially funded (20 seats): the same package without international airfare support",
+      "Free Assembly Pass (50 seats): listed as a free pass, though the page is unclear on what accommodation it includes",
+    ],
+    howToApply: [
+      "Open the single funded application form at thecips.org/funded-application-form-eya/ using the “Apply Now” link. One form covers all funded categories.",
+      "Complete the form before the funded-seat deadline of 20 December 2026.",
+      "Pay the USD 17.99 application fee. It is required for competitive funded seats and does not guarantee selection.",
+      "Wait for selection. Seats are scored on application quality, motivation and potential, leadership and impact, relevance, diversity and overall profile.",
+      "If you miss out, Direct Access seats are first come, first served through separate registration pages: $499 without accommodation, $799 with accommodation, or $99 for a visa invitation letter only.",
+      "Questions go to contact@thecips.org.",
+    ],
+    about: [
+      "The European Youth Assembly 2027 is run by CIPS and takes place in Amsterdam from 17 to 20 March 2027. It brings young people and early-career professionals together for sessions, speaking slots and networking.",
+      "Funded seats are open to applicants of any nationality and background, generally aged 17 to 47. There are 30 fully funded seats, 20 partially funded and 50 free passes, all through one application form.",
+      "Selection is scored against a published rubric covering motivation, leadership, impact and diversity. A USD 17.99 fee applies to funded applications. The funded-seat deadline is 20 December 2026.",
+    ],
     eligibility: [
       "Open to all nationalities and regions",
       "You are generally between 17 and 47 years old",
@@ -4917,6 +5005,106 @@ export const autoRequirements = {
       "ARIES is a NERC-funded doctoral training partnership for environmental science. Its partners are the University of East Anglia, Royal Holloway, Essex, Kent and Plymouth. This call lists Plymouth projects in biological and marine sciences, and in geography, earth and environmental sciences.",
       "Funded studentships cover fees, a stipend of £21,805 a year at the 2026/27 rate and a research training grant. Each researcher gets an extra £2,500 for training, travel and conferences. A limited number of places are open to international applicants.",
       "Applications for October 2027 entry close on 16 December 2026 at 23:59 GMT. You can apply to up to three projects, with a separate application for each.",
+    ],
+  },
+
+  // Checked 2026-12-04 against each call’s official page.
+  "waaw-foundation-need-based-scholarship-2026-2027-african-women-in-stem": {
+    howToApply: [
+      "Check you meet every eligibility rule on the scholarship page.",
+      "Complete the online application through the Apply Now form before 18 December 2026.",
+      "If shortlisted, send two reference letters: one from a professor at your institution and one from a supervisor, advisor or mentor.",
+      "Upload a scanned copy of your school ID card.",
+      "At the second review stage, supply a signed and sealed copy of your current university transcript.",
+      "Attend an individual interview if you are shortlisted.",
+      "If selected, join the virtual onboarding and orientation.",
+    ],
+    about: [
+      "The WAAW Foundation is a Nigeria-based organisation that supports African women in STEM education, leadership and entrepreneurship. Its need-based scholarship is for female undergraduates of African origin who live and study in Africa.",
+      "You must show financial need, an excellent academic record, and proven leadership, volunteering and community service. Scholars also join a WAAW STEM Chapter and take part in outreach programmes and monthly Fellows Meet-Ups.",
+      "Applications close on 18 December 2026. Questions go to scholarship@waawfoundation.org.",
+    ],
+  },
+
+  // Checked 2026-12-04 against each call’s official page.
+  "global-citizen-prize-cisco-youth-leadership-award-2027": {
+    howToApply: [
+      "Create a new account on Optible AI, even if you applied before.",
+      "Complete About You with your personal and organisation details and a scanned passport.",
+      "Add your Pitch: a 1 to 2 minute video, shared as an unrestricted YouTube link. Applications without a video are not accepted.",
+      "Answer the five short questions and write up to 250 words on each judging criterion: Impact, Vision, Catalyst, Global Citizenship and Technology Innovation.",
+      "Upload proof of your organisation’s registration, such as a registration, incorporation or tax exemption certificate.",
+      "Submit by 18 December 2026, 5:00 p.m. ET. Submissions are final, but drafts save automatically.",
+      "If you are a finalist, send three signed letters of endorsement on letterhead, less than six months old, from a colleague, a funder or partner, and someone you have impacted.",
+    ],
+    about: [
+      "The Cisco Youth Leadership Award is set up by Cisco and Global Citizen. A panel of Global Citizen, Cisco and independent experts judges it. It rewards young people whose work has already made a real impact.",
+      "You must be 18 to 35 by 31 December 2026 and work through a registered legal entity, such as a nonprofit, for-profit, B-corp or social enterprise. You do not need to be the founder. Your impact must be shown over the last 3 to 5 years, and early-stage ideas are not eligible.",
+      "Applications opened on 11 November 2026 and close on 18 December 2026 at 5:00 p.m. ET. Up to 10 finalists are told around 8 February 2027.",
+    ],
+  },
+
+  // Checked 2026-12-04 against each call’s official page.
+  "guizhou-normal-university-chinese-government-scholarship-2027-28-type-b": {
+    documents: [
+      "Passport information page",
+      "Highest academic diploma",
+      "Language proficiency certificate (HSK 4 with at least 230 points for Chinese-taught programmes)",
+      "Recommendation letters",
+      "Physical examination form",
+      "Certificate of no criminal record",
+      "Optional: personal works, academic papers or research achievements in your field",
+    ],
+    howToApply: [
+      "Register and apply in the Chinese Government Scholarship system on the Campus China website before 20 December 2026.",
+      "Select agency number 10663 and scholarship category Type B.",
+      "Upload your documents: passport page, diploma, language certificate, recommendation letters, physical examination form and no-criminal-record certificate.",
+      "GZNU reviews your eligibility and may hold a written exam or interview.",
+      "GZNU recommends candidates to the China Scholarship Council, which makes the final decision.",
+      "Check your result in the online system, usually within 2 to 3 months.",
+      "If admitted, register on time and bring original documents. Failing to register within two weeks of the deadline without approval forfeits the award.",
+    ],
+    about: [
+      "Guizhou Normal University offers Chinese Government Scholarship Type B places for 2027/28, administered with the China Scholarship Council. They cover master’s study for 3 years and doctoral study for 4 years.",
+      "The scholarship is for non-Chinese citizens in good health with an excellent academic record. Masters applicants are generally under 35 and doctoral applicants under 40. You must not hold another scholarship from Chinese government bodies or the admitting institution.",
+      "Online applications close on 20 December 2026 (Beijing time). Results usually come within 2 to 3 months.",
+    ],
+  },
+
+  // Checked 2026-12-04 against each call’s official page.
+  "jilin-university-bridging-medicine-programme-2027-pre-mbbs-self-funded": {
+    eligibility: [
+      "Aged 18 to 30",
+      "High school graduate",
+      "Good health. Conditions such as infectious or chronic diseases must be fully cured before applying",
+      "Willing to follow Chinese law and Jilin University rules",
+      "Strong interest in medicine and studying in China",
+    ],
+    documents: [
+      "Copy of passport personal information page",
+      "High school graduation certificate",
+      "Academic transcript",
+      "Language proficiency certificate",
+      "Foreigner Physical Examination Form",
+      "See the university’s “List of Application Materials for International Undergraduate Students” for full details",
+    ],
+    benefits: [
+      "Pre-Medical Course-Completion Certificate on earning 17.5 credits and meeting other requirements",
+      "Graduates may apply to enter the Clinical Medicine undergraduate programme at Jilin University",
+      "Costs: tuition RMB 12,000; dormitory RMB 750 to 1,500 per month (self-funded)",
+    ],
+    howToApply: [
+      "Register and submit your application with complete materials at apply.jlu.edu.cn by 31 December 2026.",
+      "Upload your passport page, graduation certificate, transcript, language certificate and physical examination form.",
+      "The College of International Education does a preliminary review of academic background, language, identity and health.",
+      "The academic training unit re-reviews you and holds an online interview.",
+      "The College notifies you of the admission decision. No date is given.",
+      "Teaching runs from early March to June 2027. Questions go to study@jlu.edu.cn.",
+    ],
+    about: [
+      "The Bridging Medicine Programme is run by the College of International Education at Jilin University. It is a short pre-medical course that prepares international students for the university’s English-taught clinical medicine degree.",
+      "It is for high school graduates aged 18 to 30 who are self-funding. The course is 17.5 credits covering Chinese, maths, physics, chemistry, biology, English and an introduction to medicine.",
+      "Applications close 31 December 2026. Enrolment is in early March 2027 and teaching runs to June. Tuition is RMB 12,000.",
     ],
   },
 
