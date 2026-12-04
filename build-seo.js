@@ -109,8 +109,31 @@ function sitemap(entries, landing, posts) {
 
 /* ------------------------------------------------------------------ Feeds */
 
+/** When a listing was added; listings with only a day count from 07:00 UTC that day. */
+function postedTime(item) {
+  return new Date(/T\d\d:\d\d/.test(item.posted ?? '') ? item.posted : `${isoDay(item.posted) ?? isoDay(item.verified) ?? today()}T07:00:00Z`).getTime()
+}
+
+/**
+ * A distinct publication time for every entry. Make posts the feed one item
+ * at a time, oldest first, and remembers its place by date, so listings added
+ * in the same batch (same timestamp) are spread one second apart, ordered by
+ * path so every build gives each listing the same time.
+ */
+function feedTimes(entries) {
+  const byTime = new Map()
+  for (const e of entries) {
+    const t = postedTime(e.item)
+    byTime.set(t, [...(byTime.get(t) ?? []), e.path])
+  }
+  const times = new Map()
+  for (const [t, paths] of byTime) paths.sort().forEach((p, i) => times.set(p, t - i * 1000))
+  return times
+}
+
 /** `flyers` maps a listing path to its flyer image URL; the description is the ready-to-post caption. */
 function rss(title, description, entries, flyers) {
+  const times = feedTimes(entries)
   const items = entries
     .map(({ kind, path: p, item }) => {
       const what = kinds[kind].singular
@@ -119,7 +142,7 @@ function rss(title, description, entries, flyers) {
       <title>${esc(`${item.name} (${what}) — deadline ${prettyDate(item.deadline)}`)}</title>
       <link>${esc(SITE_URL + p)}</link>
       <guid isPermaLink="true">${esc(SITE_URL + p)}</guid>
-      <pubDate>${new Date(/T\d\d:\d\d/.test(item.posted ?? '') ? item.posted : `${isoDay(item.posted) ?? isoDay(item.verified) ?? today()}T07:00:00Z`).toUTCString()}</pubDate>
+      <pubDate>${new Date(times.get(p)).toUTCString()}</pubDate>
       <category>${esc(kinds[kind].title)}</category>
       <description>${esc(text)}</description>
       <enclosure url="${esc(flyers.get(p) ?? imageFor(item))}" length="0" type="image/jpeg" />
@@ -656,8 +679,8 @@ export default function buildSeo() {
       fs.writeFileSync(path.join(outDir, 'sitemap.xml'), sitemap(entries, landing, posts))
 
       fs.mkdirSync(path.join(outDir, 'feeds'), { recursive: true })
-      const posted = (e) => isoDay(e.item.posted) ?? isoDay(e.item.verified) ?? ''
-      const newest = [...open].sort((a, b) => posted(b).localeCompare(posted(a))).slice(0, 30)
+      // 100 newest, enough for a busy day's listings to wait in the feed until Make posts them.
+      const newest = [...open].sort((a, b) => postedTime(b.item) - postedTime(a.item)).slice(0, 100)
       const soon = open
         .filter((e) => hasFixedDeadline(e.item) && (new Date(e.item.deadline) - new Date(today())) / 864e5 <= 14)
         .sort((a, b) => deadlineKey(a.item).localeCompare(deadlineKey(b.item)))
