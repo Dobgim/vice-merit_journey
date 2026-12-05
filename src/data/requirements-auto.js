@@ -139,25 +139,6 @@ export const autoRequirements = {
     eligibility: [NOT_CHINESE, ...AGES, 'Applying for the Chinese Government Scholarship through the Chinese embassy or scholarship office in your country (Type A)', NO_OTHER],
     documents: ['XJTU pre-admission letter request (by 28 February 2027)', ...CSC_DOCS, 'Your embassy or scholarship office may ask for extra documents and set its own deadline'],
   },
-  // From Fudan's 2027 notices (sent to us on 19 Nov 2026).
-  'chinese-government-scholarship-university-program-csc-type-b-at-fudan-university-2027': {
-    eligibility: [NOT_CHINESE, 'Master’s: under 35', 'PhD: under 40', NO_OTHER, ONE_SCHOOL],
-    documents: [
-      'CSC application form from campuschina.org (Type B, agency number 10246), printed and signed',
-      'Fudan programme application at istudent.fudan.edu.cn, with “Self-support” as the fund source and “Chinese Government Scholarship” ticked',
-      'Foreigner Physical Examination Form, in Chinese or English (valid for six months); applicants living in China can send their residence permit instead',
-      'The documents your programme asks for (degree, transcripts, study plan, recommendation letters)',
-    ],
-  },
-  'shanghai-government-scholarship-at-fudan-university-2027': {
-    eligibility: [NOT_CHINESE, ...AGES, NO_OTHER],
-    documents: [
-      'Shanghai Government Scholarship application form (from Fudan’s International Students Office website), printed, filled in and signed',
-      'Fudan programme application at istudent.fudan.edu.cn, with “Self-support” as the fund source and “Shanghai Government Scholarship” ticked',
-      'Foreigner Physical Examination Form, in Chinese or English (valid for six months); applicants living in China can send their residence permit instead',
-      'The documents your programme asks for (degree, transcripts, study plan, recommendation letters)',
-    ],
-  },
   // From Chang'an University's notice of 9 Nov 2026.
   'chinese-government-scholarship-university-program-csc-type-b-at-chang-an-university-2027': {
     eligibility: [
@@ -2568,25 +2549,6 @@ export const autoRequirements = {
     ],
   },
 
-  'merck-foundation-online-scholarships-for-doctors-in-underserved-specialties-2026-call': {
-    eligibility: [
-      "You are a doctor from an African or other developing country, based on the UN Human Development Index",
-      "You hold a medical degree (usually MBBS or MBChB); some specialties ask for more",
-      "You apply for one specialty only",
-      "You can show English language level, as the courses are taught in English",
-      "You need a stable internet connection",
-      "Doctors working in the public sector are preferred",
-    ],
-    documents: [
-      "Online application form",
-      "CV",
-      "Graduation certificate",
-      "Personal statement or letter of interest",
-      "Recommendation letter (for African applicants, from the First Lady’s Office or the Ministry of Health)",
-      "Proof of income, such as a recent payslip, salary certificate or three-month bank statement",
-      "Certified translations of any documents not in English",
-    ],
-  },
 
   'eth-zurich-computer-science-student-summer-research-fellowship-2027': {
     eligibility: [
@@ -3524,23 +3486,6 @@ export const autoRequirements = {
     ],
   },
 
-  'erasmus-mundus-master-in-geospatial-technologies-scholarship-2027-28': {
-    eligibility: [
-      "You need a bachelor’s degree of at least six semesters full time (180 ECTS credits) by the application deadline",
-      "Students from non-EU (partner) countries who have not finished their first degree by the deadline cannot apply for a scholarship",
-      "Students from EU programme countries with 150 credits may be accepted provisionally if they send the diploma by 15 July 2027",
-      "You need proof of English",
-      "You are judged on your degree grade and subject, English, work experience in geo-information, motivation and a complete application",
-    ],
-    documents: [
-      "Online application form",
-      "Bachelor diploma and transcript of records (with an official translation if not in English, Spanish, Portuguese, German or French)",
-      "Master diploma and transcript, if you have one",
-      "Proof of English level",
-      "European-format CV covering at least the last 5.5 years, month by month with no gaps, backed by supporting documents",
-      "Proof of nationality (passport or national ID card)",
-    ],
-  },
 
   // Checked 2026-12-05 against each call’s official page.
   'mespom-erasmus-mundus-joint-master-in-environmental-sciences-policy-and-management-2027-29': {
@@ -3575,76 +3520,9 @@ export const autoRequirements = {
     ],
   },
 
-  'europubhealth-erasmus-mundus-scholarship-2027-29': {
-    eligibility: [
-      "You need at least a bachelor’s degree (180 ECTS) or a certified equivalent, in any subject",
-      "Open to students from any country",
-      "You must prove language level for your chosen pathway before the deadline; the application cannot be reviewed without it",
-      "For the 2027 intake, B2 Spanish (DELE or SIELE) is needed for the first year in Granada or the second-year Health Services Management track",
-    ],
-    documents: [
-      "Online application on the emundus platform, written fully in English",
-      "Valid passport (or national ID card for European applicants)",
-      "CV (Europass format recommended)",
-      "Motivation letter in English, maximum 600 words",
-      "University degrees and transcripts, with English translations if needed",
-      "Proof of current residence issued within 12 months before the deadline",
-      "Proof of language level for your chosen pathway",
-    ],
-  },
 
-  'nerc-gw4-doctoral-landscape-awards-phd-studentships-for-september-2027-entry': {
-    eligibility: [
-      "Full studentships are for UK and Irish nationals who qualify for home fees",
-      "Only a small number of full studentships are open to international students (about 4 to 6 places this year)",
-      "Each project sets its own entry level, usually a first or upper second-class UK honours degree or equivalent",
-      "You can apply for only one PhD project across the whole GW4+ partnership; extra applications are rejected",
-      "All documents must be in English",
-    ],
-    documents: [
-      "CV",
-      "Personal statement written on the DLTP template (applications without it are not considered)",
-      "Academic transcripts (an interim transcript if you are still studying), with certified translations if needed",
-      "Two references, or the referees’ contact details if they cannot be uploaded",
-      "DLTP equality, diversity and inclusion survey",
-      "Files preferably in PDF, named with your surname and the document name",
-    ],
-  },
 
-  'france-excellence-eiffel-scholarship-2027': {
-    eligibility: [
-      "Master’s applicants must be 29 or younger; PhD applicants must be 35 or younger",
-      "You must be a foreign student and not currently studying in France",
-      "Dual nationals with French nationality cannot apply",
-      "You must not be receiving another French government scholarship",
-      "Only French higher education institutions can submit applications, so you apply through the university that wants you",
-      "PhD awards (36 months) go only to new candidates starting the first year of a doctorate",
-    ],
-    documents: [
-      "Copy of your passport identity page",
-      "CV of 1 to 2 pages",
-      "Transcripts from the last three years",
-      "Certificate or diploma showing your rank and grades",
-      "Language certificate, if relevant",
-      "Assessment of your excellence from the programme director at the French institution",
-    ],
-  },
 
-  'harding-distinguished-postgraduate-scholars-programme-2027': {
-    eligibility: [
-      "Open to PhD study at the University of Cambridge in any subject, full-time or part-time, and to any nationality",
-      "Students moving from a master’s or MPhil into a Cambridge PhD can apply; so can those on an MRes+PhD route",
-      "You cannot apply once you have already started your Cambridge PhD",
-      "People who already hold a PhD or earlier received a Harding scholarship are not normally eligible",
-      "Scholars are expected to live in the UK for most of their studies",
-      "The scholarship can be held at any Cambridge college except Trinity and St John’s",
-    ],
-    documents: [
-      "Cambridge PhD application through the University’s online Applicant Portal",
-      "Tick the box in the ‘Funding your Study’ section to be considered for funding",
-      "Submit by your course’s funding deadline (early December 2026 or early January 2027)",
-    ],
-  },
 
   'ucl-epsrc-doctoral-landscape-award-uela-studentships-2027': {
     eligibility: [
@@ -3858,21 +3736,42 @@ export const autoRequirements = {
     ],
   },
 
+  // Checked 2026-12-05 against each call’s official page.
   "ista-phd-programme-2027-institute-of-science-and-technology-austria": {
     eligibility: [
-      "A bachelor’s or master’s degree in a science subject (a Higher National Diploma does not count as a bachelor’s)",
-      "Final-year students can apply if the first degree is finished by August, before the PhD starts on 15 September",
+      "You need a bachelor’s or master’s degree in a science subject; a Higher National Diploma does not count as a bachelor’s",
+      "Final-year students can apply if the first degree is finished before the PhD starts on 15 September",
       "There is no fixed grade cut-off, but successful candidates are usually in the top quarter of their field and university",
       "No English test is required",
       "There is no application fee and no quota for international students",
+      "Students from computer science, data science and scientific computing, earth science and related areas are encouraged to apply",
     ],
     documents: [
-      "Online application through the ISTA portal, with answers to its extra questions",
-      "CV",
-      "Statement of purpose",
-      "Transcripts and diplomas for every degree programme, in English and in the original language",
-      "Contact details of three referees (academic referees are preferred)",
-      "All uploads must be PDF files",
+      "Online application through the ISTA portal, completed on a desktop browser",
+      "Statement of purpose covering your research experience, skills and motivation",
+      "Short answers (5 to 8 lines each) on which up to three groups fit you, a paper by an ISTA professor you admire, and your most meaningful research experience",
+      "Transcripts and diplomas for every degree, in English and in the original language",
+      "Contact details of 3 referees who can assess your academic and research performance",
+      "All documents in English; applications by email are not accepted",
+    ],
+    benefits: [
+      "No tuition fees",
+      "A salary at internationally competitive levels with full social security cover, including health insurance",
+      "No funding for visa and relocation expenses",
+    ],
+    howToApply: [
+      "Look at ISTA research groups and note which are recruiting; groups not listed in the portal are not taking students.",
+      "Create an account on the ISTA application portal using a desktop browser and an email you check often.",
+      "Complete the form, statement of purpose and short questions, and upload your transcripts and diplomas as PDFs.",
+      "Enter 3 referees. You can change referee details until 8 January 2027, 3:00 PM CET, the application deadline.",
+      "Referees must submit their letters by 12 January 2027, 11:59 PM CET.",
+      "Shortlisted candidates are interviewed, mostly online, in late February and early March, and are told their status by early March.",
+      "Offers follow the interviews. You can accept or decline by 15 April, and the PhD starts on 15 September 2027.",
+    ],
+    about: [
+      "The Institute of Science and Technology Austria runs one PhD intake a year through its Graduate School. The programme is built around research rotations in the first year, so you can find the group that suits you.",
+      "It is for strong science graduates in biology, chemistry, computer science, mathematics, neuroscience, physics and related fields. There are no tuition fees and no application fee, and the school looks closely at your grades, references and statement of purpose.",
+      "Applications close on 8 January 2027 at 3:00 PM CET. Reviews run through February, interviews follow in late February and early March, and the PhD begins on 15 September.",
     ],
   },
 
@@ -3895,35 +3794,80 @@ export const autoRequirements = {
     ],
   },
 
+  // Checked 2026-12-05 against each call’s official page.
   "afdb-japan-africa-dream-scholarship-afdb-jads-at-apu-september-2027-entry": {
     eligibility: [
-      "You must be a national of an African Development Bank (AfDB) member country",
+      "You must be a national of an African Development Bank member country",
       "You must be 35 years old or younger",
-      "A bachelor’s degree or equivalent in a qualifying field",
-      "At least one year of paid work after your degree, completed within the past three years",
-      "You must not already be enrolled in a graduate degree programme",
-      "You must agree to return home after your studies",
-      "AfDB Group staff and their close relatives cannot apply",
+      "You need at least a bachelor’s degree in a relevant field",
+      "You need at least one year of paid work in your home country or elsewhere in Africa after your degree, within the past three years",
+      "The award covers Master’s programmes only",
+      "AfDB staff and their close relatives cannot apply",
     ],
     documents: [
-      "Research proposal (APU advises linking it to the AfDB’s “High 5s”)",
+      "APU graduate online application for September 2027 enrolment",
+      "Request to be considered for this scholarship, made inside the APU online application",
+      "Research proposal, ideally linked to the AfDB’s “High 5s”",
       "Curriculum vitae (CV)",
-      "APU graduate application, as described in the 2027 Graduate Application Handbook",
+    ],
+    benefits: [
+      "Admission fee covered",
+      "Full tuition covered",
+      "Monthly allowance of 150,000 JPY, including housing, subject to change",
+      "Economy airfare to and from Japan",
+    ],
+    howToApply: [
+      "Apply to APU’s Graduate School for September 2027 enrolment.",
+      "Request consideration for the AfDB scholarship inside the APU online application.",
+      "Write your research proposal and CV, aligning the proposal with the AfDB’s High 5s.",
+      "Submit by the second-round deadline of 8 January 2027, as the first round closed on 5 November 2026.",
+      "APU recommends candidates to the scholarship organisation, which makes the final choice.",
+    ],
+    about: [
+      "The African Development Bank Japan Africa Dream Scholarship supports African students at Ritsumeikan Asia Pacific University in Beppu, Japan. APU reviews applications first, then recommends candidates to the scholarship organisation.",
+      "It is for young African professionals aged 35 or under who already have a degree and recent paid work experience. It funds a Master’s programme taught in English and asks for a proposal linked to the Bank’s High 5s priorities.",
+      "For September 2027 entry there are two rounds. The first closed on 5 November 2026, and the second closes on 8 January 2027, so apply to APU and request the scholarship now.",
     ],
   },
 
+  // Checked 2026-12-05 against each call’s official page.
   "knight-science-journalism-academic-year-fellowship-2027-28-mit": {
     eligibility: [
-      "You must be a full-time journalist, on staff or freelance (part-time journalists cannot apply)",
-      "At least three years in a row covering science, health, technology or the environment",
-      "You must not have done a residential fellowship of four months or more in the last two years",
-      "You must be able to get a US visa for the fellowship year (usually a J-1)",
+      "Full-time journalist, staff or freelance; part-time journalists cannot apply",
+      "At least three consecutive years covering science, health, technology or the environment",
+      "Any medium and role: reporter, writer, editor, producer, illustrator, filmmaker, photojournalist or book author",
+      "Able to get a US visa for the fellowship year, typically J-1; English proficiency required",
+      "No residential fellowship of four months or more in the past two years",
       "International journalists are encouraged to apply",
     ],
     documents: [
-      "Statement of Purpose (500 words or fewer)",
-      "Career Summary (200 words or fewer)",
-      "A 30-second video introduction",
+      "Statement of purpose (500 words or fewer)",
+      "Career summary (200 words or fewer)",
+      "30-second video introduction",
+      "Résumé or CV (freelancers list jobs from the past 12 months)",
+      "Research project proposal (500 words or fewer)",
+      "Five work samples, with translations for non-English work",
+      "Three letters of recommendation, requested through the application system",
+    ],
+    benefits: [
+      "$87,500 stipend, paid over 9.5 months",
+      "$5,000 travel and housing stipend near the start",
+      "Health insurance for the fellow and accompanying family",
+      "Childcare subsidy of $500 to $750 per month for eligible fellows",
+      "Public transit access and discounts on museums and programs",
+    ],
+    howToApply: [
+      "Write your own statement, career summary, video script and project proposal. AI may be used only for minor editing and must be disclosed; AI-written applications are disqualified.",
+      "Prepare a CV and five work samples, with translations if needed.",
+      "Complete the online application and enter your three recommenders’ contact details; the system emails them. Make sure letters arrive before the deadline.",
+      "Submit by 11:59 pm ET on 9 January 2027.",
+      "Panel review runs January to March. Finalists are notified in early March and interviewed by video.",
+      "About 10 fellows are announced in April. Fellows live in Boston/Cambridge from mid-August to May.",
+    ],
+    about: [
+      "The Knight Science Journalism Program at MIT, established in 1983, hosts about 10 science journalists from around the world each year. Fellows pursue a journalism research project and take science courses, using MIT and Boston-area resources.",
+      "It is for full-time science, health, technology and environment journalists with three consecutive years of experience. International applicants are encouraged. You need a US J-1 visa and must live in the Boston/Cambridge area from mid-August to May.",
+      "Applications open on 15 November 2026 and close at 11:59 pm ET on 9 January 2027, earlier than in past years. Finalists are interviewed in March and fellows are announced in April.",
     ],
   },
 
@@ -4248,29 +4192,83 @@ export const autoRequirements = {
     ],
   },
 
+  // Checked 2026-12-05 against each call’s official page.
   "learning-planet-youth-design-challenge-2026-27": {
     eligibility: [
-      "Aged 15 to 26",
-      "Project idea that fits one of the challenge themes: community impact, flourishing (well-being), or sustainability",
-      "Entries are made online",
+      "You must be aged 15 to 26 on 7 January 2027",
+      "Your project must fit one theme: Peace and Democracy, Mental Health and Wellbeing, or Environment and Climate",
+      "It must be early stage: beyond an idea, with a prototype, first pilot, early users or partners, or a 6 to 12 month plan",
+      "You can apply alone or as a team, with one lead applicant and one project per lead",
+      "Your entry must be in English and finalists must follow English-language training",
+      "Applicants aged 15 to 17 need parent or guardian consent for any public features",
+      "Entry is free, and email or social media entries are not accepted",
     ],
     documents: [
-      "Online project entry submitted by 7 January 2027 (23:59 CET)",
+      "Registration through the official sign-up form",
+      "A project page on the LPYDC Projects Platform with five sections: Introduction, Problem, Solution, Implementation so far and Next steps",
+      "Up to 1,500 words in total across the sections, excluding subtitles and guiding questions",
+      "Up to five links to authentic materials about your project",
+      "Parent or guardian consent for public features if you are 15 to 17",
+    ],
+    benefits: [
+      "12 ambassador projects each receive a grant of at least USD 1,000",
+      "60 shortlisted projects receive online training, masterclasses and mentorship from March to June 2027",
+      "Certification from the United Nations University Hub for Future of Learning with Youth for shortlisted projects",
+      "Ambassadors get visibility through Learning Planet Institute channels and invitations to international events and the next year’s programme",
+    ],
+    howToApply: [
+      "Register through the official sign-up form on the challenge page.",
+      "Join the LPYDC Community Hub to ask questions and attend drop-in sessions.",
+      "Create your project page on the LPYDC Projects Platform and fill in all five sections, choosing your theme tags.",
+      "In the page Settings, change the project status to “ready for review” before 7 January 2027, 23:59 CET. The page stays private during judging.",
+      "An independent jury shortlists 60 projects in February 2027.",
+      "Shortlisted teams take part in online training from March to June 2027, and 12 ambassadors are announced in July 2027.",
+    ],
+    about: [
+      "The Learning Planet Youth Design Challenge is run by the Learning Planet Institute in Paris, with certification from the United Nations University Hub for Future of Learning with Youth. It backs young people who are already acting on problems in their own communities.",
+      "It is for 15 to 26 year olds, alone or in teams, with an early-stage project in peace and democracy, mental health and wellbeing, or the environment and climate. Judges look at relevance, innovation, feasibility, impact and clarity.",
+      "Entries close on 7 January 2027 at 23:59 CET. Sixty projects are shortlisted in February for training and mentorship, and twelve ambassadors win grants of at least USD 1,000 in July 2027.",
     ],
   },
 
+  // Checked 2026-12-05 against each call’s official page.
   "grenfin-erasmus-mundus-joint-master-in-greening-energy-market-and-finance-2027-29": {
     eligibility: [
-      "A good first-cycle (bachelor’s) degree in mathematics, physics, economics, statistics, IT or engineering",
-      "English at level B2 or above, shown by a certificate",
-      "A suitable profile, judged on your academic record and CV",
-      "Open to EU and non-EU candidates",
+      "A first-cycle (bachelor’s) degree in mathematics, physics, economics, statistics, IT or engineering",
+      "English at CEFR level B2 or above, shown by a certificate valid for three years",
+      "Applicants with nationality or a degree from the US, Canada, Australia, New Zealand, Ireland or the UK are exempt from the English certificate",
+      "You must also show suitable skills and experience, scored by the Admission Board",
+      "You need at least 60 points in the assessment to be eligible",
+      "You can apply to only one of the three tracks",
+      "Previous Erasmus Mundus Joint Master scholarship holders cannot apply for another one",
     ],
     documents: [
-      "Application for the 2027–2028 intake, submitted by 7 January 2027",
-      "Academic record (degree and transcripts)",
-      "Curriculum vitae",
-      "English language certificate (level B2 or above)",
+      "Front and back copy of a valid identity document (passport if your ID has no English translation)",
+      "Completed ISCED classification template (Excel) with the ISCED code guide",
+      "Degree and transcript of records, or the list of exams taken if your degree is pending, translated into English if needed",
+      "Proof of English at B2 level",
+      "Europass CV covering curricular and extracurricular experience",
+      "Erasmus Mundus Joint Master declarations",
+      "Optional: GRE or GMAT certificate, residence permit copy, disability adaptation form",
+    ],
+    benefits: [
+      "Up to 18 Erasmus Mundus scholarships, each €1,400 gross a month",
+      "Scholarships are awarded from a single ranking across all three tracks",
+      "No more than 10% of scholarships go to candidates of one nationality, with exceptions for targeted regions",
+    ],
+    howToApply: [
+      "Log on to Studenti Online at the University of Bologna. Register first; applicants abroad use the international students registration.",
+      "Click Admission application, choose Second Cycle Degree Programme, and pick one track: Renewable Technologies, Environmental Finance or Climate&Business.",
+      "Upload all compulsory documents as PDF, except the ISCED template, which is Excel. Do not send documents by post or email.",
+      "Submit between 14 October 2026 and 7 January 2027, 11:00 CET. Missing mandatory documents mean you are not considered.",
+      "The Board scores you on declared data, your CV and an optional GRE or GMAT. Applicants with 80 points or more are invited to an interview, and missing it excludes you from the scholarship.",
+      "Results and scholarship awards are published on 26 February 2027.",
+      "Accept your place and scholarship between 1 and 5 March 2027, then matriculate between 8 and 12 March 2027.",
+    ],
+    about: [
+      "GrEnFIn is an Erasmus Mundus Joint Master in greening energy, markets and finance, coordinated by the University of Bologna with Paris Dauphine-PSL among the partners. It has three tracks: renewable technologies, environmental finance, and climate and business.",
+      "The call below is for the 2027-28 intake. It suits graduates in maths, physics, economics, statistics, IT and engineering who want a career in the energy transition.",
+      "Applications close on 7 January 2027 at 11:00 CET, earlier in the day than many other calls. Results come on 26 February 2027, so you will know quickly.",
     ],
   },
 
@@ -4779,20 +4777,6 @@ export const autoRequirements = {
     ],
   },
 
-  'rji-professional-innovation-fellowship-2027': {
-    eligibility: [
-      'No formal requirements: open to anyone, anywhere, of any age or experience, working in journalism or not',
-      'Your project must be a free, open-source resource that meets a need or gap in journalism',
-      'Fellows are paid a $75,000 stipend ($100,000 for the emerging-technology track) over an 8-month remote term',
-      'Fellows write monthly articles, attend monthly meetings and visit RJI once',
-      'The first-round deadline is 8 January 2027',
-    ],
-    documents: [
-      'First-round online application on the RJI website',
-      'Second-round in-depth application through Submittable, if you are chosen (sent in early to mid February, with 2 to 3 weeks to finish)',
-      'Interview for finalists in April 2027',
-    ],
-  },
 
   'south-coast-dtp-esrc-social-science-phd-studentships-2027-28': {
     eligibility: [
@@ -4955,18 +4939,6 @@ export const autoRequirements = {
     ],
   },
 
-  'wto-internship-programme-2027': {
-    eligibility: [
-      'You must be a national of a WTO member or of a territory negotiating to join the WTO',
-      'You must be at least 21 years old',
-      'You must be in a master’s degree with at least one year done, or be in a higher postgraduate programme after a master’s',
-      'Or you must have finished a master’s or PhD within the past two years',
-      'Internships last from 3 to 6 months',
-    ],
-    documents: [
-      'Online application form on the WTO jobs platform (only people chosen for interview are contacted)',
-    ],
-  },
 
   // Checked 2026-12-05 against each call’s official page.
   'unfpa-global-internship-roster-2026': {
@@ -5060,27 +5032,34 @@ export const autoRequirements = {
     ],
   },
 
-  // Checked 2026-12-04 against each call’s official page.
+  // Checked 2026-12-05 against each call’s official page.
   "aacr-june-l-biedler-prize-for-cancer-journalism": {
+    eligibility: [
+      "You are a professional print, broadcast or online journalist",
+      "Your work appears in outlets aimed at general readers",
+      "Your story is in English or accurately translated into English",
+      "It was first published or broadcast between 1 December 2025 and 30 November 2026",
+      "You choose one of four categories: Print/Online, Audio, Video or Multimedia",
+    ],
     benefits: [
-      "$5,000 unrestricted cash prize per award",
-      "Recognition at the AACR Annual Meeting 2027 in Orlando",
+      "$5,000 unrestricted cash prize with each award",
+      "Recognition at the AACR Annual Meeting 2027 in Orlando, 2–7 April",
     ],
     howToApply: [
       "Check your story was first published or broadcast between 1 December 2025 and 30 November 2026.",
       "Choose your category: Print/Online, Audio, Video or Multimedia.",
       "Read the Application Instructions on the AACR prize page for what to include.",
-      "Use “Submit a story” on the myAACR platform by Monday 7 December 2026.",
+      "Use the “Submit a story” link on the myAACR platform by Monday 7 December 2026.",
       "Winners are honoured at the AACR Annual Meeting 2027 in Orlando, 2–7 April.",
     ],
     about: [
-      "The June L. Biedler Prize for Cancer Journalism is run by the American Association for Cancer Research (AACR), funded by a bequest from former board member June L. Biedler. A steering committee of journalists, professors, researchers and patient advocates picks the winners.",
-      "It is for professional print, broadcast or online journalists whose work reaches a general audience. Entries must be in English or accurately translated. There are four categories: Print/Online, Audio, Video and Multimedia.",
-      "Each award carries a $5,000 unrestricted cash prize. Work must first appear between 1 December 2025 and 30 November 2026. Submit by 7 December 2026 through myAACR.",
+      "The June L. Biedler Prize for Cancer Journalism is run by the American Association for Cancer Research (AACR) and funded by a bequest from former board member June L. Biedler. Its steering committee brings together journalists, communications professors, cancer researchers and patient advocates.",
+      "It is for professional journalists whose cancer stories reach a general audience. There are four categories: Print/Online, Audio, Video and Multimedia. Entries must be in English or accurately translated.",
+      "Each prize carries $5,000 with no strings attached. Stories must first appear between 1 December 2025 and 30 November 2026. The deadline is Monday 7 December 2026, through myAACR, and winners are honoured at the AACR Annual Meeting in Orlando in April 2027.",
     ],
   },
 
-  // Checked 2026-12-04 against each call’s official page.
+  // Checked 2026-12-05 against each call’s official page.
   "commonwealth-shared-scholarships-2027": {
     eligibility: [
       "Citizen of, or refugee in, an eligible Commonwealth country and permanently resident there",
@@ -5101,16 +5080,17 @@ export const autoRequirements = {
       "Thesis grant, study travel grant and a contribution to a TB test where needed",
     ],
     howToApply: [
-      "Choose an approved Master’s course at a participating UK university and apply to that university for admission.",
-      "Complete the CSC Central online application by 16:00 GMT on 8 December 2026. The CSC accepts nothing sent any other way.",
-      "Fill in your qualifications, study plan, career plans, personal statement and three referees. Save often, as submitted forms cannot be edited.",
-      "Upload your passport or ID, full transcripts and at least two signed references before the deadline.",
-      "Universities nominate candidates in March 2027 and the CSC then checks eligibility. Study starts in September or October 2027.",
+      "Choose an approved Master’s course at a participating UK university and apply to that university separately for admission.",
+      "Apply through CSC Central, the online system. The CSC accepts nothing sent any other way, and there is no application fee.",
+      "Fill in your qualifications, up to 10 publications and prizes, employment history, study plan, career plans and personal statement. Draft offline, save often and note that submitted forms cannot be edited.",
+      "Name three referees, one of them your current employer if you have one. Upload at least two signed reference PDFs, your passport or ID and full transcripts.",
+      "Submit by 16:00 GMT on Tuesday 8 December 2026.",
+      "Universities nominate candidates in March 2027 and the CSC checks eligibility. Before an award is confirmed you must send a Health and Disability Form and sign an undertaking to return home. Study starts in September or October 2027.",
     ],
     about: [
-      "The Commonwealth Shared Scholarships are run by the Commonwealth Scholarship Commission in the UK, a UK government scheme with development aims. They are jointly funded with participating UK universities.",
-      "They fund one-year Master’s study for skilled professionals and academics from eligible Commonwealth countries who could not otherwise afford UK study. The focus is on Least Developed and middle-income countries, including fragile and conflict-affected states.",
-      "Universities run their own recruitment and nominate candidates. Selection looks at your merit, study plan and potential development impact at home. Applications close at 16:00 GMT on 8 December 2026. There is no application fee.",
+      "The Commonwealth Shared Scholarships are run by the Commonwealth Scholarship Commission in the UK and funded jointly with participating UK universities. They support one-year, full-time Master’s study for people from eligible Commonwealth countries who could not otherwise afford it.",
+      "Each university runs its own recruitment and nominates candidates to the CSC in March 2027. Selection looks at your merit, the quality of your study plan and the impact you could have at home.",
+      "You can apply to several courses and universities but may accept only one scholarship offer. The deadline is 16:00 GMT on 8 December 2026, and awards start in September or October 2027.",
     ],
   },
 
@@ -5282,7 +5262,7 @@ export const autoRequirements = {
     ],
   },
 
-  // Checked 2026-12-04 against each call’s official page.
+  // Checked 2026-12-05 against each call’s official page.
   "mbzuai-scholarship": {
     eligibility: [
       "STEM bachelor’s degree from a recognised university",
@@ -5297,17 +5277,18 @@ export const autoRequirements = {
       "Statement of purpose as a PDF",
     ],
     howToApply: [
-      "Pick your MSc programme; most close on 15 December 2026.",
-      "Complete the online application form on the MBZUAI portal.",
-      "Upload your CV, transcript, degree certificate or expected graduation letter, and statement of purpose as a PDF.",
-      "Ask two referees to submit recommendations.",
-      "Submit one application only; multiple submissions are not processed.",
-      "Some applicants are invited to a technical interview with the admissions committee.",
+      "Choose your MSc programme. Most close at 17:00 GST on 15 December 2026, and the portal opens from September or October 2026 depending on the programme.",
+      "Complete the online application form on the MBZUAI portal. Submit only one application per admission cycle.",
+      "Upload your CV, degree certificate or expected graduation letter, transcripts and a statement of purpose as a PDF. MBZUAI describes it as an essay of about 800 words on your motivation and goals.",
+      "Give proof of English proficiency, such as IELTS Academic 6.5, TOEFL iBT 90 or PTE Academic 60.",
+      "Ask two referees to submit recommendations for MSc applications.",
+      "Complete the screening step. Programming MSc applicants answer basic algorithmic questions, and unpaid screening fees leave an application incomplete.",
+      "Decisions for the MSc in Computer Science are due by 31 March 2027, with offer responses by 15 April 2027.",
     ],
     about: [
-      "Mohamed bin Zayed University of Artificial Intelligence in Abu Dhabi offers its MSc and PhD programmes in areas like machine learning, computer vision, NLP and robotics with fully funded scholarships. Scholars must keep good academic standing and meet progress requirements.",
-      "The MSc is for graduates with a STEM bachelor’s degree and a CGPA of at least 3.0 or 3.5 out of 4.0, depending on the programme. Admission is highly competitive and places are limited.",
-      "Most MSc programmes close on 15 December 2026. The Master in Applied AI is fee-based with no scholarships, and has a later deadline.",
+      "Mohamed bin Zayed University of Artificial Intelligence (MBZUAI) in Abu Dhabi is a graduate research university focused on AI. It grants a full scholarship to admitted full-time students, covering academic fees and a monthly stipend, as long as they keep good academic standing.",
+      "The MSc is for graduates with a STEM bachelor’s degree from a recognised university and a CGPA of 3.0 or 3.5 out of 4.0, depending on the programme. Places are limited and admission is competitive.",
+      "Most MSc programmes close at 17:00 GST on 15 December 2026. Some programmes differ: the computational biology programmes close on 22 January 2027, and the fee-paying Master in Applied AI closes on 28 February 2027.",
     ],
   },
 
@@ -5340,26 +5321,30 @@ export const autoRequirements = {
     ],
   },
 
-  // Checked 2026-12-04 against each call’s official page.
+  // Checked 2026-12-05 against each call’s official page.
   "ai-and-the-workforce-faculty-research-grants": {
     eligibility: [
-      "Academic scholars researching how AI affects employment, productivity, occupational change, economic opportunity or innovation",
+      "You are an academic scholar (faculty)",
+      "Your research looks at how AI affects employment, productivity, occupational change, economic opportunity or innovation over time",
       "Interdisciplinary proposals are especially welcome",
+      "Your costs fall within the eligible expense list",
+      "You expect outputs such as peer-reviewed papers, policy white papers or shareable research databases",
     ],
     benefits: [
       "Up to $20,000 per scholar; larger awards may be considered for exceptional projects",
-      "Covers research travel, research assistants, datasets, LLM subscriptions, journal fees and manuscript or book publication costs",
+      "Eligible costs: conference travel with a scheduled presentation, archival research travel, research assistants, datasets, LLM subscriptions, journal submission fees, book publication costs and manuscript preparation",
+      "Not covered: living expenses, hardware, retroactive expenses, institutional overhead or indirect costs",
     ],
     howToApply: [
-      "Check that your planned costs are eligible, using the Funding FAQ if unsure.",
+      "Check that your planned costs are eligible, using the Funding FAQ on the IHS site if unsure.",
       "Click “Apply Now” on the IHS page to open the online application form.",
-      "Describe your research on AI and the workforce and your budget within the allowed expenses.",
+      "Describe your research on AI and the workforce and set out your budget within the allowed expenses.",
       "Submit by 15 December 2026.",
-      "Expect a decision on 15 January 2027.",
+      "IHS announces decisions on 15 January 2027.",
     ],
     about: [
-      "The Institute for Humane Studies funds faculty research on how artificial intelligence changes work. Topics include employment, productivity, occupational change, economic opportunity and innovation over time.",
-      "Grants go up to $20,000 per scholar, with larger awards possible for exceptional projects. Money can pay for conference and archival travel, research assistants, datasets, LLM subscriptions, journal submission fees and manuscript preparation. It cannot cover living costs, hardware, past expenses or overhead.",
+      "The Institute for Humane Studies (IHS) funds faculty research on how artificial intelligence changes work. Topics include employment, productivity, occupational change, economic opportunity and innovation over time.",
+      "Grants go up to $20,000 per scholar, with larger awards possible for exceptional projects. Money can pay for presentation and archival travel, research assistants, datasets, LLM subscriptions, journal fees and manuscript preparation. It cannot cover living costs, hardware, past expenses or overhead.",
       "The deadline is 15 December 2026 and decisions are announced on 15 January 2027. IHS expects outputs such as peer-reviewed papers, policy white papers or shareable research databases.",
     ],
   },
@@ -5395,7 +5380,7 @@ export const autoRequirements = {
     ],
   },
 
-  // Checked 2026-12-04 against each call’s official page.
+  // Checked 2026-12-05 against each call’s official page.
   "mopga-visiting-fellowship-program": {
     eligibility: [
       "PhD defended between December 2021 and December 2026 (maternity leave can extend this)",
@@ -5403,7 +5388,8 @@ export const autoRequirements = {
       "Applying to carry out international mobility to France",
       "Not living and working professionally in France at the time of application",
       "Never held a MOPGA fellowship",
-      "Project fits the themes: Earth system sciences, climate change and sustainability, energy transition, environmental societal challenges, One Health",
+      "Project fits one of the themes: Earth system sciences, climate change and sustainability, energy transition, environmental societal challenges, One Health",
+      "One Health projects need a real environmental or animal health component; purely medical or human-health projects do not qualify",
     ],
     documents: [
       "CV with publication list (4 pages maximum)",
@@ -5417,21 +5403,22 @@ export const autoRequirements = {
       "€2,500 a month for 12 months (not renewable)",
       "One-off €500 settling-in allowance",
       "Health insurance, civil liability insurance and repatriation assistance",
-      "International travel is not covered",
+      "International travel is not covered, and host labs receive no programme funding",
+      "Cannot be combined with a French employment or postdoctoral contract or other individual French government funding",
     ],
     howToApply: [
       "Read the official call at campusfrance.org/en/mopga-2027 and check your project against the research themes.",
-      "Read the application guide and FAQ on the portal.",
-      "Agree your host lab and supervisor in France and get their CV and support letter.",
-      "Register or log in on the Campus France SMApply portal and click “Apply”.",
-      "Write your project in English or French within each section’s character limit, and upload your documents. Emailed applications are not accepted.",
-      "Ask your referees for their letters, then submit by 15 December 2026, 23:59 CET.",
-      "Results are announced in May to June 2027.",
+      "Find a host laboratory and supervisor in France before applying. Get their CV and support letter, co-signed by the lab director or with the director’s letter of commitment.",
+      "Register or log in on the Campus France SMApply portal and click “Apply”. Emailed applications are not accepted.",
+      "Write your project in English or French within each section’s character limit: title, six keywords, summary, background, objectives, methodology and timeline, relevance to MOPGA, and international collaboration or impact.",
+      "Upload your CV with publication list, doctoral certificate, host supervisor’s CV, support letter and passport or ID copy, and arrange 1 to 3 recommendation letters.",
+      "Submit by 15 December 2026, 23:59 CET.",
+      "Experts appointed by the Ministry of Higher Education, Research and Space assess applications and a scientific committee makes the final selection. Results come in May to June 2027.",
     ],
     about: [
       "MOPGA is run by Campus France for the French government. It brings early-career researchers from abroad to French labs for 12 months to work on environmental and sustainability challenges.",
       "It is for foreign nationals who defended their PhD between December 2021 and December 2026. Eligible themes are Earth system sciences, climate change, energy transition, environmental societal challenges and One Health. Fellows receive €2,500 a month plus a €500 settling-in allowance and health cover.",
-      "Applications open 15 September 2026 and close 15 December 2026 at 23:59 CET. Results come in May to June 2027, and fellows arrive between September and December 2027.",
+      "Applications opened on 15 September 2026 and close on 15 December 2026 at 23:59 CET. Results come in May to June 2027, and fellows arrive between September and December 2027.",
     ],
   },
 
@@ -5827,6 +5814,979 @@ export const autoRequirements = {
       "CYBERSURE is an Erasmus Mundus Joint Master’s in Cybersecurity and Assurance, coordinated with Aalto University in Finland and taught across a consortium of European universities. It is a two-year, full-time programme of 120 ECTS.",
       "It is for graduates with a relevant bachelor’s degree. The programme advertises more than 50 scholarships, funded by the European Commission for students from outside Europe taking part in Erasmus Mundus programmes, and a joint participation fee applies.",
       "The application period runs from 16 November 2026 to early January 2027, closing at 23:59 (GMT+1) on 4 January 2027 on the programme site. Selection results are expected in mid-March 2027.",
+    ],
+  },
+
+  // Checked 2026-12-05 against each call’s official page.
+  "chinese-government-scholarship-university-program-csc-type-b-at-fudan-university-2027": {
+    eligibility: [
+      "Not a Chinese citizen, and in good health",
+      "Applying for a Master’s (under 35) or PhD (under 40) at Fudan",
+      "Hold a Bachelor’s degree for Master’s entry or a Master’s degree for PhD entry",
+      "Not holding any other Chinese government scholarship",
+      "Type B: you can choose only one university in the CSC system, and it must be Fudan",
+      "PhD applicants must contact a prospective supervisor before applying",
+    ],
+    documents: [
+      "Valid passport information page (valid until 1 March 2028 or later)",
+      "Highest degree certificate (Bachelor’s for Master’s, Master’s for PhD), or an expected graduation certificate; notarised translation if not in Chinese or English",
+      "Full transcripts of your highest level of education",
+      "Two recommendation letters from a professor or associate professor, signed by hand",
+      "Proof of English proficiency: TOEFL iBT 90+, IELTS 6.5+, Duolingo 110+ or PTE Academic 61+ (exempt if English is your first language or your degree was taught fully in English)",
+      "Proof of non-criminal record",
+      "Statement of financial capacity or financial support, with the guarantor’s passport or ID and bank deposit certificate of at least RMB 100,000",
+      "Foreigner Physical Examination Form, original, in Chinese or English and valid for six months (a valid residence permit or permanent resident ID card is accepted if you live in China)",
+      "Personal statement and ID photo in the online system",
+      "Optional extras such as award certificates or an abstract of published work",
+      "CSC application form from campuschina.org (Type B, agency number 10246), printed, signed and uploaded to Fudan’s system",
+    ],
+    benefits: [
+      "Tuition fee exemption",
+      "Free on-campus accommodation or an accommodation subsidy",
+      "Comprehensive medical insurance",
+      "Living stipend of RMB 3,000 a month for Master’s students and RMB 3,500 a month for doctoral students",
+    ],
+    howToApply: [
+      "Pick your Master’s or PhD programme in Fudan’s 2027 English-taught or Chinese-taught list and check its contact office for extra requirements.",
+      "Complete the CSC application at campuschina.org. Choose Program Category Type B and Agency No. 10246 for Fudan, then print and sign the form.",
+      "Register at istudent.fudan.edu.cn/apply and fill in your programme application. Choose “Self-support” as the fund source, tick “Chinese Government Scholarship” and upload the signed CSC form.",
+      "Upload your passport, degree certificate, transcripts, two recommendation letters, English proof, non-criminal record, financial statement, physical examination form and personal statement. Recommenders can be sent an online link.",
+      "Pay the RMB 800 application fee online and click Submit. The window runs from 5 November to 10 December 2026, Beijing time.",
+      "Your programme department may invite you to an assessment. Admission results appear in the system from early March 2027 and scholarship results arrive by email. Registration is in late August or early September 2027.",
+    ],
+    about: [
+      "Fudan University in Shanghai offers the Chinese Government Scholarship (University Program) to international postgraduates. Under Type B you apply to one university only, so you must pick Fudan in the CSC system.",
+      "It is for non-Chinese Master’s students under 35 and doctoral students under 40. The award covers tuition, accommodation or an accommodation subsidy, medical insurance and a monthly stipend of RMB 3,000 for Master’s or RMB 3,500 for PhD students.",
+      "You make two applications: the CSC form at campuschina.org and the programme application at Fudan. The first-round window is 5 November to 10 December 2026, and results come in March 2027.",
+    ],
+  },
+
+  // Checked 2026-12-05 against each call’s official page.
+  "shanghai-government-scholarship-at-fudan-university-2027": {
+    eligibility: [
+      "Not a Chinese citizen, and in good health",
+      "Master’s applicants hold a Bachelor’s degree and are under 35",
+      "PhD applicants hold a Master’s degree and are under 40",
+      "Not holding any other Chinese government scholarship",
+      "Applying to a Fudan postgraduate programme in the first round, 5 November to 10 December 2026",
+      "PhD applicants must contact a prospective supervisor before applying",
+    ],
+    documents: [
+      "Valid passport information page (valid until 1 March 2028 or later)",
+      "Highest degree certificate (Bachelor’s for Master’s, Master’s for PhD), or an expected graduation certificate; notarised translation if not in Chinese or English",
+      "Full transcripts of your highest level of education",
+      "Two recommendation letters from a professor or associate professor, signed by hand",
+      "Proof of English proficiency: TOEFL iBT 90+, IELTS 6.5+, Duolingo 110+ or PTE Academic 61+ (exempt if English is your first language or your degree was taught fully in English)",
+      "Proof of non-criminal record",
+      "Statement of financial capacity or financial support, with the guarantor’s passport or ID and bank deposit certificate of at least RMB 100,000",
+      "Foreigner Physical Examination Form, original, in Chinese or English and valid for six months (a valid residence permit or permanent resident ID card is accepted if you live in China)",
+      "Personal statement and ID photo in the online system",
+      "Optional extras such as award certificates or an abstract of published work",
+      "Shanghai Government Scholarship application form for international students, printed, signed and uploaded to Fudan’s system",
+    ],
+    benefits: [
+      "Tuition fee exemption",
+      "Free on-campus accommodation or an accommodation subsidy",
+      "Comprehensive medical insurance",
+      "Living stipend of RMB 3,000 a month for Master’s students and RMB 3,500 a month for doctoral students",
+    ],
+    howToApply: [
+      "Pick your Master’s or PhD programme in Fudan’s 2027 list and check its contact office for extra requirements.",
+      "Fill in the Shanghai Government Scholarship application form for international students, then print and sign it.",
+      "Register at istudent.fudan.edu.cn/apply and fill in your programme application. Choose “Self-support” as the fund source, select “Shanghai Government Scholarship” in the Scholarship section and upload the signed form.",
+      "Upload your passport, degree certificate, transcripts, two recommendation letters, English proof, non-criminal record, financial statement, physical examination form and personal statement.",
+      "Pay the RMB 800 application fee online and click Submit before 10 December 2026, Beijing time.",
+      "Your programme department may invite you to an assessment. Admission results appear in the system from early March 2027, and Fudan emails scholarship results to admitted students.",
+    ],
+    about: [
+      "The Shanghai Government Scholarship for international students is offered through Fudan University’s postgraduate admissions. Fudan, founded in 1905, runs English-taught and Chinese-taught Master’s and doctoral programmes.",
+      "It is for non-Chinese Master’s students under 35 and doctoral students under 40. Fudan lists the same coverage as for the Chinese Government Scholarship: tuition, accommodation or a subsidy, medical insurance and a stipend of RMB 3,000 or 3,500 a month.",
+      "You apply in round one, from 5 November to 10 December 2026, in a single Fudan application with a signed scholarship form. Results come from early March 2027, and registration is in late August or early September.",
+    ],
+  },
+
+  // Checked 2026-12-05 against each call’s official page.
+  "merck-foundation-online-scholarships-for-doctors-in-underserved-specialties-2026-call": {
+    eligibility: [
+      "You are a doctor from an African or other developing country, based on the UN Human Development Index",
+      "You hold a medical degree (usually MBBS or MBChB); some specialties ask for more",
+      "You apply for one specialty only",
+      "You can show English language level, as the courses are taught in English",
+      "You need a stable internet connection",
+      "Doctors working in the public sector are preferred",
+    ],
+    documents: [
+      "Online application form",
+      "CV",
+      "Graduation certificate",
+      "Personal statement or letter of interest",
+      "Recommendation letter (for African applicants, from the First Lady’s Office or the Ministry of Health)",
+      "Proof of income, such as a recent payslip, salary certificate or three-month bank statement",
+      "Certified translations of any documents not in English",
+    ],
+    howToApply: [
+      "Choose one specialty only. You cannot apply for more than one course.",
+      "Open the online application form on the Merck Foundation website.",
+      "Fill in the form and upload your CV, graduation certificate, personal statement or letter of interest and proof of income, such as a recent payslip, salary statement or three months of bank statements.",
+      "Get a recommendation letter. African applicants need one from the First Lady’s Office or the Minister of Health, and Asian applicants from the Minister of Health or a medical society. Individual requests without it are not accepted.",
+      "Add proof of English proficiency if English is not your first language, as the courses are taught only in English.",
+      "Submit by 15 December 2026.",
+    ],
+    about: [
+      "Merck Foundation is the philanthropic arm of Merck KGaA. Its Capacity Advancement Program offers online postgraduate training to doctors in specialties that are scarce in Africa and other developing countries.",
+      "It is for doctors from African and developing countries, based on the UN Human Development Index list, and from underserved communities. The committee may weigh each country’s Human Development Index, population, number of eligible applications and scholarships already awarded in each specialty.",
+      "Courses are online and taught only in English. French- and Portuguese-speaking African applicants and applicants from Latin America may be considered with an English proficiency certificate. The deadline is 15 December 2026.",
+    ],
+  },
+
+  // Checked 2026-12-05 against each call’s official page.
+  "waho-doctoral-and-master-s-scholarships-in-public-health-2026-2027-36-awards": {
+    eligibility: [
+      "You must be a national of one of the 12 ECOWAS Member States: Benin, Cabo Verde, Côte d’Ivoire, Gambia, Ghana, Guinea, Guinea-Bissau, Liberia, Nigeria, Senegal, Sierra Leone or Togo.",
+      "You must be under 40 on 31 December 2026.",
+      "For the Master’s (MSc/MPH), you need a bachelor’s degree in health, public health, community health or social sciences, or a Doctor of Medicine degree. You must also live in an ECOWAS country.",
+      "For the PhD, you need a Master II or DEA in public health or social sciences, or a Doctor of Medicine degree.",
+      "Your thesis or dissertation must cover a public health theme listed in the call, such as community health, health financing, epidemiology, nutrition or One Health.",
+      "You must be able to travel to and live in the country where you will study, and meet the admission rules of your chosen university.",
+      "Master’s students in French-speaking countries study at the Institut de Santé et Développement in Senegal. English-speaking students study at the University of Ghana.",
+    ],
+    documents: [
+      "Online application form",
+      "Cover letter to the Director General of WAHO, naming the Master’s or PhD track",
+      "Proof of nationality: passport, national ID card or nationality certificate",
+      "Copies of the degrees required",
+      "Work or internship certificates for the experience you declare",
+      "Certificates for any extra training you declare",
+      "Master’s only: one recommendation letter",
+      "Master’s only: a dissertation concept note of up to 3 pages, plus a one-page motivation letter",
+      "PhD only: proof of admission or of your 2026–2027 application to a university in an ECOWAS country, or a signed commitment letter from your thesis supervisor",
+      "PhD only: a doctoral research project of up to 10 pages",
+      "Research documents in two language versions: the original in French, Portuguese or English, plus a translation",
+      "Links or DOIs for any publications you declare",
+    ],
+    benefits: [
+      "Full scholarship covering training and research costs: registration, tuition, travel, living costs and conference attendance. No amounts are stated.",
+      "Research costs covered: data collection and analysis, ethics approval and sharing results.",
+      "Master’s funding lasts 24 months. PhD funding lasts 36 months.",
+      "36 awards in total: two Master’s awards and one PhD award per Member State.",
+      "Payments are made by bank transfer on a set schedule.",
+    ],
+    howToApply: [
+      "Choose your track, Master’s or PhD, and check that you meet the degree and age rules.",
+      "Write your research document: a concept note of up to 3 pages for the Master’s, or a research project of up to 10 pages for the PhD. Prepare it in two languages.",
+      "For the PhD, secure proof of admission or application, or a commitment letter from a thesis supervisor.",
+      "Scan each document as a separate PDF of 5 MB or less.",
+      "Complete the online form for your track, in French or English, and upload your PDFs. There is no application fee.",
+      "Submit before 31 December 2026. Incomplete or late files are rejected.",
+      "The committee meets in January 2027 and results go out in February 2027. Only shortlisted candidates are contacted.",
+      "For technical problems, email research.grants@wahooas.org before the deadline.",
+    ],
+    about: [
+      "The West African Health Organisation (WAHO) is the health agency of ECOWAS. With the Association Galien Africa, it funds Master’s and PhD study in public health. The aim is to build a senior public health workforce across the region, with a focus on community health.",
+      "This call is for young health professionals and researchers from the 12 ECOWAS Member States who are under 40. Awards are given on merit within each country, with attention to gender balance. That means you compete with fellow nationals, not the whole region.",
+      "The scholarship covers training and research costs in full. You apply online with a research document in two languages. The deadline is 31 December 2026, the committee meets in January 2027 and results come in February.",
+    ],
+  },
+
+  // Checked 2026-12-05 against each call’s official page.
+  "african-union-internship": {
+    eligibility: [
+      "You must be a national of an African Union Member State.",
+      "You must be in at least the final year of a bachelor’s degree, or hold a bachelor’s or master’s degree in a related field.",
+      "You must be no more than 32 years old at the time of selection.",
+      "You must be fluent in at least one AU working language: Arabic, English, French or Portuguese.",
+      "You need the highest standard of conduct and no serious criminal convictions. Minor traffic offences are excluded.",
+      "Work experience is not required.",
+    ],
+    documents: [
+      "Motivation letter explaining what you hope to gain from the internship",
+      "Copy of a valid passport or national ID card",
+      "Certified copies of relevant academic certificates",
+      "Current CV on the mandatory African Union CV template (English or French version)",
+      "Recommendation letter from your institution",
+    ],
+    benefits: [
+      "Three-month internship at the African Union Commission. It can be renewed once and is open to a person only once.",
+      "No stipend. The AU has no financial obligation to interns.",
+      "You cover your own travel, accommodation and living costs. The AU will make reasonable efforts to help with visas.",
+    ],
+    howToApply: [
+      "Download the AU CV template and fill it in. Use of the template is mandatory.",
+      "Gather your motivation letter, passport or ID copy, certified certificates and institution recommendation letter.",
+      "Open the African Union internship posting on jobs.au.int and select Apply now.",
+      "Register on the AU system if you are a first-time user, then log in.",
+      "Complete your profile with the AU CV template and upload your documents.",
+      "Submit before the posting closes. You will get an email confirming receipt.",
+    ],
+    about: [
+      "The African Union Commission runs this internship through its Human Resource Management Division. It gives young Africans a first look at how the continental body works, and builds a pool of people who know the AU from the inside.",
+      "It is for students in their final year of a bachelor’s degree and for graduates with a bachelor’s or master’s degree, from any AU Member State, aged 32 or under. You do not need work experience, but you do need to be fluent in Arabic, English, French or Portuguese.",
+      "The internship lasts three months and can be renewed once. It is unpaid, so you must plan how you will fund your travel and stay. Apply online with the AU CV template.",
+    ],
+  },
+
+  // Checked 2026-12-05 against each call’s official page.
+  "wto-internship-programme-2027": {
+    eligibility: [
+      "You must be a national of a WTO member, or of a country negotiating to join the WTO.",
+      "You must be at least 21 years old.",
+      "You need an undergraduate degree in a relevant field.",
+      "You must be in a master’s programme with at least one year completed, or in a higher postgraduate programme after a master’s.",
+      "Or you must have finished a master’s or PhD within the past two years.",
+      "Internships last up to six months.",
+    ],
+    documents: [
+      "Online application form on the WTO jobs platform",
+    ],
+    benefits: [
+      "Daily allowance of CHF 60, paid including weekends and public holidays.",
+      "Internship of up to six months at the WTO in Geneva.",
+      "The WTO does not pay travel to Geneva and does not cover it under its insurance.",
+    ],
+    howToApply: [
+      "Check that you meet the nationality, age and study rules.",
+      "Open the WTO internship posting on the WTO jobs platform.",
+      "Complete the online application form.",
+      "Submit it. Applications stay on the WTO roster for one year.",
+      "Selection is on merit, eligibility, academic record and expertise. Only shortlisted candidates are contacted.",
+    ],
+    about: [
+      "The World Trade Organization runs an internship programme at its Secretariat in Geneva. It lets postgraduate students and recent graduates see how an international organisation works on trade rules and policy.",
+      "It is for people from WTO member countries, and countries negotiating to join, who are at least 21. You must be in a master’s programme, in a higher postgraduate programme, or have finished a master’s or PhD in the last two years.",
+      "Internships run up to six months and pay a daily allowance of CHF 60. Travel to Geneva is your own cost. Applications are online, stay on the roster for a year, and only shortlisted candidates are contacted.",
+    ],
+  },
+
+  // Checked 2026-12-05 against each call’s official page.
+  "open-call-for-emerging-african-storytellers": {
+    eligibility: [
+      "You must be based in Africa, or be part of the African diaspora.",
+      "You must be under 35.",
+      "You must be able to express yourself in English or French.",
+      "You need at least two years of related work experience.",
+      "You need a track record of work that challenges stereotypes about Africa.",
+      "You need at least 5,000 followers in total across Twitter, Facebook, TikTok, Instagram and YouTube.",
+      "You must be a media or content creator (such as a journalist, blogger, podcaster, writer or photographer) or an artist (such as a poet, musician, painter or animator).",
+      "You must first join the African Narrative Collective. Filmmakers are not eligible and are pointed to the Last Mile Film Fund. You can apply only once.",
+    ],
+    documents: [
+      "Application through the Africa No Filter grants platform",
+      "Evidence of related work, such as published features or documentaries",
+      "Proof of your narrative-shifting track record",
+    ],
+    benefits: [
+      "Funding of USD 500 to USD 3,000 for a short-term project.",
+      "Projects must finish within three to six months of receiving the funding.",
+      "Equipment and event costs are not funded.",
+    ],
+    howToApply: [
+      "Join the African Narrative Collective first.",
+      "Check that your work fits a listed category and that you are not a filmmaker.",
+      "Select Apply now on the Kekere Storytellers Fund page.",
+      "Submit your application with evidence of your related work on the grants platform.",
+      "Apply early. Applications are assessed on a rolling basis and close at the end of the year, or sooner once 12 to 14 storytellers are selected.",
+      "Track your status in your portal on the platform.",
+    ],
+    about: [
+      "Africa No Filter is an advocacy organisation that works to shift stereotypical stories about Africa. Its Kekere Storytellers Fund backs young creators who tell the continent’s stories on their own terms.",
+      "The fund is for African and diaspora journalists, writers, podcasters, photographers and artists under 35. You need two years of work behind you, an audience of 5,000 followers, and proof that your work challenges stereotypes. Filmmakers apply to a separate fund.",
+      "Grants range from USD 500 to USD 3,000 and fund short projects of three to six months. Applications are rolling and close at year end or when 12 to 14 storytellers are chosen, so do not wait for the last day.",
+    ],
+  },
+
+  // Checked 2026-12-05 against each call’s official page.
+  "kaust-scholarship": {
+    eligibility: [
+      "You need a bachelor’s degree for the MS, or a master’s degree for the PhD, from a recognized institution",
+      "Minimum GPA of 3.0 on a 4-point scale (or equivalent)",
+      "You must be at least 18 years old",
+      "Professional master’s degrees are not treated as equal to academic master’s degrees, so declare them",
+      "English test needed unless your degree was completed in person in the US, Canada, UK, Ireland, Australia or New Zealand",
+      "Students with outside sponsorship or funding may not be eligible for the Fellowship",
+    ],
+    documents: [
+      "Official transcripts from every institution attended (a partial or unofficial record is fine if your degree is unfinished)",
+      "Certified English translation of any non-English transcripts",
+      "CV",
+      "Statement of purpose of about 750 words",
+      "Contact details of three referees with academic or professional email addresses",
+      "Official English test score, if you have one (IELTS Academic 7.0, TOEFL iBT, PTE Academic 71 or Cambridge C1/C2 accepted)",
+      "Copy of your passport photo page (national ID card for Saudi applicants)",
+      "GRE or PGAT scores are optional",
+    ],
+    benefits: [
+      "Full tuition and bench fees, worth up to USD 35,000 a year",
+      "Stipend of USD 20,000 a year for MS students",
+      "Stipend of USD 25,000 to 30,000 a year for PhD students, depending on qualifications and progress",
+      "Base housing on campus (shared for single students, 2-bedroom for married students)",
+      "Health insurance for you and eligible dependents living on campus",
+      "Visa, relocation and travel costs for the move to KAUST and the return home after graduation",
+    ],
+    howToApply: [
+      "Choose your MS, MS/PhD or PhD programme and faculty area on the KAUST admissions site.",
+      "Create an application account and enter your details. Fall 2027 applications opened on 28 September 2026 and close on 3 January 2027.",
+      "Upload your transcripts, CV, statement of purpose and passport copy as you collect them.",
+      "Enter the details of three referees. Requests go out as soon as you save them, so warn them first. Referees upload their letters directly in the portal, due within seven days of the deadline.",
+      "Send your official English test score (TOEFL institution code 4107) if you are not exempt.",
+      "Submit once everything is uploaded, and reply quickly to any interview invitation.",
+      "Decisions are due on 25 February 2027, and the fall semester starts on 29 August 2027. Dates are marked tentative.",
+    ],
+    about: [
+      "KAUST, the King Abdullah University of Science and Technology in Saudi Arabia, funds its MS and PhD students through the KAUST Fellowship. You apply for admission, and the fellowship comes with an offer. There is no separate scholarship form.",
+      "This route suits graduates in science, engineering and technology who want a fully funded place. The package covers tuition, a stipend, housing, health insurance and relocation, which the university values at about USD 70,000 to 80,000 a year.",
+      "The Fall 2027 round closes on 3 January 2027, with decisions on 25 February 2027. Your referees have a short window after the deadline, so line them up early.",
+    ],
+  },
+
+  // Checked 2026-12-05 against each call’s official page.
+  "france-excellence-eiffel-scholarship-2027": {
+    eligibility: [
+      "Master’s applicants must be 29 or younger; PhD applicants must be 35 or younger",
+      "You must be a foreign student and not currently studying in France",
+      "Dual nationals with French nationality cannot apply",
+      "You cannot hold another French government scholarship, an Erasmus+ scholarship or an AUF scholarship at the same time",
+      "Only French higher education institutions can submit applications, so you apply through the university that wants you",
+      "Your study must fall in one of the priority fields: biology and health, ecological transition, maths and digital, engineering, French history and language, law and political science, or economics and management",
+      "PhD awards of 36 months go only to new candidates starting the first year of a doctorate",
+    ],
+    documents: [
+      "Copy of your passport identity page",
+      "CV of 1 to 2 pages",
+      "Transcripts from the last three years",
+      "Certificate or diploma showing your rank and grades",
+      "Language certificate, if relevant",
+      "Assessment of your excellence from the programme director at the French institution",
+    ],
+    benefits: [
+      "Master’s allowance of €1,200 a month, for up to 12 months (M2), 24 months (M1) or 36 months (engineering)",
+      "PhD allowance of €2,000 a month, for 12, 18 or 36 months",
+      "International airfare and domestic travel support",
+      "Insurance",
+      "Help finding housing and cultural activities",
+      "Tuition and fees are not paid by the programme",
+    ],
+    howToApply: [
+      "Find a French university or research body that will back you for a master’s or doctoral programme. Candidates cannot apply directly.",
+      "Ask the institution to include you in its Eiffel nominations and send them the documents they request.",
+      "The institution files your application with Campus France, which must receive it by 6 January 2027.",
+      "Campus France publishes results from 12 April 2027. The institution, not you, hears the outcome through the process.",
+      "If you win, your funded study must start between 1 September and 30 November 2027, and the start date cannot be moved.",
+      "Recipients then send proof of enrolment, proof of health insurance enrolment, their address, email and phone to Campus France.",
+    ],
+    about: [
+      "The France Excellence Eiffel Scholarship is run by Campus France for the French Ministry for Europe and Foreign Affairs. It helps French universities attract top international students to master’s and doctoral programmes, with the aim of training future leaders in priority fields.",
+      "You cannot apply on your own. A French institution nominates you, so your first task is to win a university’s support. Start early, because that institution must file your application by 6 January 2027.",
+      "Results come out from 12 April 2027. The award covers a monthly allowance and travel, but not tuition, so check what your host university charges before you commit.",
+    ],
+  },
+
+  // Checked 2026-12-05 against each call’s official page.
+  "harding-distinguished-postgraduate-scholars-programme-2027": {
+    eligibility: [
+      "Open to full-time or part-time PhD study at the University of Cambridge, including the integrated MRes+PhD route",
+      "Any nationality and any subject",
+      "Your department or faculty must judge you academically excellent",
+      "You cannot apply once you have already started your Cambridge PhD",
+      "People who already hold a PhD, or who held a Harding scholarship before, are not normally eligible",
+      "Scholars are expected to live in the UK for most of their studies",
+      "The scholarship cannot be held at Trinity or St John’s College; you would move college if offered an award",
+    ],
+    documents: [
+      "Cambridge PhD application through the University’s Applicant Portal",
+      "Transcripts, references and evidence of experience and potential, as your course requires",
+      "Tick the box in the ‘Funding your Study’ section to be considered for funding",
+    ],
+    benefits: [
+      "Maintenance allowance of £22,310 a year for 2026-27, for 3.5 years",
+      "Personal research allowance of £6,000 over the PhD",
+      "University Composition Fee paid for the course duration",
+      "For international students, the student visa and Immigration Health Surcharge",
+      "Economy travel to Cambridge at the start and home at the end",
+      "Writing-up support: you can ask for extra maintenance for the last 6 months",
+    ],
+    howToApply: [
+      "Apply for your PhD, your college and funding through the University of Cambridge Applicant Portal. There is no separate Harding form.",
+      "Tick the box in the ‘Funding your Study’ section to be considered for the scholarship.",
+      "Submit by your course’s funding deadline, which is early December 2026 or early January 2027. Check your course in the course directory.",
+      "Your department or faculty assesses you for academic excellence between December 2026 and February 2027.",
+      "Scholarship selection is in late February 2027, with offers from late February to early March (sometimes later). Accept within about 7 days.",
+      "Questions go to HardingScholarship@admin.cam.ac.uk.",
+    ],
+    about: [
+      "The Harding Distinguished Postgraduate Scholars Programme funds PhD students at the University of Cambridge. It is open to any subject and any nationality, and it goes to the most academically outstanding applicants each year.",
+      "You do not file a second application. Applying for your PhD and ticking the funding box puts you in the pool, so the work is a strong PhD application that your department rates highly.",
+      "Check your course’s funding deadline now, because some close in early December and others in early January. Offers follow in late February to early March 2027.",
+    ],
+  },
+
+  // Checked 2026-12-05 against each call’s official page.
+  "greenano-erasmus-mundus-joint-master-2027-29-nanomaterials-for-green-and-digital-transition": {
+    eligibility: [
+      "Bachelor’s degree in physics, materials science, chemistry, engineering, nanoscience or a related field, of at least 3 years (180 ECTS)",
+      "Final-year students may apply if they finish the degree before the programme starts",
+      "Strong grades and solid knowledge of physics and mathematics",
+      "English at B2 to C2: IELTS 6.5, TOEFL iBT 90, TOEIC 850, PTE Academic 60 or Cambridge CAE/CPE",
+      "Test results must be no more than 2 years old; applicants from English-speaking countries may show English was the language of their bachelor’s instead",
+      "Past Erasmus Mundus Joint Master scholarship holders cannot receive another one",
+    ],
+    documents: [
+      "Personal details and contact information",
+      "Passport copy (non-EU applicants need at least 12 months’ validity after arrival in France)",
+      "Recent ID-style photo taken within 12 months",
+      "English CV, Europass format recommended",
+      "Certified high school diploma and transcripts",
+      "Certified bachelor’s diploma and transcripts",
+      "English proficiency certificate, or proof English was the language of instruction",
+      "Two recommendation letters",
+      "Introduction video of 1 to 2 minutes",
+      "Optional: motivation letter (max 600 words), proof of achievements, evidence of entrepreneurial activity",
+      "Proof of residence, after admission",
+    ],
+    benefits: [
+      "Full EMJM grant: €1,400 a month for up to 24 months, plus full tuition exemption and health insurance",
+      "Partial EMJM grant: tuition waiver and health insurance, with no monthly allowance",
+      "Study in three European countries and receive three MSc diplomas",
+      "Full grants for Pakistan and Bangladesh have reached their maximum, but partial grants remain open to those applicants",
+    ],
+    howToApply: [
+      "Register an applicant account on the GREENANO application platform (top right button). The window runs from 15 October 2026 to 6 January 2027, 23:59 Paris time.",
+      "Select the application call and fill in your details.",
+      "Upload all documents, including the passport copy, CV, certified diplomas and transcripts, English certificate and video. You can save and return later.",
+      "Enter two referees with their contact details so they can supply recommendation letters.",
+      "Submit. After submission you cannot change or add anything.",
+      "The Admission Committee scores applications from 0 to 100, and 75 is the pass mark. Shortlisted applicants take an online interview.",
+      "You are placed on the main list (full grant), reserve list, partial grant or not admitted. Accept your place, then final results are published. You can appeal within 10 working days.",
+    ],
+    about: [
+      "GREENANO is an Erasmus Mundus Joint Master in nanomaterials for the green and digital transition, run by a consortium led through the University of Lorraine. It is a two-year programme taught in three European countries and ends with three MSc diplomas.",
+      "It suits strong physics, chemistry, materials and engineering graduates. Places are limited to 25 students per cohort, and selection is by merit, with interviews for the shortlist.",
+      "The application platform is open until 6 January 2027 at 23:59 Paris time. Prepare your referees and video early, since you cannot edit after you submit.",
+    ],
+  },
+
+  // Checked 2026-12-05 against each call’s official page.
+  "erasmus-mundus-master-in-geospatial-technologies-scholarship-2027-28": {
+    eligibility: [
+      "You need a bachelor’s degree of six semesters full time (180 ECTS) recognized by the partner universities",
+      "Scholarship applicants from non-partner countries must finish their first degree by the deadline",
+      "Scholarship applicants from EU and associated countries with 120 ECTS may apply provisionally and must send the diploma by 15 July 2027",
+      "Proof of English from an accepted test, such as IELTS Academic 6 or TOEFL iBT; home-based tests are not accepted",
+      "Previous Erasmus Mundus Joint Master scholarship holders cannot apply",
+      "Residents of Russia and Russian-occupied Ukrainian territories are not eligible (Ukrainian nationals excepted)",
+      "You must study full time in at least two of Germany, Portugal and Spain, different from your country of residence",
+    ],
+    documents: [
+      "Online application form",
+      "Bachelor diploma and transcript of records in the original language, with an official translation if not in English, Spanish, Portuguese, German or French",
+      "Master diploma and transcript, if you have one",
+      "Proof of English level",
+      "Europass CV covering the last 5.5 years month by month with no gaps, backed by supporting documents",
+      "Proof of nationality (passport or national ID card)",
+      "Public video link of up to 2 minutes presenting your CV and motivation",
+      "Proof of residence, if your residence in the last 6 months does not match your nationality or is unclear",
+      "At least two recommendation letters, uploaded by your recommenders",
+    ],
+    benefits: [
+      "Monthly allowance of €1,400 for 18 months, a total of €25,200",
+      "Full tuition and mandatory participation costs",
+      "Required insurance and diploma issuance fees",
+      "The allowance must cover travel, visa, installation, accommodation and living costs",
+      "About 17 scholarships per intake, subject to confirmation",
+    ],
+    howToApply: [
+      "Check the formal requirements and your English proof first. Home-based or remotely proctored tests are not accepted.",
+      "Fill in the online application form and upload each document once, in its own field. Scans must be flat and fully legible.",
+      "Upload your video link and your Europass CV with no gaps in the last 5.5 years.",
+      "Enter at least two recommenders in the form. They upload their letters by the deadline, so confirm their emails first.",
+      "Submit by 7 January 2027, 18:00 CET.",
+      "An online interview may be requested to clarify your documents, and you would be contacted by email.",
+      "Scholarship holders without a suitable laptop must buy one before the programme starts, and the programme starts in early September 2027.",
+    ],
+    about: [
+      "The Erasmus Mundus Master in Geospatial Technologies is a joint degree taught at Universidade Nova de Lisboa and Universitat Jaume I in Castellón, with a third partner in Germany. It is aimed at graduates in geography, planning, ecology, energy and computer science who want geo-information skills.",
+      "Up to 32 students are admitted each year. Scholarship applicants face stricter degree rules than self-funded ones, so check your credits and diploma date carefully.",
+      "The scholarship round closes on 7 January 2027 at 18:00 CET. The allowance is €1,400 a month for 18 months, and it has to cover all your living and travel costs.",
+    ],
+  },
+
+  // Checked 2026-12-05 against each call’s official page.
+  "nerc-gw4-doctoral-landscape-awards-phd-studentships-for-september-2027-entry": {
+    eligibility: [
+      "Hold or expect a first or upper second-class UK honours degree, or an equivalent non-UK qualification",
+      "A 2:2 may be considered with other relevant experience, such as a master’s degree or work",
+      "Degrees should be in NERC science subjects, or physics, engineering, mathematics, statistics or computer programming",
+      "Full studentships are for applicants who qualify for home fees; home status is decided after you apply",
+      "International students can take only a small quota of about 4 to 6 places this year",
+      "You can apply for only one PhD project across the whole GW4+ partnership",
+      "You must meet English language requirements by the project start date",
+    ],
+    documents: [
+      "CV",
+      "Personal statement written on the DLTP template (applications without it are not considered)",
+      "Academic transcripts (an interim transcript if you are still studying), with certified translations if needed",
+      "Two references, or the referees’ contact details if they cannot be uploaded",
+      "DLTP equality, diversity and inclusion survey",
+      "Files preferably in PDF, named with your surname and the document name",
+    ],
+    benefits: [
+      "Stipend of £21,805 a year for 2026/27, expected to rise with inflation",
+      "Tuition fees paid in full (£5,238 for 2026/27)",
+      "Research Training Support Grant of £11,000 for lab work, fieldwork and conferences",
+      "Training budget of £1,000, which can rise to £2,000 on application",
+      "Some CASE projects add a paid internship and extra research budget",
+      "International students must pay their own visa, healthcare surcharge and relocation costs",
+      "Up to 24 studentships, subject to funding arrangements",
+    ],
+    howToApply: [
+      "Read the project description and find the application instructions in its useful links section.",
+      "Contact the project supervisor with any questions about your suitability.",
+      "Read the Personal Statement Form guidance. The institution you apply to supplies the form, and drafting can take at least a day.",
+      "Submit your application through that institution by 7 January 2027, 23:59 GMT, with references.",
+      "Shortlisting runs from 9 January to 14 February 2027, and interview invitations go out in the week of 15 February.",
+      "Interviews take place from 1 to 5 March 2027. A final offer date is not given.",
+      "For help, email gw4plus-dtp@bristol.ac.uk.",
+    ],
+    about: [
+      "The GW4+ Doctoral Landscape Awards are NERC-funded PhD studentships shared by the universities of Bath, Bristol, Cardiff and Exeter, plus partner organisations. They train environmental scientists across the NERC remit.",
+      "You apply to a single named project, so choose carefully and speak to the supervisor first. Extra applications across the partnership are rejected, and your personal statement must use the DLTP template.",
+      "The deadline is 7 January 2027 at 23:59 GMT. Interviews are 1 to 5 March 2027, and international places are limited to about 4 to 6.",
+    ],
+  },
+
+  // Checked 2026-12-05 against each call’s official page.
+  "nuffield-college-dphil-scholarship-in-global-governance-and-human-security-in-the-1990s-oxford-2027-28": {
+    eligibility: [
+      "You need a master’s degree with at least 68% overall and 68% for the dissertation, or an undergraduate degree with the same minimums, in history or a cognate discipline",
+      "If your master’s is not in history, you can still apply by linking your proposed thesis to your previous expertise",
+      "Your DPhil in History proposal should focus on the 1990s, or on what led into or came out of that decade",
+      "Topics are humanitarian aid, international development, human rights, peacekeeping and security",
+      "You may take a national government, international organisation or combined perspective",
+      "You must also meet the University of Oxford’s entry requirements for the DPhil in History",
+    ],
+    documents: [
+      "The standard Oxford DPhil in History application through the University’s graduate admissions system",
+      "No separate scholarship application and no extra supporting documents are required",
+    ],
+    benefits: [
+      "Course fees at the overseas rate, with a maximum expected value of £37,080 for 2026/27",
+      "Living costs at UKRI maintenance grant level, with a maximum expected value of £21,805 for 2026/27",
+      "Maximum expected total of £58,885 for 2026/27, adjusted for fee and living cost increases, for the length of the fee liability",
+      "A place at Nuffield College, even if you were placed at another college",
+    ],
+    howToApply: [
+      "Check you meet the DPhil in History entry requirements on the University of Oxford admissions website.",
+      "Choose a thesis topic on the 1990s within the scholarship themes. Professor Andrew Thompson is named as the supervisor.",
+      "Apply for the DPhil in History through the University’s graduate admissions system in the normal way.",
+      "Submit by 12 noon UK time on Thursday 7 January 2027. There is no separate scholarship form to fill in.",
+      "Nuffield College and the History Faculty choose the recipient from the applications on the basis of academic excellence and fit with the scholarship.",
+      "Send questions to graduate.admissions@nuffield.ox.ac.uk.",
+    ],
+    about: [
+      "Nuffield College, Oxford offers this DPhil scholarship with the support of the Alfred Landecker Foundation, starting in 2027/28. It belongs to the Konrad Adenauer Synergy Research Project with the Cologne Center for Advanced Studies in International History and Law.",
+      "It is for historians and related scholars who want to study the 1990s through humanitarian aid, international development, human rights, peacekeeping or security. You can work from a national government, international organisation or combined angle, and proposals on the years before or after the decade are welcome.",
+      "The big advantage is how simple it is: you apply for the DPhil in History and you are considered automatically. Applications close at 12 noon UK time on 7 January 2027. The holder joins Nuffield College and takes part in Oxford Centre for Global History events.",
+    ],
+  },
+
+  // Checked 2026-12-05 against each call’s official page.
+  "imsiss-erasmus-mundus-international-master-in-security-intelligence-and-strategic-studies-2027-29": {
+    eligibility: [
+      "You need a strict 2:1 UK Honours degree or an international equivalent, in a humanities or social science field such as politics, international relations, history, law, sociology or economics",
+      "If your grades are lower but you have work experience, you can still be considered if your degree is in a listed subject",
+      "Computer science, engineering or philosophy graduates are not eligible for Pathway B (University of Trento)",
+      "For Pathway B you also need B2 in a language other than English or Italian",
+      "You need proof of English if English is not your first language",
+      "You must not have received an Erasmus Mundus Joint Master scholarship before",
+      "Final-year students can apply and receive a conditional offer until final results arrive",
+    ],
+    documents: [
+      "Scholarship application form, fully completed with your preferred study track marked, uploaded in the “Scholarship Form” section of your Glasgow application",
+      "CV (any format; Europass preferred)",
+      "Two supporting reference letters on institutional headed paper, signed and dated within 24 months",
+      "Transcripts of all university study, in the original language and with official English translation",
+      "Degree certificates for all university study, in the original language and with official English translation",
+      "Proof of English-language proficiency",
+      "Colour scan of your passport photo page",
+      "Personal statement",
+      "Pathway B only: proof of B2 in a second language (can be sent after the scholarship deadline)",
+    ],
+    benefits: [
+      "Full tuition fees covered, including the £2,000 deposit, with scholarship holders not liable for any tuition fees",
+      "Full insurance coverage",
+      "Option one: three advance payments of €1,000 for visa, travel and installation, then €1,275 a month over the 2 years",
+      "Option two: €1,400 a month over the 2 years with no travel or installation payment",
+    ],
+    howToApply: [
+      "Read the entry requirements and choose your study track preference (A, B Trento or C).",
+      "Complete the Scholarship Application Form from the IMSISS Apply page, with every field filled and your preferred track marked.",
+      "Apply online through the University of Glasgow postgraduate taught portal, choosing the 2027/8 full-time Security programme.",
+      "Upload every document at the point of first submission, including the scholarship form and proof of English. You cannot resubmit later and applications showing “holding for documents” at the deadline are not considered.",
+      "Ask two referees to send letters from their institutional email to erasmusreferences@glasgow.ac.uk, or upload signed letters with a note of the referee’s email address.",
+      "Submit by 7 January 2027, 13:00 UK time.",
+      "Scholarship results are announced in April 2027. Wait for the results before paying the £2,000 deposit.",
+    ],
+    about: [
+      "IMSISS is an Erasmus Mundus Joint Master run by the University of Glasgow with partner universities in Dublin, Trento and Prague. The University of Glasgow manages applications, and the programme is co-funded by the European Union.",
+      "It is for graduates in politics, international relations, history, law and related social sciences who want to study security, intelligence and strategy across several countries. Scholarships are open to students of any nationality, and some extra awards are aimed at set world regions.",
+      "Applications are scored 40% on your personal statement, 30% on academic merit and 30% on other experience such as research or work. The scholarship deadline is 7 January 2027 at 13:00 UK time, and results come in April 2027.",
+    ],
+  },
+
+  // Checked 2026-12-05 against each call’s official page.
+  "europubhealth-erasmus-mundus-scholarship-2027-29": {
+    eligibility: [
+      "You need a bachelor’s degree (180 ECTS) or certified equivalent in any subject, completed before the application deadline",
+      "Open to applicants from any country",
+      "You must prove the language level for your chosen pathway at the time of applying, or the application cannot be reviewed",
+      "Your first-year and second-year universities must be in countries other than your country of residence",
+      "You cannot pick the same university for both years",
+      "You must not have received an Erasmus Mundus Joint Masters scholarship before",
+      "Citizens of Afghanistan, Cameroon, Myanmar and Sudan are advised to choose partners other than Sheffield because of UK student visa restrictions",
+    ],
+    documents: [
+      "Online application on the eMundus platform, completed fully in English",
+      "CV (Europass recommended)",
+      "Motivation letter of up to 600 words, with a justification of your second-year specialisation",
+      "Proof of English proficiency (test, passport citizenship or qualifying degree)",
+      "Passport photo page (European applicants may send a national ID, front and back)",
+      "University degrees with official English translations",
+      "University transcripts for all years, with official English translations and a percentage interpretation of grades",
+      "Proof of residence issued within 12 months before the deadline, showing city and country",
+      "French or Spanish proficiency proof if your pathway uses those languages",
+      "Names and institutional emails of two referees (no letters at this stage)",
+    ],
+    benefits: [
+      "Monthly allowance of up to €1,400",
+      "Health and accident insurance for the whole programme",
+      "Full coverage of participation fees",
+      "Candidates not given a scholarship in the January round can apply for a fee waiver of up to 30% of tuition",
+    ],
+    howToApply: [
+      "Book your language test early, then read the admission requirements and the Instructions for Applicants PDF.",
+      "Register on the eMundus platform and open the 2027-29 application file.",
+      "Fill in each section: mobility track, previous education, work experience, extra-curricular activities, intercultural exposure and referees.",
+      "Upload all mandatory documents as PDF or JPG files under 10MB. Nothing can be added after the deadline.",
+      "Click “Send my application file” before 8 January 2027, 1:00 pm CET and keep the confirmation email.",
+      "Top-ranked applicants are interviewed online for 15 minutes on 18 February 2027.",
+      "Results come in mid-March 2027.",
+    ],
+    about: [
+      "Europubhealth+ is a two-year Erasmus Mundus Joint Master in public health run by a consortium of eight partner universities. The first year is a foundation course at one university and the second year is a specialisation at another.",
+      "It suits graduates from health, social science or business backgrounds who want an international public health career. Scholarships are open worldwide, but the programme says fewer than 1% of applicants receive one, so plan other funding too.",
+      "The scholarship deadline is 8 January 2027 at 1:00 pm CET. Strong applications get a 15-minute online interview on 18 February 2027 and results follow in mid-March.",
+    ],
+  },
+
+  // Checked 2026-12-05 against each call’s official page.
+  "ubc-sauder-mba-africa-regional-top-talent-scholarship-2027-intake": {
+    eligibility: [
+      "The award is for top full-time UBC MBA applicants from Africa who show exceptional aptitude and academic excellence",
+      "You must apply to the UBC MBA by the 8 January 2027 deadline",
+      "You must meet UBC MBA admission requirements, including a GMAT or GRE score or an approved waiver",
+      "You must provide an English test score if it applies to you",
+      "No separate scholarship application is needed: complete applications are considered automatically",
+    ],
+    documents: [
+      "Online UBC MBA application with work history and a video essay",
+      "At least two references",
+      "Unofficial transcripts, degree certificates or translations",
+      "GMAT or GRE score that meets requirements, or an approved waiver",
+      "English test score, if applicable",
+      "Official documents by 30 June 2027, with official test scores valid and verifiable by 31 July 2027",
+    ],
+    benefits: [
+      "Award of $10,000 up to full tuition, depending on the applicant",
+    ],
+    howToApply: [
+      "Create an account on the UBC MBA application portal and verify it from the emailed link within 48 hours.",
+      "Complete the online application: work history, references, GMAT or GRE details, essay questions and the video essay.",
+      "Submit by 8 January 2027, the deadline for this award. Early submission is encouraged.",
+      "Upload at least two references, unofficial transcripts and degree certificates, your test scores or waiver, and any English test score.",
+      "All applicants being considered for admission are interviewed in person or by video call.",
+      "Send official documents by 30 June 2027. Your application is automatically considered for the scholarship.",
+    ],
+    about: [
+      "The Robert H. Lee Graduate School at UBC Sauder offers Regional Top Talent Scholarships to top MBA applicants from set world regions. The Africa award is worth $10,000 up to full tuition for the full-time UBC MBA.",
+      "It is for African applicants with strong academics and the aptitude for a competitive MBA. The admissions committee looks at your degree, professional experience, leadership, motivation and how realistic your career goals are.",
+      "There is no separate form. Submit a strong MBA application by 8 January 2027 and you are considered automatically. Official documents are due on 30 June 2027.",
+    ],
+  },
+
+  // Checked 2026-12-05 against each call’s official page.
+  "dahdaleh-global-health-graduate-scholarship-2027-28-york-university": {
+    eligibility: [
+      "You must be a domestic or international master’s or PhD student entering or continuing full-time research study at York University",
+      "Your faculty must be one of the participating faculties, such as Health, Environmental and Urban Change, Lassonde, Osgoode or Science",
+      "PhD students in their fourth year and beyond are not eligible",
+      "Your research must fit one of three themes: planetary health, global health and humanitarianism, or global health foresighting",
+      "Coursework-only master’s programmes are not supported; your programme must need a research proposal or statement of research interest",
+      "Preference goes to students supervised by a Dahdaleh Institute Faculty Fellow",
+    ],
+    documents: [
+      "Statement of purpose, maximum two pages, with four set headings, as a PDF",
+      "Certified transcripts covering your last 24 months of study",
+      "Up-to-date academic CV",
+      "Letter of support from your York supervisor, who must state their Institute Faculty Fellow status",
+      "Letter from your graduate program director confirming your application, offer or continuing status",
+      "Itemised financial budget using the Institute’s template",
+    ],
+    benefits: [
+      "Annual award of $5,000 to $30,000 CAD, renewable",
+      "Domestic master’s up to $15,000 and domestic doctoral up to $20,000",
+      "International master’s up to $25,000 and international doctoral up to $30,000",
+      "Title of Dahdaleh Graduate Global Health Scholar, access to the Institute’s open workspace and invitations to workshops and events",
+    ],
+    howToApply: [
+      "Check you fit the degree, faculty and research theme rules in the program guide.",
+      "Write your statement of purpose with the four required headings, within two pages.",
+      "Ask your supervisor for a letter of support. They may send it directly to dighr@yorku.ca by the same deadline.",
+      "Ask your graduate program director for the status letter, and fill in the budget template.",
+      "Upload all PDF documents through the Dahdaleh Global Health Graduate Scholarship Application Form by noon ET on 8 January 2027. Incomplete applications are not considered.",
+      "The committee scores academic excellence, research and experience, the research plan, and innovation and leadership at 25% each.",
+    ],
+    about: [
+      "The Dahdaleh Institute for Global Health Research at York University offers this scholarship to attract and train leading global health researchers. It is administered with York’s student financial services and graduate studies office.",
+      "It is for master’s and PhD students in participating York faculties whose research fits planetary health, global health and humanitarianism, or global health foresighting. Awards are on top of the standard York graduate support package and can be renewed each year.",
+      "Applications for 2027-28 close at noon ET on 8 January 2027. Awards vary by degree level and status, from $5,000 up to $30,000 CAD for international doctoral students.",
+    ],
+  },
+
+  // Checked 2026-12-05 against each call’s official page.
+  "iki-small-grants-8th-call-for-proposals-2027": {
+    eligibility: [
+      "Local, not-for-profit organisation based in an ODA-eligible country (private companies with non-profit project aims also count)",
+      "Average annual revenue of EUR 60,000 to 500,000 over the past three years",
+      "Operating for at least three years",
+      "Dedicated accounting staff, internal and external controls, and software-based accounting",
+      "At least one team member with good working English; all communication is in English",
+      "Not open to individuals, government bodies, consortia, or branches of organisations based outside ODA countries",
+      "Project must be local, sub-national or national, not multi-country, with a nature-based solutions focus",
+    ],
+    documents: [
+      "Eligibility information submitted in the online application portal",
+      "Revenue Template 2027 Call 8 (XLSX)",
+      "Full project proposal with project idea and budget, if invited (due 16 March 2027)",
+    ],
+    benefits: [
+      "Funding of EUR 60,000 to 200,000, not above your average annual revenue over the past three years",
+      "Project duration of 12 months to 2 years (up to 3 years in justified exceptional cases)",
+      "Capacity development curriculum for successful organisations, set after a needs assessment",
+    ],
+    howToApply: [
+      "Read the Funding Information 2027 Call 8 and Application Guidelines Part 1 on the IKI Small Grants funding page.",
+      "Complete the Revenue Template for Call 8.",
+      "Submit your eligibility information through the online application portal by 8 January 2027.",
+      "Wait for eligibility confirmation, which is due by 2 February 2027. Do not ask about status before then.",
+      "If confirmed eligible, submit your full project proposal and budget by 16 March 2027.",
+      "Expect to be told the outcome as soon as possible after that; no date is stated. Planned project start is Q2 2028 or later.",
+    ],
+    about: [
+      "IKI Small Grants is a global funding and capacity development programme that is part of the German Government’s International Climate Initiative (IKI). It backs local and regional climate and biodiversity work. The 8th call focuses on nature-based solutions, meaning actions that protect, sustainably manage and restore ecosystems.",
+      "This call is for established local organisations in ODA-eligible countries, not individuals or consortia. You need three years of operation, revenue between EUR 60,000 and 500,000, and solid financial controls. Applications and later communication are in English.",
+      "The process has two stages. The eligibility round closes on 8 January 2027, eligible organisations hear by 2 February, and full proposals are due on 16 March 2027. Grants run EUR 60,000 to 200,000 and come with a capacity development curriculum.",
+    ],
+  },
+
+  // Checked 2026-12-05 against each call’s official page.
+  "rgs-kensington-fieldwork-grant-2027-royal-geographical-society": {
+    eligibility: [
+      "Open to individuals and teams, living in any country",
+      "At least one expedition team member must be a Fellow or member of the RGS (with IBG) when applying and for the whole funded project",
+      "You must show relevant experience for the proposed project",
+      "Projects should be innovative geographical field research or expeditions with strong potential for impact",
+      "Plan creative, engaging approaches to dissemination and storytelling",
+      "Awardees must engage with RGS and Kensington audiences through selected events and outreach",
+    ],
+    documents: [
+      "RGS grants programme application form (Word)",
+      "One-page CV",
+      "Budget with justified costs",
+      "Two referee reference forms, sent by the referees to grants@rgs.org",
+    ],
+    benefits: [
+      "Four annual awards of £25,000 each",
+    ],
+    howToApply: [
+      "Read the RGS guidance for Society grant applicants and the Kensington Fieldwork Grant page.",
+      "Download and complete the RGS grants programme application form (Word). Include a clear budget with each cost justified and linked to your methods and timeline.",
+      "Prepare a one-page CV. Do not attach other supporting documents such as previous reports, as they are not used in screening.",
+      "Email the form and CV to grants@rgs.org by 11:59pm on 8 January 2027.",
+      "Ask two referees to complete the short Society reference form and email it to grants@rgs.org by the same deadline. The Society does not chase referees.",
+      "Online interviews for shortlisted applicants take place on 24 February 2027; the page gives no decision date.",
+    ],
+    about: [
+      "The Kensington Fieldwork Grant is run by the Royal Geographical Society (with IBG) and supported by Kensington, which offers private guided journeys. It funds four awards of £25,000 each year for field research and exploration that can make a real difference.",
+      "It suits established researchers, explorers and storytellers, working alone or in teams, from any country. One team member must be an RGS Fellow or member. The grant puts weight on how you share the work, so a strong storytelling plan counts.",
+      "Applications close on 8 January 2027 and interviews are on 24 February 2027. Applications go by email to grants@rgs.org, with two referees sending their own forms.",
+    ],
+  },
+
+  // Checked 2026-12-05 against each call’s official page.
+  "neville-shulman-challenge-award": {
+    eligibility: [
+      "Open to individuals and groups",
+      "Project must be challenging, both physically and in the issue studied",
+      "Must have local and global interest and a clear aim to advance geographical knowledge",
+      "Needs sound data-collection methods and ways to share findings widely",
+      "Proposals directly related to PhD or MSc research are not accepted",
+    ],
+    documents: [
+      "RGS grants programme application form (Word)",
+      "One-page CV",
+      "Budget with justified costs",
+      "Two referee reference forms, sent by the referees to grants@rgs.org",
+    ],
+    benefits: [
+      "Two awards each year of up to £10,000 each, expected to cover most of the project’s funding",
+    ],
+    howToApply: [
+      "Read the RGS guidance for Society grant applicants and the Neville Shulman Challenge Award page.",
+      "Download and complete the RGS grants programme application form (Word). Include a clear budget with each cost justified and linked to your methods and timeline.",
+      "Prepare a one-page CV. Do not attach other supporting documents such as previous reports, as they are not used in screening.",
+      "Email the form and CV to grants@rgs.org by 11:59pm on 8 January 2027.",
+      "Ask two referees to complete the short Society reference form and email it to grants@rgs.org by the same deadline. The Society does not chase referees.",
+      "Interviews for shortlisted applicants are on 22 February 2027; the page gives no decision date.",
+    ],
+    about: [
+      "The Neville Shulman Challenge Award is run by the Royal Geographical Society and was established in 2001 by Neville Shulman CBE. It supports research projects and expeditions that deepen understanding of the planet’s cultures, peoples and environments, and that promote personal development.",
+      "It is for individuals and groups with a demanding project, challenging in both the physical conditions and the issue studied. Work tied directly to PhD or MSc research is not accepted. Two awards of up to £10,000 are made each year.",
+      "The deadline is 8 January 2027, with interviews on 22 February 2027. Apply by email to grants@rgs.org using the Society’s standard form, and arrange two referees early.",
+    ],
+  },
+
+  // Checked 2026-12-05 against each call’s official page.
+  "rji-professional-innovation-fellowship-2027": {
+    eligibility: [
+      "Open to anyone, anywhere, of any age or background; you do not need to be a journalist",
+      "Your project must produce a free, accessible, open-source tool, product or resource usable by any US journalist",
+      "Tools aimed at one state or city are unlikely to be funded",
+      "Institutional fellows must be employed by the organisation or have an agreed partnership",
+      "For the Emerging Technology track, the technology must be essential to the solution",
+      "You must be able to complete an 8-month remote fellowship starting 28 June 2027",
+    ],
+    documents: [
+      "First-round application through Submittable (due 8 January 2027)",
+      "Second-round in-depth application, if invited (sent early to mid-February, 2 to 3 weeks to complete)",
+    ],
+    benefits: [
+      "Individual fellowship: $75,000 stipend",
+      "Institutional fellowship: $75,000, paid to the organisation or the fellow",
+      "Emerging Technology fellowship: $100,000, paid to the individual",
+      "Stipends are paid in three instalments tied to deliverables",
+      "RJI covers travel costs for visits to RJI",
+    ],
+    howToApply: [
+      "Choose your track: Individual, Institutional or Emerging Technology. Optional Q&A webinar on 6 January at 11 a.m. CT.",
+      "Submit the first-round application through Submittable by 8 January 2027.",
+      "If selected, expect the second-round application in early to mid-February 2027 and complete it within 2 to 3 weeks.",
+      "Finalists are interviewed between 5 and 23 April 2027.",
+      "The fellowship starts on 28 June 2027 with an in-person kickoff at RJI. No final decision date is stated.",
+    ],
+    about: [
+      "The RJI Professional Innovation Fellowship is run by the Donald W. Reynolds Journalism Institute at the University of Missouri’s journalism school. It pays people to build tools and resources that solve real problems for journalists.",
+      "It is open to anyone, anywhere, with no need to work in journalism. Pick an Individual, Institutional or Emerging Technology track. The result must be free, open source and useful to any US journalist, and you also deliver articles, webinars and a sustainability plan.",
+      "Round one closes on 8 January 2027. Selected applicants complete a longer second application in February and finalists are interviewed in April. The 8-month remote fellowship begins on 28 June 2027.",
+    ],
+  },
+
+  // Checked 2026-12-05 against each call’s official page.
+  "michael-elliott-award-for-excellence-in-african-storytelling-2027": {
+    eligibility: [
+      "English-speaking journalist working in Africa for print, broadcast or online media",
+      "No more than 10 years of journalism experience",
+      "One piece published between 1 December 2025 and 1 December 2026",
+      "Story must be in English or come with an English translation",
+      "Print, broadcast, digital and multimedia work is accepted",
+      "Investigative or explanatory work on transformational change in Africa is preferred; solutions-oriented stories are welcome",
+    ],
+    documents: [
+      "Completed online application form",
+      "Copy of the published story or broadcast clip, with English translation if needed",
+    ],
+    benefits: [
+      "$5,000 cash prize",
+      "Personalised certificate",
+      "Two-week internship at The Economist in London, 14 to 25 June 2027",
+    ],
+    howToApply: [
+      "Check that your piece was published between 1 December 2025 and 1 December 2026.",
+      "Open the application form linked on the ICFJ award page. The page links two different forms, so use the Apply Now button and confirm with programs@icfj.org if unsure.",
+      "Attach or link your story or clip, with an English translation if needed.",
+      "Submit by Friday, 8 January 2027.",
+      "A jury of media leaders from the US, UK and Africa judges on quality and impact. Applicants are told by spring 2027.",
+    ],
+    about: [
+      "The Michael Elliott Award for Excellence in African Storytelling is run by the International Center for Journalists with the ONE Campaign and the Elliott family. It honours Michael Elliott, a former ICFJ director and editor at The Economist, Newsweek and Time.",
+      "It is for English-speaking journalists in Africa with up to 10 years of experience. You enter one published piece in any format. Judges favour investigative or explanatory work on transformational change, and they weigh quality and community impact.",
+      "Entries close on 8 January 2027. The winner receives $5,000 and a two-week internship at The Economist in London in June 2027.",
+    ],
+  },
+
+  // Checked 2026-12-05 against each call’s official page.
+  "knight-science-journalism-fellowship-for-advancing-science-journalism-in-africa-and-the-middle-east-2027-mit": {
+    eligibility: [
+      "Journalist based in Africa or the Middle East",
+      "At least three years of science, health or environmental reporting in the region",
+      "Any role or medium: reporter, writer, editor, producer, illustrator, filmmaker or photojournalist",
+      "Proficient in spoken and written English",
+      "Able to get a US visa to live in the US during the fellowship, typically J-1",
+      "You may also apply to the Academic-Year Fellowship, but must complete both applications in full",
+    ],
+    documents: [
+      "Statement of purpose (500 words or fewer)",
+      "30-second video introduction",
+      "Résumé or CV (freelancers list jobs from the past 12 months)",
+      "Three work samples, with translations for non-English work",
+      "At least one professional reference letter, requested through the application system",
+    ],
+    benefits: [
+      "$40,000 stipend, paid in instalments over 4.5 months",
+      "$5,000 travel and housing stipend near the start",
+      "Health insurance for the fellow and accompanying family",
+      "Childcare subsidy of $500 to $750 per month for eligible fellows",
+      "Free or subsidised public transit and discounted museum access",
+    ],
+    howToApply: [
+      "Write your own application. AI may be used only for minor editing and must be disclosed; applicants who use AI to write are disqualified.",
+      "Prepare your statement of purpose, 30-second video, CV and three work samples.",
+      "Apply through the online form on Submittable and enter your referee’s details; the system emails the request. Make sure the letter arrives before the deadline.",
+      "Submit by 11:59 pm ET on 9 January 2027.",
+      "Judges review applications and interview finalists from January to March. Final selection is announced in April.",
+    ],
+    about: [
+      "This one-semester fellowship is hosted by the Knight Science Journalism Program at MIT and was created with Springer Nature. It was inspired by Egyptian science journalist Mohammed Yahia and aims to strengthen science and health journalism in Africa and the Middle East.",
+      "It is for journalists based in the region with at least three years of science, health or environmental reporting. Fellows live in Boston/Cambridge from August to December, take at least one science course and join seminars and field trips.",
+      "Applications close at 11:59 pm ET on 9 January 2027. Finalists are interviewed between January and March and the selection is announced in April. Housing is costly, so plan for rent of about $2,000 to $5,000 a month.",
+    ],
+  },
+
+  // Checked 2026-12-05 against each call’s official page.
+  "university-of-alberta-president-s-international-distinction-scholarship-and-international-leader-scholarship-fall-2027": {
+    eligibility: [
+      "Entering the first year of an undergraduate degree at the University of Alberta on a student visa",
+      "President’s International Distinction: a superior admission average and demonstrated leadership qualities",
+      "International Leader: well-rounded, with superior academics and leadership roles in school, community, extracurricular activities or work",
+      "You must first apply for admission to an undergraduate degree program",
+    ],
+    documents: [
+      "Undergraduate admission application",
+      "Single scholarship application form, which covers both awards",
+    ],
+    benefits: [
+      "President’s International Distinction Scholarship: up to CAN $120,000 over 4 years, for 25 students each year",
+      "International Leader Scholarship: up to CAN $15,000",
+    ],
+    howToApply: [
+      "Apply for admission to your undergraduate program at the University of Alberta first.",
+      "Complete the single scholarship application form, which considers you for both awards.",
+      "Submit it by the 10 January scholarship deadline.",
+      "Offers begin in early winter.",
+      "Contact welcome@ualberta.ca if you are outside Canada and have questions about documents.",
+    ],
+    about: [
+      "The University of Alberta offers two entrance awards for international undergraduates. The President’s International Distinction Scholarship is its top award for international students, worth up to CAN $120,000 over four years for 25 students each year.",
+      "The International Leader Scholarship is worth up to CAN $15,000 and rewards well-rounded applicants with strong academics and leadership in school, community, activities or work. Both are for new first-year students on a student visa.",
+      "You apply for admission first, then use one scholarship application for both awards. The deadline is 10 January and offers begin in early winter.",
     ],
   },
 
