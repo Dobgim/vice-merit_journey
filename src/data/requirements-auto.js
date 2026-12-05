@@ -77,10 +77,32 @@ export const autoRequirements = {
     eligibility: [NOT_CHINESE, ...AGES, 'Pre-admitted and recommended by a Tsinghua school or department before the scholarship is considered', NO_OTHER],
     documents: ['Tsinghua graduate online application (round one closes 15 December 2026)', ...CSC_DOCS],
   },
-  'chinese-government-scholarship-high-level-postgraduate-program-csc-type-b-at-tongji-university-2027': cscB(
-    [],
-    ['Supervisor acceptance letter (applications without one are not reviewed)', 'Tongji online application and the RMB 600 application fee']
-  ),
+  // Checked 2026-12-05 against each call’s official page.
+  'chinese-government-scholarship-high-level-postgraduate-program-csc-type-b-at-tongji-university-2027': {
+    ...cscB(
+      [],
+      ['Supervisor acceptance letter (applications without one are not reviewed)', 'Tongji online application and the RMB 600 application fee']
+    ),
+    benefits: [
+      "Full tuition",
+      "Free comprehensive medical insurance",
+      "Living allowance of RMB 3,000 a month (master’s) or RMB 3,500 a month (doctoral)",
+      "Free on-campus accommodation, or an off-campus subsidy of RMB 700 a month (master’s) or RMB 1,000 a month (doctoral) if the dorms are full",
+    ],
+    howToApply: [
+      "Apply on Tongji’s online application system (study-info.tongji.edu.cn) and pay the non-refundable RMB 600 application fee.",
+      "Complete your application on the CSC system (studyinchina.csc.edu.cn), choosing Tongji (organisation code 10247) and programme type B, then download the Application Form for Chinese Government Scholarship.",
+      "Upload the materials listed in your programme’s enrolment brochure and in the annex “List of Chinese Government Scholarship Application Materials”. Only electronic copies are needed now; bring the originals when you arrive.",
+      "Submit before 23:59 Beijing time on 20 December 2026. No changes or extra files are accepted after that.",
+      "Tongji reviews your file and may hold a written exam or interview through the college. Then the CSC reviews the recommended list.",
+      "When your status changes to “Waiting for Admission”, the school issues an electronic admission notice. Upload it to the CSC system within the period Tongji sets.",
+    ],
+    about: [
+      "The High-Level Postgraduate Program is a Chinese Government Scholarship type B award, run by the China Scholarship Council and offered through Tongji University in Shanghai. It supports international students who want to study for a master’s or doctoral degree at Tongji.",
+      "It is open to non-Chinese citizens in good health, aged under 35 for a master’s and under 40 for a doctorate. You cannot hold another Chinese government scholarship, and students in joint development programmes are not eligible.",
+      "Applications ran from 25 October to 20 December 2026 (23:59 Beijing time). Tongji reviews files, colleges may test or interview you, and the CSC confirms the final list. Applicants who miss the scholarship can ask to be considered for other scholarships or a self-funded place.",
+    ],
+  },
   'chinese-government-scholarship-high-level-graduate-program-csc-type-b-at-zhejiang-university-of-technology-2027': cscB(
     ['Chinese-taught programmes: HSK 5 with 180 or more'],
     ['ZJUT online application (by 10 January 2027)']
@@ -2515,7 +2537,24 @@ export const autoRequirements = {
     ],
   },
 
+  // Checked 2026-12-05 against each call’s official page.
   'uc-merced-phd-in-public-health-fall-2027': {
+    benefits: [
+      "Admitted doctoral students receive funding packages, usually a mix of teaching assistantships, graduate research assistantships and fellowships",
+      "Fellowships and research assistantships are limited, so the programme encourages you to apply for external fellowships",
+    ],
+    howToApply: [
+      "Apply through the UC Merced Graduate Division online application. The deadline for Fall 2027 is 15 December 2026, 11:59 pm Pacific time.",
+      "Pay the application fee: $135 for domestic and $155 for international applicants. Fee waivers may be available.",
+      "Upload your transcripts, statement of purpose, and name your three recommenders so that they receive the request.",
+      "Do not send GRE scores; the programme no longer asks for them.",
+      "Look for your decision from the programme after the deadline; the PhD is full-time and on-site and normally takes five years.",
+    ],
+    about: [
+      "The PhD in Public Health at UC Merced is a full-time, on-site doctoral programme run by the university’s Public Health graduate group in California’s Central Valley. It trains researchers to study health in communities and to design population-level solutions.",
+      "The programme expects applicants to hold a bachelor’s degree with a GPA of at least 3.0 and to have passed an introductory statistics course. A master’s in public health, or two or more years of related work, is encouraged but not required. The GRE is no longer needed.",
+      "The deadline for Fall 2027 entry is 15 December 2026. Admitted students receive a funding package made up of teaching and research assistantships and fellowships, and the PhD usually takes five years.",
+    ],
     eligibility: [
       "You have a bachelor’s degree with a GPA of at least 3.0",
       "You passed an introductory statistics course with a grade of B or better",
@@ -2856,7 +2895,26 @@ export const autoRequirements = {
   },
 
   // Checked 2026-11-26 against each call’s official page.
+  // Checked 2026-12-05 against each call’s official page.
   'edinburgh-cdt-in-machine-learning-systems-phd-studentships-2027-entry': {
+    benefits: [
+      "Fully funded for four years: stipend, tuition fees and research costs",
+      "International students receive a stipend of £21,805 (2026/27 rate)",
+      "Home students starting in September 2027 get an enhanced stipend of £30,000 for 2027/28",
+    ],
+    howToApply: [
+      "Contact supervisors whose projects fit your interests and ask whether they would support your application. Check the company-linked studentships too.",
+      "Download the MLSystems first-stage application form template and prepare your answers offline.",
+      "Submit the online first-stage application form (Jisc) by 14 December 2026, 23:59.",
+      "If you pass the first stage, complete the full application on EUCLID by the third week of January, with your research proposal, personal statement and two references.",
+      "Supervisors contact shortlisted students directly for an interview of about an hour, in person or online, between late January and late February.",
+      "First-round offers go out at the beginning of March, and you reply in mid to late March. Applicants who need ATAS clearance give their final decision by the end of April.",
+    ],
+    about: [
+      "The UKRI Centre for Doctoral Training in Machine Learning Systems is hosted by the University of Edinburgh’s School of Informatics. It trains PhD students who build and improve the software and hardware systems that machine learning depends on.",
+      "It is for graduates with at least a UK 2:1 or equivalent in a relevant subject; a master’s is not required. Under UKRI rules, applicants of any nationality can apply, though only a limited number of international students are taken each year. There is a student-led route and a company-linked route.",
+      "Round 1 is open to everyone, and its first-stage form is due on 14 December 2026. Round 2 is for Home applicants only and depends on places being left. Studentships are fully funded for four years.",
+    ],
     eligibility: [
       "You need at least a UK 2:1 honours degree, or an equivalent from another country, in a relevant subject",
       "A master’s degree is not required to apply",
@@ -3338,7 +3396,21 @@ export const autoRequirements = {
     ],
   },
 
+  // Checked 2026-12-05 against each call’s official page.
   'eu4m-erasmus-mundus-joint-master-in-mechatronic-engineering-2027-29': {
+    howToApply: [
+      "Apply for the EMJM EU4M Master programme through the application page on eu4m.eu (or the link to the programme’s Oviedo site) by 15 January if you want to be considered for a scholarship.",
+      "Upload your bachelor degree, complete grade lists, language certificates and, if relevant, proof of work experience.",
+      "If you are in your final year, add a written statement from your degree office confirming your enrolment and expected completion date.",
+      "Between 1 and 15 March, expect an informal message about scholarship selection; the official decision comes on 15 April.",
+      "Confirm your place by 30 June and complete your enrolment documents by 15 July.",
+      "Questions go to the Erasmus Mundus Office in Oviedo at secre_uo@eu4m.eu.",
+    ],
+    about: [
+      "EU4M is an Erasmus Mundus Joint Master in Mechatronic Engineering delivered by a consortium of European universities. You study in two countries, and teaching is in local languages: Spanish at Oviedo, German in Karlsruhe, French at SUPMICROTECH, and English at Skövde.",
+      "It is for graduates with a 180-ECTS bachelor’s degree in mechanical or electrical engineering, mechatronics, automotive, aerospace, sensor technology or a close subject. You need B1 in the language of your first-year country and A2 in the language of your second, and work experience is welcome.",
+      "Applications for the EMJM EU4M scholarship close on 15 January. Informal scholarship results come in March, official decisions on 15 April, and self-paying students can apply until 15 May.",
+    ],
     eligibility: [
       "You need a bachelor’s degree (180 ECTS) in mechanical or electrical engineering, mechatronics, automotive, aerospace, sensor technology or a related engineering subject",
       "Final-year students can apply and may get a conditional offer",
@@ -5105,6 +5177,78 @@ export const autoRequirements = {
       "The Bridging Medicine Programme is run by the College of International Education at Jilin University. It is a short pre-medical course that prepares international students for the university’s English-taught clinical medicine degree.",
       "It is for high school graduates aged 18 to 30 who are self-funding. The course is 17.5 credits covering Chinese, maths, physics, chemistry, biology, English and an introduction to medicine.",
       "Applications close 31 December 2026. Enrolment is in early March 2027 and teaching runs to June. Tuition is RMB 12,000.",
+    ],
+  },
+
+
+  // Checked 2026-12-05 against each call’s official page.
+  "commonwealth-blue-charter-incubator-round-ii": {
+    benefits: [
+      "Grants of £20,000 to £50,000 per project",
+      "Projects last 6 to 18 months",
+      "10 to 15 projects will be selected",
+    ],
+    howToApply: [
+      "Make sure the lead applicant is a national or sub-national government body, such as a ministry, department or agency. Each country can send up to two applications in this round.",
+      "Download the Application Guidelines and Assessment Criteria, the FAQ and the Apia Commonwealth Ocean Declaration, and plan your project around one or more of the five priority themes.",
+      "Draft your answers offline using the Word version of the Grant Application Form.",
+      "Submit through the SurveyMonkey online grant application form. Only applications sent through that link are considered.",
+      "Send it before 23:59 GMT on Monday 21 December 2026 (the extended deadline). Projects are expected to be selected by the second quarter of 2027.",
+    ],
+    about: [
+      "The Commonwealth Blue Charter Incubator is a small-grants fund run by the Commonwealth Secretariat. It was launched at the 2022 Commonwealth Heads of Government Meeting to help member countries turn ocean commitments into action. Round II is supported by the Commonwealth Fund for Technical Cooperation, the Prince Albert II of Monaco Foundation and CAF – Development Bank of Latin America and the Caribbean.",
+      "It is for government entities in any of the 56 Commonwealth member countries. NGOs, research institutions, community groups and the private sector are encouraged to join as partners. Projects should support the Apia Commonwealth Ocean Declaration: less marine pollution, restored marine ecosystems, a sustainable blue economy, sustainable fisheries, or action on the ocean–climate link.",
+      "Grants run from £20,000 to £50,000 for 6 to 18 months. There are dedicated funding windows for South Asia, Pacific small island developing states and the Caribbean, but other regions can still apply. The deadline was extended to 21 December 2026, and 10 to 15 projects will be chosen by the second quarter of 2027.",
+    ],
+  },
+
+  // Checked 2026-12-05 against each call’s official page.
+  "emle-erasmus-mundus-european-master-in-law-and-economics-2027-28": {
+    eligibility: [
+      "You need at least 240 ECTS credits or an equivalent higher-education qualification",
+      "Law or economics is preferred, but other degrees are accepted if your motivation letter shows real interest in the economic analysis of law",
+      "Final-year students can apply if they expect to graduate before July of the start year",
+      "You apply as “European” (a passport from an EU member state or an associated third country) or “non-European”; dual citizens must choose one and cannot change it later",
+      "English test scores are needed only from admitted students, not at application",
+    ],
+    documents: [
+      "Degree certificates and transcripts for each degree",
+      "One-page letter of motivation titled “Letter of Motivation”",
+      "At least one recommendation letter (two preferred), submitted by your recommender through the EMLE form",
+      "Proof of residence issued in the 12 months before the deadline, showing your name, address and signing date (a passport is not valid)",
+    ],
+    benefits: [
+      "Erasmus+ (EMJM) scholarship of up to €1,400 a month towards travel, visa, insurance and living costs, with about 15 full scholarships a year",
+      "EMLE Outreach Scholarship: full tuition waiver for up to two applicants from institutions that will bring law and economics into their teaching (needs a project plan and an institutional endorsement letter)",
+    ],
+    howToApply: [
+      "Apply online at apply.emle.org. The application period opened on 1 September 2026.",
+      "Choose your category, European or non-European, carefully, because you cannot change it after submitting.",
+      "Upload your degree certificates, transcripts, the one-page Letter of Motivation and your proof of residence.",
+      "Enter your recommenders’ professional email addresses so that they can submit their letters through the EMLE form. Letters you send yourself are not accepted.",
+      "Submit by 23:59 CET on 31 December 2026 if you are non-European, or 15 January 2027 if you are European. The site shows CET in one place and CEST in another, so submit early.",
+      "Watch your email in March for your result (admitted, waiting list or rejected). Originals and certified copies are requested only after admission.",
+    ],
+    about: [
+      "EMLE is the Erasmus Mundus European Master in Law and Economics, a two-year joint master’s programme run by a consortium of European universities. It trains students to analyse legal rules with the tools of economics.",
+      "It suits graduates in law or economics, and also other fields if you can show a clear interest in the economic analysis of law. Tuition is €7,500 a year for European students and €12,000 a year for others, and Erasmus+ scholarships of up to €1,400 a month are available.",
+      "Non-European applicants must apply by 31 December 2026 and European applicants by 15 January 2027. Results arrive in March, with waiting-list offers possible in April.",
+    ],
+  },
+
+  // Checked 2026-12-05 against each call’s official page.
+  "ait-scholarships-for-master-s-programmes-january-2027-intake-civil-and-environmental-engineering-food-agriculture-and-natural-resources": {
+    howToApply: [
+      "Apply for admission to your master’s programme through the AIT online application. There is no separate scholarship form.",
+      "Mention your interest in a scholarship in your statement of purpose.",
+      "Submit before the scholarship deadline of 10 December 2026 for the January 2027 intake.",
+      "Once your application is in, AIT automatically considers you for every scholarship you qualify for whose deadline has not passed.",
+      "Prove your English: AIT asks for an official English score of 6.0 or above for master’s study (AIT’s EET or IELTS Academic, with writing 6.0).",
+    ],
+    about: [
+      "The Asian Institute of Technology (AIT) in Thailand offers scholarships to master’s students in its Faculty of Civil and Environmental Engineering and its Faculty of Food, Agriculture and Natural Resources. The scholarship page notes that a large number of no-bond AIT scholarships are available in these two faculties.",
+      "The page lists all nationalities as eligible. You need a four-year bachelor’s degree, and AIT’s master’s pages ask for a strong CGPA and an official English score. Royal Thai Government scholarships for the same fields are open to candidates from Asian countries.",
+      "Applications for the January 2027 intake close on 10 December 2026. You do not fill in a second form: one admission application puts you in line for all the scholarships you qualify for.",
     ],
   },
 
