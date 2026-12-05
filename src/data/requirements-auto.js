@@ -2848,7 +2848,27 @@ export const autoRequirements = {
       "Recommendation letters sent directly by your recommenders",
     ],
   },
+  // Checked 2026-12-05 against each call’s official page.
   'reagan-fascell-democracy-fellows-program-2027-28': {
+    benefits: [
+      "Monthly stipend for living expenses",
+      "Basic health insurance",
+      "Round-trip travel to and from Washington, D.C.",
+      "A stipend meant to cover a short-term furnished rental apartment, food and local transport",
+      "A fully equipped office and a limited budget for long-distance calls and professional travel within the U.S.",
+    ],
+    howToApply: [
+      "Choose your track: practitioner (substantial practical experience promoting democracy or human rights) or scholarly (a doctorate at the time of application, a record of publications and a detailed research outline).",
+      "Create an account on the online application portal and enter your applicant information.",
+      "Upload your project proposal for your track, your CV and biography. All materials must be in English.",
+      "Name your recommenders in the portal. Their letters are due by 12 January 2027.",
+      "Submit by 5 January 2027. Finalists are chosen through a multi-stage evaluation and selected by the Board of Directors.",
+    ],
+    about: [
+      "The Reagan-Fascell Democracy Fellows Program is run by the National Endowment for Democracy (NED) at its International Forum for Democratic Studies in Washington, D.C. It gives democracy activists, practitioners, scholars and journalists a five-month residency to study, write and share ideas on democratic development.",
+      "There are two tracks: practitioners with substantial experience promoting democracy or human rights, and scholars who hold a doctorate and have a publication record. You need English, a project on the political, social, economic, legal or cultural side of democracy, and no other job or fellowship during the residency.",
+      "Fellows receive a stipend, health insurance, travel to Washington and an office. Applications for 2027–28 close on 5 January 2027, with recommendation letters due on 12 January 2027.",
+    ],
     eligibility: [
       "You can work and write in English",
       "Your project is about political, social, economic, legal or cultural aspects of democratic development",
@@ -2914,7 +2934,20 @@ export const autoRequirements = {
       "Online entry, or by post with an entry form or cover letter giving your name, contact details and poem title",
     ],
   },
+  // Checked 2026-12-05 against each call’s official page.
   'underwater-photographer-of-the-year-2027': {
+    howToApply: [
+      "Register on the Underwater Photographer of the Year website. Registration and online entries opened on 1 November 2026.",
+      "Upload your images online. You can change or replace them until the deadline, and the thumbnails confirm a successful upload, as no confirmation email is sent.",
+      "Finish before midnight GMT on 4 January 2027, when entry accounts are locked while results are compiled.",
+      "If you are shortlisted, send the RAW and high-resolution files when asked, by 15 January 2027. Do not send other files before then.",
+      "Results are emailed to all entrants on 16 January 2027. Winners then send captions and shooting information by 30 January 2027, and keep the results confidential until 25 February 2027.",
+    ],
+    about: [
+      "Underwater Photographer of the Year is an annual international competition for underwater images, judged in person in January. Entries are made and managed entirely online through the competition website.",
+      "The 2027 entry window opened on 1 November 2026 and closes at midnight GMT on 4 January 2027. Judging and RAW file checks take place between 6 and 15 January, and every entrant is told the result on 16 January 2027.",
+      "Winners are announced on stage at the UK Go Diving show on 27 February 2027, after a private awards ceremony in central London on 25 February. Check the competition’s category and prize pages for the categories and fees.",
+    ],
     eligibility: [
       "Photographers of any nationality can enter",
       "Photos in the main categories must be taken underwater (split-level images are allowed)",
@@ -2929,7 +2962,22 @@ export const autoRequirements = {
       "RAW and high-resolution files, only if you are shortlisted",
     ],
   },
+  // Checked 2026-12-05 against each call’s official page.
   'insead-phd-in-management-2027-fully-funded': {
+    howToApply: [
+      "Apply online at apply.insead.edu. The application opened in September 2026 and closes on 4 January 2027.",
+      "Fill in the online form: your profile, a 1,500-word statement of purpose and a statement of integrity.",
+      "Upload each document as a PDF of 1 MB or less: CV, official transcripts and degree certificates (with an official English translation if needed), GMAT or GRE report, and the supplementary information survey form.",
+      "Send official GMAT or GRE scores directly (GRE code 3244 for Fontainebleau or 7324 for Singapore, but only one; GMAT code DL3-S8-08), and a TOEFL report with code 3244 unless your degree was taught in English. IELTS is not accepted.",
+      "Nominate three referees, preferably academics, before you submit; they must send their forms by the deadline, and INSEAD does not chase them for you.",
+      "Pay the €80 non-refundable fee by credit card, because an application is not submitted until it is paid.",
+      "Optionally record the one-way interview by 6 January 2027. The PhD Committee may also ask you for an interview. Admitted students bring original documents only after an offer.",
+    ],
+    about: [
+      "The INSEAD PhD in Management is a research doctorate offered at INSEAD’s campuses in Fontainebleau (France) and Singapore. It trains students for academic careers in business schools and top universities.",
+      "A bachelor’s degree is the minimum requirement, and final-year undergraduates and recent graduates with or without work or research experience can apply. INSEAD looks for a strong academic record in any discipline, creativity, independent thought and good English. GMAT or GRE is compulsory, with no minimum score.",
+      "Applications close on 4 January 2027, and the programme starts in mid-August 2027. The application fee is €80, and the optional recorded interview closes on 6 January 2027.",
+    ],
     eligibility: [
       "You have a bachelor’s degree or equivalent, with or without a master’s",
       "A valid GMAT or GRE score is required and cannot be waived (no minimum score)",
@@ -3425,7 +3473,23 @@ export const autoRequirements = {
     ],
   },
 
+  // Checked 2026-12-05 against each call’s official page.
   'mespom-erasmus-mundus-joint-master-in-environmental-sciences-policy-and-management-2027-29': {
+    benefits: [
+      "Partial tuition fee waivers and living stipends for outstanding students (amounts are on the programme’s funding page)",
+    ],
+    howToApply: [
+      "Check you have a good first degree (a GPA of 3.5 or above) in environmental sciences, policy or management, or in natural or social sciences, engineering or management. Other degrees can be considered if you show commitment to environmental challenges, usually through voluntary or professional work.",
+      "Fill in the online application form, handled by Central European University for the consortium, and upload the required documents.",
+      "If you want financial aid, apply by 7 January 2027.",
+      "If you are self-financing, apply by 15 April 2027, or by 15 July 2027 if you can enter Austria without a visa (EU and EEA countries and others on the OeAD list).",
+      "More information is at mespom.eu/admissions.",
+    ],
+    about: [
+      "MESPOM is a joint master’s in Environmental Sciences, Policy and Management delivered by a consortium of universities in Europe. The application is handled by Central European University on behalf of the consortium.",
+      "It is open to applicants from all countries with a good first degree (a GPA of 3.5 or above) in environmental sciences, policy or management, or in natural or social sciences, engineering or management, and English proficiency. Admission is highly competitive and based on academic excellence, motivation and experience.",
+      "Outstanding students can receive partial tuition fee waivers and living stipends. The deadline is 7 January 2027 for those seeking financial aid, 15 April 2027 for self-financing applicants, and 15 July 2027 for self-financing applicants with visa-free entry to Austria.",
+    ],
     eligibility: [
       "You need a bachelor’s degree (or equivalent) from a recognised university, with at least three years of full-time study, or proof you will finish it before enrolling",
       "A GPA of 3.5 or more on a 4.0 scale is required",
@@ -3543,7 +3607,21 @@ export const autoRequirements = {
     ],
   },
 
+  // Checked 2026-12-05 against each call’s official page.
   'university-of-the-people-tuition-free-online-degrees-january-2027-term': {
+    howToApply: [
+      "Apply online through the University of the People admissions pages, for the undergraduate or graduate programme you want.",
+      "Apply by the early admissions deadline of 17 December 2026 or the application deadline of 7 January 2027.",
+      "Save your spot by 16 January 2027.",
+      "Register for courses between 10 and 30 December 2026 (late registration is 15 to 17 January 2027).",
+      "Send your official transcripts and diplomas by 18 March 2027.",
+      "Check the Fees page (uopeople.edu/tuition-free/processing-fees/) for the processing and assessment fees before you apply.",
+    ],
+    about: [
+      "The University of the People (UoPeople) is an American, accredited, non-profit online university that describes itself as tuition-free. It offers degree programmes entirely online, so you can study from anywhere.",
+      "The January 2027 term is Term 3 of the 2026–27 year. It starts on 28 January 2027 and ends on 31 March 2027, with final exams from 25 to 28 March and grades published by 7 April 2027.",
+      "The early admissions deadline is 17 December 2026 and the application deadline is 7 January 2027. You must save your spot by 16 January 2027, and official transcripts and diplomas are due by 18 March 2027. Fees for processing and assessment are listed on the university’s Fees page.",
+    ],
     eligibility: [
       "You must be at least 16 years old",
       "You must have finished high school or an equivalent",
@@ -3560,7 +3638,25 @@ export const autoRequirements = {
     ],
   },
 
+  // Checked 2026-12-05 against each call’s official page.
   'vienna-shorts-2027-film-submissions': {
+    benefits: [
+      "Cash and material prizes worth about €30,000",
+      "Films awarded by the festival are eligible for nomination for the Oscars, the European Film Awards, the BAFTA and the Austrian Film Awards",
+    ],
+    howToApply: [
+      "Check your film: competition films must be completed after 1 January 2026 and run no longer than 30 minutes; non-competitive films must be completed after 1 January 2025 and run no longer than 45 minutes. All genres and formats are welcome.",
+      "Add English subtitles, even if the film is in German or English. Rough and work-in-progress cuts are accepted after picture lock.",
+      "Choose a category: FIDO (fiction and documentary), AA (animation and avantgarde), ÖW (Austrian competition) or MUVI (Austrian music videos). Austrian filmmakers should send to the Austrian competition or the Austrian Music Video Award.",
+      "Submit digitally through FilmFreeway or the festival’s own platform, Filmchief. The fee is between €5 and €19 per entry. Filmmakers in Iran who cannot make international payments can apply for a free submission through Filmchief.",
+      "Submit by the regular deadline of 5 January 2027. Competitions only can still be entered up to 31 January 2027 at the late deadline.",
+      "Do not screen a competition film publicly in Vienna between January and May 2027, except at the Tricky Women Festival. Questions go to film@viennashorts.com.",
+    ],
+    about: [
+      "Vienna Shorts is Austria’s international short film festival. Its 24th edition runs from 25 to 30 May 2027 and welcomes all genres and formats, from fiction and documentary to animation, music videos and films for children and young people.",
+      "There are four competitions: international fiction and documentary, international animation and avantgarde, an Austrian competition and an Austrian music video award. Competition films must be completed after 1 January 2026 and run no longer than 30 minutes. A premiere is not required.",
+      "Prizes in cash and materials are worth about €30,000, and festival-awarded films are eligible for nominations for the Oscars, the European Film Awards, the BAFTA and the Austrian Film Awards. The regular deadline is 5 January 2027.",
+    ],
     eligibility: [
       "Open to all genres and formats; competition films can be up to 30 minutes, non-competitive up to 45 minutes",
       "Competition films must be finished after 1 January 2026 (non-competitive: after 1 January 2025)",
@@ -4400,7 +4496,25 @@ export const autoRequirements = {
     ],
   },
 
+  // Checked 2026-12-05 against each call’s official page.
   'sony-world-photography-awards-2027-single-image-and-youth-competitions': {
+    benefits: [
+      "Overall Single Image winner: $5,000, Sony Digital Imaging equipment, flights and accommodation to the London ceremony, a trophy and global press exposure",
+      "Category winners: Sony Digital Imaging equipment, a certificate, press exposure, a copy of the book and inclusion in the book and exhibition",
+      "Shortlisted photographers (up to 15 per category): press exposure, inclusion in the book and promotion on the World Photography Organisation website",
+    ],
+    howToApply: [
+      "Pick the right competition and category. Single Image has 10 categories: Animal Portraits, Architecture, Creative, Landscape, Lifestyle, Motion, Natural World & Wildlife, Portraiture, Street Photography and Travel.",
+      "Prepare your files: JPEG, sRGB, 1 MB to 5 MB, with the EXIF data left in. Images must have been taken in 2026 or fall between 1 January 2026 and 5 January 2027.",
+      "Describe any manipulation in the entry. Use your real name, as pseudonyms are not accepted, and get parental or guardian consent if you are under 16.",
+      "Upload through the World Photography Organisation website (worldphoto.org/competition/175/categories). Entry is free for up to three images; more images need an image bundle.",
+      "Submit by 16:00 GMT on 5 January 2027. Judging runs from 6 to 31 January, shortlists and category winners are announced before April, and the overall winner is announced in April 2027.",
+    ],
+    about: [
+      "The Sony World Photography Awards are run by the World Photography Organisation and supported by Sony. The 2027 awards include the Single Image competition, open to all members of the public, and a Youth competition on the same website.",
+      "The Single Image competition has 10 categories, from Street Photography and Travel to Natural World & Wildlife. Entry is free for up to three images. Photos must come from a real photograph (not computer-generated content), and you must enter under your real name.",
+      "The deadline is 16:00 GMT on 5 January 2027. Judging takes place from 6 to 31 January, and the overall winner is announced in April 2027 at a ceremony in London. The overall winner receives $5,000 and Sony equipment.",
+    ],
     eligibility: [
       'Single Image is open to all members of the public',
       'Youth is for photographers aged 19 or under on the closing date',
@@ -5494,6 +5608,64 @@ export const autoRequirements = {
       "The Asian Institute of Technology (AIT) in Thailand offers scholarships to master’s students in its Faculty of Civil and Environmental Engineering and its Faculty of Food, Agriculture and Natural Resources. The scholarship page notes that a large number of no-bond AIT scholarships are available in these two faculties.",
       "The page lists all nationalities as eligible. You need a four-year bachelor’s degree, and AIT’s master’s pages ask for a strong CGPA and an official English score. Royal Thai Government scholarships for the same fields are open to candidates from Asian countries.",
       "Applications for the January 2027 intake close on 10 December 2026. You do not fill in a second form: one admission application puts you in line for all the scholarships you qualify for.",
+    ],
+  },
+
+  // Checked 2026-12-05 against each call’s official page.
+  "imprs-gravity-at-the-extreme-phd-positions-2027-max-planck-institute-for-gravitational-physics-potsdam": {
+    benefits: [
+      "Fully funded positions with no tuition fees",
+      "Positions last 3 to 4 years",
+      "Support for conferences and professional development",
+    ],
+    howToApply: [
+      "Make sure you will hold a master’s degree or equivalent by the start of the PhD.",
+      "Fill in the online application form, rank your preferred departments or groups, and name three referees.",
+      "Upload your cover letter, CV, university transcripts, a statement of research interests of up to 3 pages, and your list of publications and master’s thesis if you have them.",
+      "If you used AI tools for more than spelling and grammar checking, declare the tool and its purpose in the application.",
+      "Submit by 23:59:59 (UTC+1) on 4 January 2027. Your referees receive upload instructions after you submit, and their letters are due by 11 January 2027.",
+    ],
+    about: [
+      "The International Max Planck Research School “Gravity at the Extreme” is run by the Max Planck Institute for Gravitational Physics (Albert Einstein Institute) in Potsdam. You do your research at the AEI, and the doctorate is awarded by the University of Potsdam or Humboldt University Berlin.",
+      "The positions are for applicants who hold or will soon hold a master’s degree or equivalent. They are fully funded with no tuition fees, last three to four years, and include support for conferences and professional development.",
+      "You rank your preferred departments or groups in the application and name three referees. The application deadline is 4 January 2027, and reference letters are due by 11 January 2027.",
+    ],
+  },
+
+  // Checked 2026-12-05 against each call’s official page.
+  "imprs-on-interdisciplinary-plant-biology-7-fully-funded-phd-positions-2027-mpi-for-plant-breeding-research-cologne": {
+    benefits: [
+      "Fully funded for three years, with the possibility of extension",
+      "Salary under the Max Planck Society doctoral contract (TVöD 13, 65%)",
+    ],
+    howToApply: [
+      "Make sure you hold, or expect to hold, a master’s degree in a related subject, with a record of academic and research excellence and fluent English.",
+      "Apply online at gradschool.mpipz.mpg.de by 5 January 2027.",
+      "Wait for the interviews: shortlisted applicants are invited to interviews on 15 to 19 March 2027.",
+      "Selected applicants start between the summer and 1 October 2027.",
+      "Questions go to the IMPRS coordinator, Dr. Monika Schlosser, at gradschool@mpipz.mpg.de.",
+    ],
+    about: [
+      "The International Max Planck Research School on Interdisciplinary Plant Biology is run by the Max Planck Institute for Plant Breeding Research in Cologne, Germany. It offers seven fully funded PhD positions for the 2027 round.",
+      "It is open to highly qualified, motivated students of any nationality who hold or expect to hold a master’s degree in a related subject. You need a record of academic and research excellence and fluent written and spoken English.",
+      "Positions are funded for three years with a possible extension, on a Max Planck doctoral contract. Applications close on 5 January 2027, interviews take place on 15 to 19 March 2027, and successful applicants start between summer and 1 October 2027.",
+    ],
+  },
+
+  // Checked 2026-12-05 against each call’s official page.
+  "gates-cambridge-scholarship-2027-international-round": {
+    howToApply: [
+      "Find your course in the University of Cambridge Course Directory and note its Course Funding Deadline, which is usually 8 December 2026 or 6 January 2027.",
+      "Apply for your course through the University’s postgraduate application, completing the funding sections and your references. If your course’s Application Deadline is earlier than its Funding Deadline, everything must be complete by the Application Deadline (the PhD in Law and MLitt often have earlier deadlines).",
+      "Submit all application documents by 11:59pm UK time on the stated date. References are part of the application, so ask your referees early.",
+      "Departments rank applicants between December and February. You are told the outcome by 11:59pm UK time on Monday 8 March 2027.",
+      "Panels review the shortlisted candidates on 22 and 23 March 2027. Scholarships are offered by early April, and you accept within 72 hours of the offer.",
+      "If you are unsure which round applies to you, email info@gatescambridge.org.",
+    ],
+    about: [
+      "The Gates Cambridge Scholarship is a full-cost postgraduate scholarship at the University of Cambridge, funded by the Bill & Melinda Gates Foundation. It is for outstanding applicants from outside the UK who want to study full-time for a postgraduate degree at Cambridge and improve the lives of others.",
+      "This page covers the international round, which is for applicants who do not qualify for the earlier US-resident round and is aligned with Cambridge’s postgraduate funding competition. There is no separate scholarship form: you apply for your course and complete the funding sections.",
+      "Applications opened on 11 September 2026. The deadline is usually 8 December 2026 or 6 January 2027, depending on your course. You hear the outcome by 8 March 2027, and scholarships are offered by early April.",
     ],
   },
 
