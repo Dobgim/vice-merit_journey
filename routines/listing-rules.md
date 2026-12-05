@@ -141,7 +141,7 @@ and calls closing in January–March 2027.
   coverage check, and at least 20 aimed at fully funded calls) and **at least 8 for each** of
   fellowships, grants, internships and competitions. At least 35 candidate calls checked on the
   funder's own site.
-- **Subject run:** at least 70 queries: at least half for scholarships, and **at least 2 per subject
+- **Subject run:** at least 70 queries: at least half for scholarships, and **at least 6 across the night
   for each** of fellowships, grants, internships and competitions. At least 20 candidates checked.
 
 Keep a running tally. When a search only finds calls that are already listed, change the angle and
