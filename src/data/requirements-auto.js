@@ -2653,7 +2653,25 @@ export const autoRequirements = {
     ],
   },
 
+  // Checked 2026-12-05 against each call’s official page.
   'itlos-internship-programme-july-september-2027': {
+    benefits: [
+      "The internship is unpaid and you cover your own travel, accommodation and living costs",
+      "Nationals of developing countries on the OECD list, normally resident there, can apply to the Trust Fund for the Law of the Sea for a monthly living allowance and possible travel help",
+    ],
+    howToApply: [
+      "Check you have finished at least three years of university study and are enrolled or graduated within the last 12 months, and are normally no older than 32.",
+      "Fill in the online application form on the Tribunal’s internship page by 31 December 2026 for the July to September 2027 period.",
+      "Attach the required covering letter (one page at most) and CV. You may add a research sample of up to 10 pages, proof of enrolment, transcripts, references and language certificates.",
+      "If you need Trust Fund support, say so in the online form; late funding requests are not considered.",
+      "Look for the automatic confirmation email; if it does not arrive, write to press@itlos.org.",
+      "The Selection Committee reviews applications, the Registrar decides with the President’s approval, and the coordinator emails every applicant about a month after the period closes.",
+    ],
+    about: [
+      "The International Tribunal for the Law of the Sea (ITLOS), based in Hamburg, runs an internship programme that places students and recent graduates in its Registry. You learn how an international court works, with a focus on the law of the sea.",
+      "You need at least three years of university study, and must be enrolled in a degree or postgraduate course or have graduated in the last 12 months. You should be normally no older than 32, with a good command of English or French and an interest in international law.",
+      "Internships are full time and usually last three months. This call covers July to September 2027, and applications close on 31 December 2026. The internship is unpaid, but nationals of developing countries can apply for Trust Fund support.",
+    ],
     eligibility: [
       "You have completed at least three years of university study and are enrolled in a degree or postgraduate course, or graduated in the last 12 months",
       "You are normally no older than 32",
@@ -2691,7 +2709,20 @@ export const autoRequirements = {
     ],
   },
 
+  // Checked 2026-12-05 against each call’s official page.
   'unesco-internship-priority-africa-and-external-relations-2027': {
+    howToApply: [
+      "Open the “Apply now” link on the UNESCO careers page for this internship. You have one hour to answer the questions about your skills, competencies, experience and interests, so prepare first.",
+      "Apply in English or French and keep your contact details valid for six months.",
+      "Submit before midnight on 31 December 2026. Applying places you in UNESCO’s intern talent pool for six months.",
+      "Wait to be contacted: a hiring manager contacts selected candidates directly. If you hear nothing within six months, the application was unsuccessful.",
+      "If selected, send proof of identity and a certificate of enrolment, transcript or diploma, then sign UNESCO’s own Internship Agreement. UNESCO does not sign third-party or university forms.",
+    ],
+    about: [
+      "UNESCO’s Priority Africa and External Relations Sector runs this internship at Headquarters, field offices or institutes. Interns help the Sector prepare for Member States and partners, so the placement suits students interested in diplomacy and multilateral work.",
+      "You must be at least 20 and either in the third or final year of a bachelor’s degree, enrolled in a second degree, or have finished a bachelor’s, master’s or PhD within the last 12 months. You need excellent English or French and strong office computer skills.",
+      "Internships last one to six months and are not paid. You arrange and pay for your own travel, visa and health insurance. Duties include drafting notes and letters, researching briefings, and helping organise statutory meetings. Applications close on 31 December 2026.",
+    ],
     eligibility: [
       "You are at least 20 years old",
       "You are in the last or third-to-last year of a bachelor’s degree, enrolled in a master’s or PhD, or finished one of these within the last 12 months",
@@ -2738,7 +2769,25 @@ export const autoRequirements = {
     ],
   },
 
+  // Checked 2026-12-05 against each call’s official page.
   'youth-diplomacy-convention-2027-funded-seats-brussels': {
+    benefits: [
+      "Fully Funded (25 seats): round-trip airfare support, hotel, breakfast and programme-day meals, European Parliament and Council visits, visa support documents, city tour, workshops, delegate kit and certificate",
+      "Partially Funded (25 seats): the same, without airfare support",
+      "Convention Access Scholarship (50 seats): visa support, programme-day meals, EP and Council visits, city tour, workshops, delegate kit and certificate, but no hotel or airfare",
+    ],
+    howToApply: [
+      "Open the scholarship application page on the OGPS website (ogps.uk/ydc2027) and pick the funded seats option.",
+      "Complete the application form and pay the £15 processing fee (shown at a discounted £11.99).",
+      "Explain your leadership potential, motivation, interest in the convention themes and what you would contribute. These are among the seven criteria the panel scores.",
+      "Wait for the OGPS Selection Panel. Seats are awarded on merit, not first come, first served, and the panel gives no feedback on individual applications.",
+      "If you are chosen, ask OGPS for the visa support documents and plan travel for 23 to 26 March 2027 in Brussels.",
+    ],
+    about: [
+      "The Youth Diplomacy Convention is a four-day gathering of young leaders in Brussels, run by OGPS. It runs from 23 to 26 March 2027 at the Holiday Inn Brussels Airport and includes visits to the European Parliament and the Council, workshops and sessions on global issues.",
+      "There are 100 scholarship seats out of 300 delegate places: 25 fully funded, 25 partly funded and 50 convention-access seats. The call is open to all nationalities aged 17 to 47. You need basic English, but no IELTS and no previous leadership or international experience.",
+      "Seats are awarded on merit by the OGPS Selection Panel, which looks at leadership potential, motivation, quality of the application, interest in the themes, ideas to contribute, commitment to collaboration and diversity of background.",
+    ],
     eligibility: [
       "International applicants should be aged 17 to 47",
       "No particular field of study is required",
@@ -2831,7 +2880,26 @@ export const autoRequirements = {
       "Supplementary materials (optional, but recommended)",
     ],
   },
+  // Checked 2026-12-05 against each call’s official page.
   'the-moth-poetry-prize-2026': {
+    benefits: [
+      "First prize of €6,000",
+      "Three runner-up prizes of €1,000 each",
+      "Eight commended prizes of €250 each",
+      "The four shortlisted poems are published online in The Irish Times",
+    ],
+    howToApply: [
+      "Choose a poem that is original and has never been published. There is no line limit, and you must be over 16.",
+      "Read the terms and conditions on The Moth website before you enter.",
+      "Enter online through the website, or by post: send a cheque or postal order payable to “The Moth Magazine Ltd.” with the entry form PDF or a cover letter giving your name, contact details and poem title, to The Moth, Ardan Grange, Milltown, Belturbet, Co. Cavan, Ireland H14 K768.",
+      "Pay the entry fee of €17 per poem. Enter before the deadline of 31 December.",
+      "Watch for the shortlist in March; the overall winner is announced at an online ceremony in April.",
+    ],
+    about: [
+      "The Moth Poetry Prize is run by The Moth, an Irish arts magazine of poetry, fiction and art. It is one of the best-paying poetry prizes open to writers worldwide, and every entry is read anonymously by the judge.",
+      "The 2026 judge is Diane Seuss, a poet whose awards include the Pulitzer Prize for frank: sonnets and a Guggenheim Fellowship. The prize is open to anyone over 16, with no line limit. Poems must be original and unpublished, and the fee is €17 a poem.",
+      "First prize is €6,000, with three runner-up prizes of €1,000 and eight commended prizes of €250. The deadline is 31 December, the shortlist is announced in March, and the winner is named at an online ceremony in April.",
+    ],
     eligibility: [
       "You are over 16 when you enter",
       "Anyone in the world can enter",
@@ -2970,7 +3038,24 @@ export const autoRequirements = {
     ],
   },
 
+  // Checked 2026-12-05 against each call’s official page.
   'erasmus-mundus-joint-master-in-flood-risk-management-floodrisk-2027-29': {
+    benefits: [
+      "Erasmus Mundus scholarships with full funding (the final award depends on European Commission approval)",
+      "Reduced-fee scholarships: tuition of €3,000 excl. 21% VAT instead of the standard €18,000 excl. VAT, for a limited number of students",
+    ],
+    howToApply: [
+      "Check you hold a 180-ECTS bachelor’s degree (or have at least 120 ECTS and will finish by 15 August of the start year) with a GPA of at least B/B+ or a UK 2:1, in a field such as civil or environmental engineering, geosciences or physical geography.",
+      "Fill in the online application form on the FloodRisk apply page.",
+      "Upload your degree proof, transcripts with grades and an English test result. If the English result is not ready by 3 January 2027, upload it by 1 February 2027, then resubmit and email the admissions team.",
+      "For an Erasmus Mundus scholarship, apply by 23:59 CET on 3 January 2027 if you are from a Partner Country, or by 7 February 2027 if you are from a Programme Country or from Albania, Bosnia and Herzegovina, Kosovo or Montenegro.",
+      "Wait for the outcome in early April 2027. For a reduced-fee scholarship the deadline is 15 April 2027, and you must show bank statements proving you can cover your other costs.",
+    ],
+    about: [
+      "The Erasmus Mundus Joint Master in Flood Risk Management (FloodRisk) is a two-year master’s programme taught by a consortium of European universities. It trains engineers and scientists to manage floods in a changing climate.",
+      "It suits graduates in civil or environmental engineering, geosciences, physical geography or related fields with strong mathematics and water-related subjects. You need a recognised English test result. Standard tuition is €18,000 excl. VAT, and Erasmus Mundus scholarships give full funding to selected students.",
+      "The first deadline is 3 January 2027 for scholarship applicants from Partner Countries, and 7 February 2027 for those from Programme Countries. Scholarship results are sent in early April 2027.",
+    ],
     eligibility: [
       "You need a first degree equal to a BSc (180 ECTS) with a grade of at least B/B+ (US) or UK upper second class",
       "The degree should be in a related field such as civil or environmental engineering, geosciences or geography, with solid maths and water knowledge",
@@ -3010,7 +3095,24 @@ export const autoRequirements = {
     ],
   },
 
+  // Checked 2026-12-05 against each call’s official page.
   'faspe-clergy-religious-leaders-fellowship-2027': {
+    benefits: [
+      "Fully funded two-week fellowship, so your finances do not affect whether you can take part",
+      "Two weeks in Berlin and Poland, 18 June to 2 July 2027",
+    ],
+    howToApply: [
+      "Check you are enrolled in graduate school to become a religious leader when you apply, or are working as a religious leader with a relevant graduate degree received in May 2020 or later. Ordination is not required.",
+      "Read the How to Apply page and the Eligibility Guidelines PDF on the FASPE website.",
+      "Apply through the FASPE application portal (faspe2.submittable.com).",
+      "Submit by 11:59 PM Eastern on 3 January 2027.",
+      "FASPE reviews all applications and picks 13 to 16 Fellows. If you are chosen, keep 18 June to 2 July 2027 free.",
+    ],
+    about: [
+      "FASPE, the Fellowships at Auschwitz for the Study of Professional Ethics, runs this fellowship for clergy and religious leaders. Fellows spend two weeks in Berlin and Poland studying how professionals took part in Nazi crimes, then use that history to look at the ethical challenges they face today.",
+      "It is multifaith and open to students at seminaries, divinity or rabbinical schools, Muslim chaplaincy programmes and similar graduate programmes, as well as working religious leaders with a relevant graduate degree from May 2020 or later. The fellowship is fully funded.",
+      "FASPE selects 13 to 16 Fellows a year, looking at academic background, personal and professional experience, leadership and the ability to contribute to the programme and alumni community. Applications close on 3 January 2027 and the programme runs 18 June to 2 July 2027.",
+    ],
     eligibility: [
       "You must be studying at a graduate level for religious leadership (seminary, divinity school, rabbinical school, Muslim chaplaincy programme or similar) when you apply",
       "Or you already work as a religious leader and got a relevant graduate degree in May 2020 or later",
@@ -3077,7 +3179,26 @@ export const autoRequirements = {
     ],
   },
 
+  // Checked 2026-12-05 against each call’s official page.
   'tu-e-scholarship-for-excellence-2027-28-microchip-innovation': {
+    benefits: [
+      "€7,500 per academic year for two years, paid monthly, if you stay enrolled and keep up with your studies",
+      "Partial funding: you cover a significant share of tuition and living costs",
+      "About 35 scholarships: 20 for EEA students and 15 for non-EEA students",
+    ],
+    howToApply: [
+      "Apply for admission to one of the eligible master’s programmes at TU/e (Applied Physics, Electrical Engineering, Mechanical Engineering, or Mathematics & Computer Science tracks listed on the scholarship page), starting 1 September 2027.",
+      "Say in your application that you want to be considered for the scholarship, and add a short motivation letter.",
+      "Make sure your latest transcript shows a GPA of at least 7.5 out of 10.",
+      "Submit your complete application by 23:59 CET on 1 January 2027.",
+      "The TU/e International Office checks your eligibility, then a Scholarship Selection Committee ranks the applications. Results are confirmed by the end of March 2027, and decisions cannot be appealed.",
+      "Questions go to io@tue.nl with “TU/e Scholarship” in the subject line.",
+    ],
+    about: [
+      "The TU/e Scholarship for Excellence is run by Eindhoven University of Technology and supports students who want to help shape the future of microchip innovation. It is open to full-time master’s programmes in four departments: Applied Physics, Electrical Engineering, Mechanical Engineering, and Mathematics & Computer Science.",
+      "You need a non-Dutch high school diploma or bachelor’s degree, no earlier higher education in the Netherlands, and a GPA of at least 7.5 out of 10. About 35 scholarships are given, 20 to EEA students and 15 to non-EEA students, and only around 2% of applicants receive one.",
+      "Each scholarship pays €7,500 a year for two years and is partial funding. Applications close at 23:59 CET on 1 January 2027, and results arrive by the end of March 2027. To get the second year’s payment you need at least 45 ECTS in the first year.",
+    ],
     eligibility: [
       "You must apply for a full-time master’s at TU/e starting 1 September 2027 in a selected programme: Applied Physics, Electrical Engineering, Mechanical Engineering or Mathematics & Computer Science",
       "You need a non-Dutch high school diploma or bachelor’s degree",
@@ -3130,7 +3251,27 @@ export const autoRequirements = {
 
   // Checked 2026-11-27 against each call’s official page.
 
+  // Checked 2026-12-05 against each call’s official page.
   'wesleyan-university-african-scholars-program-2027-entry': {
+    benefits: [
+      "Full four-year scholarship covering tuition, fees, room and board, supplies and travel to and from your home country, valued at over $100,000",
+      "Matched upperclass peer mentor from Africa, faculty advisors and pre-arrival webinars",
+      "Summer internship grants and guaranteed access to a need-based summer experience grant",
+      "Alumni networking, conferences such as the Yale African Innovation Symposium, and sourced opportunities to intern or work in Africa after graduation",
+    ],
+    howToApply: [
+      "Apply for undergraduate admission to Wesleyan University. There is no separate scholarship application: eligible applicants are automatically considered.",
+      "Also apply for need-based financial aid at the same time and show financial need. The materials are the same as for other international applicants seeking aid.",
+      "Send SAT or ACT scores if you wish. Wesleyan is test-optional, but students from international curriculum schools that are not exam-based are encouraged to submit one, which can also show your English ability.",
+      "Do not expect an evaluative interview; Wesleyan does not hold them, but you may submit an optional InitialView interview.",
+      "Most offers to African Scholars are made in Regular Decision, though Early Decision candidates are also considered.",
+      "Questions go to the Office of Admission at intladmission@wesleyan.edu.",
+    ],
+    about: [
+      "The Wesleyan University African Scholars Program offers a full four-year undergraduate scholarship to students from Africa. It covers the full cost of attendance, including travel home, and about 10 incoming students receive it each year.",
+      "It is for citizens or permanent residents of any of Africa’s 54 countries who have not previously enrolled full-time in college. You cannot be a dual U.S. citizen or U.S. permanent resident, and you must apply for need-based aid and show need.",
+      "Wesleyan looks at academic achievement, intellectual curiosity, discipline and commitment, personal qualities, community involvement, leadership potential and English ability. The support continues beyond tuition, with peer mentors, faculty advisors, internship grants and alumni connections.",
+    ],
     eligibility: [
       "You must be a citizen or permanent resident of one of Africa’s 54 countries",
       "You must not be a dual U.S. citizen or U.S. permanent resident",
@@ -3147,7 +3288,25 @@ export const autoRequirements = {
     ],
   },
 
+  // Checked 2026-12-05 against each call’s official page.
   'wesleyan-university-freeman-asian-scholars-program-2027-entry': {
+    benefits: [
+      "Full four-year scholarship covering tuition, fees, room and board, supplies and travel to and from your home country, valued at over $100,000",
+      "About 11 incoming students receive the scholarship each year",
+    ],
+    howToApply: [
+      "Apply for undergraduate admission to Wesleyan University. There is no separate scholarship application: eligible applicants are automatically considered.",
+      "Also apply for need-based financial aid and show financial need. The required materials are the same as for other international applicants seeking aid.",
+      "Send SAT or ACT scores if you wish. Wesleyan is test-optional, but students from international curriculum schools that are not exam-based are encouraged to send one, which can also show English ability.",
+      "Do not expect an evaluative interview; Wesleyan does not hold them, but you may submit an optional InitialView interview.",
+      "If you must do military service after secondary school, apply in the year you could enrol.",
+      "Most offers are made in Regular Decision, though Early Decision candidates are also considered.",
+    ],
+    about: [
+      "The Freeman Asian Scholars Program at Wesleyan University gives a full four-year undergraduate scholarship to students from Asia. It covers the full cost of attendance, including travel to and from home, and about 11 incoming students receive it each year.",
+      "You must be a citizen or permanent resident of China, Hong Kong, Indonesia, Japan, Malaysia, the Philippines, Singapore, South Korea, Taiwan, Thailand or Vietnam. You cannot be a dual U.S. citizen or permanent resident, must not have enrolled full-time in college before, and must apply for need-based aid.",
+      "Selection looks at academic achievement, intellectual curiosity, discipline and commitment, personal qualities, community involvement, leadership potential and English ability. Wesleyan is test-optional, and no interview is needed.",
+    ],
     eligibility: [
       "You must be a citizen or permanent resident of China, Hong Kong, Indonesia, Japan, Malaysia, the Philippines, Singapore, South Korea, Taiwan, Thailand or Vietnam",
       "You must not be a dual U.S. citizen or U.S. permanent resident",
@@ -3164,7 +3323,24 @@ export const autoRequirements = {
     ],
   },
 
+  // Checked 2026-12-05 against each call’s official page.
   'philosophy-essay-prize-2026-humans-and-ai': {
+    benefits: [
+      "£1,000 and £500 in Cambridge University Press books for the winner",
+      "Publication in the journal Philosophy (October 2027 issue)",
+    ],
+    howToApply: [
+      "Write an essay of up to 8,000 words on humans and AI. The topic can be read broadly and may cover related issues in any area or tradition of philosophy.",
+      "Anonymise it so it is suitable for blind review: remove your name and any identifying details.",
+      "Email the entry to assistant@royalinstitutephilosophy.org with the subject line “Prize Essay”. Do not use the ScholarOne portal.",
+      "Send it before 23:59 GMT on 31 December 2026. All entries are treated as submissions to Philosophy.",
+      "The winner is announced in spring or summer 2027, and the winning essay appears in the October 2027 issue.",
+    ],
+    about: [
+      "The Philosophy Essay Prize is run by the Royal Institute of Philosophy together with its journal Philosophy. The 2026 topic is humans and AI, and it is meant to be read broadly, so essays can come from any area or tradition of philosophy.",
+      "Entries can be up to 8,000 words and must be anonymised for blind review. A panel of judges looks for originality, clarity of expression, breadth of interest and potential for advancing discussion.",
+      "The winner receives £1,000 and £500 in Cambridge University Press books, and the essay is published in Philosophy. In exceptional cases the prize may be shared. The deadline is 23:59 GMT on 31 December 2026, and the winner is announced in spring or summer 2027.",
+    ],
     eligibility: [
       "The essay must be about the topic ‘Humans and AI’; the topic is read broadly and any area or tradition of philosophy is welcome",
       "The essay must not be longer than 8,000 words",
@@ -3177,7 +3353,27 @@ export const autoRequirements = {
     ],
   },
 
+  // Checked 2026-12-05 against each call’s official page.
   'a4-residency-art-center-international-residency-fellowship-2028-chengdu': {
+    benefits: [
+      "Fully funded fellowship of at least 8 weeks",
+      "Private studio and accommodation",
+      "Economy round-trip airfare or second-class train travel within a set budget",
+      "RMB 10,000 production grant per project",
+      "Resource network, cultural immersion, media exposure, events and presentation opportunities",
+    ],
+    howToApply: [
+      "Choose your residency period: Spring 2028 (April to June) or Autumn 2028 (July to October).",
+      "Prepare everything in both English and Chinese: a personal photo, your portfolio, a CV highlighting past work with communities and commercial brands, a project proposal and the application form (PDF on the A4 page).",
+      "Email it to a4residency@a4am.cn with the subject “A4 International Residency Application – [Your Name] – 2028 Spring” or “… 2028 Autumn”.",
+      "Send it by 31 December 2026, the deadline for the 2028 all-year recruitment.",
+      "If you would rather pay your own way, use the self-funded “Light Version”: email qiaojiayi@a4residency.com.cn with the subject “A4 Residency Light Version Application – [Your Name] – 2028 Spring/Autumn”.",
+    ],
+    about: [
+      "The A4 Residency Art Center is part of the A4 Art Museum in Chengdu, China. It hosts international artists, curators and designers for residencies of about eight weeks, in a studio with accommodation, and connects them with local communities, media and cultural partners.",
+      "The fellowship is for multidisciplinary artists, curators, designers and other creatives who work across art, business and culture. The fully funded fellowship includes airfare or train travel, a private studio, accommodation and a RMB 10,000 production grant. A self-funded Light Version is also offered.",
+      "The 2028 recruitment closes on 31 December 2026. Spring 2028 runs April to June and Autumn 2028 runs July to October, with an outcome display in the final weeks of each residency.",
+    ],
     eligibility: [
       "Open to international artists and creative practitioners applying for the 2028 year-round intake",
       "The residency lasts at least 8 weeks",
@@ -3381,7 +3577,25 @@ export const autoRequirements = {
     ],
   },
 
+  // Checked 2026-12-05 against each call’s official page.
   'hundred-khalifa-award-spotlight-on-early-learning-impact-2027': {
+    benefits: [
+      "Two winners receive US$100,000 each: one for Best Programs, Curricula, and Teaching Methodologies and Practices, and one for Best Research and Studies",
+      "Both are featured in a HundrED Spotlight report",
+      "Both are invited to the awards ceremony in Abu Dhabi in April 2027",
+    ],
+    howToApply: [
+      "Decide which award fits: a solution (programme, curriculum, teaching method or practice) or a research paper or study on early learning.",
+      "Check that your work supports children aged 0 to 8, teacher education or professional development, or families and communities, and that it strengthens the evidence for early learning policy or practice.",
+      "Apply through the Spotlight page on the HundrED website as an individual, team or organisation (non-profit or for-profit) from any country.",
+      "Submit before the deadline of 31 December 2026.",
+      "Winners are invited to the awards ceremony in Abu Dhabi in April 2027.",
+    ],
+    about: [
+      "The Spotlight on Early Learning Impact is a partnership between HundrED, a global education innovation organisation, and the Khalifa Award for Education, based in the UAE. It feeds into the Khalifa International Awards for Early Learning.",
+      "It is open to individuals, teams and organisations from any country, whether non-profit or for-profit. Your work should support early childhood education for ages 0 to 8, teacher education or development, or families and communities, and it can happen in school, after school or outside school.",
+      "There are two awards of US$100,000: one for the best programme, curriculum, teaching method or practice, and one for the best research paper or study. Applications close on 31 December 2026 and the awards ceremony takes place in Abu Dhabi in April 2027.",
+    ],
     eligibility: [
       "Applicants from any country are welcome",
       "The work must improve early learning for children from birth to 8 years old",
@@ -3428,7 +3642,25 @@ export const autoRequirements = {
   },
 
 // Checked 2026-11-28 against each call’s official page.
+  // Checked 2026-12-05 against each call’s official page.
   "globe-erasmus-mundus-joint-master-in-global-change-ecology-and-biodiversity-management-2027-29": {
+    benefits: [
+      "Erasmus Mundus Joint Masters scholarships awarded competitively, covering the full 24 months including participation fees",
+      "Monthly stipend of €1,400",
+      "Students without an EMJM scholarship can look for Erasmus+ mobility funding or other university and national sources",
+    ],
+    howToApply: [
+      "Check you hold a bachelor’s degree of at least 180 ECTS and English at B2 level or higher (unless you are from, or graduated in, a majority English-speaking country). Past EMJM scholarship holders cannot apply for a scholarship.",
+      "In Stage 1, fill in the online form on the application platform between 28 September 2026 and 4 January 2027. It asks for personal and academic data, English test scores, a 1 to 2 minute introduction video and two referees. No documents are needed yet and there is no fee.",
+      "Use a personal email address, because university accounts may expire.",
+      "If you are shortlisted, Stage 2 takes place in January and February 2027: upload your passport, authenticated degree certificates, English-language transcripts, English proof (IELTS 5.5, TOEFL iBT 72 or Cambridge B2 at 160), Europass CV, declaration of veracity and the postgraduate eligibility certificate.",
+      "You are notified promptly once selection is complete, and then have seven days to appeal or confirm your enrolment.",
+    ],
+    about: [
+      "GLOBE is an Erasmus Mundus Joint Master’s in Global Change Ecology and Biodiversity Management, taught across universities in several European countries. It prepares graduates to understand and manage how ecosystems and biodiversity respond to global change.",
+      "Up to 25 students will be recruited for the 2027–2029 edition. You need a bachelor’s degree of at least 180 ECTS, ideally in biology, agriculture, environmental sciences, forestry or geography, plus English at B2. All nationalities can apply.",
+      "EMJM scholarships cover the full 24 months, including participation fees, and pay €1,400 a month. Stage 1 applications run from 28 September 2026 to 4 January 2027; shortlisted candidates send documents in January and February 2027.",
+    ],
     eligibility: [
       "You can come from a range of subjects, but you must show academic excellence and interest in environmental change",
       "You need a bachelor’s degree (higher-education degree) when the programme starts",
@@ -4540,7 +4772,20 @@ export const autoRequirements = {
     ],
   },
 
+  // Checked 2026-12-05 against each call’s official page.
   'unfpa-global-internship-roster-2026': {
+    howToApply: [
+      "Open the “Apply Now” link on the UNFPA page. It takes you to UNFPA’s Oracle candidate portal (job 31319).",
+      "Create a candidate profile or sign in, then complete the application in English or French.",
+      "Submit by 23:59 New York time on 31 December 2026.",
+      "Your profile joins the global internship roster, which UNFPA offices use to find interns. Offices contact the candidates they want to interview.",
+      "If you have no outside financial support from a university or government, ask about the monthly living-expenses stipend, which is based on the agreed place of work.",
+    ],
+    about: [
+      "The UNFPA Global Internship Roster is how the United Nations sexual and reproductive health agency finds interns for its offices around the world. You apply once, and UNFPA offices can then pick from the roster.",
+      "You can apply if you have completed a full academic year of a first university degree, are in a master’s degree or higher, graduated within the last year, or are in a postgraduate professional trainee programme. You need English or French, fluency in the language of the office you join, and an interest in development.",
+      "Interns without outside financial support may receive a monthly living-expenses stipend, usually paid in local currency at the end of each month. Immediate relatives of UNFPA staff are not eligible. Applications close on 31 December 2026.",
+    ],
     eligibility: [
       'You must be in a first university degree and have finished one full academic year, or be in a postgraduate programme',
       'Recent graduates can apply if the internship starts within one year of graduating',
