@@ -28,7 +28,7 @@ const SEARCH_BUDGET = 195
 
 const KINDS = {
   daily: { minutes: 50, searches: 90, newRows: 0 },
-  subject: { minutes: 45, searches: 55, newRows: 8 },
+  subject: { minutes: 45, searches: 70, newRows: 8 },
   // Listing-details backfill: write the call-specific `about` for 40 listings per run.
   backfill: { minutes: 45, searches: 0, details: 40 },
 }
