@@ -103,10 +103,6 @@ export const autoRequirements = {
       "Applications ran from 25 October to 20 December 2026 (23:59 Beijing time). Tongji reviews files, colleges may test or interview you, and the CSC confirms the final list. Applicants who miss the scholarship can ask to be considered for other scholarships or a self-funded place.",
     ],
   },
-  'chinese-government-scholarship-high-level-graduate-program-csc-type-b-at-zhejiang-university-of-technology-2027': cscB(
-    ['Chinese-taught programmes: HSK 5 with 180 or more'],
-    ['ZJUT online application (by 10 January 2027)']
-  ),
   'chinese-government-scholarship-csc-type-b-at-beijing-institute-of-technology-2027': cscB(
     [],
     ['BIT online application (agency number 10007 in the CSC system)']
@@ -3871,20 +3867,35 @@ export const autoRequirements = {
     ],
   },
 
+  // Checked 2026-12-05 against each call’s official page.
   "atlantic-fellows-for-social-and-economic-equity-lse-2027-28": {
     eligibility: [
-      "At least 7 years of experience working on social change or inequality",
-      "You must meet LSE’s English language requirements (no English test is needed before you apply)",
-      "Residential track: you must also qualify for LSE’s MSc in Inequalities and Social Science",
-      "The programme is for mid-career leaders working to challenge inequalities",
-      "Both a residential and a non-residential track are open",
+      "You need at least 7 years of relevant experience (both tracks)",
+      "You must meet LSE’s English language requirements",
+      "You do not need to sit an English test before applying",
+      "Residential track only: you must qualify for admission to LSE’s MSc in Inequalities and Social Science",
+      "A residential and a non-residential track are both open",
     ],
     documents: [
       "Online application through LSE’s Graduate Application System",
-      "Transcripts (or a statement if you do not have an undergraduate degree)",
-      "Statement of academic purpose",
+      "Two referees, with both references submitted by the reference deadline",
+      "Transcripts, or a document stating you do not hold an undergraduate degree",
+      "Statement of academic purpose (separate guidance for residential and non-residential applicants)",
       "CV",
-      "Evidence of English language proficiency",
+      "Proof that you meet the English language requirements",
+    ],
+    howToApply: [
+      "Start your online application in LSE’s Graduate Application System. It opened on 7 October 2026.",
+      "Name two referees and make sure both references are submitted by the reference deadline.",
+      "Upload your transcripts (or the statement that you have no undergraduate degree), your statement of academic purpose and your CV.",
+      "Provide evidence that you meet the English language requirements. You do not need a test before you apply.",
+      "Submit by 5:00pm UK time on 11 January 2027. Incomplete applications will not be considered.",
+      "Interview invitations go out in mid-March 2027, final decisions come in mid-April 2027 and the cohort is announced in mid-July 2027.",
+    ],
+    about: [
+      "The Atlantic Fellows for Social and Economic Equity programme is run by the London School of Economics. It brings together people working to challenge inequality and build fairer societies.",
+      "It is for experienced practitioners with at least seven years of relevant work. You choose between a residential track, which also needs admission to LSE’s MSc in Inequalities and Social Science, and a non-residential track.",
+      "Applications for the 2027-28 cohort close at 5:00pm UK time on 11 January 2027. Interviews follow in mid-March and decisions in mid-April. Ask your referees early, because incomplete applications are not considered.",
     ],
   },
 
@@ -3907,35 +3918,79 @@ export const autoRequirements = {
     ],
   },
 
+  // Checked 2026-12-05 against each call’s official page.
   "south-west-dtp-esrc-studentships-2027-entry-social-sciences": {
     eligibility: [
-      "Your research must be at least 50% social science (interdisciplinary work is allowed)",
-      "You must be accepted onto a PhD programme at the university you apply through",
-      "You can make only one application to the South West DTP each year",
-      "You cannot be on a PhD now, or have been on one in the last three years, or already hold a doctorate",
-      "International students are accepted, but are funded only at the home fee and stipend rate",
-      "Full-time employment rules you out (part-time work may allow a part-time award)",
+      "Your research must be at least 50% social science. Interdisciplinary work is allowed",
+      "You must be accepted onto a PhD programme at the institution you apply through",
+      "You can make only one application to the SWDTP each year",
+      "You cannot be on a PhD now, or have enrolled on one in the three years before the deadline without completing it",
+      "You cannot already hold a doctorate, including a professional doctorate",
+      "International students are funded only at the home fee and stipend rate, and are capped at 30% of each annual intake",
+      "Full-time employees are ineligible. Part-time employees may get a part-time award of at least 50% full-time equivalent",
+      "Funded study is in person, so you must live within commutable distance of your university",
     ],
     documents: [
       "Research proposal",
       "Studentship Application Form (Annex A)",
       "Supervisor Supporting Statement from your prospective supervisor (Annex B)",
+      "Your PhD application to the institution where you want to be based, following its own process",
+    ],
+    benefits: [
+      "ESRC studentship funded through the South West Doctoral Training Partnership",
+      "International students are funded at the home fee and stipend rate only. The SWDTP does not pay the fee difference, travel costs, visa fees or the immigration health surcharge",
+    ],
+    howToApply: [
+      "Pick a pathway and a lead supervisor at a partner university that offers it. The Potential Supervisor Database is a starting point.",
+      "Apply for a PhD place at your chosen institution through its own application process. This is separate from the studentship.",
+      "Write your research proposal and complete the Studentship Application Form (Annex A). Check the scoring criteria (Annex C) first.",
+      "Ask your prospective supervisor to complete the Supervisor Supporting Statement (Annex B). The lead supervisor’s institution finds the second supervisor.",
+      "Submit the proposal and forms by 12:00 noon GMT on Tuesday 12 January 2027. You may make only one application.",
+      "Send questions to swdtp-enquiries@bristol.ac.uk.",
+    ],
+    about: [
+      "The South West Doctoral Training Partnership is an ESRC-funded partnership of universities including Bath, Bristol, Exeter, Plymouth, UWE, Bath Spa, Bournemouth and Plymouth Marjon. It offers funded PhD studentships in the social sciences.",
+      "This call is for 2027 entry. You need a strong research proposal and a supervisor at a partner university who backs you. Partnerships with non-academic organisations are encouraged, and they need not be financial.",
+      "Applications close at 12:00 noon GMT on 12 January 2027. You can submit only one application a year, and you must also be accepted onto a PhD programme at your host institution.",
     ],
   },
 
+  // Checked 2026-12-05 against each call’s official page.
   "sciences-po-emile-boutmy-scholarship-2027-undergraduate-entry": {
     eligibility: [
-      "You must be admitted to an undergraduate or master’s programme at Sciences Po",
-      "You must be a first-time applicant from outside the EU",
-      "Your household must not pay taxes in the EU (Sciences Po checks your parents’ tax residence)",
+      "You must be a first-time Sciences Po applicant from outside the EU",
+      "Your household must not pay taxes in the EU",
+      "You must be admitted to an undergraduate or master’s programme to be reviewed",
       "Swiss and Norwegian applicants, and dual citizens with an EU nationality, cannot apply",
-      "The scholarship cannot be combined with other Sciences Po scholarships",
+      "Students on deferral cannot apply",
+      "It cannot be combined with other Sciences Po or partner scholarships, but it can be combined with external ones",
+      "Some groups are excluded, including PhD, one-year master’s and exchange students",
     ],
     documents: [
-      "Sciences Po application with the scholarship selected in the “Financial information” section",
-      "Transcripts in the original language (with a translation into English or French if needed)",
-      "Language test results, if they apply to you",
-      "References and all other documents the application asks for (incomplete files are not assessed)",
+      "Sciences Po online application with the scholarship selected in the “Financial information” section",
+      "Language test results, if they apply to you (due by the scholarship deadline)",
+      "All other documents the application asks for (only complete files are assessed)",
+      "After an award: a dated, signed scholarship certificate uploaded at registration",
+    ],
+    benefits: [
+      "Bachelor’s: a full tuition exemption, or €9,500 off tuition, for the first year",
+      "Bachelor’s awards renew automatically if you continue to graduate studies at Sciences Po",
+      "Master’s: €18,500 tuition exemption per year for two years",
+      "Bachelor’s recipients keep the award during the third-year study abroad",
+    ],
+    howToApply: [
+      "Check you are a first-time applicant from outside the EU with a non-EU tax household.",
+      "Start the Sciences Po application. For foreign secondary school applicants, the scholarship deadline is 13 January 2027.",
+      "In the “Financial information” section, select the Émile Boutmy Scholarship. You cannot ask for it after admission.",
+      "Pay the application fee, which is mandatory unless you are exempted. Check the admissions site for exemptions.",
+      "Submit a complete file. Late requests are not accepted.",
+      "Results are published in April after the committee. Do not request deferral before you hear, because it forfeits any reapplication.",
+      "If you win, declare the award at administrative registration and upload your signed certificate.",
+    ],
+    about: [
+      "The Émile Boutmy Scholarship is Sciences Po’s own award for strong international students from outside the EU. Sciences Po, the Paris university for political and social sciences, uses it to draw talent from around the world to its bachelor’s and master’s programmes.",
+      "It is automatic in the sense that there is no separate form. You tick the scholarship in the financial section of your admission application, and only admitted students are reviewed. That makes your admission file your scholarship file.",
+      "For bachelor’s entry from a foreign secondary school, the deadline is 13 January 2027, with results in April. A bachelor’s award covers the first year and renews if you stay on for a master’s.",
     ],
   },
 
@@ -4014,56 +4069,121 @@ export const autoRequirements = {
     ],
   },
 
+  // Checked 2026-12-05 against each call’s official page.
   "ku-leuven-inspiring-the-outstanding-scholarship-2027-28": {
     eligibility: [
-      "You must apply to an eligible master’s programme at KU Leuven",
-      "You need excellent grades and strong potential, shown on your transcript",
-      "Your earlier degree must come from an institution outside Flanders",
-      "You must not already be enrolled at a Flemish university (one exception for some preparatory programmes)",
-      "You need to prove your English unless you studied in an English-taught programme in the UK, US, Ireland, Canada, Australia or New Zealand; the test must be taken before 15 January and results can be added later",
+      "You must apply to an eligible master’s or advanced master’s programme at KU Leuven",
+      "Open to all nationalities",
+      "You need excellent grades, shown on your transcript",
+      "Your previous degree must come from an institution outside Flanders",
+      "You must not be enrolled at a Flemish higher education institution, with one exception for some preparatory programmes",
+      "Non-native English speakers must prove English, unless they studied an English-taught programme in the UK, US, Ireland, Canada, Australia or New Zealand",
       "You cannot combine it with another full scholarship from KU Leuven, the Belgian government or the European Commission",
     ],
     documents: [
-      "A complete application for an eligible master’s programme, submitted by 15 January 2027 (23:59 CET)",
-      "KU Leuven Scholarships & Master Mind Candidacy Form, uploaded under the document type “Annexe”",
-      "English language test result, if you need one",
+      "A complete application for an eligible KU Leuven programme",
+      "KU Leuven Scholarships & Master Mind Candidacy Form, uploaded as an annex",
+      "Transcript of records showing your GPA",
+      "English proficiency certificate, if required (test taken before the deadline, results can follow later)",
+      "A one-minute motivational video, only if you are nominated",
+    ],
+    benefits: [
+      "Full tuition fee waiver, apart from an annual administration fee of about €140",
+      "Allowance of €13,200 per academic year",
+      "Lasts one year for a 60 ECTS master’s, or up to two years for a 120 ECTS master’s",
+      "One scholarship is available",
+    ],
+    howToApply: [
+      "Choose an eligible master’s programme and submit your complete application by 15 January 2027 (23:59 CET). Applications opened on 15 October 2026.",
+      "Upload the KU Leuven Scholarships & Master Mind Candidacy Form as an annex in your application.",
+      "Register your scholarship candidacy in the online registration tool before the same deadline.",
+      "Take any English test before the deadline. Results can be added later.",
+      "If nominated, you are told by 10 March 2027 and must send your one-minute motivational video by 16 March 2027.",
+      "Results appear on the KU Leuven website at the end of March 2027. Unsuccessful applicants are not contacted individually.",
+    ],
+    about: [
+      "KU Leuven, in Belgium, offers the Inspiring the Outstanding Scholarship to top international master’s students. One application covers it and the Master Mind, ASEAN, Africa, and Central and South America scholarships, and the regional ones depend on your nationality.",
+      "This is for applicants with an excellent academic record, a previous degree from outside Flanders, and clear motivation and leadership. Selection looks at grades, awards, experience and your overall profile.",
+      "You can’t apply separately. Submit your programme application and candidacy form by 15 January 2027, then watch for the nomination notice by 10 March. Competition is high, so prepare early.",
     ],
   },
 
+  // Checked 2026-12-05 against each call’s official page.
   "mads-vlisen-phd-scholarships-in-art-history-and-practice-based-artistic-research-2027": {
     eligibility: [
       "You need a master’s degree or equivalent before you apply",
-      "For practice-based research, you must show a strong, well-documented artistic or curatorial practice",
-      "Citizens of any country can apply, but the project must take place mainly in Denmark (more than half of it if you live outside Denmark)",
-      "You must be enrolled at a Danish or other doctorate-awarding institution and based at a Danish host institution; the host can also be a museum or art academy",
-      "You must enrol within one year of receiving the award",
-      "The project must not have started yet, and you can send only one application per call",
-      "Applications can be written in Danish or English",
+      "Practice-based applicants must show a significant, well-documented artistic or curatorial practice",
+      "You must be enrolled at a doctorate-awarding institution and anchored at a Danish host institution, which may be a museum or art academy",
+      "Citizens of all countries can apply, but the project must mainly take place in Denmark",
+      "If you live abroad, over 50% of the work must be in Denmark",
+      "You can send one application per call and one per project in art and art history per calendar year",
+      "The project must not have started",
     ],
     documents: [
-      "Online application with your project description",
-      "Hosting letter from the Danish host institution",
-      "Preliminary enrolment agreement with the institution that will award your PhD",
-      "Research plan showing that more than 50% of the project takes place in Denmark (only if you live outside Denmark)",
-      "Evidence of your artistic or curatorial practice (practice-based applicants only)",
+      "Online application through NORMA",
+      "Hosting letter from the host institution",
+      "Preliminary enrolment agreement with the doctorate-awarding institution",
+      "Research plan showing over 50% of the work in Denmark (only if you live outside Denmark)",
+      "Documentation of your artistic or curatorial practice (practice-based applicants)",
+    ],
+    benefits: [
+      "Up to DKK 3,080,000 per grant over three years",
+      "Covers salary, tuition, operating expenses, publication, conferences, travel and collaboration",
+      "Relocation costs for applicants from outside Denmark",
+      "Equipment for practice-based scholarships",
+      "Five scholarships: two in art history, two in practice-based art research, and one open award that cannot be applied for directly",
+    ],
+    howToApply: [
+      "Read the guidelines for applicants and pick the right call: art history or practice-based research.",
+      "Contact your university and host institution early, since some set earlier internal deadlines.",
+      "Get the hosting letter and a preliminary enrolment agreement.",
+      "Submit through the NORMA system, in Danish or English, before 2:00pm Copenhagen time on 14 January 2027.",
+      "Results are announced in April 2027.",
+      "You must enrol within one year of the award.",
+    ],
+    about: [
+      "The Novo Nordisk Foundation funds these PhD scholarships to build research in art history and practice-based artistic and curatorial research. The Committee on Research in Art and Art History assesses applications.",
+      "They are for master’s graduates ready to start a three-year doctorate anchored in Denmark. Practice-based applicants must have a strong body of artistic or curatorial work.",
+      "The call opened on 29 October 2026 and closes at 2:00pm Copenhagen time on 14 January 2027. Results come in April 2027, and the next call is in October 2027.",
     ],
   },
 
+  // Checked 2026-12-05 against each call’s official page.
   "mads-vlisen-postdoc-fellowships-2027": {
     eligibility: [
-      "You need a PhD or equivalent (a master’s plus substantial research activity); there is no limit on years since your PhD",
-      "If you have no PhD, you must show that your research matches PhD level; the fellowship starts only once the PhD is awarded",
-      "You must be linked to a university, museum or other knowledge institution in Denmark during the fellowship",
-      "If you live outside Denmark, more than half of the project must take place in Denmark",
-      "The project must not have started yet, and you can send only one application per call",
-      "Grants are for one person and cannot be shared",
+      "You need a PhD or equivalent, including a master’s with substantial research activity",
+      "There is no limit on years since your PhD",
+      "If your thesis is not approved by the deadline, a supervisor’s statement must reach the Foundation by 29 March 2027",
+      "You must be linked to a Danish university, museum or other knowledge institution during the fellowship",
+      "The project must mainly take place in Denmark, and over 50% of it if you live abroad",
+      "The project must not have started, and you can send one application per call",
+      "Grants are individual and cannot be shared",
+      "Citizens of all countries can apply",
     ],
     documents: [
-      "Online application with your project description",
+      "Online application through NORMA",
       "Hosting letter from the Danish host institution",
-      "Research plan showing that more than 50% of the project takes place in Denmark (only if you live outside Denmark)",
-      "Documentation that your research matches PhD level (only if you have no PhD)",
-      "Supervisor’s statement, due by 29 March 2027 (only if your PhD thesis is not yet approved by the deadline)",
+      "Detailed research plan showing over 50% of the work in Denmark (only if you live outside Denmark)",
+      "Documentation of substantial research activity (only if you have no PhD)",
+      "Supervisor’s statement, due by 29 March 2027 (only if your PhD is not yet approved)",
+    ],
+    benefits: [
+      "Up to DKK 2,220,000 per grant",
+      "Two years of funding",
+      "Up to five fellowships: two in art history, two in practice-based artistic or curatorial research, and one in art history and natural sciences",
+    ],
+    howToApply: [
+      "Read the guidelines for applicants and choose the right call: art history, practice-based research, or art history and natural sciences.",
+      "Contact your Danish host institution early. Some have internal deadlines before the Foundation’s.",
+      "Get the hosting letter from the host.",
+      "Submit through the Foundation’s NORMA system, in Danish or English, before 2:00pm Copenhagen time on 14 January 2027.",
+      "If your PhD is not yet approved, your supervisor’s statement must reach the Foundation by 29 March 2027.",
+      "Results are announced in May 2027.",
+    ],
+    about: [
+      "The Novo Nordisk Foundation funds the Mads Øvlisen Postdoc Fellowships to support research in art history and art. The programme is run by its committee on research in art and art history.",
+      "The calls are for researchers with a PhD or equivalent, or an established artistic or curatorial practice, who want two funded years based in Denmark. Applicants from abroad are welcome if most of the work happens in Denmark.",
+      "The call opened on 30 October 2026 and closes at 2:00pm Copenhagen time on 14 January 2027. Results come in May 2027.",
     ],
   },
 
@@ -4345,16 +4465,33 @@ export const autoRequirements = {
     ],
   },
 
+  // Checked 2026-12-05 against each call’s official page.
   "freedom-prize-2027-prix-liberte-nominate-a-freedom-fighter": {
     eligibility: [
-      "Open to young people aged 15 to 25, in France and abroad",
-      "You nominate a person or an organisation that fights for freedom; they can be famous or unknown",
-      "The nominee must have taken at least one concrete action in the last three years",
+      "You must be aged 15 to 25, in France or abroad",
+      "You enter as a group and propose a person or organisation of your choice",
+      "The nominee can be well known or unknown",
+      "The nominee must have taken at least one concrete action for freedom in the last three years",
       "You must be able to speak and write in French or English",
-      "Entries are made as a group",
     ],
     documents: [
-      "Online nomination form, submitted by 12 January 2027",
+      "Online nomination form submitted by your group, with your case for the person or organisation you nominate",
+    ],
+    benefits: [
+      "The 2026 winner received a trophy and a cheque for €25,000 at the ceremony in Caen. Check the 2027 call for the current amount",
+    ],
+    howToApply: [
+      "Form a group of young people aged 15 to 25.",
+      "Choose the person or organisation to nominate and gather evidence of their recent fight for freedom.",
+      "Submit your nomination on the Prix Liberté website by 12 January 2027.",
+      "An international jury of young people meets in Caen in February to choose three finalists.",
+      "The finalists go to an online vote from mid-March to mid-April.",
+      "The award ceremony is planned for 3 June 2027 in Caen.",
+    ],
+    about: [
+      "The Prix Liberté, or Freedom Prize, is run by the Normandy Region. It is judged by young people and honours people and organisations that fight for freedom.",
+      "It is for groups of 15 to 25 year olds, in France or abroad, who want to put a freedom fighter forward. The nominee can be famous or unknown, but must have taken a concrete action in the last three years.",
+      "Nominations close on 12 January 2027. A youth jury picks three finalists in February, an online vote follows from mid-March to mid-April, and the ceremony is planned for 3 June 2027.",
     ],
   },
 
@@ -4793,21 +4930,6 @@ export const autoRequirements = {
     ],
   },
 
-  'senss-esrc-student-led-studentships-2027-social-sciences-phd': {
-    eligibility: [
-      'You must meet ESRC academic and residence rules; home students are UK nationals or have settled or pre-settled status',
-      'International students can apply, but they may get at most 30% of awards',
-      'If you have already started a PhD, at least 50% of your study period must remain when the award starts',
-      'Awards last 3.5 to 4.5 years',
-      'You must name a main and a second supervisor',
-    ],
-    documents: [
-      'Online application through HEIApply (not the Word or PDF form)',
-      'Degree certificates or official award letters, as .doc, .docx, .pdf or .jpg files',
-      'Details of your undergraduate and master’s study, and whether you wrote a dissertation',
-      'Do not upload CVs, articles or reference letters; they are not read',
-    ],
-  },
 
   // Checked 2026-12-03 against each call’s official page.
 
@@ -6787,6 +6909,536 @@ export const autoRequirements = {
       "The University of Alberta offers two entrance awards for international undergraduates. The President’s International Distinction Scholarship is its top award for international students, worth up to CAN $120,000 over four years for 25 students each year.",
       "The International Leader Scholarship is worth up to CAN $15,000 and rewards well-rounded applicants with strong academics and leadership in school, community, activities or work. Both are for new first-year students on a student visa.",
       "You apply for admission first, then use one scholarship application for both awards. The deadline is 10 January and offers begin in early winter.",
+    ],
+  },
+
+  // Checked 2026-12-05 against each call’s official page.
+  "chinese-government-scholarship-high-level-graduate-program-csc-type-b-at-zhejiang-university-of-technology-2027": {
+    eligibility: [
+      "You must not be a Chinese citizen, and you must be in good physical and mental health",
+      "Master’s: a bachelor’s degree with excellent grades, and under 35",
+      "PhD: a master’s degree with excellent grades, and under 40",
+      "Chinese-taught programmes: HSK 5 with 180 or more, unless you have a Medium of Instruction Certificate from a Chinese university",
+      "English-taught programmes: TOEFL 75 or IELTS 6.0, unless you have a Medium of Instruction Certificate or are a native speaker",
+      "You must meet the academic requirements of your chosen school",
+    ],
+    documents: [
+      "Passport copy, valid beyond September 2027",
+      "Notarised highest diploma",
+      "Academic transcripts from undergraduate study onward",
+      "Language certificates (HSK, or IELTS/TOEFL)",
+      "Acceptance letter from a supervisor, stamped by the college (STEM majors)",
+      "Study plan of more than 1,000 characters or words (PhD plans must be signed by your Chinese supervisor)",
+      "Two recommendation letters from professors or associate professors",
+      "Artwork samples (art and design majors)",
+      "Guardian documents (applicants under 18)",
+      "Foreigner Physical Examination Form, valid for 6 months",
+      "Non-criminal record certificate, usually issued within 6 months",
+    ],
+    benefits: [
+      "Free tuition",
+      "Free dormitory or an accommodation subsidy",
+      "Living allowance of RMB 3,000 a month for master’s students",
+      "Living allowance of RMB 3,500 a month for PhD students",
+      "Comprehensive medical insurance of RMB 800 a year",
+    ],
+    howToApply: [
+      "Register on the ZJUT International Student Online Application System, choose the Master/Doctoral Program and the CSC High-Level Graduate program, and upload your materials by 10 January 2027.",
+      "If you are in a STEM field, get an acceptance letter from a supervisor first and have the college stamp it.",
+      "ZJUT reviews your file and arranges an interview. Successful applicants receive a Pre-admission Letter.",
+      "Complete the separate CSC online application on the Study in China site and upload the Pre-admission Letter and other required documents.",
+      "ZJUT evaluates applicants and sends its list of 5 recommended candidates to CSC.",
+      "CSC announces results, and ZJUT then sends admission notices. Study starts in September 2027. The page gives no result date.",
+    ],
+    about: [
+      "The Chinese Government Scholarship is managed by the China Scholarship Council. Zhejiang University of Technology offers it through its High-Level Graduate Program, a university-run route for master’s and PhD students.",
+      "It suits graduates who want a funded place in Hangzhou. The award covers tuition, housing or a housing subsidy, a monthly allowance and medical insurance. Master’s study lasts 2.5 to 3 years and PhD study lasts 4 years.",
+      "You apply twice: first to ZJUT, then to CSC after you receive a Pre-admission Letter. The ZJUT deadline is 10 January 2027 for the September 2027 intake. Book your notarisation and medical form early.",
+    ],
+  },
+
+  // Checked 2026-12-05 against each call’s official page.
+  "e-just-ticad9-scholarships-for-african-students-m-sc-and-ph-d-fall-2027": {
+    eligibility: [
+      "You must hold the nationality of an African country other than Egypt, with a current home address in Africa",
+      "You should preferably be a researcher or instructor, or expect to become one",
+      "You must not be serving in the military",
+      "You must meet E-JUST admission requirements and pass an academic interview and oral exam",
+      "Applicants who will return to their home institution need an endorsement from it",
+      "English: academic IELTS 6.5 for full-time students, with lower minimums for provisional students",
+    ],
+    documents: [
+      "Research proposal",
+      "Statement of purpose",
+      "Current CV",
+      "B.Sc. certificate and transcript, scanned on both sides",
+      "B.Sc. graduation project in full",
+      "M.Sc. certificate and transcript (Engineering and Computer Science & IT applicants only)",
+      "M.Sc. thesis, thesis abstract and thesis title statement (PhD applicants only)",
+      "Two academic recommendation letters",
+      "English proficiency evidence",
+      "Passport bio page, valid for at least two years from the application date",
+      "Formal photo, 4×6 cm, white background, taken in the last six months",
+      "Certificate of health on the E-JUST form",
+      "Security application on the E-JUST form",
+      "Endorsement letter if you are a teaching or research assistant, signed and stamped by your institution",
+      "Programme handbook excerpt from your bachelor’s institution (and M.Sc. institution for PhD applicants)",
+    ],
+    benefits: [
+      "Full tuition",
+      "A single room in the E-JUST dormitory",
+      "Monthly stipend (the page gives no amount)",
+      "Medical care",
+      "Round-trip international flights",
+      "PhD students may get a research visit to Japan of up to six months",
+      "20 places for M.Sc. and 22 for Ph.D.",
+    ],
+    howToApply: [
+      "Prepare scanned copies of every document. Anything not in English needs an official translation.",
+      "Apply online through the E-JUST eduportal between 8 November 2026 and 10 January 2027.",
+      "Ask two professors for recommendation letters, and an endorsement letter if you are a teaching or research assistant.",
+      "E-JUST screens your documents and announces the primary screening on 15 February 2027.",
+      "Accepted applicants sit an online interview and exams from 21 to 25 February 2027. Use a stable internet connection.",
+      "Results are emailed by 31 March 2027. Winners must submit originals certified by the Egyptian embassy by 29 April 2027.",
+      "Arrive in Egypt on 11 September 2027. An HIV test at a governmental hospital in Egypt is required, and lectures start on 19 September 2027.",
+    ],
+    about: [
+      "The Egypt-Japan University of Science and Technology runs the TICAD9 African Scholarship for science, technology and innovation. It is funded through cost sharing between E-JUST and JICA, and it brings African graduates to Egypt for M.Sc. and Ph.D. study.",
+      "It is aimed at nationals of African countries other than Egypt, especially people who are or will become researchers and instructors. There are 20 places for M.Sc. and 22 for Ph.D. The award covers tuition, housing, a stipend, medical care and flights.",
+      "Applications run from 8 November 2026 to 10 January 2027, with online interviews in late February and results by 31 March 2027. You pay for your own document preparation and visa costs, so start collecting papers now.",
+    ],
+  },
+
+  // Checked 2026-12-05 against each call’s official page.
+  "leakey-foundation-research-grants-spring-2027-cycle": {
+    eligibility: [
+      "Your research must relate to human origins and evolution",
+      "Priority areas are Miocene, Pliocene and Pleistocene paleoanthropology, primate research, and modern hunter-gatherer groups",
+      "You must be an advanced doctoral student (all but dissertation) or hold a PhD",
+      "Students not yet at candidacy may apply if they will advance before decisions are made",
+      "You must be affiliated with a university or museum, because grants are not made to individuals",
+      "No citizenship requirement",
+      "You may lead only one proposal per cycle, and past grantees must finish their reporting first",
+    ],
+    documents: [
+      "Completed application packet (the version ending in 26.1)",
+      "Online submission through the portal that matches your status: PhD candidate or PhD holder, new or resubmission",
+    ],
+    benefits: [
+      "Up to USD 20,000 for PhD candidates",
+      "Up to USD 30,000 for post-PhD researchers",
+      "Covers project-essential travel, fieldwork living costs, supplies and research assistance",
+      "Does not cover salary, tuition, equipment, conference travel, publication costs, child care or institutional overhead",
+    ],
+    howToApply: [
+      "Download the application packet ending in 26.1 from the Leakey Foundation grant page and read all instructions.",
+      "Check that your project fits the priority areas and that your institution can receive the grant.",
+      "Complete the packet and submit it through the online portal link for your status (PhD candidate or PhD holder, new or resubmission).",
+      "Submit by the Spring cycle deadline of 10 January. Confirm the year in the packet.",
+      "Decisions are sent in mid-May. If you have heard nothing by 1 June, contact grants@leakeyfoundation.org.",
+    ],
+    about: [
+      "The Leakey Foundation funds research on human origins and evolution. Its research grants support fieldwork and projects in paleoanthropology, primate studies and hunter-gatherer research, run in a spring and a fall cycle each year.",
+      "The grants are for advanced doctoral students and PhD holders attached to a university or museum, with no citizenship rule. PhD candidates can request up to USD 20,000 and post-PhD researchers up to USD 30,000.",
+      "The Spring cycle closes on 10 January, with decisions in mid-May. Resubmissions are allowed once only, so make your first proposal as strong as you can.",
+    ],
+  },
+
+  // Checked 2026-12-05 against each call’s official page.
+  "the-earth-prize-2027": {
+    eligibility: [
+      "You must be aged 13 to 19 during the competition",
+      "You must be in education, through a school, homeschool arrangement or other educational programme",
+      "You can enter alone or in a team of up to five students",
+      "Every team member must register individually",
+      "Minors need parental or guardian consent before they get Discord access or can take part",
+    ],
+    documents: [
+      "Earth Prize Blueprint, a seven-part framework that moves from validating the problem to pitching the solution on video",
+      "Parental or guardian consent for under-18s",
+    ],
+    benefits: [
+      "Seven Regional Winners each receive USD 10,000 to carry out their project",
+      "Total competition value of USD 100,000 or more",
+      "The public votes for a Global Winner among the seven Regional Winners",
+      "35 teams advance as Scholars",
+    ],
+    howToApply: [
+      "Register online through the onboarding page by 10 January 2027. Each team member registers separately.",
+      "Get parental or guardian consent if you are under 18, and join the Earth Foundation Community on Discord.",
+      "Team Lead creates the team in the Submissions Portal and invites the members.",
+      "Build and submit one Earth Prize Blueprint per team by 31 January 2027.",
+      "Blueprints are scored out of 25 across problem validation, proof of concept, solution quality, next steps, feasibility and communication.",
+      "Scholars are announced on 3 March 2027. Regional Winners are announced 3 to 9 May, public voting runs 10 to 23 May, and the awards ceremony is on 28 May 2027.",
+    ],
+    about: [
+      "The Earth Prize is a global competition for students aged 13 to 19 who want to tackle sustainability problems. Teams submit a Blueprint that shows the problem is real, proves the idea works and pitches it on video.",
+      "It is open to individuals and teams of up to five from any school or education setting. Seven Regional Winners each receive USD 10,000 to put their project into action, and the public picks the Global Winner.",
+      "Registration closes on 10 January 2027 and the Blueprint is due 31 January 2027. Thirty-five teams become Scholars on 3 March, so use the Discord mentoring early.",
+    ],
+  },
+
+  // Checked 2026-12-05 against each call’s official page.
+  "tim-david-prize-2027-royal-society-of-medicine-paediatrics": {
+    eligibility: [
+      "Open to medical students",
+      "Open to paediatric trainees (resident doctors)",
+      "Open to International Medical Graduates",
+    ],
+    documents: [
+      "Your entry, submitted through the Apply here link on the RSM prizes page (the page gives no format or length)",
+    ],
+    benefits: [
+      "1st prize: GBP 250 plus one year of RSM membership",
+      "2nd prize: GBP 150",
+      "3rd prize: GBP 100",
+    ],
+    howToApply: [
+      "Open the RSM Prizes for Students page and find the Tim David Prize 2027.",
+      "Use the Apply here link and enter by 11:59pm on Sunday 10 January 2027.",
+      "Check the RSM guidance for the entry format, since the page does not state it.",
+      "If you win, claim your prize before 30 September of the academic year in which you gained it.",
+    ],
+    about: [
+      "The Tim David Prize is awarded by the Paediatrics and Child Health Section of the Royal Society of Medicine. It recognises early-career work in child health from people still in training.",
+      "It is open to medical students, paediatric trainees and International Medical Graduates. First prize is GBP 250 with a year of RSM membership, second is GBP 150 and third is GBP 100.",
+      "The 2027 deadline is 11:59pm on Sunday 10 January 2027. Read the RSM entry guidance before you start, as the format is set there.",
+    ],
+  },
+
+  // Checked 2026-12-05 against each call’s official page.
+  "deai-erasmus-mundus-joint-master-in-data-engineering-and-artificial-intelligence-2027-29": {
+    eligibility: [
+      "A bachelor’s degree (180 ECTS) from a university listed in WHED or the Times Higher Education, ARWU or QS rankings",
+      "Final-year bachelor students may apply before they have their diploma",
+      "English at CEFR B2, for example IELTS Academic 5.5 or TOEFL iBT 72",
+      "Applicants who held an Erasmus Mundus Joint Master scholarship before cannot get a full DEAI scholarship",
+      "One nationality can make up no more than 10% of selected applicants",
+    ],
+    documents: [
+      "Completed online application form",
+      "Cover letter",
+      "Reference letters, uploaded by the stated deadline",
+      "English proficiency certificate",
+      "Proof of bachelor’s degree (required for self-funded and partial grant applicants)",
+      "Financial guarantor documents (self-funded applicants who need a student visa)",
+    ],
+    benefits: [
+      "Full scholarship: participation costs covered plus EUR 1,400 a month for up to 24 months",
+      "Partial scholarship: tuition and participation costs covered, with no monthly allowance",
+      "Self-funded tuition: EUR 4,500 a year for programme-country students and EUR 9,000 a year for partner-country students",
+    ],
+    howToApply: [
+      "Open the DEAI online application, which opens on 20 October 2026 for the grant period.",
+      "Fill in the form and upload your cover letter, English certificate and degree details.",
+      "Enter your referees so they can upload reference letters.",
+      "Submit by 11:00 UTC on 11 January 2027. The deadline is strict.",
+      "Make sure reference letters arrive by 18 January 2027.",
+      "A joint committee scores and ranks applicants, and the selected list goes to the European Commission for approval. The page gives no final result date.",
+      "Self-funded and partial grant applications open on 1 March 2027, with deadlines of 15 May for non-EU and 30 May for EU applicants.",
+    ],
+    about: [
+      "DEAI is an Erasmus Mundus Joint Master in Data Engineering and Artificial Intelligence, coordinated at the Université libre de Bruxelles. Students study at several partner universities and earn a joint degree.",
+      "It suits bachelor’s graduates with strong computer science or IT backgrounds. Scoring looks at your share of computer science credits, grades, other studies, professional IT or BI experience, your cover letter and your references.",
+      "The grant round for the 2027 to 2029 intake closes on 11 January 2027 at 11:00 UTC, with reference letters due 18 January. Brief your referees early so they upload on time.",
+    ],
+  },
+
+  // Checked 2026-12-05 against each call’s official page.
+  "senss-esrc-student-led-studentships-2027-social-sciences-phd": {
+    eligibility: [
+      "Your research topic must fall within one of the six SENSS themes",
+      "You need a supervisor at one of the eight partner universities",
+      "Graduates with an undergraduate degree, or equivalent professional experience, are encouraged to apply",
+      "Applicants from under-represented backgrounds are especially encouraged",
+      "A ring-fenced award is available for an asylum seeker or refugee",
+      "Home students should complete the equal opportunities form",
+    ],
+    documents: [
+      "Application for a place at your chosen SENSS university, made with your proposed supervisor",
+      "Online SENSS application on HEIApply (do not use the example form)",
+      "Letter of support from a collaborative partner, if your proposal has one",
+      "Applicant guidance notes, which you must read before drafting",
+    ],
+    benefits: [
+      "Fully funded studentship starting in October 2027 (the page gives no amounts)",
+      "Applicants with only an undergraduate degree get support for a master’s as well as the PhD",
+    ],
+    howToApply: [
+      "Find a supervisor through your university’s SENSS Operational Lead, staff directories or Google Scholar.",
+      "Contact the supervisor before you start your application.",
+      "Apply for a place at your chosen SENSS university.",
+      "Submit your SENSS funding application through the Apply link on the SENSS page (HEIApply) by 12pm GMT on Monday 11 January 2027. Your home university may set an earlier deadline.",
+      "Your university assesses it, then the SENSS Thematic panel ranks it, and the SENSS Management Board makes final awards.",
+      "You are told by mid-April 2027 whether you have won a studentship.",
+    ],
+    about: [
+      "SENSS is the Economic and Social Research Council funded Doctoral Training Partnership for social sciences in the South East of England. Its student-led competition funds PhDs that applicants design themselves.",
+      "You need a topic that fits one of six themes and a supervisor at one of eight partner universities. Graduates who hold only an undergraduate degree can apply, and they are funded for a master’s too.",
+      "The deadline is 12pm GMT on 11 January 2027, and your own university may ask for an earlier date. Results come by mid-April 2027.",
+    ],
+  },
+
+  // Checked 2026-12-05 against each call’s official page.
+  "fisher-family-summer-fellows-program-2027-stanford-cddrl-formerly-draper-hills": {
+    eligibility: [
+      "You are a mid-career practitioner, typically with at least 10 to 12 years of experience",
+      "You work in democracy, development or the rule of law, in a leadership role. The programme is for practitioners, not academics",
+      "You are a citizen of, and live in, a country where democracy is not well established",
+      "Applicants from the U.S., Canada, Australia, Japan and EU member states are not accepted. Exceptions may be made for people living abroad because of war or conflict",
+      "You are at least 28 years old at the start of the programme",
+      "You are not enrolled in a full-time degree programme",
+      "You have strong written and spoken English",
+      "You can attend the whole programme, 18 July to 6 August 2027",
+    ],
+    documents: [
+      "Applicant, academic and career, and financial information in the online form",
+      "CV in English, 1 to 3 pages, .doc or .pdf, under 10 MB",
+      "Nine essay answers of about 150 words each, plus a proposed TED-style talk title and description",
+      "Video elevator pitch of 2 minutes or less, MP4 or MOV, under 250 MB, titled with your full name",
+      "English language proficiency section",
+      "Personal certification",
+      "Two or three letters of recommendation, at least one from your current supervisor, on official letterhead, in English, .doc or .pdf",
+    ],
+    benefits: [
+      "Accommodation, meals and local transportation during the programme are covered by Stanford",
+      "A limited travel fund is available for those who cannot afford airfare or need partial support. Priority goes to need and to very high fares",
+    ],
+    howToApply: [
+      "Create an account on the SlideRoom portal and start the application. It autosaves, but you cannot edit it after you submit.",
+      "Fill in your applicant, academic and career, and financial information.",
+      "Upload your CV and write the nine essay answers and your talk title and description.",
+      "Record and upload your elevator pitch video.",
+      "Ask two or three referees to send letters of recommendation, including one from your current supervisor. Applications with fewer than two letters are not reviewed.",
+      "Submit everything, letters included, by 11:59 pm PST on Tuesday 12 January 2027.",
+      "Selection is announced by April 2027. Do not email about your status before then. You pay your own airfare to California.",
+    ],
+    about: [
+      "The Fisher Family Summer Fellows Program is run by Stanford’s Center on Democracy, Development and the Rule of Law, part of the Freeman Spogli Institute for International Studies. It takes about 25 to 30 mid-career practitioners each year.",
+      "It is for leaders working on democracy, development and the rule of law in countries where democracy is not well established. You spend three weeks at Stanford, from 18 July to 6 August 2027, and must attend all of it.",
+      "Applications close at 11:59 pm PST on 12 January 2027, with all letters due by then. Selection is announced by April 2027. Stanford covers housing, meals and local transport, but you pay your own airfare.",
+    ],
+  },
+
+  // Checked 2026-12-05 against each call’s official page.
+  "saba-international-development-grant-2027": {
+    eligibility: [
+      "You must be formally affiliated with a university or institution",
+      "You must not currently hold a SABA International Development Grant",
+      "Coordinators and faculty of ABAI-recognised or accredited international programmes can apply",
+      "People aiming to develop an ABAI-recognised or accredited programme can apply if they meet the programme requirements",
+      "Projects should build lasting systems or infrastructure, not one-time events",
+      "One-time workshops, for-profit events, stipends, admin support and refreshments are not funded",
+    ],
+    documents: [
+      "Online application form",
+      "Detailed itemised budget statement",
+      "After an award: a short report on how funds were used, with an expenditure outline, due 1 April of the following year",
+    ],
+    benefits: [
+      "Awards of US$1,000 to US$5,000",
+      "Up to 10 grants a year",
+      "The top-scoring non-US winner may receive up to US$1,000 more to present at the annual convention, paid after attending and presenting",
+    ],
+    howToApply: [
+      "Read the grant priorities. The board favours lasting, systems-level projects that strengthen behaviour analysis in a region.",
+      "Plan a budget that itemises every expense and avoids ineligible costs.",
+      "Complete the online form through “Apply Now” on the SABA grant page before 13 January 2027.",
+      "The SABA Board of Directors reviews all applications.",
+      "Applicants are notified in June 2027.",
+      "Winners send a short spending report by 1 April of the following year.",
+    ],
+    about: [
+      "The Society for the Advancement of Behavior Analysis (SABA) funds this grant to grow behaviour analysis around the world, especially where people and organisations lack resources. It is administered with the Association for Behavior Analysis International.",
+      "It suits people with a university or institutional base who want to build programmes, training or research capacity in their own region. Projects that leave lasting infrastructure rank above single events.",
+      "Each award is US$1,000 to US$5,000, and up to ten are made a year. The deadline is 13 January 2027, and you will hear in June 2027.",
+    ],
+  },
+
+  // Checked 2026-12-05 against each call’s official page.
+  "mrc-capacity-building-clinical-research-training-fellowship-january-2027-round": {
+    eligibility: [
+      "You must be a registered healthcare professional, such as a nurse, midwife, pharmacist, doctor, dentist, vet or clinical psychologist",
+      "You need a PhD or equivalent, usually awarded five or more years ago",
+      "You should have done no substantial academic research since your PhD",
+      "You must be at a suitable point in clinical training, with clear plans to finish specialty training",
+      "You need the support of an eligible UK research organisation and plan to stay clinically active in the UK",
+      "Doctors are expected to have completed MRCP exams or equivalent",
+      "International applicants must be registered with a UK regulator such as the GMC or HCPC, or plan to be by the start date",
+      "You cannot apply if you applied for an MRC fellowship in the last year or twice before",
+    ],
+    documents: [
+      "Summary in plain English (550 words)",
+      "Vision (750 words)",
+      "Approach with a Gantt chart or diagram (2,800 words)",
+      "Reproducibility and statistical design (500 words)",
+      "Applicant capability in R4RI format (2,000 words)",
+      "Career history (450 words), clinical activities and training (500 words), and career development (1,000 words)",
+      "PhD details (75 words)",
+      "Sponsor statements and mentor statements",
+      "Host organisation support statement from the head of department (1,000 words)",
+      "Resources and costs (1,000 words)",
+      "Data management and sharing plan following the MRC template",
+      "Facilities (250 words)",
+      "Ethics and RRI, animal, GMO and human participation sections, as they apply",
+      "Project partner letters of support as one PDF, if relevant",
+      "Related applications and joint funder details, if relevant",
+    ],
+    benefits: [
+      "MRC funds 80% of full economic cost and 100% of permitted exceptions",
+      "No funding cap, but costs must be justified",
+      "Covers your salary, research consumables, equipment, travel, training, data costs and NHS research costs where relevant",
+      "Usually three years, never less than two, and up to four for patient-oriented projects",
+      "Up to two clinical sessions a week, or four for craft specialties",
+      "Up to 12 months can be spent at a second organisation, overseas or in industry",
+      "Joint funding is available with some charities and royal colleges",
+    ],
+    howToApply: [
+      "Check the eligibility rules and secure a UK host organisation and its research office.",
+      "Start the application on the UKRI Funding Service. Je-S is not used.",
+      "Fill in every section with the word limits, and add sponsor, mentor and head of department statements as text.",
+      "Your research office checks and submits it. Only the lead organisation can submit, and it cannot be changed afterwards.",
+      "The call closes at 4:00pm UK time on 13 January 2027. Late applications are not accepted.",
+      "An eligibility check takes about four weeks. Shortlisted applicants are interviewed in 20 to 25 minutes, expected 30 June to 1 July 2027.",
+      "Fellowships start between October 2027 and January 2028.",
+    ],
+    about: [
+      "The Medical Research Council, part of UKRI, runs this fellowship to train clinicians who combine patient care with research. It is for healthcare professionals who already hold a PhD and now want to build a research career alongside clinical practice.",
+      "What sets it apart is that there is no funding cap and you can keep clinical time. Costs must still be justified and offer value for money.",
+      "The call opened on 21 October 2026 and closes at 4:00pm UK time on 13 January 2027. Interviews are expected on 30 June and 1 July 2027.",
+    ],
+  },
+
+  // Checked 2026-12-05 against each call’s official page.
+  "simons-foundation-fellows-to-faculty-award-2027-autism-neuroscience": {
+    eligibility: [
+      "You must hold a PhD, MD, MD/PhD or equivalent doctoral degree",
+      "You must be in a non-independent, mentored position such as a postdoc",
+      "You must not have accepted a tenure-track or equivalent offer before award notification",
+      "You must not hold substantial PI-level funding such as an NIH R01 or a SFARI Pilot Award",
+      "You must not hold other career development awards for transition to independence",
+      "You can apply for no more than two years across this programme and its predecessors",
+      "No citizenship requirement",
+      "Simons Foundation and Flatiron Institute employees cannot apply",
+    ],
+    documents: [
+      "Proposal narrative, up to 5 pages, on the SAM template",
+      "Graphical abstract, up to 1 page",
+      "Biosketch, up to 5 pages, plus a link to your publication list",
+      "Personal statement, up to 1 page",
+      "Optional note of up to 100 words on an atypical training path",
+      "Mentored training confirmation letter from your institution",
+      "Three confidential letters of reference, at least one from your current scientific mentor",
+      "Budget for the two-year postdoctoral award",
+      "Current and pending funding report",
+      "Generative AI disclosure and affiliation disclosure",
+      "Statement of changes (SFARI resubmissions only)",
+      "Signing official and financial officer details",
+    ],
+    benefits: [
+      "Faculty Research Award of US$200,000 a year for 3 years (US$600,000), including 20% indirect costs",
+      "Optional Postdoctoral Award of US$110,000 a year for up to 2 years, from 1 September 2027",
+      "The postdoctoral award includes an US$85,000 stipend, US$10,000 career development allowance and US$15,000 for health insurance and benefits",
+      "The faculty award must be activated within 12 months of starting your faculty position",
+    ],
+    howToApply: [
+      "Choose your area: SFARI, SCPAB or SCENE. Each area needs its own tailored application.",
+      "Create an account in the Simons Award Manager (SAM) and click “Create Application” for that area.",
+      "Complete the proposal tab, contacts, budget, and publications and funding sections.",
+      "Invite three referees in SAM. They must accept, then upload their PDF letters before the deadline.",
+      "Click “Send for Sign-off”. Your signing official then submits it. Contact them early.",
+      "The deadline is 12:00 noon Eastern Time on 13 January 2027. Submission is impossible afterwards.",
+      "Interviews run from 14 May to 16 June 2027 depending on area. Decisions come in early to mid-July, and awards start on 1 September 2027.",
+    ],
+    about: [
+      "The Simons Foundation runs the Fellows-to-Faculty Award to help autism and neuroscience postdocs become independent faculty. It is offered through three programmes: SFARI, SCPAB and SCENE. The note says this is the last call for SCPAB.",
+      "The award is built like a faculty job application. You describe your future lab, not a three-year project, and show you are ready to run one. It pairs a postdoctoral award with a larger faculty research award.",
+      "The deadline is noon Eastern Time on 13 January 2027. Interviews are in May and June 2027, and decisions follow in early to mid-July.",
+    ],
+  },
+
+  // Checked 2026-12-05 against each call’s official page.
+  "geneva-graduate-institute-master-s-financial-aid-2027-28": {
+    eligibility: [
+      "Awards are based on academic excellence, financial need and available funds",
+      "You must apply for aid in the January round, together with your master’s admission application",
+      "You need a bachelor’s degree from an accredited university, held or awarded before enrolment",
+      "Admission decisions are made without regard to financial information",
+      "Stipend holders must live in Switzerland or neighbouring France",
+      "Income above CHF 32,000 in the academic year may reduce your aid",
+    ],
+    documents: [
+      "Online master’s application with the financial aid request",
+      "Proof of income, tax statements and bank statements",
+      "Other relevant financial documents",
+      "External scholarship offers, if you have any",
+      "Transcripts and degree certificates",
+      "Two or three referees, preferably academic (at least two letters are required)",
+      "Motivation letter",
+      "CV of one to two pages",
+      "English proficiency at CEFR C1 or higher, such as IELTS 7.0 or TOEFL iBT 100+",
+    ],
+    benefits: [
+      "Full or partial scholarship of up to CHF 20,000, for two years",
+      "And/or a tuition reduction",
+      "Stipends are paid monthly, and reductions are applied to your student account",
+      "Master’s tuition is CHF 5,000 a year for Swiss residents and CHF 8,000 for non-residents",
+    ],
+    howToApply: [
+      "Plan to apply in the January round. Master’s financial aid cannot be requested later.",
+      "Submit your master’s application online by the deadline, 14 January 2027, with a CHF 100 fee. The aid section of the site gives 15 January, so confirm with the Admission Office.",
+      "Request financial aid in the same application and upload your financial documents as PDFs.",
+      "Referee letters are due one week later, on 21 January 2027. Upload all files online, not by email or post.",
+      "Report any external scholarships. Do not contact donors or foundations yourself.",
+      "The aid decision usually arrives with your admission letter, and it is final.",
+      "For the second year, apply for renewal in April and May.",
+    ],
+    about: [
+      "The Geneva Graduate Institute offers master’s financial aid to students in international affairs and development. It is awarded for academic excellence and financial need, and it is decided together with your admission.",
+      "You do not fill in a separate scholarship form. Aid is requested inside the master’s application, and only the January round counts. Admission staff decide on merit without looking at your finances first.",
+      "Awards go up to CHF 20,000 for two years, and the main deadline for September 2027 entry is 14 January 2027.",
+    ],
+  },
+
+  // Checked 2026-12-05 against each call’s official page.
+  "mipdal-erasmus-mundus-joint-master-in-intellectual-property-and-data-law-2027-28": {
+    eligibility: [
+      "You need a law degree of at least 240 ECTS (four years), or a law-related degree with at least 50% law courses",
+      "Final-year students can apply if 80% of their credits are already proven, and get a conditional offer",
+      "You should be a top student, roughly equal to UK upper second class honours",
+      "The two countries where you study must differ from your country of residence when you enrol",
+      "You need English at C1 for the English-taught tracks (B2+ only in exceptional cases), with a certificate under two years old at the start of studies",
+      "Native speakers and graduates from listed English-, Spanish- or French-speaking countries are exempt from language proof",
+      "Only applications complete by 15 January 2027 are considered for Erasmus Mundus scholarships",
+    ],
+    documents: [
+      "CV (Europass format recommended)",
+      "Copy of your ID card",
+      "Degree certificates for all university studies",
+      "Officially certified transcript with an official English translation",
+      "Officially certified language certificate",
+      "Statement of Purpose",
+      "Academic reference letter on institutional letterhead (a professional reference if you left university at least three years ago)",
+    ],
+    benefits: [
+      "Erasmus Mundus scholarships cover tuition and a monthly living allowance",
+      "Up to 12 scholarships a year, and up to 60 over five years",
+      "Scholarship holders do not pay the second-semester top-up fee at QMUL (£20,050) or Exeter (£12,000)",
+      "Self-funded fees are €9,990 a year for EU and UK students and €11,990 for non-European students",
+    ],
+    howToApply: [
+      "Check the language and degree rules on the MIPDaL admission page, and join an online admission clinic (4 January 2027, 3:00 pm CET) if you have questions.",
+      "Create your account on the MIPDaL application portal at application.mipdal.eu.",
+      "Upload all documents as PDFs, including your Statement of Purpose and one reference letter. Templates are optional.",
+      "Submit a complete application by 15 January 2027 to be considered for a scholarship. Incomplete files are not evaluated.",
+      "Applications without a scholarship request close on 15 March 2027, and late ones on 15 June 2027.",
+      "If accepted, pay the non-refundable €700 first instalment (self-funded students), with the balance due 31 July.",
+      "Check the portal or contact the coordinator for interview and result dates, which the page does not state.",
+    ],
+    about: [
+      "MIPDaL is an Erasmus Mundus Joint Master in Intellectual Property and Data Law, taught across several European universities. It trains lawyers for a field that sits between innovation, technology and data protection.",
+      "It suits law graduates with strong grades who are ready to study in two different countries. The programme uses a portal-based application, and only complete files are passed on for review.",
+      "Competition for scholarships is intense, with 541 applications for the 2026/2027 intake. The scholarship deadline is 15 January 2027. Later rounds exist, but they carry no scholarship.",
     ],
   },
 
