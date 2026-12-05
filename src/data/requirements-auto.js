@@ -2692,7 +2692,26 @@ export const autoRequirements = {
     ],
   },
 
+  // Checked 2026-12-05 against each call’s official page.
   'uncitral-60th-anniversary-global-essay-competition': {
+    benefits: [
+      "The ten winning authors, ideally two from each regional group, are invited to present their essays at the UNCITRAL Commission session in Vienna in June or July 2027",
+      "Winning essays are published as part of the UNCITRAL 60 documentation",
+      "A visiting scholarship at the UNCITRAL secretariat is offered to winners",
+      "For co-authored winners, all co-authors are invited to present, but travel support goes to only one author",
+    ],
+    howToApply: [
+      "Write an essay of up to 10,000 words (body text and footnotes; the bibliography is not counted), in any of the six UN official languages. Follow the UN Editorial Manual for footnotes and references.",
+      "Add an abstract of up to 300 words in English or French. Send both the essay and the abstract as Microsoft Word files.",
+      "Get an endorsement from a university or recognised research institution. One endorsement is enough, even for co-authors from several institutions.",
+      "Email your submission to uncitral60@un.org with the subject line “Global Essay Competition”.",
+      "Send it before 31 December 2026. Published and unpublished work are both accepted, authors keep their copyright, and winners sign a licence that lets UNCITRAL publish the essay.",
+    ],
+    about: [
+      "The UNCITRAL 60 Global Essay Competition marks the 60th anniversary of the United Nations Commission on International Trade Law. It asks researchers to write about UNCITRAL’s role in international trade law, from its foundations to the frontiers it faces now.",
+      "It is open to researchers from all disciplines at any career stage who are interested in international trade law. Students must be enrolled in, or have completed, a research-focused master’s or PhD in law. Entries must be endorsed by a university or recognised research institution.",
+      "The ten winners are invited to present at the UNCITRAL Commission session in Vienna in June or July 2027, their essays are published, and a visiting scholarship at the UNCITRAL secretariat is offered. Entries close on 31 December 2026.",
+    ],
     eligibility: [
       "Researchers from all subjects and career stages can enter",
       "Students must be enrolled in, or have finished, a research-based master’s or PhD programme in law",
@@ -2801,7 +2820,27 @@ export const autoRequirements = {
     ],
   },
 
+  // Checked 2026-12-05 against each call’s official page.
   'nus-medicine-graduate-studies-award-phd-august-2027-intake': {
+    benefits: [
+      "Monthly stipend for up to 4 years: S$3,000 for international students (S$3,400 for Singapore PRs, S$3,800 for Singapore citizens)",
+      "Additional monthly allowance of S$800 for international students (S$900 for PRs, S$1,000 for citizens)",
+      "Tuition covered",
+      "One-time research allowance after you pass the Qualifying Examination in year 2",
+      "One-off air travel allowance of up to S$750 and a one-off settling-in allowance of S$1,000 for international students",
+    ],
+    howToApply: [
+      "Apply for a full-time PhD in a graduate research programme at NUS Medicine through the GradApp online application, with your supporting documents. Hard copies are not needed.",
+      "Submit your application by the 31 December deadline for the August (Semester 1) intake; late applications are considered for the next intake.",
+      "You need First Class Honours or the highest distinction (or equivalent) and must be eligible for the Ministry of Education subsidy.",
+      "NUS Medicine’s admission committee shortlists and picks up to 10 top candidates a year for the award from its admission applicants.",
+      "If you win, you may not take a job or hold another scholarship without approval.",
+    ],
+    about: [
+      "The NUS Medicine Graduate Studies Award is a PhD award from the Yong Loo Lin School of Medicine at the National University of Singapore. It is for top candidates admitted to a full-time graduate research programme at NUS Medicine.",
+      "Applicants need at least First Class Honours or the highest distinction, or an equivalent, and must have been offered admission. The admission committee picks up to 10 top candidates each year, and the award lasts at most four years.",
+      "For international students the base stipend is S$3,000 a month, plus an additional S$800 a month, with tuition covered. The deadline for the August intake is 31 December, and late applications move to the next intake.",
+    ],
     eligibility: [
       "You hold an undergraduate degree with First Class Honours or Highest Distinction, or equivalent",
       "You get an offer to a full-time research programme at NUS Medicine",
@@ -2995,7 +3034,23 @@ export const autoRequirements = {
       "TOEFL score, if required",
     ],
   },
+  // Checked 2026-12-05 against each call’s official page.
   'gef-small-grants-programme-ethiopia-op8-tranche-2-call-for-proposals': {
+    benefits: [
+      "Grants of up to US$75,000 per project, set according to the implementing organisation’s capacity",
+    ],
+    howToApply: [
+      "Check that your organisation is a locally registered not-for-profit with strong capacity to run an SGP grant project.",
+      "Choose a project that fits a GEF thematic area: biodiversity, land degradation, forest management, climate change, or chemicals and waste. The notice names priority landscapes in Oromia, Sidama and Central Ethiopia.",
+      "Prepare the proposal using the OP8 project proposal template on the UNDP Ethiopia website, including a rough budget for your activities.",
+      "Submit it to UNDP Ethiopia’s GEF Small Grants Programme by 31 December 2026.",
+      "Questions go to the National Coordinator, Dejene Biru, at Dejene.biru@undp.org.",
+    ],
+    about: [
+      "The GEF Small Grants Programme is run by UNDP on behalf of the Global Environment Facility. In Ethiopia, the Tranche 2 call under the eighth operational phase (OP8) funds community and civil-society projects through the SGP CORE fund.",
+      "It is open to locally registered not-for-profit organisations. Projects should address GEF thematic areas: biodiversity, land degradation, forest management, climate change, and chemicals and waste, with priority landscapes in Oromia, Sidama and Central Ethiopia.",
+      "The maximum grant is US$75,000 per project, depending on the capacity of the organisation. The submission deadline is 31 December 2026, and applicants are asked to include a rough budget for their activities.",
+    ],
     eligibility: [
       "Only not-for-profit groups can apply: locally registered NGOs, CSOs and CBOs",
       "You must show strong capacity to run a small grant project",
@@ -3437,7 +3492,21 @@ export const autoRequirements = {
     ],
   },
 
+  // Checked 2026-12-05 against each call’s official page.
   'imperial-aeronautics-phd-studentships-2027-admissions-round': {
+    howToApply: [
+      "Choose up to two PhD projects for this academic year. The limit of two includes projects in other departments and the Doctoral Programme in Sustainable Aviation.",
+      "Apply through My Imperial. Select “Aeronautics Research (PhD)” as the programme and “Aero” as the research group, and pick an entry term of Autumn or Spring 2027/8.",
+      "Upload your CV, personal statement and transcripts, and give contact details for two referees.",
+      "Submit by 23:59 UK time on 4 January 2027. Late applications cannot be accepted under any circumstances.",
+      "Make sure both references arrive by 23:59 UK time on 5 February 2027, because applications without references by then are rejected.",
+      "Shortlisting and interviews are expected between 11 January and 5 March 2027, with results in the week of 8 March 2027.",
+    ],
+    about: [
+      "The Department of Aeronautics at Imperial College London offers ten PhD studentships in its 2026–27 admissions round, for study starting in 2027/28. Each studentship is attached to a research project in the department.",
+      "Studentships can start between 1 August 2027 and 1 July 2028 and run for 3.5 years. Applicants can apply for no more than two PhD projects in the academic year, counting projects in other departments and the Doctoral Programme in Sustainable Aviation.",
+      "The deadline is 23:59 UK time on 4 January 2027, with no late applications. References must be in by 5 February 2027, interviews run from 11 January to 5 March, and results are due in the week of 8 March 2027.",
+    ],
     eligibility: [
       "You normally need a good 2:1 or a first-class degree from a UK university, or an equivalent from elsewhere",
       "Each project lists its own minimum, for example a first-class MEng/MSci in engineering, maths, physics or a related subject",
@@ -3592,7 +3661,20 @@ export const autoRequirements = {
     ],
   },
 
+  // Checked 2026-12-05 against each call’s official page.
   'oxford-skoll-scholarship-for-social-entrepreneurship-oxford-mba-2027-28': {
+    howToApply: [
+      "Apply for the Oxford MBA 2027–28 through the Saïd Business School application. There is no separate Skoll application.",
+      "Write the Skoll scholarship essay, which sits in the Funding section of the MBA application form.",
+      "Submit your complete MBA application and Skoll essay by the Stage 4 deadline of 6 January 2027, which is the cut-off to be considered for University scholarships.",
+      "Wait for final shortlisting in late March 2027.",
+      "Shortlisted candidates are invited to interview in April or May.",
+    ],
+    about: [
+      "The Skoll Scholarship for Social Entrepreneurship is offered by the Skoll Centre at Oxford’s Saïd Business School. It supports MBA students who want to use business to solve social and environmental problems. Up to four scholarships are awarded.",
+      "Awards go to candidates with a strong track record in social entrepreneurship who plan to keep creating social impact after the programme. You do not fill in a separate form: you apply for the Oxford MBA and answer the Skoll essay in the Funding section of the application.",
+      "For the 2027–28 cohort, apply by the Stage 4 deadline of 6 January 2027 to be considered for University scholarships. Final shortlisting takes place in late March, and interviews follow in April or May.",
+    ],
     eligibility: [
       "You need a proven record in social entrepreneurship and plan to keep creating social impact after the MBA",
       "You must apply to the Oxford MBA, which needs an undergraduate degree and about two years of full-time work experience",
@@ -5666,6 +5748,85 @@ export const autoRequirements = {
       "The Gates Cambridge Scholarship is a full-cost postgraduate scholarship at the University of Cambridge, funded by the Bill & Melinda Gates Foundation. It is for outstanding applicants from outside the UK who want to study full-time for a postgraduate degree at Cambridge and improve the lives of others.",
       "This page covers the international round, which is for applicants who do not qualify for the earlier US-resident round and is aligned with Cambridge’s postgraduate funding competition. There is no separate scholarship form: you apply for your course and complete the funding sections.",
       "Applications opened on 11 September 2026. The deadline is usually 8 December 2026 or 6 January 2027, depending on your course. You hear the outcome by 8 March 2027, and scholarships are offered by early April.",
+    ],
+  },
+
+  // Checked 2026-12-05 against each call’s official page.
+  "saste-grant-5th-call-for-sub-saharan-african-postdocs-research-stay-in-austria": {
+    documents: [
+      "Application prepared as set out in the call guidelines (SASTE_5th_Call_2026.pdf)",
+      "Confirmation from your home institution, including your contract details and that your contract continues for at least 2 more years after the stay",
+      "Confirmation from the Austrian host institution and supervisor that they accept you and will provide the resources for your research",
+    ],
+    howToApply: [
+      "Download the call guidelines (SASTE_5th_Call_2026.pdf) from the Africa-UniNet page and check you meet every condition, including your age, your post-doctoral experience of 3 to 7 years and your field.",
+      "Find an Austrian host institution and supervisor who will accept you and commit resources to your project.",
+      "Ask your home institution to confirm your contract, which must run at least 2 more years after your stay.",
+      "Prepare a project with high relevance for sustainable development in Sub-Saharan Africa and a good chance of leading to new products, processes, services or better living conditions. Using digitalisation or AI is welcomed.",
+      "Send your application by 31 December 2026. Questions go to Africa-UniNet’s president, Univ. Prof. Hubert Hasenauer, at hubert.hasenauer@boku.ac.at.",
+    ],
+    about: [
+      "The SASTE grant (Supporting African Science and Tertiary Education) is run by Africa-UniNet, the network of Austrian and African universities. It pays for post-doctoral scientists from Sub-Saharan Africa to carry out a research stay at an Austrian university or research institution. The 5th call is open until 31 December 2026.",
+      "It is for post-doctoral scientists under 42 (under 45 for women with child care) working in water management, renewable energies, nutritional science, or human and veterinary medicine. Technical sciences and IT qualify if they are strongly tied to these fields. You need 3 to 7 years of post-doctoral experience at a Sub-Saharan university or research organisation, and excellent English or German.",
+      "The grant comes from a private donor through a contract with the Austrian host institution, and the number of grants depends on the quality of applications and the budget. There is no legal claim to a grant, even if every requirement is met. Applicants from a certain group of Sub-Saharan countries are preferred in the ranking.",
+    ],
+  },
+
+  // Checked 2026-12-05 against each call’s official page.
+  "roman-herzog-research-prize-social-market-economy-2027": {
+    howToApply: [
+      "Check that your doctoral dissertation or habilitation thesis, in German or English, is no more than three years old, and that you are no older than 40 (parental leave is taken into account).",
+      "Prepare an electronic copy of the thesis (for a cumulative work, all the relevant publications), an expert opinion (Gutachten) on it, a list of publications, a CV and a short summary in plain language of your approach, core theses, findings and relevance for the social market economy.",
+      "University chair holders without a completed habilitation must add proof of an equivalent qualification.",
+      "Upload everything through the application portal on the prize page.",
+      "The complete documents must also reach the Roman Herzog Institut e.V., Max-Joseph-Straße 5, 80333 München, in person or by post, by 31 December 2026.",
+    ],
+    about: [
+      "The Roman Herzog Research Prize on the Social Market Economy is awarded by the Roman Herzog Institut in Munich. It honours current research that helps shape the economic and social order, and every year it recognises three works.",
+      "It is open to doctoral dissertations and habilitation theses in German or English from any discipline. The work must be no more than three years old, and you must be no older than 40 when you apply, with parental leave taken into account. Cumulative works are accepted.",
+      "You apply by uploading your thesis, an expert opinion, a publication list, a CV and a plain-language summary through the prize portal. The closing date is 31 December 2026, and the date and place of the ceremony have not been announced.",
+    ],
+  },
+
+  // Checked 2026-12-05 against each call’s official page.
+  "ieee-ies-generative-ai-challenge-2027": {
+    benefits: [
+      "Top 3 teams: USD 2,000 per team, with possible extra support based on paper quality",
+      "Next 3 runner-up teams: USD 1,000 per team, with possible extra support",
+      "At least 6 travel grants, which organisers may increase or add to based on manuscript quality and country of origin",
+      "Papers of the winning teams are sponsored through the hackathon",
+    ],
+    howToApply: [
+      "Form a team and register on the challenge website, submitting a brief proposal. Registration opened in October 2026, and no finished project is needed, only an early idea.",
+      "Wait for the shortlist: shortlisted teams are announced in early January 2027.",
+      "Work through the three milestones from January to May 2027 with mentors from industry and research, following the Submission Requirements page.",
+      "Read the Rules & Guidelines before you begin, as breaking them can lead to disqualification.",
+      "Teams that reach a complete manuscript can go on to publish at IRAI 2027 in Colombo, Sri Lanka, on 17 to 20 November 2027.",
+    ],
+    about: [
+      "The IEEE IES Generative AI Challenge is an international, multi-stage hackathon run by the IEEE Industrial Electronics Society. It turns early AI ideas into peer-reviewed research papers on generative AI in industry, from algorithms and applications to ethics, regulation and adoption.",
+      "This is the fourth annual edition. Last year drew more than 500 team registrations and produced 92 accepted papers. It is open to anyone: you do not need IEEE membership or academic writing experience, and you can enter with an early idea.",
+      "The top three teams win USD 2,000 each and the next three win USD 1,000 each, with at least six travel grants. Shortlisted teams are announced in early January 2027, and the 2027 edition is tied to the IEEE International Conference on Responsible Artificial Intelligence (IRAI 2027) in Colombo, Sri Lanka.",
+    ],
+  },
+
+  // Checked 2026-12-05 against each call’s official page.
+  "cybersure-erasmus-mundus-joint-master-in-cybersecurity-and-assurance-2027-29": {
+    benefits: [
+      "The programme advertises 50 or more scholarships under the Erasmus Mundus scheme, funded by the European Commission",
+      "The HAIC cybersecurity initiative at Aalto and the University of Helsinki also selects top admitted applicants for its own scholarships, which depend on yearly donations",
+    ],
+    howToApply: [
+      "Check you hold a relevant bachelor’s degree. The programme is two years full time and 120 ECTS, shared between the consortium universities.",
+      "Apply through the application page on the programme website, cybersure-master.eu. Applications open on 16 November 2026.",
+      "Submit before the deadline of 4 January 2027, 23:59 (GMT+1). Aalto University’s pages say 5 January 2027, so apply early.",
+      "For the full list of documents, the joint participation fee and the scholarship deadlines, check the application page or write to contact@cybersure-master.eu.",
+      "Selection results are expected in mid-March 2027.",
+    ],
+    about: [
+      "CYBERSURE is an Erasmus Mundus Joint Master’s in Cybersecurity and Assurance, coordinated with Aalto University in Finland and taught across a consortium of European universities. It is a two-year, full-time programme of 120 ECTS.",
+      "It is for graduates with a relevant bachelor’s degree. The programme advertises more than 50 scholarships, funded by the European Commission for students from outside Europe taking part in Erasmus Mundus programmes, and a joint participation fee applies.",
+      "The application period runs from 16 November 2026 to early January 2027, closing at 23:59 (GMT+1) on 4 January 2027 on the programme site. Selection results are expected in mid-March 2027.",
     ],
   },
 
