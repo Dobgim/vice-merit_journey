@@ -684,7 +684,29 @@ export default function buildSeo() {
       const soon = open
         .filter((e) => hasFixedDeadline(e.item) && (new Date(e.item.deadline) - new Date(today())) / 864e5 <= 14)
         .sort((a, b) => deadlineKey(a.item).localeCompare(deadlineKey(b.item)))
-      const flyers = await makeFlyers(root, outDir, [...new Set([...newest, ...soon])])
+      // Backup pool: 60 open listings with at least 10 days left, in a fixed shuffled order
+      // (by a hash of the path), for api/backup-post.js to post when no new listings arrive.
+      const shuffleKey = (e) => crypto.createHash('md5').update(e.path).digest('hex')
+      const backup = open
+        .filter((e) => hasFixedDeadline(e.item) && (new Date(e.item.deadline) - new Date(today())) / 864e5 >= 10)
+        .sort((a, b) => shuffleKey(a).localeCompare(shuffleKey(b)))
+        .slice(0, 60)
+      const flyers = await makeFlyers(root, outDir, [...new Set([...newest, ...soon, ...backup])])
+      fs.writeFileSync(
+        path.join(outDir, 'feeds', 'backup.json'),
+        JSON.stringify({
+          newestAdded: newest.length ? new Date(postedTime(newest[0].item)).toISOString() : null,
+          items: backup
+            .filter((e) => flyers.has(e.path))
+            .map(({ kind, path: p, item }) => ({
+              url: SITE_URL + p,
+              title: item.name,
+              description: socialCaption(kind, item),
+              whatsapp: whatsappCaption(kind, item),
+              image: flyers.get(p),
+            })),
+        }),
+      )
       fs.writeFileSync(path.join(outDir, 'feeds', 'new.xml'), rss('Merit Leaders — new opportunities', 'Newly added scholarships, fellowships, grants and internships with fixed deadlines.', newest, flyers))
       fs.writeFileSync(path.join(outDir, 'feeds', 'closing-soon.xml'), rss('Merit Leaders — closing soon', 'Opportunities closing in the next 14 days.', soon, flyers))
       fs.writeFileSync(path.join(outDir, 'feeds', 'whatsapp.xml'), rss('Merit Leaders — new opportunities (WhatsApp)', 'The same listings as new.xml, written as WhatsApp messages.', newest, flyers, whatsappCaption))
