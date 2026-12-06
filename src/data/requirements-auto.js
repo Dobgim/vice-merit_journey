@@ -3899,7 +3899,27 @@ export const autoRequirements = {
     ],
   },
 
+  // Checked 2026-12-06 against each call’s official page.
   "queen-elizabeth-commonwealth-scholarships-2027-28-cycle-1": {
+    benefits: [
+      "Full tuition fees",
+      "A living allowance for the length of the award",
+      "Return economy flights to the host country",
+      "A one-off arrival allowance",
+    ],
+    howToApply: [
+      "Check the cycle’s list of host countries and universities. Only the listed courses can receive scholarship funding, and you must study outside your own country in a low- or middle-income country.",
+      "Apply to the host university for the same course. Some universities need a separate admission application submitted at the same time as the QECS application.",
+      "Complete the online QECS application on the ACU site between 26 November 2026 and 13 January 2027, 15:00 UTC. Paper forms are not accepted and extensions are not granted.",
+      "Upload your final transcript and degree certificate, which you need to have already earned.",
+      "Ask your referees to upload their references.",
+      "Cycle 2 for the same intake opens from 3 March to 27 April 2027.",
+    ],
+    about: [
+      "The Queen Elizabeth Commonwealth Scholarships (QECS) are managed by the Association of Commonwealth Universities (ACU). They fund two-year master’s degrees for students from Commonwealth countries who study in another Commonwealth country, with host places in low- and middle-income countries rather than the UK, Canada, Australia or New Zealand.",
+      "Applicants must be citizens of, or refugees in, a Commonwealth country, and must already hold a degree at 2:1 level or equivalent. Awards cover full tuition fees, a living allowance, return economy flights and a one-off arrival allowance.",
+      "Cycle 1 for 2027–28 opens on 26 November 2026 and closes on 13 January 2027 at 15:00 UTC, and extensions are never granted. A second cycle runs from 3 March to 27 April 2027.",
+    ],
     eligibility: [
       "You must be a citizen of a Commonwealth country, or a refugee in one",
       "You cannot apply to study in your home country",
@@ -4392,7 +4412,27 @@ export const autoRequirements = {
     ],
   },
 
+  // Checked 2026-12-06 against each call’s official page.
   "ku-leuven-asean-scholarship-2027-28": {
+    benefits: [
+      "Full tuition fee waiver; you pay only a €140 annual administration fee",
+      "€4,000 scholarship for the full programme",
+      "Covers one year for a 60 ECTS master’s or two years for a 120 ECTS master’s",
+      "Only one scholarship is available",
+    ],
+    howToApply: [
+      "Submit a complete application for an eligible KU Leuven master’s programme before 15 January 2027, 23:59 CET. Applications opened on 15 October 2026.",
+      "Fill in the KU Leuven Scholarships & Master Mind Candidacy Form and upload it with the application under the document type “Annexe”.",
+      "Register your scholarship candidacy in the online registration tool before the same deadline.",
+      "If you need an English test, take it before 15 January 2027. Results can be added later.",
+      "Nominated candidates are told by 10 March 2027 and must send a one-minute motivational video by 16 March 2027.",
+      "Results are posted on the website at the end of March. If you hear nothing personally, you were not selected.",
+    ],
+    about: [
+      "The KU Leuven ASEAN Scholarship is funded by donations from the KU Leuven community. It helps outstanding students from Southeast Asia study a master’s or advanced master’s at KU Leuven in Belgium whatever their financial situation.",
+      "You must be a citizen of and live in Brunei, Cambodia, East Timor, Indonesia, Laos, Malaysia, Myanmar, the Philippines, Singapore, Thailand or Vietnam, with a high GPA from a degree earned outside Flanders. The award waives tuition fees apart from a €140 annual administration fee and pays €4,000 over the programme. Only one scholarship is given.",
+      "One application also puts you in the running for the Inspiring the Outstanding Scholarship and the Master Mind Scholarship. The deadline is 15 January 2027 at 23:59 CET, nominees are told by 10 March, and results come at the end of March 2027.",
+    ],
     eligibility: [
       "Nationality of one of the eleven eligible Southeast Asian countries, and living in one of them when you apply",
       "For a master’s programme only (bridging and distance-learning programmes are excluded)",
@@ -4410,7 +4450,26 @@ export const autoRequirements = {
     ],
   },
 
+  // Checked 2026-12-06 against each call’s official page.
   "university-of-reading-international-phd-studentships-2027": {
+    benefits: [
+      "Tuition fees at the International rate for up to 4 years full-time or 6 years part-time",
+      "£1,000 a year training and development allowance",
+      "Stipend for on-campus study in line with the UKRI minimum (£21,805 in 2026/27); no stipend for off-campus or distance awards",
+    ],
+    howToApply: [
+      "Apply for a PhD place on the University of Reading online admissions portal by 15 January 2027. In the “scholarships applied for” field, enter “International Research Studentship Competition”. You do not need to contact a supervisor first and do not need an offer by this date.",
+      "Complete the short International PhD Studentship Application Form linked on the studentships page, even if you applied earlier without naming the competition.",
+      "Wait for your School to nominate you. Schools nominate one candidate each for the final selection and nominees are contacted directly.",
+      "If nominated, write a research proposal of up to 700 words, excluding title and references. It must be your own work.",
+      "Send proof of English when asked; it can follow after you apply.",
+      "The selection panel meets around the end of March 2027 and award letters go out around the end of April 2027.",
+    ],
+    about: [
+      "The University of Reading’s International PhD Studentships are for highly qualified applicants who pay international fees. They cover research in science, life sciences, social sciences, arts and humanities, and Henley Business School, for study starting in October 2027. Professional doctorates such as the Henley DBA and the EdD are excluded.",
+      "Awards cover international tuition fees for up to four years full-time, a £1,000 yearly training allowance and, for on-campus study, a stipend in line with the UKRI minimum (£21,805 in 2026/27). Off-campus and distance awards get no stipend. Immigration costs are not covered.",
+      "Apply for your PhD by 15 January 2027 and name the competition in your application. Schools nominate candidates, a panel decides around the end of March, and award letters follow around the end of April 2027.",
+    ],
     eligibility: [
       "Classed as an international student for fee purposes",
       "Applying for a PhD starting in September 2027",
@@ -7439,6 +7498,165 @@ export const autoRequirements = {
       "MIPDaL is an Erasmus Mundus Joint Master in Intellectual Property and Data Law, taught across several European universities. It trains lawyers for a field that sits between innovation, technology and data protection.",
       "It suits law graduates with strong grades who are ready to study in two different countries. The programme uses a portal-based application, and only complete files are passed on for review.",
       "Competition for scholarships is intense, with 541 applications for the 2026/2027 intake. The scholarship deadline is 15 January 2027. Later rounds exist, but they carry no scholarship.",
+    ],
+  },
+
+  // Checked 2026-12-06 against each call’s official page.
+  "international-machine-learning-competition-imlc-2026-27-qualification-round": {
+    eligibility: [
+      "You are a current high school or university student of any level; no machine learning experience is needed",
+      "Gap-year students who plan to start university soon can also enter",
+      "You compete in one of three age groups: Junior (10th grade and below, under 16), Youth (11th to 13th grade, or 16 and older) or Senior (first year of university and above, or 19 and older)",
+      "Your group is set by your age or grade on 13 December 2026",
+    ],
+    howToApply: [
+      "Solve the qualification problems online at your own pace, alone or in a group. You do not need to solve every problem.",
+      "Write up your solutions and submit them as PDF or picture files through the official submission form on imlco.org by 13 December 2026, 23:59 UTC. There is no separate registration and no entry fee.",
+      "Aim for the qualifying score for your group: 15, 17 or 20 points depending on age group.",
+      "Check your result on 28 December 2026. Qualifiers can then register for the Pre-Final Round, which costs €12 (financial aid and fee waivers are available).",
+      "Pre-Final: a research paper is released on 22 January 2027, followed by a supervised 60-minute exam between 24 and 26 January 2027. The Final Round exam is on 23 February 2027 and results come out on 1 March 2027.",
+    ],
+    about: [
+      "The International Machine Learning Competition (IMLC) is an independent educational programme, run mostly online by a team based in Germany. It teaches students how machine learning works by having them solve problems, from the basics up to current research, and is meant to supplement the school curriculum rather than replace other competitions.",
+      "It is open to school and university students of any level, with no experience required, in three age groups: Junior, Youth and Senior. The Qualification Round is online and at your own pace, so you can work alone or with friends, and entry is free.",
+      "The Qualification Round closes on Sunday 13 December 2026 at 23:59 UTC, with results on 28 December. Qualifiers move on to a Pre-Final exam in late January 2027 and a timed Final Round on 23 February 2027. Everyone who takes part gets a participation certificate, and top finalists earn Gold, Silver or Bronze Honours.",
+    ],
+  },
+
+  // Checked 2026-12-06 against each call’s official page.
+  "ihs-ai-and-the-workforce-faculty-research-grant-program-2027-up-to-us-20-000": {
+    about: [
+      "The Institute for Humane Studies (IHS) funds scholars who study how artificial intelligence changes work. This request for proposals backs long-term research on employment, productivity, occupational change, economic opportunity and innovation, and it especially welcomes interdisciplinary projects.",
+      "It is for academic faculty whose research fits these topics. Grants go up to $20,000, with larger awards possible for exceptional projects. Money can pay for conference travel with a scheduled presentation, archival research travel, research assistants, datasets, LLM subscriptions, journal submission fees and book publication costs. Living expenses, hardware, retroactive costs and overhead are not covered.",
+      "IHS expects results such as peer-reviewed papers, policy white papers or shareable research databases. Applications close on 15 December 2026 through the IHS online form, and decisions are announced on 15 January 2027.",
+    ],
+  },
+
+  // Checked 2026-12-06 against each call’s official page.
+  "icts-tifr-s-n-bhatt-memorial-excellence-fellowship-2027-summer-research-programme-bengaluru": {
+    about: [
+      "The S. N. Bhatt Memorial Excellence Fellowship is a summer research programme at the International Centre for Theoretical Sciences (ICTS-TIFR) in Bengaluru. It places science, mathematics and engineering students with ICTS faculty and postdoctoral fellows to work on frontier research.",
+      "It is open to Indian and foreign students: undergraduates who will have finished their third or fourth year by May 2027, exceptional undergraduates who will have finished their second year, and master’s students who are not in their final year. Research areas cover five physical and natural science areas and four mathematical science areas. Selected students receive a stipend and accommodation, and the programme normally runs from mid-May to mid-July.",
+      "Apply online through the ICTS portal by 15 December 2026, 5:00 PM IST. Your referees have until 31 December 2026 to send their letters. Applications are reviewed in January and results are announced in February 2027.",
+    ],
+  },
+
+  // Checked 2026-12-06 against each call’s official page.
+  "allianz-x-social-shifters-movenow-social-innovation-challenge-2026-us-90-000": {
+    about: [
+      "The Allianz MoveNow Social Innovation Challenge is run by Allianz together with Social Shifters, a Scottish charity. It backs youth-led social and environmental startups and projects, especially from underserved communities, with grant funding, leadership learning and exposure. The total prize pool is $90,000.",
+      "You enter in one of three focus areas: Financial Confidence in the Digital Economy, Closing the Health Gap, or Community-Led Climate Resilience. Founders must be aged 18 to 30 and must lead the venture. Awards of $5,000 and $10,000 are given, $30,000 per category. Finalists also get free founder support, learning materials and an Allianz business mentor.",
+      "Submissions close on 18 December 2026 at 5pm UTC, through the challenge’s awards platform. Scoring runs from 25 January to 26 February 2027, finalists are announced in March, live pitching happens in May, and grants are allocated in June.",
+    ],
+  },
+
+  // Checked 2026-12-06 against each call’s official page.
+  "fao-champion-award-2027-us-50-000": {
+    about: [
+      "The FAO Champion Award is the highest honour given by the Food and Agriculture Organization of the United Nations. It recognises actions with a transformative impact on food security and the 2030 Agenda, and it carries a cash prize of USD 50,000.",
+      "Members, institutions and individuals can be nominated. Nominations are proposed by national, regional or global institutions and go through the FAO Representative in the country (or the Regional or Subregional Representative where there is none), who passes them to the Awards Secretariat. A nominee should show a significant contribution to FAO’s goals, advocacy that led to large-scale adoption of measures, or large programmes that cut poverty, hunger and malnutrition sustainably.",
+      "The call opens in November 2026 and closes in December 2026. Screening takes place in January and February 2027 and the selection in March 2027.",
+    ],
+  },
+
+  // Checked 2026-12-06 against each call’s official page.
+  "fao-award-for-achievement-2027-us-10-000": {
+    about: [
+      "The FAO Award for Achievement recognises outstanding performance by individuals or institutions that have had a real impact in running programmes related to FAO’s work. This includes fisheries, forestry, climate, land and water, and animal and plant health.",
+      "Any entity or individual can be nominated, including FAO teams and employees, for outstanding technical cooperation or humanitarian work at country level. National or regional institutions send proposals to the FAO Representative, or to the Regional or Subregional Representative where there is none. FAO Representatives and UNDP Resident Representatives can also nominate. The award covers work from the biennium before the current one.",
+      "The call for nominations opens in November 2026 and closes in December 2026, with screening in January and February 2027. The FAO Director-General presents the award at a ceremony during World Food Day.",
+    ],
+  },
+
+  // Checked 2026-12-06 against each call’s official page.
+  "digital-humanism-fellowship-2027-28-iwm-vienna-eur-3-400-a-month": {
+    about: [
+      "The Digital Humanism Fellowship is run by the Institute for Human Sciences (IWM) in Vienna and funded by the Austrian and Polish governments. It supports research on how technology and humankind interact, in three areas of AI: (geo)politics, society and culture. Projects that simply use digital tools for humanities research are not eligible.",
+      "It is open to academics from any discipline and country who are enrolled in a doctoral programme or hold a PhD obtained no more than four years before the deadline. Fellows spend three consecutive months in Vienna between September 2027 and June 2028. The stipend is EUR 3,400 a month for postdocs and EUR 2,750 for doctoral candidates, and it covers living, travel, insurance and research costs. Fellows also get an office and lunches on workdays.",
+      "Four fellowships are awarded, one reserved for a researcher with Polish citizenship. Applications close on 14 January 2027 at 23:59 CEST, and applicants are told the result by 30 April 2027.",
+    ],
+  },
+
+  // Checked 2026-12-06 against each call’s official page.
+  "hertie-school-human-rights-scholarship-master-of-international-affairs-berlin": {
+    about: [
+      "The Human Rights Scholarship is a full scholarship from the Hertie School in Berlin for students of its Master of International Affairs (MIA). It is for applicants of any nationality who want to protect human rights within global governance and politics. At least two scholarships are offered, each worth €39,500.",
+      "You cannot apply until you hold an admission offer, and you may apply for only one full scholarship per year. Recipients are also eligible for the TSH Talent Foundation Changemaker Scholarship. Shortlisted candidates are interviewed by a faculty member.",
+      "MIA admission deadlines are 1 December (Early Bird), 15 January for non-EU/EEA applicants and 15 February for EU/EEA applicants. You then have two weeks after your offer to submit the scholarship application.",
+    ],
+    howToApply: [
+      "Apply for the Master of International Affairs through the Hertie School’s standard application. Deadlines: 1 December (Early Bird), 15 January for non-EU/EEA applicants, 15 February for EU/EEA applicants.",
+      "Wait for your admission offer. You cannot apply for scholarships before you are admitted.",
+      "Within two weeks of the offer, open the Funding Application and apply for the Human Rights Scholarship. You may apply for only one full scholarship per year.",
+      "Upload a one-page personal statement on your interest in human rights and how the Hertie School could support it.",
+      "If shortlisted, attend an interview with a faculty member.",
+      "Send questions to studentfunding@hertie-school.org.",
+    ],
+  },
+
+  // Checked 2026-12-06 against each call’s official page.
+  "novo-nordisk-foundation-postdoc-fellowship-for-research-abroad-2027-bioscience-and-basic-biomedicine": {
+    benefits: [
+      "Up to DKK 4.75 million per fellowship; up to two fellowships are awarded in 2027 (DKK 9.5 million in total)",
+      "2 to 3 years at a university, hospital or research institution abroad, followed by up to 1 year of reintegration at a Danish institution",
+      "The final grant year is paid only if you return to Denmark",
+    ],
+    howToApply: [
+      "Read the application guidelines linked from the Novo Nordisk Foundation call page; they list what the application must contain.",
+      "Apply through the Foundation’s online application system using the “Apply” button on the call page. The call opened on 28 October 2026.",
+      "Submit before 12 January 2027, 2:00 pm Copenhagen time.",
+      "Results are announced in May 2027. Grant questions go to the Foundation’s Grant Management team.",
+    ],
+    about: [
+      "The Novo Nordisk Foundation Postdoc Fellowship for Research Abroad helps promising young researchers in bioscience and basic biomedicine go abroad from Denmark for research training and then return. Up to two fellowships are awarded in 2027, worth up to DKK 4.75 million each.",
+      "Each fellowship pays for 2 to 3 years at a university, hospital or research institution abroad, followed by up to a year of reintegration at a Danish institution. The final grant year is paid only if the fellow returns to Denmark.",
+      "Apply through the Foundation’s online system between 28 October 2026 and 12 January 2027, 2:00 pm Copenhagen time. Results are announced in May 2027.",
+    ],
+  },
+
+  // Checked 2026-12-06 against each call’s official page.
+  "imperial-college-business-school-advisory-board-scholarship-2027-28-full-time-mba": {
+    howToApply: [
+      "Apply for the Full-Time MBA at Imperial College Business School. There is no separate scholarship application.",
+      "You must be self-funded, with exceptional academic merit, a record of professional achievement and genuine financial need that would otherwise stop you enrolling.",
+      "Submit a strong GMAT or GRE score and professional references with your MBA application.",
+      "If you receive an offer, you are invited to complete a video assessment as part of scholarship selection.",
+    ],
+    about: [
+      "The Advisory Board Scholarship at Imperial College Business School covers full tuition fees for the Full-Time MBA, for Home and Overseas students alike. It is built for people with exceptional academic merit and a track record of professional achievement who could not otherwise afford to enrol.",
+      "There is no separate scholarship form. You apply for the MBA, include a strong GMAT or GRE score and professional references, and must be self-funded. Offer holders are invited to a video assessment as part of the selection.",
+      "Scholarship decisions follow the MBA admission rounds, so apply early. The listing deadline is 12 January 2027.",
+    ],
+  },
+
+  // Checked 2026-12-06 against each call’s official page.
+  "weidenfeld-hoffmann-scholarships-and-leadership-programme-2027-28-university-of-oxford": {
+    howToApply: [
+      "Choose a new full-time graduate course at Oxford on the eligible list, and check that you are ordinarily resident in an eligible country.",
+      "In the University of Oxford Scholarships section of the graduate application form, select the Weidenfeld-Hoffmann Scholarships and Leadership Programme. MBA applicants tick the scholarship box in the funding section.",
+      "Upload the 2027/28 Weidenfeld-Hoffmann Scholarships Statement with your application, using the template on the official page.",
+      "Submit by your course’s December or January deadline. Applications after that are not considered for the scholarship.",
+      "If shortlisted, take part in an interview, likely online in April 2027.",
+    ],
+    about: [
+      "The Weidenfeld-Hoffmann Scholarships and Leadership Programme at the University of Oxford supports graduates and professionals from developing and emerging economies who could not otherwise fund Oxford study. Scholars also join a leadership programme alongside their degree.",
+      "Your course must be a new full-time graduate programme on the eligible list, and you must show a link between your subject and a career that improves public life in your home country or region. Deferred offers for 2027–28 and current Oxford students (other than existing scholars) are not eligible. The award covers course fees and a living-cost grant.",
+      "You apply through the Oxford graduate application form by your course’s December or January deadline, with a scholarship statement. Interviews for shortlisted candidates are likely in April 2027. Chevening-Weidenfeld-Hoffmann applicants apply through the Chevening website.",
+    ],
+  },
+
+  // Checked 2026-12-06 against each call’s official page.
+  "ice-research-and-development-enabling-fund-2026-27-call": {
+    about: [
+      "The Institution of Civil Engineers (ICE) Research and Development Enabling Fund backs projects that benefit its members and the wider infrastructure community. It is open to anyone working on such projects, at any stage of their career.",
+      "ICE assesses applications on whether they answer its current calls and how likely the project is to be delivered. If an application succeeds, funding is released as key project milestones are met.",
+      "The fund reopened on 1 November 2026 and closes on 30 December 2026. After that date a panel reviews all eligible applications together. The fund’s terms document sets out the eligibility rules and application guidelines.",
+    ],
+    howToApply: [
+      "Read the Research and Enabling Fund terms on the ICE website to check your project qualifies.",
+      "Show how your project benefits ICE members and the infrastructure community, and how it answers the current calls.",
+      "Submit the application form between 1 November and 30 December 2026.",
+      "The panel reviews all eligible applications after the closing date. Funding is released as you reach agreed project milestones.",
     ],
   },
 
