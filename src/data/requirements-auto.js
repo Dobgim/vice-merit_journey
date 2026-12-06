@@ -4571,7 +4571,24 @@ export const autoRequirements = {
   },
 
   // Checked 2026-12-01 against each call’s official page.
+  // Checked 2026-12-06 against each call’s official page.
   'dorothy-marchus-senesh-fellowship-2027-28-peace-and-development-studies': {
+    benefits: [
+      "US$5,000 a year for two years (US$10,000 in total) towards school expenses",
+      "Funds are released once you are admitted to an in-person graduate programme",
+    ],
+    howToApply: [
+      "Check you are a woman from a Global South country, hold a bachelor’s degree, and have been accepted into an in-person graduate programme (online programmes do not qualify).",
+      "Download and complete the application form, available in English, Spanish or French.",
+      "Email the form to seneshfellowship@iprafoundation.org (Liz De Araujo, Senesh Fellowship Assistant Administrator) with your acceptance letter as a PDF. The Foundation does not take phone calls.",
+      "Ask three people to send recommendation letters directly to Liz De Araujo. Each letter must name you and say how the writer knows you.",
+      "Apply by 15 January 2027. Awards are announced by the first week of April 2027.",
+    ],
+    about: [
+      "The Dorothy Marchus Senesh Fellowship is run by the IPRA Foundation, a non-profit founded in 1990. Lawrence Senesh created it in memory of his wife Dorothy. It supports women from Global South countries who are studying for a graduate degree in peace and development studies.",
+      "You need a bachelor’s degree and an acceptance letter from an in-person graduate programme whose work fits the Foundation’s goals. The fellowship is not a research grant. It is awarded on need, so applicants with large amounts of other funding are less likely to be chosen. It pays US$5,000 a year for two years.",
+      "Send your application by email by 15 January 2027, with three recommendation letters sent directly by the writers. Awards are announced by the first week of April 2027.",
+    ],
     eligibility: [
       'Women from Global South countries',
       'You have finished a bachelor’s degree',
@@ -4587,7 +4604,20 @@ export const autoRequirements = {
     ],
   },
 
+  // Checked 2026-12-06 against each call’s official page.
   'rotterdam-school-of-management-erim-full-time-phd-in-management-2027': {
+    howToApply: [
+      "Browse the ERIM PhD vacancies for the current cycle and choose up to two projects.",
+      "Check you meet the entry rules: a master’s degree in business, economics or a related field, GMAT or GRE scores (verbal and quantitative at least 85th percentile, or a GMAT total of 650 if taken in 2026), and English proof (TOEFL or IELTS only; IELTS 7.5 overall with no part below 6.5).",
+      "Prepare your CV, certified diplomas and transcripts, a Statement of Purpose, a Research Statement of at most two pages, and two academic reference letters (a third is optional).",
+      "Submit everything through the online application form by 15 January 2027. Email applications are not accepted. Have GMAT or GRE and English scores sent directly by the test provider.",
+      "Applications go through screening by the PhD Office, supervisor review and interviews, and a final decision by the ERIM management team. Decisions are issued by mid-March 2027.",
+    ],
+    about: [
+      "ERIM, the research institute of Rotterdam School of Management and Erasmus School of Economics, runs a fully funded full-time PhD in Management. The programme prepares you for an academic career in business or economics, and a dissertation usually takes four to five years.",
+      "You need a master’s degree in business, economics or a related field, a strong academic record, clear research motivation and excellent GMAT or GRE scores. Non-native English speakers must show a TOEFL or IELTS result. People who already hold or are pursuing a PhD are generally not admitted.",
+      "Applications open in November and close in mid-January; the vacancies in this cycle have a deadline of Friday 15 January 2027. Decisions follow by mid-March 2027.",
+    ],
     eligibility: [
       'A four-year university degree (MSc or MA) or an international equivalent; an MBA can qualify but does not guarantee a place',
       'GMAT or GRE score around the 85th percentile is preferred; without one you can still apply if you show other strong evidence, such as top grades, research experience or publications',
@@ -4636,7 +4666,20 @@ export const autoRequirements = {
     ],
   },
 
+  // Checked 2026-12-06 against each call’s official page.
   'spacemaster-erasmus-mundus-joint-master-in-space-science-and-technology-2027-28': {
+    howToApply: [
+      "Create an account and register on universityadmissions.se using search code LTU-97406 (Autumn 2027), between 16 October 2026 and 15 January 2027.",
+      "Pay the 900 SEK application fee by the deadline. EU/EEA, Swiss and Nordic citizens and students already registered at a Swedish university are exempt.",
+      "Upload your motivation letter (with your preferred second-year university and track), diplomas, transcripts, CV, passport copy and two recommendation letters in English from senior experts.",
+      "Show English proof equal to English 6. ETS results must be sent to University Studies in Sweden with institution code Sweden 3477. Documents and test results are due by 1 February 2027.",
+      "Selection results come on 1 April 2027. Semester 1 starts at Luleå University of Technology in Kiruna on 30 August 2027.",
+    ],
+    about: [
+      "SpaceMaster is an Erasmus Mundus Joint Master Degree in space science and technology, run by a group of European universities with research and industry partners. The current edition, SpaceMaster VI, runs from 2024 to 2030 and continues a programme that began in 2004.",
+      "Students spend their first year at Luleå University of Technology in Kiruna, Sweden, and their second year at a partner university chosen by the consortium. You state your preferred second-year university and track in your motivation letter.",
+      "You apply through universityadmissions.se with search code LTU-97406. The online round opened on 16 October 2026 and closes on 15 January 2027, with documents due by 1 February. Results are announced on 1 April 2027.",
+    ],
     eligibility: [
       'A bachelor’s degree, basic engineering programme or Swedish kandidatexamen of at least 180 ECTS credits',
       'Your degree is in physics, space science, astronomy, remote sensing, or an engineering field such as mechanical, electrical, aerospace, space, robotics, electronics or control',
@@ -4655,7 +4698,26 @@ export const autoRequirements = {
     ],
   },
 
+  // Checked 2026-12-06 against each call’s official page.
   'american-university-emerging-global-leader-scholarship-fall-2027': {
+    benefits: [
+      "Full scholarship for two international students covering tuition, room and board",
+      "Renewable for up to four years of undergraduate study with satisfactory grades",
+      "Not covered: health insurance, books, airfare, taxes and other costs, roughly US$4,000 a year",
+      "Partial scholarships of up to US$40,000 a year are possible with no separate application",
+    ],
+    howToApply: [
+      "Step 1: send the Common Application and all documents on AU’s international checklist by 15 January 2027.",
+      "When invited, create your applicant portal and upload a bank letter and the signed AU Declaration of Finances Form, each showing at least US$4,000.",
+      "Ask your testing agency to send your official English score (TOEFL, IELTS, DET, PTE, LanguageCERT or Cambridge) directly to AU by 15 January 2027.",
+      "Step 2: finish the AU EGLS application and essays in your portal by 15 January 2027. You must complete Step 1 first.",
+      "Semi-finalists and finalists may be asked for a Zoom interview or extra essays. Finalists and winners are told by 1 April 2027.",
+    ],
+    about: [
+      "The AU Emerging Global Leader Scholarship (AU EGLS) at American University in Washington, DC promotes educational access and international diversity. Scholars are expected to work towards civic and social change that helps under-resourced communities in their home countries.",
+      "It is a full scholarship covering tuition, room and board for two international students, renewable for up to four years. You must need a non-immigrant visa to study in the US, must have finished secondary school in 2024 or later, and must not have started university study elsewhere. All majors are open. Preference goes to students who have overcome obstacles, show leadership and community service, or come from underrepresented backgrounds.",
+      "Both application steps close on 15 January 2027. Finalists and winners hear by 1 April 2027.",
+    ],
     eligibility: [
       'International students who need a non-immigrant visa; US citizens, permanent residents and dual US citizens are not eligible',
       'You have not already started a post-secondary programme, and you finished secondary school in 2024 or later (or will graduate by June 2027)',
@@ -4672,7 +4734,26 @@ export const autoRequirements = {
     ],
   },
 
+  // Checked 2026-12-06 against each call’s official page.
   'durham-university-transformative-humanities-phd-studentships-october-2027-entry': {
+    benefits: [
+      "Tuition fee waiver at home or overseas level",
+      "Stipend at the UKRI rate for 3.5 years full time or 7 years part time",
+      "Access to training resources and additional funding opportunities",
+    ],
+    howToApply: [
+      "Optionally contact potential supervisors to discuss your project first. This is recommended.",
+      "Apply online to the PhD programme of your lead supervisor’s department in Arts & Humanities or Social Sciences.",
+      "In the “Programme Related Information” section, answer the scholarship question with “Transformative Humanities” and list any other funding you are applying for.",
+      "Upload a research proposal of up to 1,000 words (excluding bibliography), a CV of up to two pages and your equal opportunities monitoring form. Keep the code you receive as proof.",
+      "Give contact details for two referees, who send their letters through the online system.",
+      "Submit by noon UK time on 15 January 2027. Successful applicants are told in March 2027.",
+    ],
+    about: [
+      "Durham University’s Transformative Humanities PhD studentships fund projects starting in October 2027 that connect to Durham’s Transformative Humanities framework. The scheme is supported by an AHRC Doctoral Landscape Award and the Faculties of Arts & Humanities and Social Sciences.",
+      "Up to eleven studentships are available: up to nine for home students and up to two for overseas students. Each covers a tuition fee waiver and a UKRI-rate stipend for 3.5 years full time or 7 years part time. Your supervisory team must be led by Arts & Humanities or Social Sciences and span at least two departments.",
+      "You apply through the PhD programme of your lead supervisor’s department by noon UK time on 15 January 2027. Successful applicants are notified in March 2027.",
+    ],
     eligibility: [
       'You must be applying for a PhD at Durham with a supervisory team led from Arts and Humanities or Social Sciences',
       'Supervision must cover at least two departments',
@@ -4689,7 +4770,21 @@ export const autoRequirements = {
     ],
   },
 
+  // Checked 2026-12-06 against each call’s official page.
   'ceu-doctoral-scholarship-and-stipend-2027-central-european-university': {
+    howToApply: [
+      "Check you hold a bachelor’s and a master’s degree (300 ECTS in total) or will earn them before enrolling, and read your programme’s own requirements.",
+      "Prepare official transcripts and diplomas in English, an English test report (TOEFL iBT 100 or IELTS 7.0 minimum, unless exempt), your CV with publications, and academic writing such as a statement of purpose or research proposal.",
+      "Start the online application; you can apply to up to five programmes. Emailed or posted materials are not considered. Pay the non-refundable €30 application fee.",
+      "Register two or three referees in the application so they get the recommendation link. Recommendations must arrive within one week of your submission.",
+      "Submit by 15 January 2027, 23:59 CET. Attend an interview if you are pre-selected. Admission decisions come between 1 and 30 April 2027.",
+      "If you get an offer, answer the Study Agreement within 14 days and pay the €500 registration fee.",
+    ],
+    about: [
+      "Central European University (CEU) offers financial aid to doctoral applicants, including scholarships and stipends, which you request through the same online application as your admission. You may apply to up to five programmes.",
+      "You need a bachelor’s and a master’s degree in a related field, 300 ECTS credits in total, and English proficiency unless exempt. Each programme adds its own requirements, such as GRE scores for some Economics and Business programmes. Students who receive CEU financial aid may not be enrolled at another higher education institution at the same time.",
+      "The deadline is 15 January 2027, 23:59 CET. Interviews are held for pre-selected candidates, and admission decisions come between 1 and 30 April 2027.",
+    ],
     eligibility: [
       'A bachelor’s degree and a master’s degree in a related field, or equivalent (a five-year master’s is enough on its own)',
       'CEU master’s graduates need a GPA of 3.3 or higher in their master’s courses',
@@ -4904,7 +4999,25 @@ export const autoRequirements = {
     ],
   },
 
+  // Checked 2026-12-06 against each call’s official page.
   'holohil-grant-program-for-conservation-research-january-2027-cutoff': {
+    benefits: [
+      "Radio transmitters valued at up to CAD$2,500 per quarter",
+      "Holohil pays shipping; you pay any import duties and taxes",
+      "If your project needs more, the award is applied as a credit to your transmitter order",
+    ],
+    howToApply: [
+      "Download the application form (Word or fillable PDF) from the Holohil Grant Program page.",
+      "Write a project summary of no more than 500 words that fits on a single page. Longer applications are not accepted.",
+      "Cover need, project design, public education, scientific merit, scope, urgency and achievability. Projects that link science with conservation education score higher.",
+      "Email the form to grantprogram@holohil.com by 15 January 2027 for the first-quarter round. Each lead researcher can apply once per quarter.",
+      "Only winners are notified by email, by 1 March 2027. Winners must send project updates and a one-page report with photos.",
+    ],
+    about: [
+      "The Holohil Grant Program is run by Holohil Systems, a maker of wildlife radio transmitters. It supports research and education on endangered species, building on past support for bat and raptor work and now reaching species not previously included.",
+      "It is open to scientists and non-scientists anywhere in the world. Projects should use Holohil transmitters significantly, advance scientific knowledge, contribute to conservation, engage the public and involve underrepresented species. Each quarterly award is transmitters valued at up to CAD$2,500.",
+      "The January 2027 cutoff is 15 January, with winners notified by 1 March 2027. Later rounds close on 15 April, 15 July and 15 October.",
+    ],
     eligibility: [
       'Open to scientists and non-scientists anywhere in the world',
       'Your project must make major use of Holohil radio transmitters',
@@ -4955,7 +5068,20 @@ export const autoRequirements = {
     ],
   },
 
+  // Checked 2026-12-06 against each call’s official page.
   'alliance-for-medical-access-2027-call-for-proposals': {
+    howToApply: [
+      "Read the application guide, available in English and French, and pick your stream: Maternal & Child Health or Digital Health.",
+      "Fill in the online form on the call page with your organisation details, contact person, stream, project title, intervention area and summary.",
+      "Upload your project dossier and provisional budget as a single PDF of up to 10 MB.",
+      "Submit by 15 January 2027. There is no separate form or email address for applications.",
+      "If you are shortlisted, send your registration certificate and the last two years of financial statements.",
+    ],
+    about: [
+      "The Alliance for Medical Access (AMA) runs a one-off 2027 call for local health organisations in Africa and Asia that carry out practical projects to widen access to healthcare. This cycle has two streams: Maternal & Child Health and Digital Health.",
+      "Any organisation legally registered in an African or Asian country and working in health can apply, as long as it has a genuine presence in the area it targets. Selected organisations receive funding and support from AMA.",
+      "Apply online in French or English with a project dossier and provisional budget. The deadline is 15 January 2027.",
+    ],
     eligibility: [
       'Your organisation must be legally registered in a country in Africa or Asia',
       'It must work in health and have a real presence in the area of the project',
@@ -4974,7 +5100,20 @@ export const autoRequirements = {
   },
 
 
+  // Checked 2026-12-06 against each call’s official page.
   'south-coast-dtp-esrc-social-science-phd-studentships-2027-28': {
+    howToApply: [
+      "Check that your discipline is funded at your chosen institution (Brighton, Chichester, Portsmouth or Southampton) on the eligible pathways list.",
+      "Apply to your host institution’s PhD programme through its online application. Southampton opened on 2 November 2026 and Brighton’s own deadline is 3 January 2027, 11:59 pm.",
+      "Complete the separate South Coast DTP application on its online portal. If the form asks for a student ID and you have none, use your host application reference.",
+      "Submit both applications by 15 January 2027, 16:00 GMT. Use the PDF application guide to prepare your answers.",
+      "Questions go to scdtp@soton.ac.uk. International students on 1+3.5 awards may need a new PhD visa after the master’s, so plan visas from March or April of the master’s final year.",
+    ],
+    about: [
+      "The South Coast Doctoral Training Partnership (DTP) offers ESRC-funded social science PhD studentships for the 2027/28 academic year across four universities: Brighton, Chichester, Portsmouth and Southampton. You can apply for 1+3.5, 3.5 or 4.5 funding routes through the PhD programme.",
+      "Your chosen discipline must be funded at your chosen institution, so check the eligible pathways list first. International students on 1+3.5 awards may need to leave the UK after the master’s to apply for a new PhD visa, which brings upfront visa and health surcharge costs.",
+      "You make two applications: one to your host institution and one to the DTP portal. Both close on 15 January 2027 at 16:00 GMT.",
+    ],
     eligibility: [
       'You need a first-class or upper second-class honours degree from a UK higher education institution',
       'For the +3.5 route you need research training, usually a social science master’s',
@@ -7657,6 +7796,167 @@ export const autoRequirements = {
       "Show how your project benefits ICE members and the infrastructure community, and how it answers the current calls.",
       "Submit the application form between 1 November and 30 December 2026.",
       "The panel reviews all eligible applications after the closing date. Funding is released as you reach agreed project milestones.",
+    ],
+  },
+
+  // Checked 2026-12-06 against each call’s official page.
+  "ku-leuven-master-mind-scholarship-2027-28": {
+    benefits: [
+      "Tuition of about €1,200 a year (EEA tariff)",
+      "€10,750 in total for the full programme",
+      "One year for a 60 ECTS master’s or two years for a 120 ECTS master’s",
+      "Three scholarships are available",
+    ],
+    howToApply: [
+      "Submit a complete application for an eligible KU Leuven master’s programme by 15 January 2027, 23:59 CET. Applications opened on 15 October 2026.",
+      "Attach the KU Leuven Scholarships & Master Mind Candidacy Form to your application under the document type “Annexe”.",
+      "Register your scholarship candidacy in the online registration tool before the same deadline.",
+      "Take any required English test before 15 January 2027; results can be added later.",
+      "If you are nominated you are told by 10 March 2027 and must send a one-minute motivational video by 16 March 2027.",
+      "Results are posted on the website at the end of March. No personal message means you were not selected.",
+    ],
+    about: [
+      "The Master Mind Scholarship is funded by the Flemish Ministry of Education and Training for outstanding international students taking a master’s degree in Flanders or Brussels. It is open to all nationalities, and the details are marked as preliminary until January 2027.",
+      "You must be admitted to an eligible KU Leuven master’s programme and have a high GPA from a previous degree earned outside Flanders. The scholarship pays about €1,200 a year in tuition and €10,750 in total for the programme, and three are available. Selection looks at academic results, awards, motivation, experience and leadership.",
+      "One application also puts you in the running for the Inspiring the Outstanding Scholarship and, if your nationality qualifies, the KU Leuven ASEAN, Africa and Central and South America scholarships. Deadline: 15 January 2027, 23:59 CET.",
+    ],
+  },
+
+  // Checked 2026-12-06 against each call’s official page.
+  "barcelona-school-of-economics-ramon-areces-scholarships-2027-28-master-s-in-economics-or-finance": {
+    howToApply: [
+      "Apply to your BSE master’s programme (Economics or Finance) and submit your completed application before 15 January 2027. Everyone who does is considered for all funding; later applicants compete only for what is left.",
+      "There is no separate funding form. Send the standard documents: transcripts, diploma, passport, CV, statement of purpose, English proof and two referee letters, and pay the €100 non-refundable application fee.",
+      "Funding offers are made only to applicants who first receive an admission offer. The admissions team emails the decision and any financial award.",
+      "To accept, pay the reservation fee, which is due even if you receive funding.",
+    ],
+    about: [
+      "The Ramón Areces Foundation funds full-fee scholarships for the Economics and Finance master’s programmes at the Barcelona School of Economics (BSE). They are part of BSE’s merit-based funding, which comes from public and private sponsors and BSE’s own resources.",
+      "Only applicants with outstanding academic records receive a financial offer, and only after being admitted. BSE’s merit funding includes tuition waivers of 25%, 50%, 75% or 100% and a limited number of fully funded scholarships, and about €550,000 is awarded each year.",
+      "Apply before 15 January 2027 to be considered for all funding. Funding decisions arrive with your admission decision by email.",
+    ],
+  },
+
+  // Checked 2026-12-06 against each call’s official page.
+  "clark-university-presidential-scholarship-2027-bachelor-s-worcester-usa": {
+    benefits: [
+      "Full tuition for all four years",
+      "On-campus housing and meals for all four years",
+    ],
+    howToApply: [
+      "Apply for admission to Clark University as a first-year student by the university’s deadline. There is no separate application for the Presidential Scholarship.",
+      "The scholarship committee considers all admitted students, based on your admission application, not financial need.",
+      "Finalists are invited to interview.",
+      "Merit scholarship recipients are told at the time of admission.",
+      "For deadlines and details for international students, contact the Office of Financial Assistance at finaid@clarku.edu.",
+    ],
+    about: [
+      "The Presidential Scholarship is Clark University’s top merit award, given to about five exceptional students each year. It covers full tuition plus on-campus housing and meals for all four years at Clark in Worcester, Massachusetts, whatever your family’s finances.",
+      "Awards are based on academic achievement and leadership potential. You cannot apply separately: the committee reviews everyone admitted, so your admission application is your scholarship application. Finalists are invited to interview.",
+      "Recipients are notified at the time of admission. The listing deadline is 15 January 2027, so submit a complete admission application by then.",
+    ],
+  },
+
+  // Checked 2026-12-06 against each call’s official page.
+  "icma-scholarship-programme-2027-online-capital-market-diplomas-for-africa-asia-pacific-and-latin-america": {
+    eligibility: [
+      "You are a citizen of a country in Africa, Asia Pacific or Latin America",
+      "You are aged 19 to 30 when you apply",
+      "You have a good level of education, which need not be a university degree",
+      "You are interested in financial markets and have good English",
+      "You may be a student, already working in finance, or looking to move into it",
+    ],
+    documents: [
+      "Completed 2027 application form, with the diploma you want marked",
+      "500-word statement on your background, why you should receive a scholarship and how the diploma supports your career plans",
+      "CV with nationality, country of residence and full contact details",
+      "Passport or national ID card",
+      "Academic records and proof of education",
+      "Two reference letters, with the referees’ contact details",
+    ],
+    benefits: [
+      "Full course and exam fees for one ICMA Diploma, studied online over 12 months",
+      "Choice of Debt Capital Markets, Securities & Derivatives, Financial Market Operations or Sustainable Finance",
+      "ICMA pays exam fees once per level; you must pass the foundation and advanced exams to continue",
+    ],
+    howToApply: [
+      "Download the 2027 application form and choose your diploma: Debt Capital Markets, Securities & Derivatives, Financial Market Operations or Sustainable Finance.",
+      "Write your 500-word statement and prepare your CV, ID, academic records and two reference letters.",
+      "Send everything in a single email to scholarships@icmagroup.org by 15 January 2027. Incomplete applications are not considered or answered.",
+      "Selection takes place in the last two weeks of January 2027, and shortlisted candidates may be invited to a virtual interview.",
+      "Winners are announced by 5 February 2027. If you hear nothing, you were not selected; ICMA does not give feedback.",
+    ],
+    about: [
+      "The ICMA Scholarship Programme is run by the International Capital Market Association. Launched in 2021, it gives 15 scholarships each year to junior or early-career market professionals who could not otherwise afford a financial qualification.",
+      "It is for citizens of Africa, Asia Pacific and Latin America aged 19 to 30. The scholarship pays the full course and exam fees for one ICMA Diploma, studied online over 12 months through self-study and virtual classes. You must pass the foundation and advanced exams to keep it.",
+      "Send a complete application by email by 15 January 2027. Selection happens in late January and winners are announced by 5 February 2027.",
+    ],
+  },
+
+  // Checked 2026-12-06 against each call’s official page.
+  "nucphys-erasmus-mundus-joint-master-in-nuclear-physics-2027-29-scholarship": {
+    about: [
+      "NucPhys is a two-year, 120 ECTS joint European master’s in nuclear physics. It began in 2017–18 and is now in its last Erasmus Mundus project, which started in 2025–26. Six universities run it: Sevilla, Barcelona, Caen Normandie, Complutense de Madrid, Padova and Catania, with about 30 associated research institutions and companies.",
+      "Applicants apply for the 2027–2029 intake through the Student Application Form linked from the programme website; the application procedure is on the site’s application and admission pages.",
+      "The application period for 2027–2029 closes on 15 January 2027.",
+    ],
+  },
+
+  // Checked 2026-12-06 against each call’s official page.
+  "telme-erasmus-mundus-joint-master-in-foreign-language-learning-for-a-multicultural-and-inclusive-environment-2027-29-scholarship": {
+    about: [
+      "TELME is a two-year, 120 ECTS Erasmus Mundus Joint Master that trains you to teach, design and manage foreign language learning in multicultural and inclusive settings. Five universities run it: Rennes 2 (France), Åbo Akademi (Finland), Limerick (Ireland), Burgos (Spain) and Adam Mickiewicz in Poznań (Poland). Graduates earn two national master’s degrees from two host universities.",
+      "EU scholarships pay €1,400 a month for up to 24 months towards travel, visa, installation and living costs; about 12 scholarships are expected for each cohort. Health and accident insurance is covered for all enrolled students. You should reach B2 level in both languages of your chosen track.",
+      "Applications open on 3 October 2026 and close on 10 January 2027 for entry in September 2027. Apply through master-telme.fr, with a separate application for each language track.",
+    ],
+  },
+
+  // Checked 2026-12-06 against each call’s official page.
+  "cambridge-africa-climate-collaborative-research-fund-2026-27-call": {
+    benefits: [
+      "Research Catalyst Grant: up to £25,000",
+      "Research Project Grant: up to £80,000",
+      "Workshop Grant: up to £50,000",
+    ],
+    howToApply: [
+      "Form a pair: one applicant at the University of Cambridge and one at an African university, both at post-doctoral level or above. All disciplines are eligible.",
+      "Read the Guidance for Applicants 2026-27 and the FAQs for the full eligibility rules.",
+      "The Cambridge applicant registers through the online form using a @cam.ac.uk email address, then invites the Africa-based applicant, who registers and edits the form with them.",
+      "Choose your grant type: Research Catalyst, Research Project or Workshop.",
+      "Submit by 15 January 2027. If you are eligible but cannot register, email africaclimatecollaborative@cambridge-africa.cam.ac.uk.",
+    ],
+    about: [
+      "The Africa Climate Collaborative Research Fund is run by Cambridge-Africa at the University of Cambridge. It starts or strengthens research partnerships that tackle key challenges in climate resilience and sustainability.",
+      "Applications come from pairs of researchers at post-doctoral level or above, one at Cambridge and one at an African university, in any discipline. There are three grant types: a Research Catalyst Grant of up to £25,000, a Research Project Grant of up to £80,000 and a Workshop Grant of up to £50,000.",
+      "The Cambridge applicant registers first and invites their African partner to join the form. The deadline is 15 January 2027.",
+    ],
+  },
+
+  // Checked 2026-12-06 against each call’s official page.
+  "sage-impact-entrepreneurship-europe-2027-grants-of-us-10-000-to-us-50-000-for-software-startups": {
+    about: [
+      "The Sage Impact Entrepreneurship Program, run with Village Capital, supports early-stage startups building business software that helps small and medium-sized businesses become more sustainable, inclusive and efficient. In 2027 it will support 55 startups across Europe and the US, split into a Core Cohort and a lighter Community Cohort.",
+      "Your startup must be a for-profit company with headquarters or operations in France, Germany, Portugal, Spain or the UK, a working product, less than US$1.5 million raised in equity, at least one full-time founder in those countries and a clear social or environmental focus. Core Cohort grants are US$50,000 for the top two peer-selected startups, US$25,000 for the next two and US$10,000 for the rest, plus workshops, mentoring and two years of Sage products.",
+      "Applications opened on 23 November 2026 and close on 15 January 2027. Selection runs January to February, the cohort is announced in March 2027 and the Core Cohort starts with a virtual sprint week on 6 to 8 April 2027.",
+    ],
+  },
+
+  // Checked 2026-12-06 against each call’s official page.
+  "discovery-foundation-awards-for-healthcare-in-rural-and-underserved-areas-2027-south-africa": {
+    documents: [
+      "Application form for the award you want (Individual, Institutional or Distinguished Visitor)",
+      "The Discovery Foundation application guide booklet, which lists the criteria for each award",
+    ],
+    howToApply: [
+      "Download the Discovery Foundation application guide and read the criteria for the award you want.",
+      "Choose one of the three Rural and Underserved Areas awards: Individual (specialist training for MMed registrars and senior doctors), Institutional (a one-year grant to build training and capacity) or Distinguished Visitor (grants to institutions serving rural communities, with clinicians giving guidance and mentorship).",
+      "Download and complete the application form for that award.",
+      "Submit it by 15 January 2027, following the submission route given in the guide.",
+    ],
+    about: [
+      "The Discovery Foundation funds specialised healthcare training, academic medicine and research in South Africa, with a focus on rural and underserved areas. It makes its awards each year to doctors and institutions in the public healthcare sector.",
+      "The Rural and Underserved Areas awards come in three types. The Individual award supports specialist training, including for MMed registrars and senior doctors. The Institutional award is a one-year grant to an institution that builds training and capacity in rural or underserved areas. The Distinguished Visitor award gives grants to institutions that serve these communities, with clinicians providing guidance and mentorship.",
+      "The application deadline for all three rural awards is 15 January 2027. The Academic Fellowship and Sub-specialist awards closed earlier, on 30 October 2026.",
     ],
   },
 
