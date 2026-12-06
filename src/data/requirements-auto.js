@@ -8986,4 +8986,294 @@ export const autoRequirements = {
     ],
   },
 
+  // Checked 2026-12-06 against each call’s official page.
+  "nthu-international-student-scholarship-for-fall-2027-degree-admission-national-tsing-hua-university-bachelor-s-and-master-s": {
+    about: [
+      "National Tsing Hua University in Hsinchu, Taiwan, offers this scholarship to international students who apply for its degree programmes. The Office of Global Affairs runs it.",
+      "It supports bachelor, master and doctoral applicants. Master and bachelor students receive NTD 5,000 a month, and doctoral students receive NTD 10,000 to 40,000 a month depending on the programme. Tuition and credit fees are waived.",
+      "You do not file a separate form. You tick the scholarship option inside the normal international admission application, so strong applicants should apply early and read the scholarship regulation PDF on the page.",
+    ],
+  },
+
+  // Checked 2026-12-06 against each call’s official page.
+  "lee-kong-chian-nus-stanford-fellowship-on-contemporary-southeast-asia-2027-28": {
+    documents: [
+      "Full curriculum vitae, including publications",
+      "Project statement of up to three pages: central research questions, contribution to Southeast Asian scholarship, planned research and writing, expected outcomes",
+      "Detailed schedule for the fellowship period, including anticipated dates at Stanford",
+      "Sample of published English-language work related to the project",
+      "Full contact details (with email) for three academic referees",
+    ],
+    howToApply: [
+      "Open the online Qualtrics application form from the APARC fellowship page.",
+      "Fill in the form and upload your CV, three-page project statement, fellowship schedule and published work sample.",
+      "Enter the names and emails of three academic referees.",
+      "Submit everything by 25 January 2027 (Pacific Time).",
+      "Wait for results, which are announced by spring 2027. Questions go to kilimpan@stanford.edu.",
+    ],
+    about: [
+      "The Lee Kong Chian NUS-Stanford Fellowship is the flagship part of a partnership between the National University of Singapore and Stanford, set up in 2007. Fellows appointed through Stanford are hosted at the Shorenstein Asia-Pacific Research Center (APARC) on the Stanford campus.",
+      "It is for professionals in the social sciences or humanities whose work focuses on contemporary Southeast Asia. All nationalities and career stages can apply. Fellows receive a US$8,000 monthly stipend and a round-trip economy flight, and spend two to three quarters at Stanford.",
+      "The appointment runs from 1 September 2027 to 30 June 2028. Applications close on 25 January 2027 (Pacific Time) and results come by spring 2027. NUS appointees are hosted at NUS and apply through the NUS portal, so be sure you use the Stanford route.",
+    ],
+  },
+
+  // Checked 2026-12-06 against each call’s official page.
+  "bocconi-graduate-merit-awards-2027-28-master-s-of-science": {
+    howToApply: [
+      "Submit the regular Bocconi MSc admission application. No separate scholarship form is needed.",
+      "Check your admission result. Any award is communicated together with it.",
+      "Accept the scholarship online within the enrolment deadline.",
+      "Upload an updated CV, which may be shared with Bocconi's Fundraising unit.",
+      "Lift the enrolment reserve by 30 September 2027. For the second year, earn at least 50 credits by 10 September 2028.",
+    ],
+    about: [
+      "Bocconi University in Milan funds these awards from its own resources and from donors, alumni and foundations. They give a 100 percent waiver of tuition and fees to first-year MSc students starting in 2027-28.",
+      "Selection is based mainly on academic achievement, with the full admission file reviewed. International, Italian and Bocconi candidates are all considered. A committee named by the Rector decides, and its decisions are final.",
+      "There is no separate scholarship application. Most awards go out in the earlier admission rounds, so applying early gives you the best chance. Winners must renew each year by earning at least 50 credits.",
+    ],
+  },
+
+  // Checked 2026-12-06 against each call’s official page.
+  "reach-oxford-scholarship-2027-entry-university-of-oxford": {
+    about: [
+      "Reach Oxford is a University of Oxford scholarship for undergraduate students from countries that receive official development assistance. It covers course fees, a living-cost grant and one return flight a year.",
+      "It is for new undergraduates in any subject except medicine. Oxford looks for the highest academic ability, financial need, social commitment and an intention to return home after study. You must first hold an offer of a place at Oxford.",
+      "Oxford lists a noon UK time deadline of 26 January 2027. Selection happens in April 2027 and outcomes come by the end of May 2027.",
+    ],
+  },
+
+  // Checked 2026-12-06 against each call’s official page.
+  "epog-erasmus-mundus-joint-master-scholarship-2027-29-economic-policies-for-the-global-bifurcation": {
+    documents: [
+      "Completed online application form",
+      "Full CV (Europass format optional)",
+      "Scanned diploma (at least 180 ECTS)",
+      "Scanned academic transcripts for all higher education",
+      "Proof of English (and Portuguese for Minor C4)",
+      "Statement of purpose, maximum 500 words, with your chosen Major(s)/Minor(s) in order of preference",
+      "Two recommendation letters from professors or job supervisors",
+      "Scanned valid passport (EU citizens may use an ID card)",
+      "Optional: details of other funding",
+    ],
+    howToApply: [
+      "Create an account on application.epog.eu and open the EPOG-JM campaign.",
+      "Fill in the online form and upload all documents there, not by email.",
+      "Choose your Major(s) and Minor(s) in your statement of purpose, in order of preference.",
+      "Ask two referees to provide recommendation letters.",
+      "Submit by 27 January 2027, 13:00 Paris time.",
+      "Be available for a video interview in March 2027. Results come at the end of March.",
+    ],
+    about: [
+      "EPOG is an Erasmus Mundus Joint Master run by a university consortium. It trains economists in heterodox, policy-focused approaches to the global economy. The 2027-29 cohort is a two-year programme starting in September 2027.",
+      "It is for graduates with at least 180 ECTS in economics, or another field with 24 ECTS in economics and 6 ECTS in statistics or econometrics. A clear motivation for heterodox economics matters, and English is required unless you are a native speaker or studied entirely in English.",
+      "Applications close on 27 January 2027 at 13:00 Paris time. Interviews are held by video in March 2027 and results come at the end of March. Selection weighs academic record (35%), languages (30%), motivation and letters (20%) and background (15%).",
+    ],
+  },
+
+  // Checked 2026-12-06 against each call’s official page.
+  "york-university-president-s-international-scholarship-of-excellence-2027": {
+    documents: [
+      "Valid York Reference Number, issued 4 to 5 business days after your admission application",
+      "9-digit York Student ID (starting with 2) and your date of birth, entered on the PISE form",
+    ],
+    howToApply: [
+      "Submit your online admission application to York University.",
+      "Wait 4 to 5 business days for your York Reference Number.",
+      "Open the PISE application form and enter your 9-digit York Student ID and date of birth.",
+      "Complete the form before 11:59 PM EST on 27 January 2027.",
+      "Contact York Admissions for result dates, as the page does not state them.",
+    ],
+    about: [
+      "York University in Toronto offers the President's International Scholarship of Excellence to top international undergraduates. It is worth CAD 45,000 per year, renewable for up to three years, so up to CAD 180,000 in total.",
+      "It is for applicants with an A average (or equivalent) in high school who also show leadership through extracurricular activities or community work. To renew, you keep at least a B average and complete at least 24 credits each year.",
+      "The deadline is 11:59 PM EST on 27 January 2027. You must apply for admission first, because the scholarship form needs your York Reference Number.",
+    ],
+  },
+
+  // Checked 2026-12-06 against each call’s official page.
+  "global-coop-erasmus-mundus-joint-master-scholarship-2027-29": {
+    howToApply: [
+      "Go to application.epog.eu and click Register to create an account. Returning applicants log in and choose Submit a new application.",
+      "Select the EPOG-JM & GLOBAL COOP 2027-29 campaign.",
+      "Complete the form and upload your documents before 27 January 2027, 13:00 Paris time.",
+      "Send questions to application@epog.eu.",
+    ],
+    about: [
+      "GLOBAL COOP is an Erasmus Mundus Joint Master that shares one application campaign with EPOG-JM for the 2027-29 intake. It is a two-year programme run by a university consortium.",
+      "Applications for both masters go through application.epog.eu and close on 27 January 2027 at 13:00 Paris time. Check the programme pages for the eligibility rules that apply to GLOBAL COOP in particular.",
+    ],
+  },
+
+  // Checked 2026-12-06 against each call’s official page.
+  "global-youth-impact-summit-2027-funded-seats-paris": {
+    documents: [
+      "Recent headshot photo (png, jpg or jpeg, maximum 1 MB)",
+      "Two written answers of up to 250 words each: your main challenge and why GYIS 2027 suits you, and your impact and next step after GYIS",
+    ],
+    howToApply: [
+      "Open the scholarship application form on the CGAD GYIS site.",
+      "Fill in your personal details, including date of birth, country, email and phone.",
+      "Answer the two selection questions (250 words each) and upload your headshot.",
+      "Pay the non-refundable fee of USD 16.99 plus USD 6 charges (USD 22.99 total) by card or PayPal.",
+      "Submit by 27 January 2027. Successful applicants get an award letter confirming their funding category.",
+    ],
+    about: [
+      "The Global Youth Impact Summit is organised by the Council for Global Affairs and Development (CGAD). The 2027 edition takes place in Paris from 25 to 28 March 2027 with 160 delegate seats. CGAD states it is independent and not an official UN event.",
+      "It is open to people aged 15 to 45 of any nationality. No language test or academic background is needed, and English is the working language. Fully Funded seats cover airfare support, accommodation, meals and a visa invitation letter.",
+      "Scholarships are awarded on merit against a common rubric, and the deadline is 27 January 2027. Note the non-refundable application fee of USD 16.99, plus USD 6 in service charges.",
+    ],
+  },
+
+  // Checked 2026-12-06 against each call’s official page.
+  "nine-dots-prize-2026-27-who-gains-from-saving-nature": {
+    documents: [
+      "Summary of up to 3,000 words answering the set question",
+      "Outline of the short book, up to 1,000 words, with provisional chapter headings",
+      "Justification of up to 1,000 words showing you can finish the book in seven months",
+      "Each file in Word (.doc or .docx) or open document format, no larger than 5 MB",
+    ],
+    howToApply: [
+      "Read the Submission Guidance for Applicants 2026 and the Prize Rules 2026 PDFs.",
+      "Prepare three Word or open-format files: summary, outline and justification, each within its word limit.",
+      "Select Submit now on the submissions page and follow the guided form. You can save and return by email link.",
+      "Upload the three files and submit before 12 noon GMT on 27 January 2027.",
+      "Look for a confirmation email. If it does not arrive within five days, write to questions@ninedotsprize.org.",
+    ],
+    about: [
+      "The Nine Dots Prize is run by the Kadas Prize Foundation, with support from Cambridge University Press, CRASSH and the University of Cambridge. It rewards creative thinking on a big contemporary question.",
+      "Cycle Six asks: Who gains from saving nature? The winner receives US$100,000 and writes a short book of 25,000 to 40,000 words, published by Cambridge University Press.",
+      "You send a 3,000-word summary plus two supporting documents. The deadline is midday GMT on 27 January 2027, and entries over the word limits are disqualified.",
+    ],
+  },
+
+  // Checked 2026-12-06 against each call’s official page.
+  "mcm-icm-2027-mathematical-and-interdisciplinary-contest-in-modeling": {
+    howToApply: [
+      "The advisor registers through Register for Contest on the COMAP site with a valid email, then logs in via Advisor Login.",
+      "Click Register Team, enter billing details and pay USD 100 per team by 3:00 p.m. Eastern on 28 January 2027.",
+      "Record the team control number issued after payment and add team member names before the contest opens.",
+      "Solve the problem between 5:00 p.m. 28 January and 8:00 p.m. 1 February (Eastern). Submit one PDF (25 pages maximum, no names) named with the control number.",
+      "Submit through COMAP's online page by 9:00 p.m. Eastern on 1 February 2027, then check Advisor Login to confirm receipt. Results are out on 8 May 2027.",
+    ],
+    about: [
+      "MCM/ICM is run by COMAP. Teams of one to three students from the same school tackle a real-world modelling problem over a long weekend. It is open to undergraduate and high school students.",
+      "Each team needs an advisor, who registers it and pays a non-refundable USD 100 fee per team. ICM teams pick problem D, E or F when registering.",
+      "Registration closes at 3:00 p.m. Eastern on 28 January 2027, and the contest runs from 5:00 p.m. that day to 8:00 p.m. on 1 February. Results are available on 8 May 2027.",
+    ],
+  },
+
+  // Checked 2026-12-06 against each call’s official page.
+  "global-excellence-scholarship-postgraduate-january-2027-university-of-dundee": {
+    documents: [
+      "Evidence of your final academic qualifications (final degree results)",
+      "Offer letter for a full-time, on-campus taught Master's programme confirming international fee status",
+    ],
+    howToApply: [
+      "Apply for and secure an offer on a full-time, on-campus taught Master's programme with a fee of 22,250 pounds or more, starting January 2027.",
+      "Check your country is on the eligible countries list on the scholarship page.",
+      "Do not fill in a separate scholarship form. There is no separate application.",
+      "Send your final academic qualifications to the University Admissions Team as evidence of your degree.",
+      "Admissions reviews your qualifications and confirms the award. Awards are not made on predicted grades.",
+      "Complete this by the deadline of 29 January 2027 at 23:59 UK time.",
+    ],
+    about: [
+      "The University of Dundee offers this automatic award to international students joining a taught Master's programme in January 2027. It is a straightforward way to cut the cost of postgraduate study in Scotland.",
+      "It is for applicants from a long list of eligible countries holding a UK First Class degree or equivalent. You need an offer on a full-time, on-campus programme with a fee of 22,250 pounds or more. The award is worth 8,000 pounds.",
+      "The main difference is the process. You do not complete a scholarship application. You prove your final qualifications to Admissions, who confirm the award. Study starts on 11 January 2027 and the deadline is 29 January 2027.",
+    ],
+  },
+
+  // Checked 2026-12-06 against each call’s official page.
+  "ljmu-vice-chancellor-s-phd-scholarships-2027": {
+    documents: [
+      "Student information (Word template from the call page)",
+      "Lay summary of up to 250 words for a non-specialist reader",
+      "Research proposal and training plan",
+      "Statement linking the project to University Strategy 2030 or a relevant Faculty plan",
+      "Equal Opportunities monitoring form, sent by the student directly with their name at the top",
+    ],
+    howToApply: [
+      "Find a lead supervisor at LJMU who is permanent staff at Lecturer or Senior Lecturer level or above. Applications without a named supervisor are not accepted.",
+      "Download the Word application template from the LJMU call page and complete it with your supervisor.",
+      "The lead supervisor emails the application to VCScholarships@ljmu.ac.uk on your behalf.",
+      "Email the Equal Opportunities monitoring form yourself to VCScholarships@ljmu.ac.uk, with your name at the top. Do not send it through your supervisor.",
+      "International applicants should email International Admissions to check eligibility, English language and visa requirements.",
+      "Do not complete the formal PGR application until the outcome is known. Applications close at 5pm on 29 January 2027 and results come by 15 April 2027.",
+    ],
+    about: [
+      "Liverpool John Moores University runs the Vice-Chancellor's PhD Scholarships to fund doctoral research across its faculties. Up to 20 studentships are available, and up to three are ring-fenced for UK applicants from under-represented ethnic minority backgrounds.",
+      "The scholarships are open to UK and international applicants, full-time or part-time. Full-time awards run for three years and cover course fees, a stipend and a 1,600 pound yearly bench fee paid to the lead supervisor. Part-time awards run for six years.",
+      "What sets the process apart is that your supervisor submits the application for you. A faculty panel and then a university panel review it, with your academic record double weighted. The deadline is 5pm on 29 January 2027.",
+    ],
+  },
+
+  // Checked 2026-12-06 against each call’s official page.
+  "fund-for-investigative-journalism-grants-january-2027-round": {
+    howToApply: [
+      "Check your story fits: nonpartisan investigative reporting that exposes wrongdoing. Foreign stories need a strong US angle and must be published in English by a US outlet.",
+      "Choose the grant type: Regular (up to 10,000 dollars) or Seed (for preliminary reporting). Each has its own form on Submittable.",
+      "Prepare your budget in FIJ's budget format (Word or PDF), with a rationale for every item such as hours times rate or a trip breakdown.",
+      "For a Regular grant, get a Letter of Commitment from a news outlet on letterhead. Authors send a signed book contract and filmmakers a letter of support from a distributor or broadcaster. Seed applicants do not need one.",
+      "Submit one proposal only through Submittable by 29 January 2027, 11:59pm ET.",
+      "Decisions for Regular grants come about six weeks after the deadline.",
+    ],
+    about: [
+      "The Fund for Investigative Journalism is a US nonprofit that makes grants for nonpartisan investigative reporting with real impact. Staff screen proposals and the Board of Directors votes on the eligible ones.",
+      "It supports freelancers, staff reporters and media outlets working in print, online, broadcast, books, documentaries or podcasts. Regular grants go up to 10,000 dollars and Seed grants fund early work such as records requests and first trips. Grants cover out-of-pocket costs and reporting time.",
+      "The Board looks for stories that break new ground and expose corruption or abuse of power. It encourages proposals for ethnic media and from journalists of color. The Winter 2027 deadline for Regular and Seed grants is 29 January 2027, 11:59pm ET.",
+    ],
+  },
+
+  // Checked 2026-12-06 against each call’s official page.
+  "novo-nordisk-foundation-postdoctoral-fellowships-at-the-university-of-oxford-2027": {
+    howToApply: [
+      "Confirm you have a PhD (or supervisor confirmation of graduation before start) within 5 years and a link to the Danish education or research system.",
+      "Agree your project with a host PI at Oxford, and a Danish host institution and host PI who will employ you and administer the grant.",
+      "Read the Application Guidelines (PDF) and the FAQ on the Novo Nordisk Foundation call page.",
+      "Submit through the Foundation's online application portal using the Send application link on the call page.",
+      "State any co-funding in the application, and submit only one NNF postdoctoral application at a time.",
+      "Apply before 29 January 2027, 2:00pm Copenhagen time. Results are announced in June 2027.",
+    ],
+    about: [
+      "Novo Nordisk Fonden is a Danish foundation. Through its Committee on Interdisciplinary Research it funds Danish-linked postdoctoral researchers to train abroad at the University of Oxford and then bring that expertise home.",
+      "This call suits recent PhDs in natural and technical sciences, biomedicine or biotechnology with a Danish connection. Projects must be interdisciplinary and have potential impact on human health or sustainability. The grant is up to DKK 3.6 million over three years.",
+      "The structure is distinctive. You spend the first two years at Oxford and the last year, up to one year, at a Danish host institution. The call opened on 30 September 2026 and closes on 29 January 2027, with results in June 2027.",
+    ],
+  },
+
+  // Checked 2026-12-06 against each call’s official page.
+  "novo-nordisk-foundation-postdoctoral-fellowships-at-mit-2027": {
+    howToApply: [
+      "Confirm you have a PhD (or supervisor confirmation of graduation before start) within 5 years and a link to the Danish education or research system.",
+      "Agree your project with a host PI at MIT, and a Danish host institution and host PI who will employ you and administer the grant.",
+      "Read the Application Guidelines (PDF) and the FAQ on the Novo Nordisk Foundation call page.",
+      "Submit through the Foundation's online application portal using the Send application link on the call page.",
+      "State any co-funding in the application, and submit only one NNF postdoctoral application at a time.",
+      "Apply before 29 January 2027, 2:00pm Copenhagen time. Results are announced in June 2027.",
+    ],
+    about: [
+      "Novo Nordisk Fonden is a Danish foundation. Through its Committee on Interdisciplinary Research it funds Danish-linked postdoctoral researchers to train abroad at the Massachusetts Institute of Technology and then bring that expertise home.",
+      "This call suits recent PhDs in natural and technical sciences, biomedicine or biotechnology with a Danish connection. Projects must be interdisciplinary and have potential impact on human health or sustainability. The grant is up to DKK 3.6 million over three years.",
+      "The structure is distinctive. You spend the first two years at MIT and the last year, up to one year, at a Danish host institution. The call opened on 30 September 2026 and closes on 29 January 2027, with results in June 2027.",
+    ],
+  },
+
+  // Checked 2026-12-06 against each call’s official page.
+  "mims-clinical-research-fellowships-2027-umea-university-infection-medicine": {
+    howToApply: [
+      "Check you hold a medical degree and a PhD, are an active clinician and work in a strong research environment in Sweden, usually a university hospital.",
+      "Contact MIMS early if you need help finding collaborators, including Nordic EMBL researchers.",
+      "Prepare one combined PDF in English: 2-page CV with other funding, publication list, 1-page motivation letter and research description of up to 5 pages.",
+      "Add letters of support from collaborators, copies of your PhD and MD certificates and medical license, and names of up to three references.",
+      "Email the PDF to crfmims@umu.se by Friday 29 January 2027.",
+      "An independent expert panel reviews applications and may interview shortlisted applicants.",
+    ],
+    about: [
+      "The Laboratory for Molecular Infection Medicine Sweden (MIMS) is the Swedish node of EMBL and part of Umeå University. It is funded by the Knut and Alice Wallenberg Foundation and Kempestiftelserna. This call supports clinicians who want to do research in infection medicine.",
+      "It is for early-career physician-scientists with an MD and PhD working in Sweden. Each fellow gets paid research time of 50% over two years at their institution (up to 1.2 million SEK) and a two-year postdoc salary with research costs (up to 2.4 million SEK).",
+      "Fellows also gain access to collaborators, infrastructure, training and mentorship across Umeå and the Nordic EMBL Partnership. Applications are emailed as one PDF and are due on 29 January 2027.",
+    ],
+  },
+
 }
