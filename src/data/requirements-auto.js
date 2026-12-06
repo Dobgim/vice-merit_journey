@@ -7960,4 +7960,153 @@ export const autoRequirements = {
     ],
   },
 
+  // Checked 2026-12-06 against each call’s official page.
+  "letje-lips-amsterdam-merit-scholarship-llams-2027-28": {
+    documents: [
+      "Complete Master’s application in SIS, including proof of English",
+      "LLAMS application form, sent to you in mid-February",
+      "If selected: certified diploma or graduation statement and final transcripts by 1 August 2027",
+    ],
+    benefits: [
+      "Four tuition fee scholarships of €23,500",
+      "One full-ride scholarship of €40,000",
+    ],
+    howToApply: [
+      "Submit your complete application for a one-year, non-selective, English-taught Master’s at the Graduate School of Humanities in SIS by 15 January 2027, 23:59 CET, and say you want to be considered for the LLAMS. Late or incomplete applications are not considered.",
+      "Wait for your conditional admission and LLAMS shortlisting, which come by 15 February 2027.",
+      "In mid-February, conditionally admitted candidates who opted in get an invitation to the LLAMS application form. Submit it within two weeks.",
+      "Say in the questionnaire whether you want the tuition scholarship, the full-ride scholarship or both.",
+      "If selected, send your certified diploma and final transcripts by 1 August 2027. The outcome is announced by mid-May 2027.",
+    ],
+    about: [
+      "The Letje Lips Amsterdam Merit Scholarship (LLAMS) is offered by the Graduate School of Humanities at the University of Amsterdam for the 2027–28 academic year. It gives four tuition fee scholarships of €23,500 and one full-ride scholarship of €40,000 to outstanding students from outside the EU/EEA.",
+      "You must be a non-EU/EEA national, a first-time student at a Dutch university, and apply for a one-year, non-selective, English-taught Master’s at the Graduate School of Humanities. Research and Dual Master’s are not eligible. You cannot hold another scholarship, must enrol full time by 31 August 2027, and must be able to pay housing and immigration fees before you arrive.",
+      "Apply for your Master’s in SIS by 15 January 2027, 23:59 CET, and opt in to the LLAMS. Shortlisted students complete a short LLAMS form, and the outcome is announced by mid-May 2027.",
+    ],
+  },
+
+  // Checked 2026-12-06 against each call’s official page.
+  "chinese-government-scholarship-high-level-postgraduate-program-csc-type-b-at-tianjin-university-2027": {
+    documents: [
+      "Scanned bachelor’s and master’s diplomas (or a pre-graduation certificate)",
+      "Notarised bachelor’s and master’s transcripts",
+      "Passport copy (ordinary passports must be valid beyond September 2027)",
+      "Chinese or English language certificate",
+      "Study experience resume with continuous dates from senior high school",
+      "Acceptance letter from a Tianjin University supervisor",
+      "Study or research plan of at least 1,000 words (PhD plans signed by the Chinese supervisor)",
+      "Two recommendation letters from professors or associate professors, in Chinese or English",
+      "Foreigner physical examination form completed after 30 September 2026",
+      "Non-criminal record certificate valid within six months (fresh graduates may give a good conduct certificate from their university)",
+      "If you are in China now: visa copy and a good conduct certificate from your university",
+      "PhD applicants: published papers or a formal acceptance notice",
+      "Notarised translations of any document not in Chinese or English",
+    ],
+    benefits: [
+      "Tuition waiver and on-campus accommodation",
+      "Monthly living allowance of 3,000 RMB (master’s) or 3,500 RMB (PhD)",
+      "Comprehensive medical insurance",
+      "Master’s: 2 to 3 years; PhD: 3 to 5 years of scholarship",
+    ],
+    howToApply: [
+      "Apply on the China Scholarship Council website (csc.edu.cn/laihua) with Agency Number 10056 and select Type B.",
+      "Download the scholarship application form after you submit the CSC application.",
+      "Complete the online application in the Tianjin University application system (tju.at0086.cn/student) and upload all documents by 15 January 2027.",
+      "Check your email for interview notices between 15 January and 31 March 2027. Missing an interview counts as withdrawing.",
+      "CSC reviews applications in June and admission results and JW201 forms are issued from 1 to 31 July 2027. Registration is in late August to early September 2027.",
+    ],
+    about: [
+      "Tianjin University admits international students to master’s and PhD programmes under the Chinese Government Scholarship, Type B (High-Level Postgraduate Program), which is run with the China Scholarship Council. The scholarship waives tuition, provides on-campus accommodation and medical insurance, and pays 3,000 RMB a month to master’s students or 3,500 RMB a month to PhD students.",
+      "You must be a non-Chinese citizen with a bachelor’s degree and be under 35 for a master’s, or hold a master’s degree and be under 40 for a PhD. Chinese-taught programmes need HSK 5 with 180 or more; English-taught programmes need TOEFL 80 or IELTS 6.0 unless you are exempt. A supervisor’s acceptance letter is required.",
+      "Apply to both the CSC and the university by 15 January 2027. The university reviews and interviews from 15 January to 31 March, and results are issued in July 2027.",
+    ],
+  },
+
+  // Checked 2026-12-06 against each call’s official page.
+  "leiden-children-s-rights-scholarship-1-advanced-ll-m-international-children-s-rights-2027-28": {
+    benefits: [
+      "Two scholarships of €17,900 each, towards the €22,900 tuition fee, for one year",
+      "Not a full scholarship: non-EEA students must still show proof of funds for their visa or residence permit",
+    ],
+    howToApply: [
+      "Apply online for admission to the LL.M. Advanced Studies in International Children’s Rights, pay the €100 application fee and upload a valid English test result with your programme motivation letter.",
+      "In uSis, open the scholarship tab, say you are applying for the Children’s Rights Scholarship 1 and upload a separate scholarship motivation letter.",
+      "In that letter give your uSis student number, your financial situation, why you cannot study without funding, why you are applying and how you will pay the rest of the tuition and living costs.",
+      "Click “submit” by 1 February 2027. Your scholarship is only processed once your admission application, scholarship application and fee payment are all complete.",
+      "Decisions are announced in the first week of May 2027.",
+    ],
+    about: [
+      "The Children’s Rights Scholarship 1 is a Leiden University scholarship for students admitted to the LL.M. Advanced Studies in International Children’s Rights who could not study without financial help. Recipients are expected to go home after graduating and use what they learned to improve children’s rights there.",
+      "You must be a national of a country ranked medium (113 to 151) or low (152 to 189) on the UNDP Human Development Index, show a lack of financial means and have strong motivation for the programme. Priority goes to applicants from single-parent families or families receiving social assistance. Two scholarships of €17,900 are given towards the €22,900 tuition fee.",
+      "The deadline is 1 February 2027 and decisions are announced in the first week of May.",
+    ],
+  },
+
+  // Checked 2026-12-06 against each call’s official page.
+  "kuiper-overpelt-study-fund-ll-m-advanced-studies-in-international-children-s-rights-leiden": {
+    benefits: [
+      "€20,000 towards the €22,900 tuition fee, for one year",
+      "Does not cover all study costs: non-EEA students must still show proof of funds for their visa or residence permit",
+    ],
+    howToApply: [
+      "Apply online for admission to the LL.M. Advanced Studies in International Children’s Rights, pay the €100 fee, upload a valid English test result and a programme motivation letter.",
+      "In uSis, open the scholarship tab, say you are applying for the Kuiper-Overpelt Study Fund and upload a separate scholarship motivation letter.",
+      "In that letter give your uSis student number, your financial situation, why you cannot study without support, why you are applying and how you will pay the rest of your costs (travel, housing, living).",
+      "Submit both letters as separate documents and click “submit” by 1 February 2027. Applications are processed only when your admission application, scholarship application and fee payment are complete.",
+      "Sign a letter of intent saying you will go home after graduating. Results are announced in the first week of May 2027.",
+    ],
+    about: [
+      "The Kuiper-Overpelt Study Fund at Leiden University helps talented students from developing countries take the LL.M. Advanced Studies in International Children’s Rights, so they can later contribute to civil society, government or development in their home countries.",
+      "You must be a national of a country ranked medium (113 to 151) or low (152 to 189) on the UNDP Human Development Index, meet the programme’s admission criteria, lack the means to study without the scholarship and have firm intention to return home after graduation. You cannot hold another scholarship. The fund pays €20,000 towards the €22,900 tuition fee.",
+      "Apply for admission and the fund together by 1 February 2027. Results come in the first week of May.",
+    ],
+  },
+
+  // Checked 2026-12-06 against each call’s official page.
+  "university-of-st-andrews-international-excellence-scholarship-2027-undergraduate": {
+    benefits: [
+      "Full tuition fees, paid each year for the length of the undergraduate programme (one award)",
+    ],
+    howToApply: [
+      "Apply for a 2027 undergraduate course at St Andrews. You do not need an offer before you apply for the scholarship.",
+      "Wait for your My Application login details, which can take at least two working days.",
+      "In My Application, open Scholarships and Funding and complete the University of St Andrews International Undergraduate Scholarships form by 27 January 2027.",
+      "Include a statement of motivation of up to 2,000 characters, one academic reference and one personal reference, each one A4 page. The referees must be different people, and the personal referee cannot be a family member or close friend.",
+      "Outcomes are expected in the week of 17 March 2027 and appear under “View my applications” in My Application.",
+    ],
+    about: [
+      "The International Excellence Scholarship at the University of St Andrews pays full tuition fees for one outstanding overseas-fee student starting a first-year undergraduate place in 2027, for the length of the programme. Direct entry into year two counts, but transfers do not, and Medicine and the BA International Honours joint courses with William and Mary are excluded.",
+      "Selection is based on academic merit. You need one academic reference, one personal reference and a statement of motivation of up to 2,000 characters, and recipients are expected to join the Student Ambassadors Scheme.",
+      "The application period opened on 17 August 2026 and closes on 27 January 2027. Outcomes are expected in mid-March 2027.",
+    ],
+  },
+
+  // Checked 2026-12-06 against each call’s official page.
+  "bocconi-artificial-intelligence-scholarship-2027-28-msc-in-artificial-intelligence": {
+    benefits: [
+      "Tuition and fee waivers of 100%, 60% or 20%; in some cases the support may cover the full programme cost",
+      "Renewable each year based on merit",
+    ],
+    howToApply: [
+      "Apply for the MSc in Artificial Intelligence at Bocconi. There is no separate form for this scholarship.",
+      "Complete the “Bocconi4Access to Education 2027–2028” application, which Bocconi strongly encourages so it can assess your case fully, especially if you have financial need.",
+      "Results are communicated together with other funding benefits, and timing depends on your admission session. Follow the instructions you receive to accept the award.",
+      "Pay the first instalment of tuition. It is refunded by the end of December if you meet the merit requirements.",
+    ],
+    about: [
+      "The Artificial Intelligence Scholarship is funded by Fondazione Compagnia di San Paolo and supports students of Bocconi’s MSc in Artificial Intelligence who show strong maths and science skills and a commitment to tackling societal challenges in technology, medicine and social fields.",
+      "Up to half of enrolled MSc in AI students can receive it, with tuition and fee waivers of 100%, 60% or 20%. Awards go to students with outstanding academic merit, whatever their finances, or to meritorious students who declare financial need. Students with declared need get priority. Awards can be renewed each year on merit.",
+      "There is no separate application, but Bocconi strongly encourages the Bocconi4Access to Education application. The listing deadline is 26 January 2027.",
+    ],
+  },
+
+  // Checked 2026-12-06 against each call’s official page.
+  "eso-summer-research-programme-2027-six-weeks-in-garching-travel-and-living-allowance-covered": {
+    about: [
+      "The ESO Summer Research Programme gives university students in astronomy or astrophysics six weeks of research experience working alongside astronomers at ESO Headquarters in Garching, Germany. It is fully funded and the 2027 programme runs from 28 June to 6 August.",
+      "It is open to promising university students from any country who are not yet enrolled in a PhD programme, with priority for students from ESO Member States, Australia and Chile. ESO covers travel to and from Garching, arranges shared accommodation with utilities included and pays a living allowance. Activities include lectures, a mini-workshop, a planetarium visit and an ELT instrumentation visit.",
+      "Apply through the ESO Recruitment Portal. You are responsible for any visa you need to work in Germany for the six weeks. Questions go to summerresearch@eso.org.",
+    ],
+  },
+
 }
