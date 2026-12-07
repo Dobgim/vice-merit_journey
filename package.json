@@ -1,6 +1,7 @@
 {
   "name": "merit-leaders",
   "private": true,
+  "author": "Ambe Joel Moiwo (https://github.com/Jayjoe20)",
   "version": "1.0.0",
   "type": "module",
   "scripts": {

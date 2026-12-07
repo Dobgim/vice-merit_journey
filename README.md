@@ -3,6 +3,10 @@
 A premium, responsive marketing site for a scholarship consultancy serving undergraduate,
 graduate, postgraduate and international students.
 
+## Founder
+
+Merit Leaders was founded by **Ambe Joel Moiwo** ([@Jayjoe20](https://github.com/Jayjoe20)).
+
 ## Stack
 
 - **React 18** with **react-router-dom** for multi-page routing
