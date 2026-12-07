@@ -7913,11 +7913,6 @@ export const autoRequirements = {
       "Fellowship of up to 4 years: 2-3 years abroad plus up to 1 year in Denmark",
       "Final year of funding paid only once the fellow returns to Denmark",
     ],
-    benefits: [
-      "Up to DKK 4.75 million per fellowship; up to two fellowships are awarded in 2027 (DKK 9.5 million in total)",
-      "2 to 3 years at a university, hospital or research institution abroad, followed by up to 1 year of reintegration at a Danish institution",
-      "The final grant year is paid only if you return to Denmark",
-    ],
     howToApply: [
       "Read the application guidelines linked from the Novo Nordisk Foundation call page; they list what the application must contain.",
       "Apply through the Foundation’s online application system using the “Apply” button on the call page. The call opened on 28 October 2026.",
