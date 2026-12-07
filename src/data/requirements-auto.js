@@ -10497,4 +10497,282 @@ export const autoRequirements = {
     ],
   },
 
+  // Checked 2026-12-07 against each call’s official page.
+  "smaccs-erasmus-mundus-joint-master-in-smart-cities-and-communities-2027-29": {
+    eligibility: [
+      "Bachelor's degree in engineering or science (mechanical, electrical, civil, physics, maths, computer science); arts, social science, business and law degrees are not eligible",
+      "Degree awarded before 15 September of the start year; final-year students may apply",
+      "B2 English shown by TOEFL iBT 90, IELTS 6.5 (5.5 per band), TOEIC 850 or Cambridge certificate, unless degrees were taught entirely in English in an exempt country",
+      "Willing to complete the programme over two consecutive academic years",
+    ],
+    documents: [
+      "Signed online application form",
+      "One-page motivation letter",
+      "Proof of English language proficiency (e.g. TOEFL or IELTS)",
+      "CV (Europass template recommended)",
+      "Copies of awarded degrees",
+      "Copies of academic transcripts",
+      "Copies of professional experience or certificates",
+      "Copy of passport identity page",
+      "Two referees, at least one academic, who upload their own reference letters",
+      "Sworn English translations of any non-English documents",
+    ],
+    about: [
+      "SMACCs is a two-year Erasmus Mundus Joint Master's in Smart Cities and Communities delivered by a consortium of the University of Mons, the International Hellenic University, the University of the Basque Country and the University of Vaasa. It suits engineers and scientists aiming at R&D, PhD study or careers in energy, transport, ICT, buildings and smart cities.",
+      "Each edition takes a maximum of 40 students. The scholarship round for the 2027-29 intake closes on 1 February 2027, with interviews for top-ranked scholarship applicants in April 2027 and decisions by 9 May 2027. Self-funded applicants have later deadlines of 30 April (visa needed) and 8 June 2027.",
+    ],
+    howToApply: [
+      "Complete the online application form on the SMACCs application platform (smaccs-apply.ihu.edu.gr) by 1 February 2027 if you want scholarship consideration",
+      "Sign the form and upload it with all annexes as PDF or JPG files in a single .zip archive; incomplete files are rejected",
+      "Name two referees, at least one academic, and give them your Application ID so they upload letters within 15 days after the deadline",
+      "If ranked highly, attend a remote interview in April 2027",
+      "Await your decision, due by 9 May 2027",
+      "If admitted, present original documents at registration and obtain University of the Basque Country authorization for foreign qualifications",
+    ],
+  },
+
+  // Checked 2026-12-07 against each call’s official page.
+  "utrecht-university-nl-scholarship-2027-28-master-s": {
+    eligibility: [
+      "Non-EU/EEA passport holder not eligible for Dutch study grants, loans or statutory tuition fees",
+      "Never previously enrolled at a Dutch institution (exchange does not count)",
+      "Applying to a participating international master's at Utrecht University starting 1 September 2027",
+    ],
+    benefits: [
+      "€5,000, €10,000 or €15,000, paid in the first year even for two-year programmes",
+    ],
+    documents: [
+      "Master's programme application",
+      "NL Scholarship application form completed in OSIRIS",
+      "Statement of Financial Resources showing a realistic plan to cover costs for the full programme",
+    ],
+    about: [
+      "The NL Scholarship is Utrecht University's partial scholarship for non-EU/EEA students starting an international master's in September 2027. It is awarded at three levels, €5,000, €10,000 or €15,000, paid in the first year.",
+      "Selection weighs your academic background, your motivation and how studying in the Netherlands supports your goals, and the quality and feasibility of your financial plan. Applications close on 1 February 2027 at 23:59 CET, and results are targeted for mid-April.",
+    ],
+    howToApply: [
+      "Apply to an eligible master's programme at Utrecht University",
+      "Log in to the OSIRIS Online Application",
+      "On your dashboard open 'NL Scholarship' via 'View/Edit'",
+      "Complete all required questions, including the Statement of Financial Resources, and submit by 1 February 2027, 23:59 CET; submissions cannot be corrected afterwards",
+      "Wait for results, targeted for mid-April 2027",
+    ],
+  },
+
+  // Checked 2026-12-07 against each call’s official page.
+  "um-nl-brightlands-talent-scholarship-2027-28-maastricht": {
+    eligibility: [
+      "Non-EU/EEA, Swiss or Surinamese nationality, with no dual nationality from those countries",
+      "Admitted or applied to a participating UM master's programme linked to a Brightlands campus",
+      "Never enrolled in a degree-seeking programme in the Netherlands (exchange is fine)",
+      "Under 35 on 1 September 2027",
+      "GPA of at least 7.5/10 or equivalent; preference for candidates without a master's degree",
+      "Commitment to act as a Brightlands and UM ambassador",
+    ],
+    benefits: [
+      "Living expenses of €20,150 for 13 months (one-year master's) or €38,750 for 25 months (two-year master's)",
+      "Tuition fees, health and liability insurance, visa costs, Pre-Academic Training and first ISAP block paid by UM",
+      "Accommodation provided until 16 July 2028",
+    ],
+    documents: [
+      "CV, maximum two A4 pages",
+      "Motivation letter on the UM template",
+      "Official transcript showing GPA 7.5/10 or higher plus a grading-system explanation",
+      "Personal statement of financial need",
+      "Reference letter from a professor, lecturer or employer dated no earlier than February 2026",
+      "Referee contact details with work phone and institutional email",
+    ],
+    about: [
+      "The UM NL Brightlands Talent Scholarship is Maastricht University's full scholarship for high-achieving non-EU/EEA students entering master's programmes connected to a Brightlands campus. It covers tuition, insurance, visa costs, accommodation and a living allowance.",
+      "Apply to your master's via Studielink by 10 December 2026, then submit the scholarship form by 1 February 2027, 23:59 CET. Faculties shortlist a top five for online interviews, applicants hear their status in April 2027, and final outcomes are set by early May.",
+    ],
+    howToApply: [
+      "Apply to a participating UM master's programme via Studielink with your full file by 10 December 2026 (pay any handling fee by the same date) to get a student ID",
+      "Log in with your UM account and submit the online scholarship form with all documents before 1 February 2027, 23:59 CET; you can submit only once",
+      "Upload your reference letter and give referee contact details",
+      "Attend an online interview if shortlisted by your faculty",
+      "Receive your status in April 2027, with final results by early May, then sign and return the award letter",
+    ],
+  },
+
+  // Checked 2026-12-07 against each call’s official page.
+  "itm-dgd-predoctoral-grants-2027-institute-of-tropical-medicine-antwerp": {
+    eligibility: [
+      "Primary residence in a low- or middle-income country and nationality of a DGD-eligible country",
+      "Not also a national of a high-income country, and no more than 1 year of professional activity in a high-income country in the 3 years before 1 February 2027",
+      "Never on ITM's payroll",
+      "High PhD potential but lacking some research competences",
+      "Supervisor at both the home institute and ITM who declare support",
+      "Proposal aligned with the Health We Share themes (epidemic preparedness, tropical infectious diseases, SRHR, policy support)",
+    ],
+    benefits: [
+      "Living allowance of €28/day (max 6 months in Antwerp) plus housing allowance",
+      "Bench fee of €1,470/month for training costs",
+      "Return travel ticket, insurance of €63/month and €200 indirect travel costs",
+      "Grant period of 3 to 6 months; up to 5 grants awarded",
+    ],
+    documents: [
+      "Cover page with candidate and supervisor details",
+      "Motivation letter",
+      "CV with Master's and postgraduate transcripts and description of current employment",
+      "Training and activities programme (max 3 pages) with learning objectives, outcome theme, timeline and bench fee justification",
+      "Abstract of the envisaged PhD project (1-2 pages)",
+      "Letters of acceptance and support from home institute and ITM supervisors",
+      "Description of supervision team and assessment method",
+    ],
+    about: [
+      "The Institute of Tropical Medicine Antwerp, with funding from Belgian Development Cooperation (DGD), awards up to five pre-doctoral grants in 2027. They fund a 3 to 6 month tailored training programme for early-career researchers from eligible low- and middle-income countries who show PhD potential.",
+      "Applications are due by 1 February 2027, 5 p.m. Belgian time. The ITM PhD Committee evaluates in March 2027 and candidates are notified by 15 April 2027 at the latest. The grant can start between 15 June 2027 and 14 June 2028.",
+    ],
+    howToApply: [
+      "Prepare the application using the call's Annex 1 structure, with support from your home and ITM supervisors",
+      "Assemble the cover page, motivation letter, CV and transcripts, training programme, PhD abstract and supervisor letters",
+      "Email the complete application by 1 February 2027, 5 p.m. Belgian time, to Ann Verlinden (averlinden@itg.be), copying Nathalie Brouwers (nbrouwers@itg.be)",
+      "The ITM PhD Committee evaluates in March 2027 and the Management Committee decides",
+      "Candidates and supervisors are notified by 15 April 2027",
+    ],
+  },
+
+  // Checked 2026-12-07 against each call’s official page.
+  "khalifa-university-phd-scholarships-fall-2027-engineering-and-science": {
+    about: [
+      "Khalifa University in Abu Dhabi offers merit-based PhD scholarships in engineering and science, considered through the regular PhD admission application. Awards weigh academic achievement, research potential, field of study and fit with university priorities.",
+      "Support can include full or partial tuition, a monthly stipend, accommodation, medical insurance, visa processing and travel for students living abroad, plus conference support and international research internships subject to funding.",
+      "Only PhD programmes are open for Fall 2027, and applications close on 1 February 2027. An admission interview is part of the process, so prepare your research statement carefully.",
+    ],
+    howToApply: [
+      "Select your PhD programme and check the admission requirements on the KU postgraduate admissions page.",
+      "Submit the online application at pgapply.ku.ac.ae and tick your interest in scholarship consideration.",
+      "Pay the AED 200 application fee (including VAT) on submission.",
+      "Upload your documents as PDF, Word or scanned images on the application Status Page.",
+      "Attend the admission interview if shortlisted; accepted applicants later submit official originals before registering.",
+      "Chinese nationals applying for the CSC-KU Joint PhD must also apply to the China Scholarship Council after receiving an offer.",
+    ],
+    eligibility: [
+      "Regular PhD: Bachelor's CGPA of at least 3.0/4.0 and Master's CGPA of at least 3.25/4.0",
+      "Direct PhD: Bachelor's CGPA of at least 3.5/4.0 and GRE quantitative score of at least 150, studying full-time",
+      "English proficiency: TOEFL iBT 91 (test centre) or IELTS 6.5, or equivalent",
+      "Non-UAE qualifications need a UAE Ministry of Education equivalency certificate",
+    ],
+    benefits: [
+      "Full or partial tuition coverage, depending on the award",
+      "Monthly stipend (amount not stated for general PhD awards)",
+      "Textbooks, accommodation and medical insurance",
+      "Visa support and travel to and from the UAE for students living abroad",
+      "CSC-KU Joint PhD: AED 9,200 monthly stipend from KU plus a CSC stipend, full tuition and free accommodation",
+    ],
+    documents: [
+      "Certified degree certificates",
+      "Ministry of Education equivalency certificate (non-UAE institutions)",
+      "Official transcript showing the grading scale",
+      "English test score report",
+      "GRE score report for Direct PhD (institution code 0822)",
+      "Detailed CV",
+      "Statement of Purpose (500-1,000 words)",
+      "Research Statement (500-1,000 words)",
+      "Passport-style photo on a white background",
+      "Passport copy, plus UAE visa and Emirates ID if residing in the UAE",
+      "Family Book (UAE nationals only)",
+      "Application fee of AED 200",
+    ],
+  },
+
+  // Checked 2026-12-07 against each call’s official page.
+  "danish-government-scholarship-2027-at-sdu-s-nderborg-master-s": {
+    about: [
+      "The Danish Government Scholarship at SDU Sønderborg is a full tuition fee waiver offered through the Danish Government Scholarship programme and administered by the University of Southern Denmark. It is aimed at non-EU/EEA students starting a master's degree on the Sønderborg campus.",
+      "Eligible programmes are the MSc in Engineering Physics, Electrical Engineering, Mechanical Engineering, Mechatronics and Software Engineering. There is no separate scholarship form: applying for admission to the programme is your scholarship application, so a strong, complete admission file is what counts.",
+      "Your admission application must be in by 1 February 2027. Awards are decided on your bachelor's grade point average and an online interview, normally held between 19 and 27 February, with invitations sent by email after 15 February.",
+    ],
+    howToApply: [
+      "Choose an eligible Sønderborg master's programme and make it your top priority, since applicants who rank several SDU programmes are only considered if this master's is first.",
+      "Apply for admission through SDU's online application by 1 February 2027; there is no separate scholarship application.",
+      "Upload every required document at the time you submit, because documents sent by email are not accepted.",
+      "Check your email regularly after 15 February for a short-notice invitation to an online interview with programme representatives.",
+      "Prepare for a few technical questions on the programme's entry requirements; interviews normally run 19 to 27 February.",
+    ],
+    eligibility: [
+      "Non-EU/EEA citizen",
+      "Enrolling in an eligible master's programme at the Sønderborg campus",
+      "Not a recipient of Danish SU (State Educational Grant and Loan Scheme) support",
+      "Master's programme is your top priority if you apply to several SDU programmes",
+      "Admission application submitted by 1 February, even if you hold a Danish residence permit",
+    ],
+    benefits: [
+      "Full tuition fee waiver for the standard programme length (two years for MSc programmes), covering 30 ECTS per semester, renewed with satisfactory progress of normally 30 ECTS per semester",
+    ],
+  },
+
+  // Checked 2026-12-07 against each call’s official page.
+  "scripps-research-surf-summer-undergraduate-research-fellowship-2027": {
+    documents: [
+      "Two recommendation letters, submitted by your recommenders through the online system",
+      "Unofficial college transcript (clear and legible)",
+      "Resume or CV",
+      "Personal statement of up to two pages",
+      "Ranked research field interests and host lab preferences",
+      "One-line description of your education or career goals",
+    ],
+    about: [
+      "The Summer Undergraduate Research Fellowship (SURF) is run by the Scripps Research education office and places undergraduates in a faculty lab for a 10-week summer of hands-on research. Prior research experience is not required, which makes it a realistic first step into a science career.",
+      "It is open to undergraduates enrolled in and earning a degree from a US college or university, including international students; students studying abroad are not eligible. Participants receive a stipend and housing.",
+      "The 2027 programme runs 1 June to 6 August. Applications are due by 11:59 PM Pacific on 1 February 2027, with no rolling admissions. Finalists interview in late February and decisions follow by the end of March.",
+    ],
+    howToApply: [
+      "Open the Apply to SURF button on the SURF page; the application window runs from 1 November to 1 February.",
+      "Complete the form, ranking your research field interests and host lab preferences and adding a one-line career goal.",
+      "Upload your unofficial transcript, resume or CV and a personal statement of up to two pages.",
+      "Enter your two recommenders so they can submit letters through the online system before the deadline.",
+      "Submit everything by 11:59 PM Pacific on 1 February 2027; there are no rolling admissions.",
+      "Finalists interview in late February and are notified of decisions by the end of March.",
+    ],
+    eligibility: [
+      "Undergraduate enrolled in and receiving a degree from a US college or university",
+      "International students at US institutions may apply",
+      "Students studying abroad are not eligible",
+      "No prior research experience required",
+    ],
+    benefits: [
+      "Stipend, housing and travel support for the 10-week programme",
+    ],
+  },
+
+  // Checked 2026-12-07 against each call’s official page.
+  "utokyo-amgen-scholars-program-2027-tokyo": {
+    documents: [
+      "Academic transcript in English, all pages scanned",
+      "Certificate of enrollment from your university",
+      "Proof of English proficiency, if applicable (for example TOEFL iBT 72 or IELTS 5.5; TOEFL ITP not accepted)",
+      "One-page CV",
+      "Two recommendation letters, one from a faculty member at your current institution",
+      "Statement of purpose and questionnaire completed in the online system",
+    ],
+    about: [
+      "The UTokyo Amgen Scholars Program is an eight-week summer research programme at the University of Tokyo for undergraduates from eligible Asian institutions who are considering a Ph.D. It is funded through the Amgen Scholars initiative and ends with the Amgen Scholars Asia Symposium at Kyoto University.",
+      "Selected scholars get accommodation near the Hongo or Yayoi campus, round-trip travel and a JPY 280,000 stipend, so cost is largely covered. Host professors are assigned, and you must not contact them directly.",
+      "Applications open 1 November 2026 and close at 3 p.m. JST on 1 February 2027, with no late submissions. Results come in middle to late March, and the programme runs 3 June to 5 August 2027.",
+    ],
+    howToApply: [
+      "Create a TAO account on the University of Tokyo admissions site.",
+      "Start the UTokyo Amgen Scholars Program application and nominate your two recommenders early, since you cannot submit until both letters are in.",
+      "Complete the statement of purpose and questionnaire online and upload your transcript, enrollment certificate, CV and English proficiency proof as unencrypted PDFs.",
+      "Submit by 3 p.m. JST on 1 February 2027; changes are impossible after submission and late applications are not accepted.",
+      "Expect screening results in middle to late March 2027.",
+    ],
+    eligibility: [
+      "Undergraduate at an eligible institution in the Asian region awarding a bachelor's degree or equivalent",
+      "Completed at least the first year and not graduating before the programme begins",
+      "Will resume undergraduate study for at least one semester or quarter after the programme",
+      "Strong academic record and interest in pursuing a Ph.D.",
+      "English proficiency (TOEFL iBT 72 or IELTS 5.5 if English is not your first language and your degree is not taught in English)",
+      "Not pursuing a second bachelor's degree",
+    ],
+    benefits: [
+      "Off-campus accommodation near the Hongo or Yayoi campus",
+      "Round-trip airfare for international students, or train tickets for domestic students, plus Asia Symposium coverage",
+      "Stipend of JPY 280,000 for meals, personal expenses and local transport",
+      "Extra transport allowance if assigned to a campus other than Hongo or Yayoi",
+    ],
+  },
+
 }
