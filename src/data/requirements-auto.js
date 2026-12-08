@@ -11800,6 +11800,85 @@ export const backfill2026Dec08 = {
       "The USYDIS terms PDF cites an older stipend rate ($41,753 for 2025); use the current 2027 figure on the scholarship page.",
     ],
   },
+
+  "sfu-undergraduate-scholars-entrance-scholarships-fall-2027": {
+    about: [
+      "Simon Fraser University’s Undergraduate Scholars Entrance Scholarships (USES) reward high school graduates with excellent academics and extracurricular involvement. International students compete for the International Undergraduate Scholars Entrance Scholarship, worth $140,000 over eight terms ($17,500 a term); in limited cases an additional $8,000 per term living allowance may be offered to exceptionally talented students with demonstrated financial need.",
+      "You must apply to SFU for the Fall term, graduate from high school in the admission year (or the previous year without enrolling in postsecondary courses), and hold a minimum average of 90% or 31 IB points (excluding bonus points) in the courses required for your primary program. The application closes on 20 December 2026 (11:59 pm PCT, extended from the original date), and supporting documents are due on 31 January 2027.",
+    ],
+    howToApply: [
+      "Apply to SFU first and get your SFU student number; the scholarship application opened on 1 October 2026.",
+      "Complete the USES application by 20 December 2026, 11:59 pm PCT: up to five extracurricular activities and achievements, any awards, and a 500-word essay on how your personal experiences shaped your outlook and connect to your future at SFU.",
+      "Name two referees: an academic reference (teacher, counsellor, principal or IB coordinator) and a community involvement reference (a supervisor who is not a peer or family member). Ask them for permission first.",
+      "Make sure the two references and your SFU admission To-Do List are complete by 31 January 2027, 11:59 pm PCT.",
+      "Optionally describe your financial circumstances in the optional section.",
+      "Beedie applicants who meet the minimum requirements need no separate Supplemental Application; otherwise SFU contacts you in February.",
+    ],
+    aboutOrg: [
+      "Simon Fraser University (SFU) in Canada runs the Undergraduate Scholars Entrance Scholarships through its financial aid office, looking for applicants who “demonstrate potential to enrich the university community”.",
+    ],
+    process: [
+      "Applications are reviewed from February to March 2027 and winners are announced from mid-March to May 2027. Winners get priority for residence offers (if they applied to residence) and front-of-the-line course enrolment for the duration of the scholarship.",
+    ],
+    selection: ["Applicants must meet the minimum academic average and show excellence in both academic and extracurricular activities. The page gives no detailed scoring method."],
+    tips: [
+      "Read the full application before writing and draft your essay in a word processor.",
+      "Ask potential referees for permission before listing them.",
+      "Submit early to avoid last-minute problems.",
+    ],
+  },
+
+  "emmir-erasmus-mundus-migration-and-intercultural-relations-2027-29-edition-14": {
+    about: [
+      "EMMIR is a two-year Erasmus Mundus master’s in Migration and Intercultural Relations run by a consortium of eight partner institutions in Europe, Africa and Asia. Edition 14 covers 2027–2029.",
+      "Applications for scholarship and non-fee-paying places close on 20 December 2026. Fee-paying applications stay open until places are assigned, and no later than 15 July 2027. Applications are coordinated by the University of Oldenburg (UOL) and handled in the EMundus online application manager.",
+    ],
+    howToApply: [
+      "Read the Entry Requirements page yourself: EMMIR does not offer preliminary eligibility checks.",
+      "Apply through EMundus, the online application manager, following the Application Procedures page, before 20 December 2026 for a scholarship or non-fee-paying place.",
+      "See the Cost and Funding page for scholarship details, which the application page does not give.",
+      "Send questions by email in advance and allow up to two weeks for a reply in busy periods.",
+    ],
+    aboutOrg: [
+      "EMMIR is run by a consortium of eight partner institutions in Europe, Africa and Asia, with applications coordinated by the University of Oldenburg. It has no official WhatsApp, Telegram or Facebook groups, so be cautious of unofficial ones.",
+    ],
+    process: [
+      "After the 20 December 2026 deadline a Selection Board with members from all partner institutions makes the final admission decision once the complete application has been assessed. Fee-paying applications remain open until places are assigned, no later than 15 July 2027. The Next Steps page describes what follows.",
+    ],
+    tips: [
+      "Review the programme, EMMIR Life and Migration 101 pages to prepare a competitive application.",
+      "Do not wait for a preliminary eligibility check: there is none.",
+      "Apply before 20 December 2026 if you want a scholarship or non-fee-paying place.",
+    ],
+  },
+
+  "utrip-2027-university-of-tokyo-research-internship-program": {
+    about: [
+      "UTRIP is the University of Tokyo School of Science’s inbound research programme for students enrolled in natural science or related fields at universities outside Japan. Participants commit to six consecutive weeks of full-time research with a hosting lab. You need at least one full year of a bachelor’s programme completed, must return to your home university afterwards and must meet the English requirement (TOEFL, IELTS or equivalent) unless English is your first language or you have had eight years of English-medium education.",
+      "Applications run from 12 November to 25 December 2026, until 17:00 JST, and the recommendation form has the same deadline. Selected students are notified by email in mid-to-late March and results are posted on the UTRIP website in early April 2027.",
+    ],
+    howToApply: [
+      "Review the hosting labs and projects and choose up to two, in order of preference.",
+      "Submit the online application before 17:00 JST on 25 December 2026: personal information, a current email address and a mailing address that can receive shipments from March to June 2027. The system has no save function, so have everything ready.",
+      "Write a 700–1,000 word personal statement covering why you chose the project, your qualifications and whether you plan to apply to the Graduate School of Science later.",
+      "Attach your CV, a scanned transcript, your GPA (or a self-calculated GPA explained in the Notes section) and English test scores if required.",
+      "Ask a science professor to complete the online recommendation form by the same deadline, and check that the automated link did not land in their spam folder.",
+      "If selected, confirm participation by the stated date and bring original official transcripts for enrolment.",
+    ],
+    aboutOrg: [
+      "UTRIP is run by the School of Science of the University of Tokyo. Participants join a hosting lab, attend scheduled events, submit a final report within two weeks of finishing and give an oral presentation.",
+    ],
+    process: [
+      "Decisions are based on all submitted documents. Selected students are notified by email in mid-to-late March, must confirm participation by a stated date, and results are posted on the UTRIP website in early April 2027. Funding and stipend details are on a separate Financial Support page, not on the application page.",
+    ],
+    tips: [
+      "No late submissions of applications or recommendation letters are considered.",
+      "Priority goes to students in the third year of a four-year degree or the second year of a three-year degree.",
+      "Read the FAQ before emailing; queries about applications or recommendations are answered only if sent before noon JST on 23 December 2026 (utrip.s@gs.mail.u-tokyo.ac.jp).",
+      "Check your spam folder for emails from the UTRIP office.",
+      "Look at past UTRIP project reports for examples.",
+    ],
+  },
 }
 
 for (const [slug, extra] of Object.entries(backfill2026Dec08)) {
