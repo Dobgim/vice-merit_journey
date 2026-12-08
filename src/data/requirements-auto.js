@@ -12109,6 +12109,56 @@ export const backfill2026Dec08 = {
       "Apply inclusive design and digital accessibility principles.",
     ],
   },
+
+  "sushi-tech-challenge-2027-startup-pitch-contest-tokyo": {
+    about: [
+      "The SusHi Tech Challenge 2027 is a startup pitch contest run by the SusHi Tech Tokyo 2027 operations secretariat as part of SusHi Tech Tokyo. It is for startups working on sustainable cities through high technology, and the 2027 “Focus on” question is how humans should work, live and find meaning in the AX era. The grand prize winner receives ¥10 million, and 20 semifinalists can pitch to participating VCs and large companies.",
+      "Your startup needs new technology or a business model with strong growth potential and an existing product or service, and you must be able to pitch at the venue on both event days (20 and 21 May 2027) and exhibit at a booth for all three days. Materials, pitch and communication are expected in English. Applications close on 18 December 2026 at 17:00 JST.",
+    ],
+    howToApply: [
+      "Download the application guidelines PDF from the SusHi Tech Challenge page and check the eligibility rules.",
+      "Prepare your entry information, pitch materials and video in English.",
+      "Submit the online application form linked from the page before 17:00 JST on 18 December 2026.",
+      "Keep 20–21 May 2027 free for the semifinal and final at the venue, plus the booth for all three event days.",
+    ],
+    aboutOrg: [
+      "SusHi Tech Tokyo is an annual event run by the Tokyo metropolitan government’s SusHi Tech Tokyo Executive Committee; its operations secretariat runs the pitch contest. The previous year’s contest drew over 800 applications from around the world.",
+    ],
+    process: [
+      "First screening (January–February 2027) reviews your entry information and pitch materials. A second screening, planned for March 2027, reviews pitch videos to pick 20 semifinalists. The semifinal is on 20 May 2027 (event day 1) and the final on 21 May 2027 (event day 2). Semifinalists get a waived ¥300,000 booth fee, and corporate partners may give special awards.",
+    ],
+    selection: ["Judging criteria are social impact, economic impact, global expansion potential and presentation skills."],
+    tips: [
+      "Show a clear social impact and a path to global expansion: these are core criteria.",
+      "Prepare the materials, pitch and video entirely in English.",
+      "Check the application guidelines PDF for full details before applying.",
+    ],
+  },
+
+  "tor-community-fellowship-2027-paid-remote-for-digital-rights-defenders": {
+    about: [
+      "The Tor Community Fellowship is a six-month, part-time programme, February to July 2027, for four human rights defenders, journalists, technologists and researchers. Fellows learn about internet censorship and how Tor supports circumvention, then complete a small project on a related topic of their choice. It takes about 10 to 12 hours a month of remote training and independent work, and pays $500 a month.",
+      "Eligibility is by nationality, not current residence, and is strict: the first round is open to nationals of the Democratic Republic of the Congo, Ethiopia, Kenya, Liberia, Mozambique, Rwanda, Somalia, Sudan, Tanzania, Uganda, Zambia, Zimbabwe, Bangladesh, Russia, Ukraine, Bolivia, Colombia, Cuba, Guatemala, Palestine and Syria. The call is planned to close on 17 December 2026.",
+    ],
+    howToApply: [
+      "Check that your nationality is on the eligible list and that you have past digital rights or security engagement, such as advocacy, investigations or training.",
+      "Fill in the Nextcloud application form linked in the Tor Project forum announcement before 17 December 2026.",
+      "Give two professional references, which are mandatory; they can come from volunteering, community work or university professors.",
+      "Expect initial responses in the second half of December 2026; questions go to zaatar@torproject.org.",
+    ],
+    aboutOrg: [
+      "The Tor Project builds the Tor network and tools such as Tor Browser used to resist censorship and surveillance. The fellowship trains community members in internet censorship and how Tor supports circumvention.",
+    ],
+    process: [
+      "The announcement does not describe a detailed selection process or scoring criteria. Initial responses are expected in the second half of December 2026 and the fellowship runs from February to July 2027. The Tor Project, Inc. cannot transfer funds directly to individuals in Cuba or Russia because of U.S. sanctions.",
+    ],
+    tips: [
+      "Students without professional references can still apply, but two references are required.",
+      "Without digital rights or open source experience, apply only if you can show genuine interest, for example through volunteering.",
+      "You need to use English as your primary language, a computer and reliable internet for videoconferencing, and familiarity with Tor Browser, Tails and Orbot.",
+      "Ineligible applicants can still learn through Tor’s Matrix channels, forum and support portal; future rounds are intended to open to more countries.",
+    ],
+  },
 }
 
 for (const [slug, extra] of Object.entries(backfill2026Dec08)) {
