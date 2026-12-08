@@ -11225,4 +11225,315 @@ export const autoRequirements = {
     ],
   },
 
+  "humboldt-residency-programme-2027-oceanic-horizons-six-week-funded-residency": {
+    about: [
+      "The Humboldt Residency Programme 2027, themed “Oceanic Horizons: Navigating the Future of Our Blue Planet”, brings 12 people from different fields to Brandenburg and Berlin for six weeks. They develop new ideas together and communicate them to audiences beyond academia. Places are split between 5 Humboldt alumni, 3 early career researchers (PhD in progress or finished less than four years before August 2027) and 4 civil society practitioners such as journalists, artists, designers, or people from politics, entrepreneurship, NGOs or consulting.",
+      "Participants must not be based in Germany and must attend in person for the whole residency, 2 August to 10 September 2027. Funding covers a monthly allowance, a travel allowance, accommodation at Schloss Wiepersdorf (two weeks) and an aparthotel in Berlin (four weeks), a budget for public events or final outputs, and family accommodation and childcare help where needed.",
+      "Applications are due on 14 December 2026 and reviewed on a rolling basis; the selection committee meets in mid-February 2027 and decisions come at the end of February.",
+    ],
+    howToApply: [
+      "Decide which group you apply under (alumni, early career researcher or civil society practitioner) and check its criteria, including that you are not currently based in Germany.",
+      "Apply online only, through the Humboldt Foundation’s application portal, by 14 December 2026.",
+      "Upload a CV (three pages at most, PDF) and a video introduction of at most 60 seconds, in 16:9 landscape (mp4, mov, avi or mpeg).",
+      "Upload the video to Smash (fromsmash.com) and paste the link into the application form.",
+      "Join the digital info session on 24 November 2026, 2:00–3:00 pm CET (registration required), or send questions to residency[at]avh.de.",
+      "Expect a decision at the end of February 2027 and keep 29 June 2027 (virtual kick-off) and 2 August–10 September 2027 free.",
+    ],
+    aboutOrg: [
+      "The Alexander von Humboldt Foundation runs this residency as one of its sponsorship programmes. It brings together Humboldt alumni, early career researchers and civil society practitioners from outside Germany around a shared theme, and asks them to communicate their ideas beyond academia.",
+    ],
+    process: [
+      "Applications are reviewed on a rolling basis after the 14 December 2026 deadline. The selection committee meets in mid-February 2027 and applicants hear at the end of February. The programme starts with a virtual kick-off on 29 June 2027, then runs 2–13 August at Schloss Wiepersdorf and 13 August–10 September in Berlin with excursions to Northern Germany and the North and Baltic Sea coasts. Participants finalise outputs remotely in September–October, and a virtual wrap-up event is on 26 October 2027.",
+    ],
+    tips: [
+      "Record the video in a well-lit, quiet space and avoid backlighting; a smartphone is fine and production quality is not judged.",
+      "Keep the video to 60 seconds, landscape 16:9.",
+      "Civil society practitioners must not be academics and need a clear link to the oceans theme.",
+      "Attendance for the entire residency is mandatory, so check your availability for 2 August–10 September 2027 first.",
+    ],
+  },
+
+  "epfl-excellence-fellowships": {
+    about: [
+      "The EPFL Excellence Fellowships give CHF 10,000 per semester for up to four semesters (two to three semesters of coursework plus one for the Master’s project) to outstanding students admitted to an EPFL Master’s programme. Awards are limited and based on academic excellence, qualifications and motivation. Fellows pay their own tuition and living costs from the fellowship, and completers receive a certificate of excellence.",
+      "External candidates with a bachelor’s from a foreign university apply through EPFL’s online Master’s form and tick the box for fellowship consideration; the application must be paid and validated by 15 December, and reference letters are uploaded a week later. You may apply to only one Master’s programme per year, and people who already hold or are enrolled in a Master’s at EPFL are not eligible.",
+    ],
+    howToApply: [
+      "Apply to your EPFL Master’s programme through EPFL’s online Master’s application form and tick the box asking for fellowship consideration.",
+      "Pay the application fee and have the application validated by 15 December.",
+      "Upload your reference letters one week after the deadline.",
+      "EPFL students changing field also apply by 15 December through the online form, with two recommendation letters due 31 January; EPFL students continuing in the same field apply directly to their section by 31 January with a CV, motivation letter, transcript and two professor letters.",
+      "Wait for the notification in late March; waitlisted candidates may be offered a place if someone declines.",
+      "If you win, open a Swiss bank or postal account after arrival to receive the payments, and declare any other scholarships.",
+    ],
+    aboutOrg: [
+      "EPFL (École polytechnique fédérale de Lausanne) is a Swiss federal institute of technology. Its Excellence Fellowships are awarded by an Excellence Fellowships Committee after programme sections screen applications.",
+    ],
+    process: [
+      "Programme sections screen applications and the Excellence Fellowships Committee makes the awards. Successful candidates are notified in late March. A second-year renewal requires a weighted average of at least 5.0 (6 is the maximum, 4 a pass) and at least 50 credits; language, admission and out-of-plan courses do not count, and there are no exceptions.",
+    ],
+    selection: ["Awards are based on academic excellence, qualifications and motivation. The fellowship cannot be combined with other substantial scholarships."],
+    tips: [
+      "Do not skip the fellowship tick-box on the Master’s form; it is how you are considered.",
+      "Apply to only one Master’s programme: you can only submit one per year.",
+      "Plan for the renewal rule: a weighted average of 5.0 and 50 credits.",
+      "The fellowship does not cover tuition separately; it is a CHF 10,000 per semester payment to you.",
+    ],
+  },
+
+  "epfl-master-excellence-fellowships-2027-chf-10-000-per-semester-plus-housing": {
+    about: [
+      "The EPFL Master Excellence Fellowships give CHF 10,000 per semester for up to four semesters to outstanding students admitted to an EPFL Master’s programme. Awards are limited and based on academic excellence, qualifications and motivation. Fellows pay their own tuition and living costs from the fellowship, and external candidates can reserve a room in a student residence.",
+      "External candidates with a foreign bachelor’s apply through EPFL’s online Master’s form, tick the box for fellowship consideration, and must have paid fees and validated the application by 15 December. Reference letters are uploaded one week later. You may apply to only one Master’s programme per year and may not already hold or be enrolled in a Master’s at EPFL.",
+    ],
+    howToApply: [
+      "Apply to your chosen EPFL Master’s programme on EPFL’s online Master’s form and tick the box for fellowship consideration.",
+      "Pay the application fee and validate the application by 15 December.",
+      "Upload your reference letters one week after the deadline.",
+      "If you want a student residence room, reserve it as an external candidate; the page does not say it is free.",
+      "Wait for notification in late March; fellows must declare any other scholarships and open a Swiss bank or postal account on arrival.",
+    ],
+    aboutOrg: [
+      "EPFL (École polytechnique fédérale de Lausanne) is a Swiss federal institute of technology in Lausanne. Its Master Excellence Fellowships are decided by an Excellence Fellowships Committee after programme sections screen applications.",
+    ],
+    process: [
+      "Sections screen applications and the Excellence Fellowships Committee makes the awards, with notifications in late March. Waitlisted candidates may be offered places if others decline. Renewal for the second year needs a weighted average of at least 5.0 and at least 50 credits.",
+    ],
+    selection: ["Awards are based on academic excellence, qualifications and motivation."],
+    tips: [
+      "Tick the fellowship box on the Master’s application; there is no separate form for external candidates.",
+      "Applications are for one programme only per year.",
+      "The fellowship cannot be combined with other substantial scholarships.",
+    ],
+  },
+
+  "p-e-o-international-peace-scholarship-2027-28": {
+    about: [
+      "The P.E.O. International Peace Scholarship (IPS) Fund provides scholarships for international women students pursuing graduate study at an accredited college or university in the U.S. or Canada. Awards go up to $12,500 and are based on demonstrated need; they are not meant to cover all academic or personal expenses, so you must show other resources such as family funds, tuition waivers, work, other scholarships or assistantships.",
+      "You must be a woman from outside the U.S. and Canada, plan to return home to make a positive impact and foster global peace, and have a full year of formal coursework remaining while enrolled and in residence for the whole school year. First-time applicants who are doctoral students finished with coursework and only writing a dissertation are not eligible. Applications are accepted from 15 September to 15 December each year, and awards are announced in May.",
+    ],
+    howToApply: [
+      "Read the IPS Policies and Procedures document on the P.E.O. page.",
+      "Check the IPS Application Calendar for the dates that apply to your term of study.",
+      "Complete the IPS Form through the link on the page between 15 September and 15 December.",
+      "List all other resources you will use to meet your estimated expenses.",
+      "Wait for the announcement in May.",
+    ],
+    aboutOrg: [
+      "P.E.O. International is an organisation whose membership is a community of like-minded women. Its International Peace Scholarship Fund provides scholarships for international women students to pursue graduate study in the U.S. or Canada.",
+    ],
+    process: [
+      "Applications are accepted from 15 September to 15 December each year, and awards are announced in May. The page says awards are based on demonstrated need but does not describe the selection process in more detail.",
+    ],
+    tips: [
+      "Document every other funding source you will use; you must list them when applying.",
+      "Check the coursework and residency rules carefully, especially if you are a doctoral student.",
+      "Online courses, research, internships and practical training are not funded unless combined with formal coursework.",
+      "U.S. or Canadian citizens and permanent residents are not eligible.",
+    ],
+  },
+
+  "ens-psl-international-selection-2027": {
+    about: [
+      "The ENS-PSL International Selection lets foreign students who are already in a university degree join the normaliens community in Paris. There are two tracks, Arts & Humanities and Sciences, and you must be under 26 on 16 October 2026. Arts & Humanities students receive a €1,000 grant for three years and a room on an ENS-PSL campus, and graduates earn a master’s degree and the ENS diploma; the Sciences track also offers accommodation and a grant.",
+      "Applications open on 16 October 2026 and close on 15 December 2026 at 14:00 Paris time, through the OnePSL30 platform. Arts & Humanities applicants need at least three years of foreign university study and no more than 10 months’ residence in France; Sciences applicants need at least one year of foreign undergraduate study. You cannot have applied to the International Selection before.",
+    ],
+    howToApply: [
+      "Create your application on the OnePSL30 platform, choosing the Arts & Humanities or Sciences track.",
+      "Upload all required documents. Arts & Humanities: CV, a motivation letter in French (1–3 pages), a research project (3 pages with a bibliography of 10 works), university transcripts and high school diploma. Sciences: high school diploma, transcripts, CV and a cover letter (1–3 pages) covering your interest and study plan.",
+      "Request 2 to 4 recommendation letters through the platform by entering referees’ email addresses, and avoid @icloud.com addresses for yourself and referees.",
+      "Submit before 14:00 Paris time on 15 December 2026; incomplete applications and emailed applications are not processed.",
+      "If shortlisted, sit the second-stage tests: Arts & Humanities 15–26 February 2027 (one written and two oral tests in French); Sciences 3–19 March 2027 (a scientific oral and an interview, in French or English).",
+    ],
+    aboutOrg: [
+      "ENS-PSL (École normale supérieure) is a higher-education institution in Paris with a community of students known as normaliens. Its International Selection recruits foreign students into that community in the arts and humanities and in the sciences.",
+    ],
+    process: [
+      "Stage 1 is application review and shortlisting: shortlists appear from 21 January 2027 (Arts & Humanities) and 27 January 2027 (Sciences). Stage 2 for Arts & Humanities is a written test and two oral tests by videoconference in French (15–26 February 2027), including a 20–30 minute interview on your background and project. Stage 2 for Sciences is a scientific oral test in your discipline and an interview on scientific culture and motivation (3–19 March 2027).",
+      "Results: Arts & Humanities admissions from 9 March 2027, Sciences from 26 March 2027. The page also lists 2027 milestone dates, so confirm the year on OnePSL30.",
+    ],
+    tips: [
+      "Arts & Humanities applicants should be fluent in French; Economics, Linguistics and Cognitive Studies candidates may submit some documents in English.",
+      "Ask referees early: letters are requested through the platform and the page advises against waiting for the final days.",
+      "Read the FAQ and the reports from previous sessions for what the juries expect.",
+      "Do not use @icloud.com email addresses, for you or your referees.",
+    ],
+  },
+
+  "chen-institute-science-prize-for-ai-accelerated-research-2026": {
+    aboutOrg: [
+      "The prize is run by the Chen Institute together with Science, the journal of the AAAS, which hosts the entry page and the prize management system. It recognises early-career scientists whose work advanced an empirical science through AI-associated techniques.",
+    ],
+    process: [
+      "Entries close on 13 December 2026 through Science’s prize management system. Review and selection of winners runs from January to March 2027, the announcement is in July 2027 and the award ceremony is in October or November 2027.",
+    ],
+    selection: ["Entrants must be early-career scientists in an AI-related field holding an M.D., Ph.D. or M.D./Ph.D. earned within the last 10 years. The essay, a fundamental advance in an empirical science that depended on an AI-associated technique, must focus on the entrant’s own contribution, though the research may be a team effort."],
+    tips: [
+      "The entrant must be a single individual, even if the research was a team effort; write about your own contribution.",
+      "Do not use AI, machine learning or similar tools to create or edit the submission or its figures without explicit permission from Science.",
+      "Include at least one peer-reviewed paper from the previous three calendar years; a preprint can serve as the second paper.",
+      "Use the current page: an older “How to Enter” timeline belongs to the previous cycle.",
+    ],
+  },
+
+  "politecnico-di-milano-merit-based-international-scholarships-2027-28": {
+    about: [
+      "Politecnico di Milano offers merit-based scholarships to talented international candidates admitted to an English-taught Master of Science that starts in the first semester of 2027/28. Recipients get a full tuition-fee waiver and pay only a non-refundable administrative fee of about €170, and some awards add a gross allowance of up to €10,000 a year.",
+      "You must be an international student admitted to the first year of an English-taught MSc and have submitted your admission application in the Early bird period, with the application fee paid between 1 October and 1 December 2026. A valid English language certificate is due by 4 March 2027, and the detailed deadlines are in the call document linked from the page.",
+    ],
+    howToApply: [
+      "Submit your MSc admission application in the Early bird period and pay the application fee between 1 October and 1 December 2026.",
+      "Complete the scholarship application form through Politecnico di Milano Online Services.",
+      "Upload your documents, including a portfolio if your programme requests one.",
+      "Submit a valid English language proficiency certificate by 4 March 2027.",
+      "Check the call PDF for the detailed deadlines, number of awards and exact amounts, which the web page does not list.",
+    ],
+    aboutOrg: [
+      "Politecnico di Milano is a technical university in Milan. Each year it offers merit-based scholarships to international candidates admitted to its English-taught Master of Science programmes.",
+    ],
+    process: [
+      "Admission and scholarship are assessed together. The page does not give the number of awards or the results timeline; both are in the call document (PDF) linked from the scholarships page.",
+    ],
+    selection: ["Assessment is based on your previous education and how well it matches the Master’s requirements, the documents you provide and the scholarship application form. GPA and academic achievements, including a portfolio where requested, carry the most weight."],
+    tips: [
+      "Only Early bird applicants who paid the fee between 1 October and 1 December 2026 are considered.",
+      "Read the call PDF: exact amounts per scholarship and detailed deadlines are only there.",
+      "The Italian Ministry of Foreign Affairs and the “Invest your Talent in Italy” programme offer other scholarships if you are not selected.",
+    ],
+  },
+
+  "noha-erasmus-mundus-joint-master-in-international-humanitarian-action-2027-29": {
+    about: [
+      "NOHA’s Joint Master’s in International Humanitarian Action is a two-year, four-semester, 120 ECTS interdisciplinary programme taught across a network of European and partner universities, with compulsory mobility in at least two countries, one in an EU or associated country, both different from your country of residence. It has been selected again as an Erasmus Mundus programme.",
+      "The Erasmus Mundus scholarship is €1,400 a month for up to 24 months (up to €33,600), covering travel, visa, installation and subsistence, and is the same regardless of nationality. There are 4 places for Programme-country candidates, 8 for Partner-country candidates and 4 for targeted regions, with no more than 10% for one nationality. The scholarship deadline is 15 December 2026 at 23:59 GMT; self-funded candidates (€4,000 a semester) have later deadlines.",
+    ],
+    howToApply: [
+      "Apply online through the NOHA application system by 15 December 2026, 23:59 GMT, for the Erasmus Mundus scholarship.",
+      "Upload a passport copy, diploma and transcripts (with official translations if not in English), an English CV (Europass preferred), language proof and two English reference letters.",
+      "Add proof of residence issued within the last 12 months; national IDs, passports and utility bills are not accepted. Keep each file under 2MB.",
+      "Make sure you have graduated before the deadline: only graduated candidates are eligible for the scholarship, and incomplete applications are ruled out.",
+      "Wait for Erasmus Mundus results by the end of March 2027; rejected candidates may appeal within 7 days without adding documents.",
+    ],
+    aboutOrg: [
+      "NOHA is a network of universities offering the Erasmus Mundus Joint Master’s in International Humanitarian Action. Applications are handled by the NOHA Master’s Secretariat (nohamasters@deusto.es).",
+    ],
+    process: [
+      "The call opened on 1 October 2026. Scholarship applications close on 15 December 2026, the central deadline for ordinary and self-funded candidates is 1 April 2027, and candidates without EU citizenship or a valid EU residence permit have until 1 July 2027. The Joint Admissions Board makes the final decisions, with Erasmus Mundus results by the end of March 2027 and self-funded results in summer 2027.",
+    ],
+    selection: ["Criteria include academic and research background, professional experience, motivation, multicultural sensitivity, language ability, references, interviews (if any), and nationality and gender balance."],
+    tips: [
+      "Apply well before 15 December if you want the scholarship, with every document complete and in the right format.",
+      "English at C1 is required (for example IELTS 6.5 with no component below 6.0), with exemptions for native speakers and those whose whole BA was taught in English.",
+      "Check national requirements for your chosen universities early: French C1 for Aix-Marseille, Spanish B2 for Deusto’s first semester, and extra rules at Groningen, Warsaw and Uppsala.",
+    ],
+  },
+
+  "neurasmus-erasmus-mundus-joint-master-in-neuroscience-2027-29-scholarship-round": {
+    about: [
+      "Neurasmus is a competitive European joint master’s programme in neuroscience with limited places. The Erasmus Mundus (EMJM) scholarship round runs from 1 September to 15 December at 12:00 CET, and the self-funded round opens on 19 November 2026 and closes on 20 February 2027 at 10:00 CET.",
+      "Applications go through the online system only; paper or emailed applications are not considered and late applications are rejected automatically. Selected candidates are contacted for an interview in mid-February, and final results are published in March.",
+    ],
+    howToApply: [
+      "Read the “How to apply” and “Scholarships and eligibility criteria” pages linked from the key dates page of the Neurasmus site.",
+      "Submit your application in the online system before 12:00 CET on 15 December for the EMJM scholarship round.",
+      "Do not send paper or emailed applications; they are not taken into account.",
+      "Candidates with serious health conditions or disabilities should contact the office by 10 February.",
+      "Expect an interview invitation in mid-February and results in March; for questions write to neurasmus-application@u-bordeaux.fr.",
+    ],
+    aboutOrg: [
+      "Neurasmus is the Erasmus Mundus joint master’s in neuroscience coordinated from the University of Bordeaux, whose helpdesk handles applications.",
+    ],
+    process: [
+      "The scholarship round closes on 15 December at 12:00 CET. Selected candidates are interviewed in mid-February and final results are published in March. If you are not selected and believe your complete file was not processed properly, you can ask the head office for details.",
+    ],
+    tips: [
+      "Submit well before the deadline: late applications are rejected automatically.",
+      "The key dates page omits the year, so check on the official site that the dates apply to the 2027–29 intake.",
+      "Use the online system only.",
+    ],
+  },
+
+  "sabanc-graduate-business-school-phd-in-management-spring-2027-term": {
+    about: [
+      "Sabancı University’s Graduate Business School runs a full-time PhD in Management, and all doctoral students are accepted with scholarships. The Spring 2027 term application deadline is 11 December 2026, and applications go through the online system only; emailed applications cannot be evaluated.",
+      "Applicants submit an official transcript, two recommendation letters (referees must be entered in the online form, since uploaded letters are invalid), a passport-sized photo, an English statement of purpose and a statement of personal and professional purpose, plus one of GMAT, ALES, GRE or GAT with minimum scores such as GMAT 600 or GRE Quantitative 157. A master’s applicant needs a “Master with Thesis” degree and a BA applicant a minimum 3.00/4.00 GPA, and English proof such as TOEFL iBT 88 is required.",
+    ],
+    howToApply: [
+      "Apply only through the Sabancı Graduate Business School online application system by 11 December 2026.",
+      "Enter your two referees’ details in the online form; uploaded recommendation letters are invalid.",
+      "Upload your official transcript, photo, statement of purpose in English and statement of personal and professional purpose.",
+      "Add one accepted exam result (GMAT, ALES, GRE or GAT) and an accepted English proficiency score.",
+      "Check the current requirements on the official PhD page before submitting; older announcements list other dates.",
+    ],
+    aboutOrg: [
+      "Sabancı University’s Graduate Business School in Istanbul offers a full-time PhD in Management whose doctoral students are all accepted with scholarships.",
+    ],
+    tips: [
+      "Do not email documents; emailed applications cannot be evaluated.",
+      "Referees must be entered in the online form, not uploaded as letters.",
+      "Older pages show December 2023 and 2024 deadlines; the Spring 2027 date is 11 December 2026.",
+    ],
+  },
+
+  "ait-scholarships-for-master-s-programmes-january-2027-intake-civil-and-environmental-engineering-food-agriculture-and-natural-resources": {
+    about: [
+      "AIT (Asian Institute of Technology) considers admitted applicants for its scholarships automatically: you do not apply separately. Once you have submitted the online application you are considered for every scholarship you are eligible for whose deadline has not passed. The scholarships page gives 10 December 2026 as the deadline for the January 2027 intake.",
+      "Scholarships are open to all nationalities who meet AIT’s English requirement (IELTS Academic or AIT EET of 5.0 or above for a master’s) and hold a four-year bachelor’s degree from a recognised university. Full scholarships need a CGPA above 3.5 and an official English score of 6 in writing and overall. Applicants to the one-year master’s and the AITSPIN Professional Master’s are not eligible.",
+    ],
+    howToApply: [
+      "Submit your online application to AIT for the January 2027 intake before 10 December 2026; there is no separate scholarship form.",
+      "Meet the English requirement (IELTS Academic or AIT EET of 5.0+ for a master’s; 6 in writing and overall for full scholarships).",
+      "Check that you are not applying to the one-year master’s or the AITSPIN Professional Master’s, which are excluded.",
+      "Contact admissions@ait.ac.th or 02-524 5032 to confirm the date, because the general admissions page lists 20 December for overseas applicants.",
+    ],
+    aboutOrg: [
+      "The Asian Institute of Technology (AIT) is an international graduate institute in Thailand. It considers all admitted applicants automatically for the scholarships and fellowships they qualify for.",
+    ],
+    tips: [
+      "There is no separate scholarship application: the admission application is the scholarship application.",
+      "Full scholarships need a CGPA above 3.5 and an official English score of 6.",
+      "The Thai-only RTG Fellowship and ADB-JSP have their own rules and deadlines.",
+    ],
+  },
+
+  "capes-pipd-postdoctoral-fellowship-overseas-round-2": {
+    about: [
+      "The Programa Institucional de Pós-Doutorado (PIPD) of CAPES funds postdoctoral research at Brazilian graduate programmes (PPGs). It aims to strengthen national research groups, integrate postdocs with PPG projects and support internationalisation, and fellows may do a postdoctoral stay abroad under the rules of CAPES’s international relations directorate.",
+      "The overseas round 2 accepts applications from 13 November to 9 December 2026, with activities starting in March–April 2027. Each CAPES-rated PPG with a grade of 6 or 7 anywhere in Brazil, or a grade of 5 in the North region or in a Northeast, Center-West, South or Southeast municipality with an IDHM below 0.750, receives one postdoctoral fellowship. The page does not state the fellowship value.",
+    ],
+    howToApply: [
+      "Check that the graduate programme (PPG) you would join qualifies for a PIPD fellowship by its CAPES grade and region.",
+      "Submit the online form and the mandatory documents through the CAPES system at inscricao.capes.gov.br between 13 November and 9 December 2026.",
+      "Include the “Declaração de Anuência” and, for a stay abroad, the co-supervisor declaration using the CAPES template.",
+      "Applications go through documentary analysis and appeals are considered; questions go to pipd@capes.gov.br.",
+    ],
+    aboutOrg: [
+      "CAPES is the Brazilian federal agency that supports graduate education. Its PIPD funds postdoctoral fellows at rated graduate programmes, paid as monthly fellowship instalments.",
+    ],
+    process: [
+      "Applications are analysed documentarily and appeals are considered. Awards and implementation depend on CAPES budget availability. The page does not describe selection criteria beyond eligibility.",
+    ],
+    tips: [
+      "The overseas call has two rounds: round 1 was 15–30 July 2026 and round 2 is 13 November–9 December 2026.",
+      "Ask your host PPG early, since the fellowship attaches to the programme and its grade.",
+      "Awards depend on CAPES budget, so complete every mandatory document.",
+    ],
+  },
+
+  "commonwealth-shared-scholarship-2027-28-msc-global-mental-health-king-s-college-london-and-ucl-with-lshtm": {
+    aboutOrg: [
+      "The Commonwealth Scholarship Commission in the UK (CSC) is a UK government programme with international development goals. Under the Commonwealth Shared Scholarships scheme UK universities bid for places on specific Master’s courses and nominate candidates to the CSC.",
+    ],
+    process: [
+      "Applications close at 16:00 GMT on 10 December 2026 (after an extension) and are shared with universities in March 2027. After the CSC confirms eligibility, the university notifies provisionally selected candidates; once admission terms are agreed the CSC issues a Confirmation of Award, after you submit a Health and Disability Form.",
+    ],
+    selection: ["The CSC selects on candidate merit, the quality of your proposal or study plan and your potential impact on the development of your home country."],
+    tips: [
+      "Apply only through CSC Central (portal.csccentralonline.org.uk); the CSC accepts nothing sent any other way.",
+      "Applications cannot be edited after submission, so draft your answers offline and check them first.",
+      "Ask referees to comment on your ability, motivation and development potential.",
+      "You must be a citizen of, or hold refugee status in, an eligible Commonwealth country and live there, with at least a 2:1 degree.",
+    ],
+  },
+
 }
