@@ -92,3 +92,10 @@ if (duplicates.length) {
 }
 console.log('By country:', JSON.stringify(countries))
 console.log('Countries already full for today (skip them):', full.length ? full.join(', ') : 'none')
+
+// `added` must be the real UTC time from `date -u`; a future time hides the row from "Last 24 hours".
+{
+  const now = Date.now()
+  const future = [...text.matchAll(/added: '(\d{4}-\d{2}-\d{2}T[^']*)'/g)].filter((m) => new Date(m[1]).getTime() > now + 5 * 60_000)
+  if (future.length) console.log(`WARNING: ${future.length} rows have an \`added\` time in the future (newest ${future.map((m) => m[1]).sort().at(-1)}). Rewrite them with the real time from \`date -u +%Y-%m-%dT%H:%M:00Z\`.`)
+}

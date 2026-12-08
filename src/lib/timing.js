@@ -15,7 +15,11 @@ const hasTime = (value) => /T\d{2}:\d{2}/.test(value ?? '')
 export function postedAt(item) {
   const value = postedOn(item)
   if (!value) return null
-  return hasTime(value) ? new Date(value) : parseDate(value)
+  const at = hasTime(value) ? new Date(value) : parseDate(value)
+  // A stamp a few hours ahead (a run that guessed the time) counts as posted now, so the
+  // listing still shows in "Last 24 hours" and "Newest first" instead of waiting for its stamp.
+  const ahead = at - Date.now()
+  return hasTime(value) && ahead > 0 && ahead < 36 * 3_600_000 ? new Date() : at
 }
 
 /** Sort key, oldest → newest: posting time in ms (0 when unknown). */
