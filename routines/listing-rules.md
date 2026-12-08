@@ -219,7 +219,10 @@ listing. Read the funder's page (WebFetch) and write all of them for every row y
 - **`level`:** write the real levels plainly, so the counts work. Examples: "Master’s",
   "Bachelor’s", "Bachelor’s and Master’s", "PhD".
 - **`country`:** the host country's plain name (for example "Germany", "United Kingdom").
-- **`added`:** the exact UTC time from `date -u +%Y-%m-%dT%H:%M:00Z`. Never a future date.
+- **`added`:** the exact UTC time from `date -u +%Y-%m-%dT%H:%M:00Z`, run when you write the row. Never a
+  round, guessed or future time (not 05:00 at 04:40): the site's "Last 24 hours" count depends on it.
+  `node scripts/today-counts.mjs` prints a WARNING for any row with a future `added` time; rewrite
+  those rows with the real time from `date -u` before you commit.
 - **`summary`:** one plain sentence.
 - **`eligibility`:** 3 to 8 short items from the official call (nationality or region, level and
   degree, age, grades, language, work experience, other conditions).
