@@ -11879,6 +11879,65 @@ export const backfill2026Dec08 = {
       "Look at past UTRIP project reports for examples.",
     ],
   },
+
+  "university-of-manchester-president-s-doctoral-scholarship-2027-all-faculties-all-nationalities": {
+    aboutOrg: [
+      "The President’s Doctoral Scholar Award is the University of Manchester’s flagship funding scheme, offering fully funded PhD studentships to outstanding candidates. The Faculty of Biology, Medicine and Health has five scholarships for 2027/28 entry under the theme “Sensing the World”.",
+    ],
+    process: [
+      "Projects and applications opened on 12 November 2026 and close on Monday 18 December 2026. Shortlisted candidates are emailed and interviewed on Teams in the week of 8 March 2027 by a panel of up to three academics, after a presentation of up to 10 minutes on your chosen project. Awards are announced in the week of 15 March 2027 and studentships begin in October 2027. Four-year awards cover home or international tuition fees plus a tax-free stipend at the UKRI rate and a £1,000 stipend enhancement.",
+    ],
+    selection: ["Candidates are assessed on interview performance, CV, academic record and references. You need a first-class or upper second-class honours degree (or international equivalent), a track record of research engagement and interest in the programme’s exclusive events; a master’s at merit or distinction is ideal but not required."],
+    tips: [
+      "Contact your potential supervisor early and mention the President’s Doctoral Scholar Award.",
+      "You can apply for up to two projects, each needing a separate application and tailored supporting statement.",
+      "Choose “Uni of Manchester scheme” as the funding type in the online application (Postgraduate Research, 2027/28, September intake).",
+      "Incomplete applications are not processed; if you are still on a master’s, include proof of enrolment such as an offer letter.",
+      "The page labels its dates “2026 entry”, but they match the 2027/28 cycle.",
+    ],
+  },
+
+  "waaw-foundation-need-based-scholarship-2026-2027-african-women-in-stem": {
+    aboutOrg: [
+      "The WAAW Foundation supports female undergraduate students in Africa studying STEM, who volunteer and run outreach through a WAAW STEM Outreach Chapter at their university.",
+    ],
+    process: [
+      "Applications close on 18 December 2026. The steps are an eligibility check, the online application, shortlisting, reference letters, an individual interview and then the award; the page gives no timelines or result date, and unsuccessful applicants are told to reapply the following year. The award is a one-time $500, although the page also mentions a second payment, so confirm the schedule before applying.",
+    ],
+    tips: [
+      "You must be a woman of African origin studying in Africa in a STEM bachelor’s, in your first or second year (or third of a five-year course), under 32; medical and nursing students are excluded but pharmacy students are eligible.",
+      "Have two reference letters ready (a professor at your institution and an academic supervisor, advisor or mentor), a scanned school ID and, at the second stage, a signed and sealed transcript.",
+      "Be honest in your personal statement: explain your passion for STEM, your leadership and community service, and challenges you have overcome.",
+      "Scholars must join or start a WAAW STEM chapter, join at least three of six outreach programmes and three monthly Fellows Meet-Ups, and submit outreach reports.",
+      "Send one set of questions to scholarship@waawfoundation.org rather than repeated messages.",
+    ],
+  },
+
+  "commonwealth-blue-charter-incubator-round-ii": {
+    about: [
+      "The Commonwealth Blue Charter Incubator gives government-led grants of £20,000 to £50,000 to help Commonwealth countries test ocean solutions, build capacity and generate evidence for future investment. It was launched at CHOGM in June 2022 and Round I funded eight projects. Projects run for 6 to 18 months and must support the Apia Commonwealth Ocean Declaration, in areas such as reducing marine pollution, restoring marine ecosystems, a sustainable blue economy, sustainable fisheries and the ocean–climate nexus.",
+      "All 56 Commonwealth member countries can apply, each with up to two applications, and the lead applicant must be a legally established national or sub-national government body such as a ministry, department or agency. Non-governmental partners are strongly encouraged. Applications close on Monday 21 December 2026 at 23:59 GMT (extended).",
+    ],
+    howToApply: [
+      "Confirm that your lead applicant is a government body (ministry, department or agency); each country may submit up to two applications.",
+      "Read the Application Guidelines, Assessment Criteria and FAQ on the Commonwealth page.",
+      "Draft your answers in the downloadable Word form, then transfer them to the SurveyMonkey Grant Application Form; only applications submitted through that link are considered.",
+      "Submit by 23:59 GMT on 21 December 2026.",
+      "Send questions to the Secretariat with the subject line “Blue Charter Incubator – Application Query”, or join the weekly application clinics by signing up to the mailing list.",
+    ],
+    aboutOrg: [
+      "The Commonwealth Secretariat runs the Blue Charter, the Commonwealth’s ocean action programme. The Incubator funds government-led pilots and encourages partnerships with NGOs, research institutions, community groups and the private sector.",
+    ],
+    process: [
+      "Ten to fifteen projects will be selected by Q2 2027. The page does not describe the review in detail and refers to the Application Guidelines and Assessment Criteria PDF. Dedicated funding windows exist for South Asia, Pacific Small Island Developing States and the Caribbean, but applicants from other countries are also considered.",
+    ],
+    tips: [
+      "Build partnerships with non-governmental organisations; they are strongly encouraged.",
+      "Draft offline in the Word form before pasting into SurveyMonkey.",
+      "Tie the project explicitly to the Apia Commonwealth Ocean Declaration and one of the listed focus areas.",
+      "Use the weekly application clinics for feedback before submitting.",
+    ],
+  },
 }
 
 for (const [slug, extra] of Object.entries(backfill2026Dec08)) {
