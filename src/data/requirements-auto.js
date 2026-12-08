@@ -10774,8 +10774,10 @@ export const autoRequirements = {
       "Extra transport allowance if assigned to a campus other than Hongo or Yayoi",
     ],
   },
+}
 
-  // Checked 2026-12-08 against each call’s official page (backfill).
+// 8 Dec 2026 backfill: sections written from each official page, merged into the entries above.
+export const backfill2026Dec08 = {
   "commonwealth-shared-scholarships-2027": {
     about: [
       "Commonwealth Shared Scholarships are funded by the UK government through the Commonwealth Scholarship Commission (CSC) for talented people from low- and middle-income Commonwealth countries who could not otherwise afford UK study. They cover one-year taught Master’s courses at UK universities that have bid for places, and you apply to the course through the CSC’s online system.",
@@ -11536,4 +11538,97 @@ export const autoRequirements = {
     ],
   },
 
+  "crossculture-programme-ccp-fellowships-2027": {
+    aboutOrg: [
+      "The CrossCulture Programme (CCP) is run by ifa (Institut für Auslandsbeziehungen), the German institute for foreign cultural relations, to strengthen civil societies. The 2027 fellowships are on-site and the 2027 key topic is democratic resilience.",
+    ],
+    process: [
+      "The 2027 call ran from 19 October to 8 December 2026, with a closing time of 23:59 CET. Applications go through the CCP portal; the portal does not allow saving drafts, and incomplete applications, emailed applications and late applications are not considered.",
+    ],
+    tips: [
+      "Complete the form in one sitting: the portal cannot save drafts. ifa asks applicants to write it themselves, without AI.",
+      "You need at least two years of professional or volunteer work in a civil society organisation in your home country, and must be at least 23.",
+      "Students and people receiving other funding in the same year, such as another fellowship, are not eligible.",
+      "Upload an English CV and a recommendation letter from your home organisation or employer.",
+      "Questions on eligibility, especially health or funding, go to crossculture@ifa.de.",
+    ],
+  },
+
+  "france-excellence-eiffel-scholarship-2027-via-l-institut-agro-montpellier-master-s-and-phd": {
+    about: [
+      "L’Institut Agro Montpellier nominates candidates for the France Excellence Eiffel scholarship, 2027 edition. For a master’s the candidate must be 29 or younger (born after 31 March 1997) and the grant is €1,200 a month, lasting up to 12 months when entering M2 or 24 months when entering M1; for a PhD the candidate must be 35 or younger (born after 31 March 1991) and the grant is €2,000 a month. Tuition is not included.",
+      "The institute’s own deadline for complete applications is 9 December 2026. The institution, not the student, submits the file to Campus France, whose deadline for institutions is 6 January 2027, and results are announced from 12 April 2027.",
+    ],
+    howToApply: [
+      "Contact the institute’s Eiffel contact and send your complete file by 9 December 2026; students cannot apply to Campus France directly.",
+      "Prepare a passport copy, a one-to-two-page CV, your diploma and ranking, and your transcripts for the last three years.",
+      "PhD applicants asking for 12 or 18 months also need a co-tutelle or co-supervision agreement.",
+      "The institute submits its nominations to Campus France by 6 January 2027; do not submit through several institutions.",
+      "Results are emailed to laureates and institutions from 12 April 2027.",
+    ],
+    aboutOrg: [
+      "L’Institut Agro Montpellier is a French higher-education institution for agriculture, food and the environment. The Eiffel Excellence Scholarship is run by Campus France for the French government, and the institute selects and submits its own candidates.",
+    ],
+    process: [
+      "The institute checks files by 9 December 2026 and submits its nominations to Campus France, whose institutional deadline is 6 January 2027. Results are announced in early April 2027, by email from 12 April.",
+    ],
+    tips: [
+      "If a student submits several applications, all of them are cancelled.",
+      "The PhD 36-month option is limited to first-year PhD enrolment and the number of those awards is capped.",
+      "The institute’s homepage shows a separate notice for applications open until 15 December 2026; confirm with the institute’s Eiffel contact which date applies to you.",
+    ],
+  },
+
+  "lpi-summer-intern-program-in-planetary-science-2027": {
+    about: [
+      "The LPI Summer Intern Program in Planetary Science places undergraduates for 10 consecutive weeks, 7 June to 13 August 2027, in Houston, at the Lunar and Planetary Institute or at NASA Johnson Space Center. Selected interns receive at least $13,351 in financial support for their Houston stay, from which housing is paid directly to the housing vendor.",
+      "You need at least 50 semester hours of credit and enrolment in a bachelor’s degree programme in the semester before the summer. Citizens of countries on the U.S. Department of State Designated Countries List are not eligible. Applications close at 11:59 p.m. U.S. Central Time on 14 December 2026 and acceptances go out in March 2027.",
+    ],
+    howToApply: [
+      "Complete the online application form on the LPI Summer Intern Program site by 11:59 p.m. U.S. Central Time on 14 December 2026.",
+      "Upload your official transcript and a resume or CV.",
+      "Provide two (maximum three) recommendation letters through the online application; letters sent by email or after the deadline are not accepted.",
+      "Wait for notification in March 2027 and be ready to decide within two days of an offer.",
+    ],
+    aboutOrg: [
+      "The Lunar and Planetary Institute (LPI) in Houston supports planetary science research and education. Its summer interns work at the LPI or at NASA Johnson Space Center.",
+    ],
+    process: [
+      "Applications close on 14 December 2026 and acceptances are notified in March 2027. Selected applicants should be prepared to decide within two days of notification. The programme runs 7 June to 13 August 2027.",
+    ],
+    tips: [
+      "Ask your recommenders early: letters must arrive through the online application before the deadline.",
+      "Check the Department of State Designated Countries List before applying; citizens of listed countries are not eligible.",
+      "Use the current stipend figure of at least $13,351; older programme years listed much smaller amounts.",
+    ],
+  },
+
+  "mbzuai-scholarship": {
+    about: [
+      "MBZUAI (Mohamed bin Zayed University of Artificial Intelligence) in Abu Dhabi runs the master’s admissions that scholarships attach to. The MSc in Machine Learning and the MSc in Statistics and Data Science list a final application deadline of 15 December 2026 (5 p.m. GST), with decisions by 31 March 2027 and offer responses by 15 April 2027. The MSc in Applied AI offers no scholarships.",
+      "You need a STEM bachelor’s degree from a recognised university with a minimum CGPA of 3.0 or 3.5 out of 4.0 depending on the programme, a CV, a statement of purpose, at least two referees (one a course instructor or research advisor, one a work supervisor), and English proof for non-native speakers such as IELTS Academic 6.5 or TOEFL iBT 90.",
+    ],
+    howToApply: [
+      "Apply through the MBZUAI graduate admissions portal (open since 7 September 2026) before 5 p.m. GST on 15 December 2026.",
+      "Upload transcripts and degree certificates (or an expected graduation letter; senior-level students can apply first with a transcript copy).",
+      "Add your CV, statement of purpose and the details of at least two referees.",
+      "Submit an accepted English test (for example IELTS Academic 6.5 or TOEFL iBT 90) if you are a non-native speaker.",
+      "Submit only one application per cycle; decisions come by 31 March 2027 and offers must be answered by 15 April 2027.",
+    ],
+    aboutOrg: [
+      "MBZUAI is a graduate-level AI university in Abu Dhabi. Admissions are highly competitive and space in each incoming cohort is limited.",
+    ],
+    process: [
+      "The portal opened on 7 September 2026 and the final deadline for the MSc in Machine Learning and the MSc in Statistics and Data Science is 15 December 2026. Decisions are notified by 31 March 2027 and offers must be accepted by 15 April 2027. The Master in Applied AI has a later deadline (28 February 2027), an interview for a select group, and no scholarships.",
+    ],
+    tips: [
+      "Confirm the scholarship terms with MBZUAI: no scholarship-specific deadline is stated for the general MSc programmes.",
+      "GPA minimums differ by programme (3.0 or 3.5 out of 4.0) and an older policy document says 3.2, so check your programme page.",
+      "Only one application is allowed per cycle.",
+    ],
+  },
+}
+
+for (const [slug, extra] of Object.entries(backfill2026Dec08)) {
+  autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
 }

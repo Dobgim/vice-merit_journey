@@ -13,5 +13,6 @@ import { batch as b07 } from './batch-07.js'
 import { batch as b08 } from './batch-08.js'
 import { batch as b09 } from './batch-09.js'
 import { batch as b10 } from './batch-10.js'
+import { batch as b11 } from './batch-11.js'
 
-export const details = Object.assign({}, b01, b02, b03, b04, b05, b06, b07, b08, b09, b10)
+export const details = Object.assign({}, b01, b02, b03, b04, b05, b06, b07, b08, b09, b10, b11)
