@@ -11938,6 +11938,177 @@ export const backfill2026Dec08 = {
       "Use the weekly application clinics for feedback before submitting.",
     ],
   },
+
+  "aries-nerc-phd-studentships-environmental-science-for-october-2027-entry": {
+    aboutOrg: [
+      "The University of Plymouth is a partner in the ARIES Doctoral Training Partnership, funded by the Natural Environment Research Council (NERC), which enrolled its first cohort in October 2019. Plymouth lists 11 PhD projects: seven in the School of Biological and Marine Sciences and four in the School of Geography, Earth and Environmental Sciences.",
+    ],
+    process: [
+      "The closing date is 16 December 2026 at 23:59 GMT. You apply through the online link in each project advert; you can apply for up to three projects, with a separate application for each. A limited number of studentships are open to international applicants, and the registering university waives the difference between home and international fees. The page does not describe the interview or result stages.",
+      "Funding covers fees, a maintenance stipend (£21,805 a year at the 2026/27 rate), a research training and support grant and an extra £2,500 for external training, travel and conferences. ARIES does not cover relocation or living costs such as visa fees or the health surcharge.",
+    ],
+    tips: [
+      "Check whether your visa conditions restrict part-time study if you are an international applicant.",
+      "Academic qualifications are weighed alongside significant relevant non-academic experience.",
+      "Applicants from quantitative disciplines with limited environmental science experience may receive an extra three-month stipend for advanced courses.",
+      "Contact the project’s primary supervisor with project questions, and ARIES contacts (aries.dtp@uea.ac.uk) with questions about selection.",
+    ],
+  },
+
+  "eth-zurich-computer-science-student-summer-research-fellowship-2027": {
+    about: [
+      "The ETH Zurich Department of Computer Science runs a two-month Student Summer Research Fellowship, 2 July to 27 August 2027, conducted entirely in English, where fellows work in participating hosting labs. You must be enrolled in a bachelor’s or master’s programme in computer science or a closely related field, have two years of study completed by the start date and expect to graduate in the year after the fellowship or later.",
+      "Fellows receive CHF 4,000 for housing and living expenses, plus travel and visa costs (travel is claimed against receipts at the start). Applications run from 1 November to 16 December 2026, 13:00 CET, and applicants are notified by email by the end of February 2027.",
+    ],
+    howToApply: [
+      "Register on SiROP (sirop.org), open the programme’s SiROP opportunity link and click “Apply now”; affiliating with your home institution in SiROP is optional.",
+      "Prepare PDFs that are not password-protected: an English CV in Europass format, an official transcript in English, German, French or Italian (self-made transcripts and screenshots are not accepted), and a one-page English motivation letter on your research interest and goals.",
+      "If your first master’s semester GPA is unavailable, add your final bachelor’s GPA.",
+      "Choose one or two research areas where you already have coursework or project background; do not contact faculty directly.",
+      "Submit before 13:00 CET on 16 December 2026 and wait for the result by the end of February 2027; shortlisted candidates may be interviewed.",
+    ],
+    aboutOrg: [
+      "The Department of Computer Science at ETH Zurich hosts the fellowship in its participating labs. Applications are handled through SiROP, the research opportunities platform.",
+    ],
+    process: [
+      "Selection is based on the submitted documents and shortlisted candidates may be interviewed, where your English may be assessed (formal proof is not needed). Applicants are notified by email by the end of February 2027, and fellows must be present for the full period, 2 July to 27 August 2027.",
+    ],
+    tips: [
+      "Check that your university name appears in the dropdown menu in SiROP.",
+      "Do not write your name in all caps or add extra text in the name field.",
+      "Submit early and complete: the page advises against applying in the last minutes.",
+    ],
+  },
+
+  "chinese-government-scholarship-high-level-postgraduate-program-csc-type-b-at-tongji-university-2027": {
+    about: [
+      "Tongji University’s Chinese Government Scholarship High-level Postgraduate Program (CSC Type B) is for non-Chinese citizens in good health: master’s applicants must be 35 or younger and doctoral applicants 40 or younger. It covers full tuition, free comprehensive medical insurance, a living allowance of RMB 3,000 a month for master’s and RMB 3,500 for doctoral students, and free on-campus housing (or an off-campus subsidy of RMB 700 or 1,000 a month if housing is full).",
+      "Applications open on 25 October 2026 and close on 20 December 2026 at 23:59 Beijing time. The page found for this call is labelled for the Fall 2026 intake, so check Tongji’s International Student Office site for any 2027 update.",
+    ],
+    howToApply: [
+      "Submit your application on Tongji’s online system and pay the non-refundable RMB 600 fee (online or by bank transfer, uploading the receipt).",
+      "Complete the parallel application on the CSC system (programme type B, Tongji code 10247) and download its Application Form for the Chinese Government Scholarship.",
+      "Upload electronic copies of the documents on the material checklist before 23:59 Beijing time on 20 December 2026; the system accepts no changes or supplements afterwards.",
+      "Do not apply to Tongji if you have applied to another university through the CSC management system, and do not hold another Chinese government scholarship.",
+      "After admission, upload the pre-admission notice in the CSC system within the stated window, get a JW202 form and apply for a study visa.",
+    ],
+    aboutOrg: [
+      "Tongji University’s International Student Office handles applications for the Chinese Government Scholarship, which the China Scholarship Council (CSC) administers.",
+    ],
+    process: [
+      "Tongji reviews the materials, then holds written exams or interviews organised by each college. After Tongji submits its recommended list, CSC experts review academic performance, overall ability and development potential. Your status changes to “Waiting for Admission”, then you receive an electronic admission notice. Applicants not selected may move to other scholarship or self-funded programmes at Tongji if they indicated interest. Tongji does not explain rejected applications.",
+    ],
+    tips: [
+      "Check your application status regularly: delays caused by missed notices are your responsibility.",
+      "Report to Tongji by the deadline in your admission notice or you lose your place and scholarship.",
+      "Renewal depends on an annual review, and your major and study period generally cannot be changed.",
+      "Program-specific requirements are in each programme’s enrolment brochure.",
+    ],
+  },
+
+  "european-youth-assembly-2027-funded-seats-amsterdam": {
+    about: [
+      "The European Youth Assembly 2027 runs on 17–20 March 2027 in Amsterdam, organised by the Center for International Policy and Sustainability (CIPS), a Canada-based civil society organisation with no affiliation to the European Union or its institutions. It is open to applicants from all countries and backgrounds, generally aged 17–47, interested in leadership, policy, sustainability, innovation, human rights or education.",
+      "There are 100 funded seats: 30 fully funded (international round-trip airfare, Amsterdam hotel, breakfast, visa invitation and support, meals and coffee breaks, certificate and speaking opportunities), 20 partially funded and 50 free Assembly passes. The page is inconsistent about what the partially funded and free-pass seats include, so check it before applying. Applications for funded seats close on 20 December 2026, and a USD 17.99 application fee applies.",
+    ],
+    howToApply: [
+      "Fill in the single application form on the funded application page of thecips.org; the same form covers all three funded categories.",
+      "Pay the USD 17.99 fee if you want to be considered for competitive funded seats; paying does not guarantee selection.",
+      "Write substantive answers on your motivation, leadership and how you would contribute.",
+      "Submit before 20 December 2026; the page gives no extension.",
+      "If you need Schengen visa documents early, consider the Visa Invitation Letter option.",
+    ],
+    aboutOrg: [
+      "The Center for International Policy and Sustainability (CIPS) is a Canada-based civil society organisation that organises the Assembly. The page states the programme has no affiliation with the European Union or its institutions.",
+    ],
+    process: [
+      "Seats are awarded through a rubric-based review. The page does not say when or how selected applicants are notified. Applicants who prefer not to compete for a funded seat can take one of 150 Direct Access seats, offered first-come, first-served.",
+    ],
+    selection: ["The rubric covers application quality, motivation and potential, leadership and impact, relevance and contribution, diversity and representation, and overall profile."],
+    tips: [
+      "The USD 17.99 fee is for competitive funded-seat consideration only.",
+      "Apply before 20 December 2026: no extension is stated.",
+      "Show clear, specific examples of leadership and impact rather than general interest.",
+    ],
+  },
+
+  "lumiere-scholars-essay-award-fall-2026-high-school": {
+    about: [
+      "The Lumiere Scholars Essay Award is a free, worldwide competition for high school students, who write one argumentative essay of up to 2,000 words on one of five prompts. Essays are reviewed double-blind by an Academic Advisory Committee of professors from Oxford, Cambridge, Brown, Dartmouth and Cornell. Anyone from any country enrolled in high school as of 31 December 2026 can enter.",
+      "The submission deadline is 20 December 2026 at 11:59 PM EST, with a shortlist on 4 January 2027 and a virtual award ceremony on 10 January 2027. Gold wins $1,000 cash plus a $3,390 scholarship, Silver $500 plus $2,500 and Bronze $300 plus $2,000; scholarships are tuition reductions for a Lumiere programme and do not guarantee admission.",
+    ],
+    howToApply: [
+      "Register through the official registration link and choose one of the five prompts.",
+      "Write one essay in English, academic in tone, of no more than 2,000 words excluding footnotes and bibliography, using MLA 8th edition citations.",
+      "Provide the email of an academic referee, such as a teacher or counsellor, who may be contacted to verify the essay.",
+      "Submit by 11:59 PM EST on 20 December 2026; only one submission per participant is allowed.",
+    ],
+    aboutOrg: [
+      "Lumiere Education runs the Lumiere Research Scholars programmes and this essay award. Entry is free, and the best essays are published on the official past winners page.",
+    ],
+    process: [
+      "The Fall 2026 cycle opened on 14 September 2026, with an early-bird deadline of 25 October (an extra $100 on the final scholarship amount) and a free registration deadline of 30 November. After the 20 December submission deadline, the shortlist is announced on 4 January 2027, the virtual ceremony is on 10 January 2027 and a gala and symposium is at Oxford University on 9 July 2027.",
+    ],
+    selection: ["Judges score originality (a distinct viewpoint), analysis (thorough understanding with strong arguments), evidence (credible, integrated sources), structure (logical organisation) and presentation (polished, formal, grammatically correct writing)."],
+    tips: [
+      "Engage seriously with opposing arguments: essays that ignore major counterarguments are unlikely to succeed.",
+      "Do not use personal anecdotes as evidence.",
+      "Work must be entirely your own; collaboration and writing services are prohibited and plagiarism leads to disqualification.",
+      "Current scholars and alumni of Lumiere programmes may enter but may not submit their final Lumiere paper.",
+    ],
+  },
+
+  "global-citizen-prize-cisco-youth-leadership-award-2027": {
+    about: [
+      "Cisco and Global Citizen honour three people aged 18–35 who have contributed to ending extreme poverty through technology. Each winner receives $250,000: $225,000 in unrestricted funding and $25,000 in Cisco technology products, paid to the winner’s organisation, with quarterly written updates for three years.",
+      "You must be 18–35 by 31 December 2026, apply yourself (no nominations), have a registered legal entity such as a nonprofit, for-profit, B-corp or social enterprise, and a demonstrated impact record over the last three to five years. Applications are accepted from most countries, excluding those under U.S. OFAC sanctions, and must be in English. They close on 18 December at 5 PM ET.",
+    ],
+    howToApply: [
+      "Create a new account on the Optible AI platform, even if you applied in previous years.",
+      "Part 1: personal and organisation information, including a passport scan.",
+      "Part 2: a 1–2 minute pitch video, linked from an unrestricted YouTube link.",
+      "Part 3: five short answers of up to 250 words each, covering the judging criteria.",
+      "Part 4: proof of your organisation’s registration and supplemental details. Submit before 5 PM ET on 18 December; the draft saves automatically but submissions are final.",
+    ],
+    aboutOrg: [
+      "Global Citizen is an advocacy organisation working to end extreme poverty, and Cisco is the technology company that co-presents the Youth Leadership Award with it. Judges include Global Citizen, Cisco and independent experts.",
+    ],
+    process: [
+      "Up to 10 finalists are chosen and three winners are selected from them. Finalists are notified on or around 8 February 2027; the page gives no date for the winner announcement. Finalists are asked to submit three letters of recommendation.",
+    ],
+    selection: ["Judging criteria are Impact, Vision, Catalyst, Global Citizenship and Technology Innovation."],
+    tips: [
+      "Prepare three recommendation letters early (a colleague, a funder or operational partner and someone you have impacted), signed, on letterhead and less than six months old.",
+      "Make sure your video link is unrestricted so judges can view it.",
+      "Early-stage ideas may not qualify: show impact from the last three to five years.",
+      "You may draft in another language and translate your answers for submission.",
+      "Technical problems: support@optible.ai; application questions: awards@globalcitizen.org.",
+    ],
+  },
+
+  "allianz-x-social-shifters-movenow-social-innovation-challenge-2026-us-90-000": {
+    about: [
+      "The Allianz MoveNow Social Innovation Challenge is a global grant competition run by Social Shifters with Allianz for youth-led social startups. Entries fall into three categories: Financial Confidence in the Digital Economy, Closing the Health Gap and Community-Led Climate Resilience. The total prize is $90,000, with $30,000 per category in awards of $5,000 and $10,000, and finalists also get founder support, learning materials and an Allianz business mentor.",
+      "The lead founder must be 18 to 30 years old with clear decision-making authority, and the project must address a clearly defined social or environmental issue with measurable outputs. Submissions open on 7 October 2026 and close on 18 December at 5 pm UTC.",
+    ],
+    howToApply: [
+      "Read the Competition Guidelines and FAQs on the Social Shifters page.",
+      "Register through the awards platform linked on the page and choose one of the three categories.",
+      "Submit before 5 pm UTC on 18 December 2026.",
+      "Send questions to hello@socialshifters.co.",
+    ],
+    aboutOrg: [
+      "Social Shifters runs the challenge with Allianz and gives eligible applicants access to year-round opportunities, including grants, paid work and training. Allianz provides finalists with a business mentor.",
+    ],
+    process: [
+      "A first scoring round runs from 25 January to 26 February 2027. Finalists are shortlisted and announced in March, mentoring starts on 15 March, and the finals with live pitching are in May. Winning founders are announced in May and grants are allocated in June.",
+    ],
+    tips: [
+      "Solutions for and from underserved communities are prioritised.",
+      "Use AI and emerging technologies where relevant, but show responsible and ethical use of technology and personal data.",
+      "Apply inclusive design and digital accessibility principles.",
+    ],
+  },
 }
 
 for (const [slug, extra] of Object.entries(backfill2026Dec08)) {
