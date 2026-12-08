@@ -10775,4 +10775,454 @@ export const autoRequirements = {
     ],
   },
 
+  // Checked 2026-12-08 against each call’s official page (backfill).
+  "commonwealth-shared-scholarships-2027": {
+    about: [
+      "Commonwealth Shared Scholarships are funded by the UK government through the Commonwealth Scholarship Commission (CSC) for talented people from low- and middle-income Commonwealth countries who could not otherwise afford UK study. They cover one-year taught Master’s courses at UK universities that have bid for places, and you apply to the course through the CSC’s online system.",
+      "You must be a citizen of, or hold refugee status in, an eligible Commonwealth country and live there. You need at least an upper second-class (2:1) bachelor’s degree by September 2027 (or a lower second plus a relevant postgraduate qualification), and you must not have studied or worked for more than one academic year in a high-income country.",
+      "Applications close at 16:00 GMT on 10 December 2026 (after an extension) for study starting in September or October 2027. Applications are shared with universities in March 2027 and the CSC confirms each award once the university has agreed admission terms.",
+    ],
+    howToApply: [
+      "Choose an approved Master’s course at a participating UK university and check that university’s own deadlines and entry requirements; you need to secure admission separately.",
+      "Apply through CSC Central (portal.csccentralonline.org.uk). The CSC accepts no applications or documents sent any other way, and there is no application fee.",
+      "Upload your passport or national ID, full transcripts for all higher education (with certified translations if not in English) and at least two signed references as PDFs.",
+      "Submit before 16:00 GMT on 10 December 2026. Applications cannot be edited after submission, and incomplete ones are ineligible.",
+      "Wait for the university to contact you if it provisionally selects you; you may apply to several courses but accept only one scholarship.",
+      "Submit the Health and Disability Form when asked, so the CSC can issue your Confirmation of Award.",
+    ],
+    aboutOrg: [
+      "The Commonwealth Scholarship Commission in the UK (CSC) is a UK government programme with international development goals. It has funded scholars from Commonwealth countries to study in the UK for decades, with a focus on people who will contribute to development in their home countries.",
+    ],
+    process: [
+      "UK universities run their own recruitment and nominate candidates to the CSC. Applications are shared with universities in March 2027. After the CSC confirms your eligibility, the university notifies provisionally selected candidates.",
+      "Once admission terms are agreed, the CSC issues a Confirmation of Award, after you submit a Health and Disability Form.",
+    ],
+    selection: ["The CSC selects on candidate merit, the quality of your proposal or study plan, and your potential impact on the development of your home country."],
+    tips: [
+      "Link your answers to each selection criterion, especially development impact in your home country.",
+      "Draft answers offline and paste them in; refreshing or using the browser back button can lose data.",
+      "Ask referees to comment on your ability, motivation and development potential.",
+      "Two-factor authentication is required at every login, and the system is very busy near the deadline.",
+      "Read the eligibility checklist first; studying or working over a year in a high-income country makes you ineligible.",
+    ],
+  },
+
+  "mrc-laboratory-of-molecular-biology-international-phd-programme-2027": {
+    aboutOrg: [
+      "The MRC Laboratory of Molecular Biology (LMB) is a research institute on the Cambridge Biomedical Campus and part of UK Research and Innovation. It welcomes applications from qualified students of all nationalities. In 2026 it recruited 22 postgraduates from more than 460 applicants.",
+    ],
+    process: [
+      "Applications close on 8 December 2026, but they are reviewed as they arrive. Shortlisting starts from 14 December 2026, interviews from 18 January 2027 and offers from 25 January 2027. The Postgraduate Office is closed from 23 December 2026 to 5 January 2027.",
+      "You apply through the University of Cambridge portal for the four-year PhD in Biological Science starting October 2027, and you are automatically considered for any MRC funding you qualify for.",
+    ],
+    selection: ["Places are awarded through a competitive selection. You need a degree in a relevant subject and strong English (IELTS-equivalent 7.0 overall with 7.0 in speaking, listening and writing and 6.5 in reading for non-native speakers)."],
+    tips: [
+      "Apply to up to three supervisors and list them in order of preference in the portal’s Research Supervisor box.",
+      "Submit one LMB Statement of Interest per project (up to three).",
+      "Do not email documents or project choices to the Postgraduate Office; use the portal only.",
+      "Give both referees notice: one senior academic from your latest university and one scientist who supervised your practical research.",
+      "Upload PDFs that are not password-protected.",
+    ],
+  },
+
+  "cambridge-trust-international-scholarships-2027-28-phd": {
+    aboutOrg: [
+      "The Cambridge Trust is the University of Cambridge’s main funder of international graduate study. It offers scholarships for PhD applicants from outside the UK and Ireland, tenable at any College and in any subject except premium-rate courses.",
+    ],
+    process: [
+      "There is no separate form: your application deadline is the funding deadline of the course you apply to, and the Applicant Portal has no extra questions. About 60 awards are offered for 2027/28.",
+      "Awards are decided from mid-February to the end of July. Most offers go out in February and March; partner-funded awards that involve interviews are often decided from April to June. Unclaimed awards are reallocated, so you stay under consideration until the end of July.",
+    ],
+    selection: ["Awards are based on academic ability, research potential, examination results and references. Your department ranks applicants and only those highly ranked are considered."],
+    tips: [
+      "Check the funding deadline for your specific course; it is the one that counts.",
+      "If you have heard nothing by the end of July, assume the application was unsuccessful.",
+      "The award covers international fees, maintenance, student visa cost and the Immigration Health Surcharge, with up to 6 months more maintenance for thesis writing on application.",
+    ],
+  },
+
+  "cambridge-biosciences-dtp-bbsrc-phd-studentships-2027-entry": {
+    aboutOrg: [
+      "The Cambridge Biosciences DTP is a BBSRC-funded Doctoral Landscape Award programme run by the University of Cambridge with partners including the Babraham Institute, NIAB and the Wellcome Sanger Institute. It trains PhD students in the biological sciences.",
+    ],
+    process: [
+      "Applications close on 8 December 2026. Supervisors shortlist candidates for an online interview, and successful candidates then have a second online interview with the DTP Research Committee. Interview workshops for all applicants run on 17 December and 7 January (2 pm UK time), and a third on 11 February for second-stage invitees.",
+      "About 25 studentships are available for 2027 entry, with up to 30% of the cohort open to international candidates. Funding covers fees and a stipend (£21,805 for 2026–27), plus visa and Immigration Health Surcharge for international students.",
+    ],
+    selection: ["Applicants should normally hold or expect a high 2:1 or equivalent; a pass in a relevant UK Master’s exceeds the minimum. You answer short written questions on motivation, problem-solving, independence, recent developments, research process and technical skills."],
+    tips: [
+      "Apply through the Applicant Portal under “BBSRC DTP PhD in Biological Sciences” and choose up to two projects.",
+      "Copy and paste project references and exact titles from the advertisements.",
+      "Do not email CVs or transcripts; they will not be considered.",
+      "Applications with references missing at the deadline are withdrawn.",
+      "English test results are not needed to apply but may be required if you get an offer.",
+    ],
+  },
+
+  "um-nl-global-studies-scholarship-2027-28-maastricht": {
+    aboutOrg: [
+      "Maastricht University’s International Services Desk runs the scholarship together with the UM Scholarship Office and the Global Studies selection committee. The scholarship is for talented students from countries eligible for OECD Official Development Assistance who want to study the Global Studies bachelor’s programme.",
+    ],
+    process: [
+      "The date that matters first is 10 December 2026: by then your Studielink application to Global Studies and your complete admission file must be in. The scholarship form itself is open from 1 October 2026 until 1 February 2027 (23:59 CET). After the deadline the Desk checks completeness and passes applications to the Global Studies admissions office, which ranks them and proposes a top five in March 2027.",
+      "The selection committee interviews the top five online and decides; others may go on a reserve list. You are notified in April 2027 and your final status (selected, waitlisted or rejected) is set by early June 2027. Selected students sign and return the award letter and must attend a mandatory three-week Pre-Academic Training from the first week of August 2027.",
+    ],
+    selection: ["The committee looks for academic excellence (at least 75% of the maximum grade on your transcript), demonstrable financial need and strong personal development potential, and expects you to act as an active Global Studies and UM ambassador, including at least one information session."],
+    tips: [
+      "You can submit the scholarship form only once, so upload every document before you submit.",
+      "The reference letter must be dated no earlier than 1 February 2025 and come from a professor, teacher, principal, counsellor, lecturer or employer, not a family member.",
+      "Use the UM templates for the motivation letter, and keep your CV to two A4 pages.",
+      "Check the exclusions: dual nationals of an EU/EEA country, Switzerland or Suriname are not eligible, and you must be 35 or younger on 1 September 2027.",
+      "Air tickets and a cleaning fee of about €75 are not covered; housing is provided only in year one.",
+    ],
+  },
+
+  "maastricht-university-nl-high-potential-scholarship-2027": {
+    about: [
+      "The Maastricht University NL-High Potential Scholarship offers 18 full scholarships each year to highly talented students from outside the EU/EEA who are admitted to a participating full-time UM master’s programme. It is funded by the Maastricht University Scholarship Fund and the NL Scholarship of the Dutch Ministry of Education, Culture and Science. The page says only about 2% of applicants are awarded it.",
+      "It covers tuition, visa costs, health and liability insurance (€700) and living expenses of €20,150 for 13 months (a one-year master’s) or €38,750 for 25 months (a two-year master’s), about €1,550 a month. You need a GPA of at least 7.5 out of 10, must be 35 or younger on 1 September 2027, and must not have studied a degree programme in the Netherlands before.",
+      "Your master’s application and complete file are due by 10 December 2026. The scholarship form opens on 1 October 2026 and closes on 1 February 2027 (23:59 CET).",
+    ],
+    howToApply: [
+      "Apply to a participating UM master’s through Studielink and get your UM student ID; your complete admission file (and handling fee, if the programme asks for one) is due by 10 December 2026.",
+      "Log in with your UM account and submit the online scholarship form before 1 February 2027, 23:59 CET. Only one application is allowed and documents cannot be replaced afterwards.",
+      "Upload your CV (two A4 pages at most), motivation letter on the UM template, transcript with explanation of the grading system, a personal statement of financial need and a reference letter dated no earlier than February 2026.",
+      "Give the contact details of one referee, including a work phone number and a work or institutional email.",
+      "If your faculty ranks you in its top five you are invited to an online interview in March 2027; results arrive in April and final status by early May 2027.",
+      "Sign and return the award letter, then plan for the mandatory three-week Pre-Academic Training from the first week of August 2027.",
+    ],
+    aboutOrg: [
+      "The UM International Services Desk at Maastricht University manages this scholarship. It is financed by the Maastricht University Scholarship Fund and the NL Scholarship, which the Dutch Ministry of Education, Culture and Science funds for talented students from outside the EU/EEA.",
+    ],
+    process: [
+      "After 1 February 2027 the Desk checks that applications are complete and sends them to each faculty, which ranks its top five candidates in February. In March the Desk confirms selections and invites candidates to online interviews. Candidates are notified in April 2027 and final status (selected, waitlisted or rejected) is set by early May 2027.",
+    ],
+    selection: ["The page publishes no scoring criteria. It asks for academic excellence shown by a GPA of at least 7.5 out of 10, a motivation letter, a personal statement of financial need and a reference letter, and prefers candidates without a master’s degree. Awardees agree to become active UM NL High Potentials and UM ambassadors."],
+    tips: [
+      "Complete your master’s file by 10 December 2026 even though the scholarship form stays open until 1 February 2027.",
+      "Accept the housing offer: refusing the room provided until 16 July 2028 cancels the scholarship, and two-year students must find housing for year two.",
+      "Air tickets and the cleaning fee of about €75 payable to Maastricht Housing are not covered.",
+      "Your reference letter must follow the UM guidelines and cannot come from a family member.",
+    ],
+  },
+
+  "um-social-justice-scholarship-globalisation-and-law-maastricht-2027-28": {
+    about: [
+      "The UM NL Social Justice Scholarship is for students from outside the EU/EEA, Switzerland and Suriname who apply to Maastricht University’s full-time master’s in Globalisation and Law for 2027–2028. It supports UM’s diversity and inclusivity values and its Global Engagement Policy 2024–2030, and is meant for people with a proven contribution to the rule of law and/or human rights.",
+      "It pays living expenses of €20,150 over 13 months (about €1,550 a month), health and liability insurance of €700, and covers visa costs, tuition, Pre-Academic Training and the first ISAP block at cost. You need a GPA of 7.5 out of 10 or higher and must be 35 or younger on 1 September 2027.",
+      "Your master’s application and complete file are due by 10 December 2026. Applications for the scholarship opened on 1 October 2026 and registration requirements must be met by 1 February 2027.",
+    ],
+    howToApply: [
+      "Apply to the Globalisation and Law master’s through Studielink and get your UM student number; submit the complete file by 10 December 2026.",
+      "Log in with your UM account and complete the online scholarship form; you can apply for one scholarship only.",
+      "Upload your CV (two A4 pages at most), motivation letter on the UM template, transcript with a grading-system explanation, personal statement of financial need and a reference letter dated no earlier than February 2026.",
+      "Add the contact details of one referee with a work phone number and work or institutional email.",
+      "If shortlisted by the Law Faculty in March 2027, take part in an online interview by the end of March; prepare an action plan on how your studies will strengthen human rights or the rule of law.",
+      "Check your result in April 2027 and sign and return the award letter to the Services Desk.",
+    ],
+    aboutOrg: [
+      "The UM International Services Desk at Maastricht University runs this scholarship, which supports the university’s values of diversity and inclusivity and its Global Engagement Policy 2024–2030.",
+    ],
+    process: [
+      "After 1 February 2027 the Desk checks completeness and sends applications to the Law Faculty in February. The faculty selects and ranks its top three candidates, shortlists in March and holds online interviews by the end of March 2027. Results come in April, with final statuses (selected, waitlisted or rejected) by early May 2027.",
+    ],
+    selection: ["The page publishes no scoring criteria. It states that the Law Faculty selects and ranks its top three candidates, looks for a proven contribution to the rule of law and/or human rights, and that selected candidates prepare an action plan on how their studies will help strengthen human rights or the rule of law."],
+    tips: [
+      "Show concrete evidence of work on human rights or the rule of law; it is an eligibility condition, not a bonus.",
+      "A room is mandatory until July 2028; refusing it cancels the scholarship.",
+      "The three-week Pre-Academic Training from the first week of August 2027 is compulsory.",
+      "Air tickets and a cleaning fee of about €75 are not covered.",
+    ],
+  },
+
+  "warwick-chancellor-s-international-scholarships-2027-phd": {
+    about: [
+      "Warwick’s Doctoral College runs the PGR Scholarships 2027 competition for Autumn 2027 entry. The Faculty Chancellors and Interdisciplinary Chancellors streams are open to any nationality or fee status, and cover an eligible Warwick PGR course (PhD, MPhil/PhD, EngD or the PhD stage of a Masters+PhD) starting October 2027. Current PGR students cannot apply.",
+      "Awards cover full fees, a tax-free stipend at the UKRI rate for 3.5 years, a £5,000 Research Training and Support Grant, paid leave for family and medical reasons, up to 8 weeks’ annual leave, and possible support with UK visa costs for eligible international applicants.",
+      "Deadlines are all at 16:59 GMT with no late submissions: course applications 7 December 2026, scholarship applications 10 December 2026 and references 21 December 2026. Offers are released on 5 March 2027.",
+    ],
+    howToApply: [
+      "Read the assessment criteria and applicant guidance notes on the Warwick scholarships page.",
+      "Submit your course application first (deadline 7 December 2026, 16:59 GMT) and wait for your 7-digit applicant ID, allowing at least 48 hours.",
+      "Register an applicant account and submit the scholarship application with supporting documents by 10 December 2026, 16:59 GMT; allow well over 36 hours to complete it.",
+      "For the Interdisciplinary Chancellors stream, include a statement and an interdisciplinary project linked to a Research Spotlight or Research Centre.",
+      "Make sure your references arrive by 21 December 2026; expect a mid-stage notification by 25 January 2027 and offers by 5 March 2027.",
+    ],
+    aboutOrg: [
+      "The University of Warwick’s Doctoral College supports postgraduate research students and runs the university’s PGR scholarship competitions. Its team is based at the Wolfson Research Exchange and can be reached by phone or email, or in person on Wednesdays.",
+    ],
+    process: [
+      "After the 10 December 2026 deadline applications are assessed against competency-based criteria, with references due by 21 December 2026. Applicants hear at the mid-stage by 25 January 2027, and offers are released by email by 5 March 2027.",
+    ],
+    selection: ["Applications are assessed against competency-based criteria set out in the applicant guidance notes linked from the competition page. For the Interdisciplinary Chancellors stream, your project must also be interdisciplinary and linked to a Research Spotlight or Research Centre."],
+    tips: [
+      "The course deadline (7 December) comes before the scholarship deadline (10 December); you cannot submit the scholarship form without your applicant ID.",
+      "There are no late submissions, so aim to finish well before 16:59 GMT.",
+      "Read the guidance notes: the assessment criteria are in a separate document.",
+      "The Doctoral College takes queries by phone or email.",
+    ],
+  },
+
+  "ueg-research-fellowship-2027": {
+    about: [
+      "United European Gastroenterology (UEG) offers two Research Fellowships of €50,000 each for 12 months. Each fellow works with a European principal investigator on a basic or clinical research project in digestive diseases.",
+      "You must be a UEG Associate and a clinical or basic researcher, with a PhD completed in the last five years or training in gastroenterology, hepatology or surgery (current or finished within five years), and hold no permanent academic position. Main carers of children may get an extended limit. You must live in Europe, a Mediterranean-bordering country or a country with a UEG National Member Society.",
+      "Applications close on 10 December 2026. One fellowship is reserved for a top-ranked candidate from an Inclusiveness Target Country as defined by COST Actions.",
+    ],
+    howToApply: [
+      "Download the official call and criteria (PDF) from the UEG research fellowships page.",
+      "Secure a host institution before you start; UEG does not match applicants with hosts but gives a list of potential hosts for reference, and you may choose any suitable institution.",
+      "Make sure you are a UEG Associate and meet the career-stage rules.",
+      "Submit your application through the UEG portal (my.ueg.eu) by 10 December 2026.",
+    ],
+    aboutOrg: [
+      "United European Gastroenterology (UEG) is a European association for digestive health, headquartered in Vienna, Austria. It runs UEG Week, publishes research and advocacy materials, and supports early-career researchers.",
+    ],
+    process: [
+      "Applicants must first meet the basic criteria; the UEG Research Committee makes the final decision. One fellowship is reserved for a top-ranked candidate from an Inclusiveness Target Country. A recipient can receive the grant only once. The page does not state a result date.",
+    ],
+    tips: [
+      "Contact a host institution early, because one is required before you apply.",
+      "Read the official call PDF for the full criteria and scoring details.",
+      "Early-career researchers from Inclusiveness Target Countries are especially encouraged to apply.",
+      "Look at past awardees’ projects for examples of topics and host pairings.",
+    ],
+  },
+
+  "university-of-manchester-international-partnership-phd-studentships-2027-28-biology-medicine-and-health": {
+    aboutOrg: [
+      "The University of Manchester’s Faculty of Biology, Medicine and Health runs the International Partnership PhD Studentships through its Doctoral Academy. They are fully funded four-year PhDs that combine study in Manchester with funded time at a partner institute in France, the Netherlands, Sweden, Norway, Germany, Portugal, Italy or Austria.",
+    ],
+    process: [
+      "Projects were announced and applications opened on 13 November 2026; they close on Friday 11 December 2026. Supervisors nominate candidates and, if you are not nominated, you are told your application was unsuccessful. Nominated candidates are invited by email to an interview day in the week of 22 February 2027, on Teams with a panel of up to three academics, where you give a presentation of no more than 10 minutes on your project.",
+      "Studentships are awarded in the week of 8 March 2027 and begin in October 2027. Funding is an annual stipend at the UKRI rate, tuition fees at the home or international rate, a £5,000 a year Research Training Support Grant and £1,000 towards research travel. Relocation, visas and the health surcharge are not covered.",
+    ],
+    selection: ["The recruitment committee assesses your interview, CV, academic record and references. You need at least an upper second-class UK honours degree or equivalent in a relevant subject; many successful applicants also hold a Master’s, and international awards go only to candidates of exceptional quality."],
+    tips: [
+      "You may apply for up to two projects, but each needs its own application with a tailored supporting statement.",
+      "Contact the project supervisor before applying; the page calls this one of the most important steps.",
+      "In the online form choose Postgraduate Research, 2027/28, then under funding “Uni of Manchester scheme” and “International Partnership PhD Studentship”, status “Awarded”, “Fully Funded”.",
+      "Applications missing any required document are not processed; a research statement is not required.",
+      "Check your English language eligibility early. Questions go to the Doctoral Academy admissions team.",
+    ],
+  },
+
+  "ucc-futures-scholars-programme-phd-scholarships-2027": {
+    about: [
+      "The UCC Futures Scholars Programme is University College Cork’s flagship institutional doctoral scholarship, supported through the Research Ireland Empower programme and managed by the UCC Doctoral Institute. It is open to full-time PhD proposals in any discipline and any nationality, and winners are recognised as Government of Ireland Postgraduate Scholarship holders.",
+      "Each award has three parts that you must accept together: a €25,000 annual stipend, a tuition contribution of up to €5,750 a year (UCC waives any remaining non-EU fee component) and at least €5,000 a year for eligible research costs.",
+      "The call closed to new submissions at 5 pm on 11 December 2026. Interviews are online on 9–12 February 2027, award decisions come at the end of February and the scholarship starts on 1 October 2027.",
+    ],
+    howToApply: [
+      "Agree your project with a prospective Lead Supervisor, who must be eligible under UCC policy, have a contract to 30 September 2031 and an active Pure profile; a supervisor can lead only one application.",
+      "Complete the official Word application form (English or Irish) with a written proposal of at most 2,700 words, and add no extra materials or hyperlinks, which can make the application ineligible.",
+      "The Lead Supervisor submits the application through Pure by 5 pm on 11 December 2026; applicants have no direct Pure access. Hard copies and emailed forms are not accepted.",
+      "Keep 9–12 February 2027 free for the online interview (a presentation of up to 3 minutes plus a structured interview).",
+      "If awarded, upload your documents in UCC Apply by 1 April 2027.",
+    ],
+    aboutOrg: [
+      "The UCC Doctoral Institute coordinates doctoral education at University College Cork. The Futures Scholars Programme is its institutional scholarship, funded through Research Ireland’s Empower programme.",
+    ],
+    process: [
+      "Stage one checks eligibility, completeness, word limits and unauthorised materials. Each application then receives three reviews, panels rank them and roughly three applicants per scholarship are shortlisted in mid-January 2027. Shortlisted applicants are interviewed online on 9–12 February 2027 (AHSS panel 9–10 February, STEM 11–12 February, provisionally).",
+      "The UCC Futures Scholarship Board merges the AHSS and STEM rankings and confirms funding recommendations without reassessing. Applicants are classed as Awarded, Reserve or Not Awarded; awards depend on available funding and on Research Ireland confirming UCC’s allocation. Appeals are accepted only on procedural grounds within 10 working days.",
+    ],
+    selection: ["Applications are scored on the applicant profile and researcher development and training plan (45%), the quality of the research project (45%) and the research environment, ecosystem and/or interdisciplinarity (10%)."],
+    tips: [
+      "Contact your Lead Supervisor early and check the Pure profile well before the deadline (pure@ucc.ie can help).",
+      "Confirm that any qualification you are completing will finish by 30 September 2027.",
+      "Server traffic is heavy on the last day, so submit well ahead of 5 pm.",
+      "If the Call Document and the FAQs differ, the Call Document takes precedence.",
+      "Only applicants who reach interview get written feedback.",
+    ],
+  },
+
+  "tarbell-institutional-grants-for-ai-journalism-december-2026-round": {
+    about: [
+      "The Tarbell Center for AI Journalism funds reporting on artificial intelligence. Its Institutional Grants are for media outlets, newsroom departments, verticals and new media ventures worldwide, nonprofit or for-profit, that want to build capacity to cover AI. Individual reporters should use the separate Reporting Grants ($1,000–$20,000).",
+      "Grants range from $50,000 to $500,000 or more, and most are one year long for now. Applicants should predominantly cover one or more of eight topics, among them AI policy, accountability reporting on frontier AI companies, investigations into AI lobbying, AI incidents, AI in China and AI’s effect on labour markets.",
+      "This round closes on 11 December 2026. Applications go through an Airtable form.",
+    ],
+    howToApply: [
+      "Check that your outlet or distribution platform can accept grant funding and that your coverage fits at least one of the eight focus areas.",
+      "Fill in the Airtable application form on the Tarbell Institutional Grants page before 11 December 2026.",
+      "Describe the planned activities, preferred grant duration and a proposed budget, and list any existing funding for the project.",
+      "Give an overview of the team and roles, and your current or projected audience and reach, with specific examples of planned work.",
+      "Send questions to grants@tarbellcenter.org.",
+    ],
+    aboutOrg: [
+      "The Tarbell Center for AI Journalism has offered individual reporting grants since late 2024 and launched Institutional Grants to build outlets’ capacity for AI reporting. It aims to distribute at least $10 million by the end of 2027, and past partners include Bloomberg, CBS News, CNBC, Fortune, the Guardian and MIT Technology Review.",
+    ],
+    process: [
+      "Tarbell’s grants team mainly identifies potential grantees proactively. Open-round applications are reviewed, but only proposals Tarbell is very likely to fund receive a formal evaluation. Grantees keep full editorial control but must disclose the funding using wording Tarbell approves in advance, and co-publishers must include it too.",
+    ],
+    selection: ["Tarbell weighs potential for impact, reach, influence and track record, the counterfactual (work unlikely to happen otherwise), feasibility and viewpoint diversity."],
+    tips: [
+      "Show concrete reach and examples of planned work; the programme favours established audiences and influential reporting.",
+      "Be ready to explain why the work would not happen without the grant.",
+      "Plan for the funding disclosure wording Tarbell must approve in advance.",
+    ],
+  },
+
+  "nivea-connect-gen-z-research-grants-2026-20-000-30-000": {
+    about: [
+      "The NIVEA CONNECT 2026 Gen Z Research Grants fund early-stage studies on social connection among young people, roughly ages 14–29. NIVEA CONNECT provides the money and the Social Connection Institute (SCI) runs the programme. Researchers worldwide can apply.",
+      "The total pot is €100,000, with four or five seed grants of €20,000–€30,000 each. Projects run through the end of 2027, and eligible work includes pilot studies, exploratory research, feasibility studies, methodological development and targeted additions to an existing research programme.",
+      "Applications opened on 13 November 2026 and close on 11 December 2026, with funding decisions expected in mid-January 2027.",
+    ],
+    howToApply: [
+      "Download and read the Application Guide from the SCI NIVEA CONNECT page.",
+      "Complete the Application Form (a PDF on the same page).",
+      "Email the completed form to grants@socialconnectioninstitute.org before 11 December 2026.",
+      "Send questions to info@socialconnectioninstitute.org well before the deadline.",
+      "Wait for funding decisions in mid-January 2027.",
+    ],
+    aboutOrg: [
+      "The Social Connection Institute (SCI) provides scientific leadership for the NIVEA CONNECT grants, coordinates peer review and administers the awards. It also supports dissemination of the funded research findings.",
+    ],
+    process: [
+      "SCI coordinates peer review of the applications after the 11 December 2026 deadline, and funding decisions are made in mid-January 2027. Funded projects run through the end of 2027.",
+    ],
+    tips: [
+      "The Application Guide is the only linked source with more detail, so read it before writing.",
+      "Frame your project as a seed study: pilot, exploratory or feasibility work on social connection in Gen Z.",
+      "Ask questions early; the deadline is 11 December 2026.",
+    ],
+  },
+
+  "2027-wfeo-hackathon-on-sustainable-transport-engineering": {
+    about: [
+      "The WFEO Hackathon on Sustainable Transport Engineering is run by the World Federation of Engineering Organizations as part of World Engineering Day. Teams of three to five, led by an engineering student or a young engineer under 30, develop solutions to challenges released on 20 November 2026. Multidisciplinary and international teams are welcome and entry is free.",
+      "The prize pool is €7,000: €4,000 for first place, €2,000 for second and €1,000 for third, split evenly among each winning team’s members. Submissions are due on 12 December 2026 at 23:59 UTC and winners are announced on 4 March 2027 at the WFEO World Engineering Day celebration in Rome.",
+    ],
+    howToApply: [
+      "Register individually through the registration link on the Hackathon page or the Humanitix event page.",
+      "Form a team of 3 to 5 members, or find teammates through the WFEO Hackathon Facebook group. Participants under 18 need a parent or guardian’s consent.",
+      "Pick up the challenges released on 20 November 2026 and develop your solution.",
+      "Submit a 5-minute video, a team photo and a written submission in English (add English subtitles if the video is in another language) by 12 December 2026, 23:59 UTC.",
+      "Top submissions are shortlisted as finalists; winners are announced on 4 March 2027.",
+    ],
+    aboutOrg: [
+      "The World Federation of Engineering Organizations (WFEO) is the international federation of national engineering organisations. It leads World Engineering Day and runs this hackathon through that programme (contact: wed@wfeo.org).",
+    ],
+    process: [
+      "Registrations opened on 14 September 2026 and challenges were released on 20 November 2026. After the 12 December submission deadline the top submissions advance to a finalist stage, and winners are announced on 4 March 2027 in Rome.",
+    ],
+    selection: ["Judging weights: Innovation and Creativity 15%; Engineering Design and Technical Quality 20%; Technical Feasibility and Practical Implementation 20%; Affordability and Sustainability 15%; Inclusiveness, Scalability and Societal Impact 20%; Prototype Functionality and Demonstration 10%."],
+    tips: [
+      "Spend effort on feasibility and societal impact: together with technical quality they carry 60% of the score.",
+      "Show a working prototype or demonstration in your video; it is scored separately (10%).",
+      "Keep the video to 5 minutes and add English subtitles if needed.",
+      "Prize money is split evenly among team members, so agree the team before you start.",
+    ],
+  },
+
+  "nfte-world-series-of-innovation-2026-27-impact-and-imagination-leagues": {
+    about: [
+      "The World Series of Innovation (WSI) is a free, online global competition from NFTE (Network for Teaching Entrepreneurship) for students aged 5 to 24. Each challenge is aligned with the UN Sustainable Development Goals and sponsored by companies, and educators, parents, mentors, community leaders and sponsors can join to support student teams.",
+      "Challenges launched on 9 September 2026 at 9:00 AM EST, and submissions are due on 13 December 2026 at 11:59 PM EST. Judging and announcements run from February to April 2027. Participants work through the design thinking process: empathise, define, ideate, prototype and test.",
+    ],
+    howToApply: [
+      "Go to innovation.nfte.com, the entry site named on the NFTE event page, and choose a challenge that matches your age league.",
+      "Work through the design thinking stages (empathise, define, ideate, prototype, test) on a real-world problem linked to the UN Sustainable Development Goals.",
+      "Submit your solution by 11:59 PM EST on 13 December 2026.",
+      "Wait for judging and announcements between February and April 2027.",
+    ],
+    aboutOrg: [
+      "NFTE (Network for Teaching Entrepreneurship) runs the World Series of Innovation as a free online competition where young people solve company-sponsored challenges tied to the UN Sustainable Development Goals.",
+    ],
+    process: [
+      "After the 13 December 2026 deadline (11:59 PM EST) entries are judged, with judging and announcements between February and April 2027. The event page lists no specific prizes beyond “prizes and recognition” and does not state judging criteria.",
+    ],
+    tips: [
+      "Follow the design thinking steps: your entry is meant to show how you explored the problem, tested ideas and refined them.",
+      "Pick a real-world problem tied to the challenge’s Sustainable Development Goal.",
+      "Check innovation.nfte.com for the exact challenge briefs and entry steps; the event page does not list them.",
+    ],
+  },
+
+  "international-machine-learning-competition-imlc-2026-27-qualification-round": {
+    about: [
+      "The International Machine Learning Competition (IMLC) is an independent educational programme held mainly online for current high school and university students worldwide, including gap-year students about to start university. Most of the team and infrastructure are in Germany. You compete in the Junior, Youth or Senior group according to your age or grade on 13 December 2026.",
+      "The Qualification Round closes on 13 December 2026 at 23:59 UTC and needs no registration: you submit solutions through the official form, alone or in a group, as PDF or image files. Results come on 28 December 2026. Qualified participants move to a supervised Pre-Final exam on 24–26 January 2027 and a Final Round on 23 February 2027.",
+    ],
+    howToApply: [
+      "Work through the Qualification Round problems at your own pace; no registration is needed.",
+      "Submit your solutions as PDF or image files (Word and ZIP files are not accepted) through the official submission form by 13 December 2026, 23:59 UTC. You can edit your submission until the deadline through your participant account.",
+      "Leave your name, school and email out of the file itself.",
+      "Check your results on 28 December 2026. Qualified participants pay a €12 registration fee for the Pre-Final Round (financial aid is available).",
+      "Pre-Final: receive a research paper from 22 January 2027 and sit a supervised 60-minute exam between 24 and 26 January; results come by 8 February 2027.",
+      "Final Round: choose an exam slot in advance for the 40-minute online exam on 23 February 2027; results on 1 March 2027.",
+    ],
+    aboutOrg: [
+      "IMLC describes itself as an independent educational programme for school and university students, held mainly online with its team and infrastructure mostly in Germany. All participants receive a participation certificate.",
+    ],
+    process: [
+      "The Qualification Round is online and self-paced; thresholds to advance are 15, 17 or 20 points depending on your group (Junior, Youth, Senior). The Pre-Final Round gives a research paper and a 60-minute supervised exam with three problems worth 4, 6 and 8 points (thresholds of 8, 10 or 12 out of 18). The Final Round is a 40-minute online exam of about 30 questions; participants scoring at least 50% share Gold, Silver and Bronze honours in a 1:2:3 ratio.",
+    ],
+    tips: [
+      "Show your approach and steps, not just final answers.",
+      "Submit early and check your upload under the Login page; if uploads fail, try another browser or a compressed file.",
+      "Practise with past problems and solutions on the Training page; English is recommended, though other languages are accepted.",
+      "The site gives different prize totals ($2,500 on the homepage, 1,500 USD in the FAQ), so do not count on a specific figure.",
+    ],
+  },
+
+  "wgsss-esrc-doctoral-training-partnership-general-studentships-2027-28-wales": {
+    about: [
+      "The Welsh Graduate School for the Social Sciences (WGSSS) is a consortium of seven Welsh universities offering 15 training pathways, funded by the ESRC and Medr. Its General Competition funds PhD projects that applicants design themselves, starting in 2027/28.",
+      "The deadline is 14 December 2026 (11:55 pm per the advert links), but institutions may set earlier deadlines, so check the advert for your university. Shortlisted applications reach WGSSS on 18 February 2027, awards are agreed on 22–26 March 2027 and formal offers are processed in June 2027.",
+    ],
+    howToApply: [
+      "Choose a pathway offered by the Welsh university you want to attend; not every pathway is available at every university.",
+      "Contact a supervisor, the admissions team or a Pathway Convenor to develop your project.",
+      "Apply through the advert link for your chosen institution, with the WGSSS Studentship Application Form (Word), an academic CV (two pages maximum), degree certificates and transcripts, English language proof if relevant, and the ESRC Equality and Diversity Monitoring form (not used in assessment).",
+      "Request two academic or professional references yourself so they arrive with your application. You can submit only one project proposal across all partner universities.",
+      "If shortlisted, attend an interview with a pathway panel; successful candidates must accept or decline the funding letter within two weeks.",
+    ],
+    aboutOrg: [
+      "WGSSS is the ESRC-recognised Doctoral Training Partnership for Wales, bringing together seven universities and 15 pathways for social science doctoral training. It is funded by the ESRC and Medr and also offers one studentship co-funded with Coleg Cymraeg Cenedlaethol, for a PhD completed in Welsh.",
+    ],
+    process: [
+      "The institution first reviews your application to decide whether to offer a PhD place. Shortlisted applicants are interviewed by a pathway panel and successful candidates are nominated by the Pathway Lead to the WGSSS Management Board, after your potential supervisor completes an Initial training needs assessment (DNA).",
+      "A sub-group of the Management Board reviews the nominees and WGSSS notifies them. After accepting, you complete a Full DNA with the WGSSS Training Lead, which sets your training requirements and award length. The institution then sends the formal award and funding letters.",
+    ],
+    selection: ["WGSSS says it assesses applicants as whole people and a first-class degree is not required; describe your experiences and the challenges you have faced in your form and CV."],
+    tips: [
+      "Check your institution’s own advert: it may have an earlier deadline than 14 December.",
+      "Incomplete applications are not progressed, so chase referees well before the deadline.",
+      "Supervisors are encouraged to help develop proposals, so reach out early.",
+      "The page does not state nationality or international-fee rules; check each institution’s advert before applying.",
+    ],
+  },
+
+  "mastercard-foundation-scholars-program-at-sciences-po-2027-two-year-master-s-in-paris-african-students": {
+    about: [
+      "The Mastercard Foundation Scholars Program at Sciences Po supports students from the African continent pursuing a two-year Master’s in Paris. Selected Scholars have their full financial needs covered and receive support throughout their two years of study.",
+      "You must hold African citizenship (dual citizenship that includes a non-African country makes you ineligible; refugees with UNHCR status also qualify), be under 35 on 1 September of the application year, hold or be completing a bachelor’s degree from a listed partner university (or any university if you completed a recognised bridge or mentoring programme), and not hold or be pursuing a Master’s.",
+      "There are two deadlines: 23 November 2026 for an admission decision by 11 February 2027, and 14 December 2026 for a decision by 1 April 2027. Scholarship results are communicated in April 2027 whichever you choose.",
+    ],
+    howToApply: [
+      "Check the minimum academic requirements table for your home university; applicants below the threshold are automatically ineligible.",
+      "Submit an eligibility request on the programme’s application platform.",
+      "At the same time, create a Master’s application on the Sciences Po admissions platform, otherwise you cannot receive the application fee waiver later.",
+      "If found eligible, follow the email instructions and complete the Master’s application with all documents before the short deadline in that email.",
+      "If shortlisted, attend a roughly 25-minute online interview on Zoom; a selection committee makes the final decision.",
+    ],
+    aboutOrg: [
+      "Sciences Po is a French university in Paris specialising in social sciences. Its Mastercard Foundation Scholars Program funds African students for two-year Master’s degrees and provides support from the moment an offer is accepted, including online information sessions before arrival.",
+    ],
+    process: [
+      "Admission to a two-year Sciences Po Master’s through the International Graduate Admissions Procedure is required. Eligibility does not guarantee admission, an interview or a scholarship, and admitted applicants who are not selected must find other funding. An offer is valid only for the year it is issued; deferring admission by a year forfeits eligibility.",
+    ],
+    selection: ["Applications are assessed on barriers to education, commitment to Africa’s development and potential for transformative leadership. Young women, refugees and displaced persons, and persons with disabilities receive particular consideration."],
+    tips: [
+      "Ask for recommendation letters early, and have them sent from institutional rather than personal email addresses, which can make an application incomplete.",
+      "Show a clear link between your chosen programme, your background and your career goals.",
+      "Use concrete personal experiences in your own voice; the programme says AI-generated written work may lead to a lower evaluation.",
+      "Prepare to discuss major African and global challenges and to show ambition through entrepreneurial or public service projects.",
+      "Create the Master’s application at the same time as the eligibility request to keep the fee waiver.",
+    ],
+  },
+
 }
