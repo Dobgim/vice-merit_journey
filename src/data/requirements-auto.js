@@ -11739,6 +11739,67 @@ export const backfill2026Dec08 = {
       "Questions go to summer.program@icts.res.in.",
     ],
   },
+
+  "sichuan-university-chinese-government-scholarship-2027-type-b-round-1": {
+    aboutOrg: [
+      "Sichuan University’s Overseas Students Office runs this Chinese Government Scholarship Type B (Chinese University Program) call for distinguished young students whom the university selects and enrols directly. It is for master’s and doctoral students only.",
+    ],
+    process: [
+      "Round 1 runs from 1 November to 15 December 2026. Round 2 is scheduled for 16 December 2026 to 28 February 2027 but will not open if all Round 1 seats are filled. You must apply on both the CSC portal (campuschina.org, agency code 10610) and the Sichuan University portal (global.scu.edu.cn/oso). The page does not describe the review process or result dates; attachment 1 explains the CSC information system and attachment 2 lists the application materials.",
+    ],
+    tips: [
+      "Apply early: Round 1 seats may fill before the deadline, which closes Round 2.",
+      "Use both portals: the CSC system (agency code 10610) and Sichuan University’s own.",
+      "Read attachments 1 and 2 on the call page for the instructions and the required materials.",
+      "The scholarship covers tuition, accommodation, a living allowance and comprehensive medical insurance.",
+      "Questions go to the Overseas Students Office (nic8203@scu.edu.cn).",
+    ],
+  },
+
+  "hku-society-of-fellows-in-the-humanities-fellowship-2027-28": {
+    aboutOrg: [
+      "The Society of Fellows in the Humanities at the University of Hong Kong (HKU) recruits early-career scholars as postdoctoral Fellows. Fellows hold a three-year, non-renewable, non-tenure-track post as Research Assistant Professor.",
+    ],
+    process: [
+      "Applications close at 23:59 Hong Kong time on 15 December 2026 and go through HKU’s careers site as PDF attachments; there is no application fee. A host department is assigned according to your research area, so you do not need to contact potential supervisors. Successful applicants are told by email by the end of February 2027, and start dates fall between June and August 2027.",
+    ],
+    tips: [
+      "Your PhD must be awarded between 1 January 2025 and 30 June 2027; HKU PhD holders and current tenure-track employees are not considered.",
+      "Do not send transcripts of graduate courses or grades.",
+      "Fellows teach two courses during the appointment and submit a brief annual activity summary.",
+      "Submit PDFs only, through the HKU careers site (job 537376).",
+    ],
+  },
+
+  "rsf-berlin-fellowship-2027-reporters-without-borders": {
+    aboutOrg: [
+      "Reporters Without Borders (RSF) runs the Berlin Fellowship for journalists at significant risk. A main goal of the programme is improving participants’ digital security; strong interest in the subject is expected, but a high level of existing proficiency is not required.",
+    ],
+    process: [
+      "Applications close on Tuesday 15 December 2026 at 12:00 CET. The fellowship runs from May to October 2027, travel dates are coordinated with selected participants, and RSF helps with obtaining the visa.",
+    ],
+    tips: [
+      "You need at least three years of professional journalism experience, as staff or freelancer in any medium, and must be at significant risk because of your work.",
+      "Only independent media workers qualify; journalists in government or politically affiliated media will not be considered.",
+      "You must show that you could return to your country of residence at the end of the fellowship, which the visa requires.",
+      "Prepare an online form, a passport scan, a CV and contact details for two professional references.",
+      "Older RSF pages list different dates for past years; use the 2027 call.",
+    ],
+  },
+
+  "university-of-sydney-international-stipend-scholarship-2027-research-periods-3-4": {
+    aboutOrg: [
+      "The University of Sydney offers the University of Sydney International Stipend Scholarship (USYDIS) alongside the Research Training Program stipend for research students starting in 2027. The Tuition Fee Scholarship covers 100% of tuition for up to 14 research periods, and the 2027 stipend rate is $44,293 a year plus a relocation and thesis allowance.",
+    ],
+    process: [
+      "For research periods 3 and 4 of 2027 the scholarship submission deadline is 18 December 2026. You must also apply for admission through Sydney Courses by the deadlines in the university’s timeline table, which differ for domestic and international students; the scholarship form is a separate submission. Outcomes are issued from 26 February 2027 and finalised by 18 May 2027 for offshore applicants or 30 June 2027 for onshore applicants.",
+    ],
+    tips: [
+      "Submit both the admission application and the separate scholarship form: one does not replace the other.",
+      "Check the university’s timeline table for your admission deadline, as it differs for domestic and international students.",
+      "The USYDIS terms PDF cites an older stipend rate ($41,753 for 2025); use the current 2027 figure on the scholarship page.",
+    ],
+  },
 }
 
 for (const [slug, extra] of Object.entries(backfill2026Dec08)) {

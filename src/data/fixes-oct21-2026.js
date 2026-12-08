@@ -152,6 +152,7 @@ export const directLinks = {
  * discontinued, or no official page at all) — taken off the site.
  */
 export const retiredSlugs = new Set([
+  'lshtm-commonwealth-shared-scholarship-msc-public-health-for-eye-care-2027-28', // LSHTM deadline was 16:00 GMT on 8 Dec 2026 and has passed
   'wipo-internship-roster-2026-27-paid-internships-in-geneva', // official page gives no closing date; WIPO's job list was empty on 7 Dec 2026
   'africa-young-entrepreneur-support', // no call since 2020
   'african-leadership-centre-peace-security-fellowship', // 2026/27 call closed May 2026
