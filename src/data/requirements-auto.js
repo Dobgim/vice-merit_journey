@@ -11627,6 +11627,118 @@ export const backfill2026Dec08 = {
       "Only one application is allowed per cycle.",
     ],
   },
+
+  "vanderbilt-university-phd-in-epidemiology-fall-2027-funded": {
+    aboutOrg: [
+      "The PhD in Epidemiology is run by the Vanderbilt University School of Medicine and admits through the Vanderbilt Graduate School. Admitted students receive a full tuition scholarship, a stipend ($40,000 for 2026–27), health insurance and coverage of fees, and domestic and international students get the same core financial support.",
+    ],
+    process: [
+      "For the University Graduate Fellowship (UGF) your application file must be complete by 15 December; departments nominate applicants and decisions are announced in early March. The page links to the Graduate School’s application portal under “Apply Now” and does not describe further steps.",
+    ],
+    selection: ["The UGF is highly competitive and departments nominate applicants. The Provost’s Graduate Fellowship ($10,000 stipend) and the VICTR Scholars Program require U.S. citizenship or permanent residency, and the Harold Stirling Vanderbilt Funds are awarded by invitation only."],
+    tips: [
+      "Have your file complete by 15 December so you are considered for the University Graduate Fellowship.",
+      "International applicants receive the same base funding as domestic ones, but the Provost’s and VICTR fellowships are limited to U.S. citizens and permanent residents.",
+      "Fellowships can supplement other funding, so they can stack with your base award.",
+    ],
+  },
+
+  "boise-state-international-undergraduate-merit-scholarships-fall-2027": {
+    about: [
+      "Boise State gives international undergraduates merit scholarships of $5,000 to $17,000 a year, combining Non-Resident Scholarships (Ridgeline and Summit) with Global Scholarships. First-year applicants (fewer than 14 transferable credits) can receive Ridgeline $5,000, Summit $10,000 and Global $5,000–$7,000; transfer applicants get Ridgeline Transfer $5,000 or Summit Transfer $10,000 plus Global $5,000–$7,000.",
+      "You are considered automatically once you apply for admission, with no separate merit application, provided all admission materials arrive by 15 December 2026 for Fall 2027. You need an unweighted cumulative GPA of 3.100 or higher: 3.100–3.299 earns $5,000 a year, 3.300–3.499 $10,000, 3.500–3.749 $15,000, 3.750–3.999 $16,000 and 4.000+ $17,000.",
+    ],
+    howToApply: [
+      "Apply for undergraduate admission to Boise State for Fall 2027 and submit every required item by 15 December 2026: the application, fee, English proficiency scores, transcripts and a passport photo copy.",
+      "Choose an eligible major; Construction Management, Nursing, Pre-Nursing, Radiological Science, Pre-Radiological Science and self-supported or fully online programmes are ineligible.",
+      "Apply as a first-time, degree-seeking undergraduate: exchange, second-degree, non-degree and Pathway students are ineligible.",
+      "Find your offer in your admission letter; the Financial Aid and Scholarships Office then follows up by email to your Boise State student address.",
+      "Contact the International Admissions Office (interntl@boisestate.edu) with questions.",
+    ],
+    aboutOrg: [
+      "Boise State University’s International Admissions Office awards these merit scholarships to international undergraduates who are Idaho non-residents for tuition purposes and attend an accredited school.",
+    ],
+    process: [
+      "There is no separate merit scholarship application. Non-Resident Scholarships are guaranteed to eligible students who meet the deadline, while Global Scholarships depend on availability; if funds run short, priority goes to applicants in the order their admission files were completed. First-year scholarships renew for up to four years (eight semesters) and transfer scholarships for two years (four semesters).",
+    ],
+    tips: [
+      "Complete your admission file early: Global Scholarship funding is limited and goes in order of completed files.",
+      "Scholarships can be combined, up to $17,000 a year in total.",
+      "Submit the separate Boise State scholarship application if you also want other non-admissions awards.",
+    ],
+  },
+
+  "ai-and-the-workforce-faculty-research-grants": {
+    about: [
+      "The Institute for Humane Studies (IHS) AI and the Workforce Faculty Research Grants fund research on how AI affects employment, productivity, occupational change, economic opportunity and innovation over time. Awards are up to $20,000, with larger awards possible for exceptional projects, and interdisciplinary proposals are especially welcome.",
+      "Expected deliverables are peer-reviewed publications, policy white papers or shareable research databases. The deadline is 15 December 2026 and decisions are made on 15 January 2027.",
+    ],
+    howToApply: [
+      "Check that your planned expenses are eligible: conference travel with a scheduled presentation, archival research travel, research assistants, dataset purchases, LLM subscriptions for specialised sources, journal submission fees, book publication costs and manuscript preparation.",
+      "Do not budget living expenses, hardware, retroactive costs, conference travel without a presentation or institutional overhead; they are ineligible.",
+      "Open the “Apply Now” form on the IHS AI and the Workforce page and submit before 15 December 2026.",
+      "If you are unsure whether an expense qualifies, check the Funding FAQ or contact IHS.",
+      "Expect a decision on 15 January 2027.",
+    ],
+    aboutOrg: [
+      "The Institute for Humane Studies (IHS) supports scholars, with programmes for scholars, donors and events. This grant programme funds academic work on AI and the workforce.",
+    ],
+    process: [
+      "Applications close on 15 December 2026 and decisions are made on 15 January 2027. The page does not describe selection criteria beyond the research topic and encouragement of interdisciplinary work.",
+    ],
+    tips: [
+      "Frame your proposal around AI’s effect on work, productivity, occupations or opportunity, and say which deliverable it will produce.",
+      "Interdisciplinary proposals are especially encouraged.",
+      "Costs must be forward-looking: retroactive expenses are not covered.",
+    ],
+  },
+
+  "ihs-ai-and-the-workforce-faculty-research-grant-program-2027-up-to-us-20-000": {
+    aboutOrg: [
+      "The Institute for Humane Studies (IHS) supports scholars, with programmes for scholars, donors and events. This grant programme funds academic work on AI and the workforce.",
+    ],
+    process: [
+      "Applications close on 15 December 2026 and decisions are made on 15 January 2027. The page does not describe selection criteria beyond the research topic and encouragement of interdisciplinary work. Expected deliverables are peer-reviewed publications, policy white papers or shareable research databases.",
+    ],
+    tips: [
+      "Awards are up to $20,000, with larger amounts possible for exceptional projects.",
+      "Living expenses, hardware, retroactive costs, conference travel without a presentation and institutional overhead are not covered.",
+      "Interdisciplinary proposals are especially welcome; check the Funding FAQ if unsure about an expense.",
+    ],
+  },
+
+  "wenner-gren-wadsworth-african-fellowship-2027": {
+    aboutOrg: [
+      "The Wenner-Gren Foundation, based in New York, funds anthropological research. Through the Wadsworth African Fellowship it supports African students pursuing a PhD or equivalent doctorate at South African universities in anthropology, including archaeology and biological anthropology.",
+    ],
+    process: [
+      "The online portal opens on 1 November and the deadline is 15 December, for fellowships beginning the following academic year. Final decisions are made by 15 January. One fellowship is awarded each year, worth $20,000 a year, renewable for up to two more years, with a separate award available for dissertation write-up.",
+    ],
+    selection: ["Reviewers look for academic excellence, clear training and research goals, and a good fit between you, your host institution and your host sponsor. Sponsor letters should show you can finish within three years of funding. Proposals must align with the Foundation’s mission; applicants in policy, public health, conservation, heritage or endangered-language work must make a strong case for their anthropological relevance."],
+    tips: [
+      "Contact your host sponsor before applying; you need a host sponsor at the South African university and a home sponsor from your earlier institution.",
+      "Sponsor letters go directly to the Foundation by the deadline; do not send other materials such as publications or recordings.",
+      "Show that you have enough funding beyond this fellowship to complete your training.",
+      "Read the Foundation’s Generative AI policy before applying.",
+      "If your internet access is poor, contact the Foundation at least a week before the deadline (internationalprograms@wennergren.org).",
+    ],
+  },
+
+  "icts-tifr-s-n-bhatt-memorial-excellence-fellowship-2027-summer-research-programme-bengaluru": {
+    aboutOrg: [
+      "ICTS-TIFR (International Centre for Theoretical Sciences of the Tata Institute of Fundamental Research) in Bengaluru runs the S. N. Bhatt Memorial Excellence Fellowship summer research programme for Indian and foreign students in science and engineering. Students work with faculty and postdocs in nine areas across the physical, natural and mathematical sciences.",
+    ],
+    process: [
+      "Applications close on 15 December 2026 at 5:00 PM IST and referees must submit by 31 December 2026, 5:00 PM IST. Postal applications must reach the Academic Office by 21 December 2026. Applications are reviewed in January and results declared in February. The programme typically runs from mid-May to mid-July, and selected candidates receive a stipend and accommodation (the amount is not stated on the page).",
+    ],
+    tips: [
+      "Online applications are preferred; if you apply online, do not send hard copies.",
+      "Postal applicants must write the programme name on the envelope.",
+      "Make sure both referees submit by 31 December 2026.",
+      "Eligibility: finished third or fourth year of undergraduate study by May 2027, or an exceptional undergraduate who will finish the second year, or a master’s student not in the final year by May 2027.",
+      "Questions go to summer.program@icts.res.in.",
+    ],
+  },
 }
 
 for (const [slug, extra] of Object.entries(backfill2026Dec08)) {

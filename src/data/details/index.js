@@ -15,4 +15,8 @@ import { batch as b09 } from './batch-09.js'
 import { batch as b10 } from './batch-10.js'
 import { batch as b11 } from './batch-11.js'
 
-export const details = Object.assign({}, b01, b02, b03, b04, b05, b06, b07, b08, b09, b10, b11)
+// Merged per field, so two batches that cover the same listing keep each other's fields.
+export const details = {}
+for (const b of [b01, b02, b03, b04, b05, b06, b07, b08, b09, b10, b11]) {
+  for (const [slug, d] of Object.entries(b)) details[slug] = { ...details[slug], ...d }
+}
