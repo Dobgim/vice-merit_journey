@@ -204,7 +204,8 @@ Append rows to the right array in `src/data/listings-auto.js` (`scholarshipRows`
 
 **Fields:** `name`, `org`, `country`, `flag`, `level`, `funding` (scholarships) or `category` (others),
 `focus`, `who`, `amount`, `summary`, `deadline`, `opens` (only if known), `note`, `url`, `logoDomain`,
-`tags`, `added`, `eligibility`, `documents`, `benefits`, `howToApply`, `about`.
+`tags`, `added`, `eligibility`, `documents`, `benefits`, `howToApply`, `about`, `aboutOrg`,
+`process`, `selection`, `tips`.
 
 **Every listing must describe that specific call, from its official page.** The owner does not
 want generic text: without these fields the page falls back to the same template for every
@@ -237,6 +238,17 @@ listing. Read the funder's page (WebFetch) and write all of them for every row y
 - **`about`:** 2 or 3 short paragraphs (40–90 words each) about this call: who runs it and why,
   who it is for, what makes it different (field, region, selection), and the key dates. Plain,
   confident adviser voice; no "we checked" or "the page says".
+- **`aboutOrg`:** 1 or 2 paragraphs (40–90 words each) about the organisation that runs this call,
+  from its own site (mission, who it serves, what it has funded). Not "read their website".
+- **`process`:** 1 or 2 paragraphs on how this call works from application to result: stages,
+  who reviews, interviews or tests, when results come, what the award letter or contract requires.
+- **`selection`:** 1 paragraph on what this funder says it looks for or scores, from the official
+  call (criteria, weights, priorities). If the call states none, leave the field out.
+- **`tips`:** 3 to 5 short bullets specific to this call (its essay question, its quirks,
+  its common rejection reasons, its fees or portal traps), taken from the official guidance.
+  Never "start early / proofread" generic advice.
+- The page hides any of these four sections that has no text, so leave a field out rather than
+  write filler. Same rule as above: official sources only.
 - See the KAIST entry in `src/data/requirements-auto.js` for an example of `about`, `benefits` and
   `howToApply` written from the official pages.
 - Write only what the official call states. Never guess. Leave out a fact you can't confirm

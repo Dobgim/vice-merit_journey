@@ -2,7 +2,8 @@
  * Open listings whose page still uses generic text, nearest deadline first, as
  * tab-separated lines: kind, slug, deadline, name, official link, what is missing.
  * "Missing" can be: documents (no list of required documents), about (no
- * paragraphs written from the official call), steps (no call-specific how-to-apply).
+ * paragraphs written from the official call), steps (no call-specific how-to-apply),
+ * sections (none of aboutOrg, process, selection, tips written from the official site).
  *
  *   node scripts/missing-requirements.mjs [limit]
  *
@@ -41,6 +42,7 @@ try {
       !(item.documents?.length || r.documents?.length) && 'documents',
       !(overviews[item.slug] || item.about?.length || r.about?.length) && 'about',
       !(steps?.length && steps[0] !== GENERIC_STEP) && 'steps',
+      !(overviews[item.slug] || ['aboutOrg', 'process', 'selection', 'tips'].some((f) => item[f]?.length || r[f]?.length)) && 'sections',
     ].filter(Boolean)
   }
 
@@ -55,7 +57,7 @@ try {
   for (const { kind, item, gaps: g } of missing.slice(0, limit))
     console.log([kind, item.slug, item.deadline, item.name, item.officialUrl, g.join(',')].join('\t'))
   const count = (g) => missing.filter((e) => e.gaps.includes(g)).length
-  console.log(`# ${missing.length} open listings still use generic text: ${count('documents')} without documents, ${count('about')} without an about section, ${count('steps')} without how-to-apply steps`)
+  console.log(`# ${missing.length} open listings still use generic text: ${count('documents')} without documents, ${count('about')} without an about section, ${count('steps')} without how-to-apply steps, ${count('sections')} without host/process/selection/tips`)
 } finally {
   await server.close()
 }

@@ -85,6 +85,11 @@ export function make(kind, o) {
     documents: o.documents ?? [],
     // Written from the official call when available (2–3 paragraphs about this call); else the template overview.
     ...(o.about?.length ? { about: o.about } : {}),
+    // Also from the official call: the host, how selection works, what selectors want, tips.
+    ...(o.aboutOrg?.length ? { aboutOrg: o.aboutOrg } : {}),
+    ...(o.process?.length ? { process: o.process } : {}),
+    ...(o.selection?.length ? { selection: o.selection } : {}),
+    ...(o.tips?.length ? { tips: o.tips } : {}),
     howToApply: o.howToApply?.length ? o.howToApply : [
       'Open the official call and read the eligibility rules and required documents.',
       'Check that you meet every requirement — nationality, level, field and age limits.',

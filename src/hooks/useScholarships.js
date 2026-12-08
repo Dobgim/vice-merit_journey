@@ -19,7 +19,7 @@ function withRequirements(item, kind) {
   if (!req) return item
   const original = kinds[kind].items.find((i) => i.slug === item.slug)
   const out = { ...item }
-  for (const field of ['eligibility', 'documents', 'benefits', 'howToApply', 'about']) {
+  for (const field of ['eligibility', 'documents', 'benefits', 'howToApply', 'about', 'aboutOrg', 'process', 'selection', 'tips']) {
     if (req[field] && (!original || same(item[field], original[field]))) out[field] = req[field]
   }
   return out

@@ -44,23 +44,10 @@ function aboutFromData(item, config) {
   return [summary, ...own, facts.join(' ')].filter(Boolean)
 }
 
-function hostFromData(item, config) {
-  if (!item.org) {
-    return [
-      `The official call for ${item.name} explains who runs the programme and what they look for. Read it carefully before applying: funders favour applicants whose goals match their own mission, so understanding the organisation behind a ${config.singular} is one of the best ways to stand out.`,
-    ]
-  }
-  const profile = orgProfiles[item.org]
-  if (profile) {
-    return [
-      ...profile,
-      `Before applying, spend time on ${item.org}’s own website: read its mission, the profiles of people it has supported before and any reports on its impact. Committees favour applicants who clearly connect their own goals to the funder’s purpose.`,
-    ]
-  }
-  return [
-    `${item.name} is offered by ${item.org}${item.country && item.country !== 'International' ? `, in ${item.country}` : ''}.`,
-    `Before applying, read ${item.org}’s own website to understand its mission, the kind of people it has supported before, and the impact it wants to see. Committees favour applicants who clearly connect their goals to the funder’s purpose.`,
-  ]
+function hostFromData(item) {
+  // Only text written for this host: from the official site (aboutOrg) or a hand-written profile.
+  if (item.aboutOrg?.length) return item.aboutOrg
+  return item.org ? orgProfiles[item.org] ?? null : null
 }
 
 const list = (items = []) => {
@@ -102,85 +89,25 @@ function preparation(item, config) {
   return out
 }
 
-const SELECTION = {
-  scholarships: 'Selection committees usually look for three things: academic excellence (grades, awards, research), a clear and realistic study plan that fits the programme, and evidence of leadership or impact — including how the scholarship will help you contribute to your community or country afterwards.',
-  fellowships: 'Fellowship panels look for a record of achievement in your field, a clear idea of what you will do during the fellowship, and evidence that you will use the experience to create wider impact.',
-  grants: 'Grant reviewers look for a clear problem, a credible plan, a team able to deliver, value for money and measurable results — and how the work will continue after the grant ends.',
-  internships: 'Recruiters look for relevant studies, practical skills (languages, data, writing, research), motivation for the organisation’s mission, and evidence that you work well in a diverse, international team.',
-  competitions: 'Judges look for originality, a strong response to the theme, technical quality and clear communication — and, above all, an entry that follows every rule.',
-}
-
 const DEST_VERB = { scholarships: 'Studying in', fellowships: 'Life in', internships: 'Life in' }
 
-const HOW = {
-  scholarships: [
-    'Most scholarships like this follow a similar path. You apply through the official call — sometimes together with your university admission — with your transcripts, CV, a motivation or personal statement and reference letters.',
-    'Applications are checked for eligibility, then reviewed by a committee. Many programmes shortlist candidates for an interview. Successful applicants receive an award letter setting out exactly what is covered and any conditions, such as keeping a minimum grade.',
-  ],
-  fellowships: [
-    'Fellowship applications usually ask for a CV, a statement about your work and goals, a project or research proposal, and references. Shortlisted candidates are often interviewed.',
-    'Fellows typically join a cohort for a fixed period — a residency, a placement or a structured programme — and are expected to share what they learn and stay engaged with the network afterwards.',
-  ],
-  grants: [
-    'Grant applications usually ask you to describe the problem you are tackling, what you will do, who benefits, a budget and a timeline. Some funders use a short first-stage form and invite a fuller proposal later.',
-    'If you are funded, you will usually sign a grant agreement and report back on how the money was used and what was achieved.',
-  ],
-  internships: [
-    'Internships are usually advertised as individual postings, each with its own requirements and deadline. You apply online with a CV and cover letter, and shortlisted candidates are interviewed.',
-    'Interns work alongside staff on real projects for a fixed period. Check carefully whether the role is paid, offers a stipend or is unpaid, and whether you need a visa.',
-  ],
-  competitions: [
-    'Competitions ask for an entry — an essay, story, photograph, artwork or project — submitted online before the deadline, following the rules on length, format and theme.',
-    'Entries are judged by a panel. Winners and finalists are usually announced a few weeks or months after the deadline and may receive cash prizes, publication or invitations to events.',
-  ],
-}
-
-const TIPS = {
-  scholarships: [
-    'Start at least two months before the deadline so your referees have time to write strong letters.',
-    'Answer the exact question in each essay, with specific examples from your studies, work and community.',
-    'Show a clear plan: what you will study, why this programme, and how you will use it afterwards.',
-    'Check every eligibility rule — nationality, age, grades, language tests — before investing time.',
-    'Have someone you trust read your essays for clarity, grammar and whether they answer the question.',
-    'Keep copies of everything you submit and note any reference numbers or interview dates.',
-  ],
-  fellowships: [
-    'Lead with impact: what you have already achieved, in numbers and outcomes where you can.',
-    'Make your proposal specific and realistic for the time the fellowship lasts.',
-    'Choose referees who know your work closely and can speak to your leadership.',
-    'Explain why this fellowship, now — and what you will do differently because of it.',
-  ],
-  grants: [
-    'Describe the problem and the people affected before describing your solution.',
-    'Keep the budget realistic and explain every line.',
-    'Show how you will measure success and what happens after the grant ends.',
-    'Follow the funder’s template and word limits exactly, and attach every required document.',
-  ],
-  internships: [
-    'Tailor your CV and cover letter to the specific team and posting.',
-    'Highlight relevant skills — languages, data, writing, research — with concrete examples.',
-    'Apply early: some postings close as soon as enough strong candidates apply.',
-    'Keep your profile on the careers portal complete and up to date — it is often what recruiters read first.',
-  ],
-  competitions: [
-    'Read the rules twice — entries that break length or format rules are often disqualified.',
-    'Answer the theme directly and make your entry personal and original.',
-    'Ask someone to proofread before you submit.',
-  ],
-}
-
-/** [{ heading, paragraphs?, bullets? }] for the Overview section. */
+/** [{ heading, paragraphs?, bullets? }] for the Overview section.
+ *  Sections with no text written for this call are left out, never filled with template text. */
 export function buildOverview(item, kind, config) {
   // Hand-written overview first, then paragraphs written from the official call (`about`).
   const curated = overviews[item.slug] ?? (item.about?.length ? { about: item.about } : null)
   const dest = DEST_VERB[kind] ? destinationFor(item.country) : null
+  const host = curated?.host ?? hostFromData(item)
+  const how = [...(curated?.how ?? item.process ?? []), ...preparation(item, config)]
+  const selection = curated?.selection ?? item.selection
+  const tips = curated?.tips ?? item.tips
   const sections = [
     { heading: `About this ${config.singular}`, paragraphs: [...(curated?.about ?? aboutFromData(item, config)), ...whoAndWhat(item, config)] },
-    { heading: item.org ? `About ${item.org}` : 'About the host', paragraphs: curated?.host ?? hostFromData(item, config) },
+    ...(host?.length ? [{ heading: item.org ? `About ${item.org}` : 'About the host', paragraphs: host }] : []),
     ...(dest ? [{ heading: `${DEST_VERB[kind]} ${dest.name}`, paragraphs: dest.paragraphs }] : []),
-    { heading: 'How it works', paragraphs: [...(curated?.how ?? HOW[kind] ?? HOW.scholarships), ...preparation(item, config)] },
-    { heading: 'What the selectors look for', paragraphs: [SELECTION[kind] ?? SELECTION.scholarships] },
-    { heading: 'Tips for a strong application', bullets: TIPS[kind] ?? TIPS.scholarships },
+    ...(how.length ? [{ heading: 'How it works', paragraphs: how }] : []),
+    ...(selection?.length ? [{ heading: 'What the selectors look for', paragraphs: selection }] : []),
+    ...(tips?.length ? [{ heading: 'Tips for a strong application', bullets: tips }] : []),
   ]
   // Curated entries: keep the listing's own deadline notes in the first part too.
   if (curated && item.deadline) {
