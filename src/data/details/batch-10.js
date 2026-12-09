@@ -1563,7 +1563,7 @@ const parts = [
     "Selection has four stages: screening for full financial need, academic achievement and leadership potential; ranking within the top 10% of the applicant pool; an interview for invited candidates (November–December for Early Decision, February–March for Regular Decision); and final selection. Interview invitations arrive by email.",
     "Scholarship decisions are included in the admission offer letter; no separate date is given. Ranked Regular Decision alternates are typically notified by late May if an award becomes available. Recipients sign a Media Release Consent Form with their offer letter.",
   ],
-  selection: "DKU looks for demonstrated full financial need, exceptional academic achievement and leadership potential. The essay asks what you hope to achieve after graduation and how your leadership will benefit your community.",
+  selection: ["DKU looks for demonstrated full financial need, exceptional academic achievement and leadership potential. The essay asks what you hope to achieve after graduation and how your leadership will benefit your community."],
   tips: [
     "Answer “Yes” to the need-based financial aid question on the Common Application; this is required to be considered.",
     "The Full Scholarship Application form appears in the student portal only after you submit the Common Application.",
@@ -1644,7 +1644,7 @@ const parts = [
     "The application form opens 7 December 2026 and closes 5 January 2027 (23:59 Finnish time); all documents must be uploaded by 12 January 2027. Non-EU/EEA applicants pay a €100 application fee within seven days of submission, with no waivers. Some art, design and architecture options use two stages, with first-stage results on 12 March 2027.",
     "Admission results are published on 30 March 2027 and you must accept by 21 April 2027 (23:59 UTC+3). Admission is conditional until certified documents arrive, by 13 May or 17 August 2027 depending on admission date. Applicants with an incomplete degree must graduate by 31 July 2027.",
   ],
-  selection: "Each study option sets its own criteria, which may include relevance of previous studies, academic performance, motivation and, for art, design and architecture, a portfolio. Some programmes use interviews or extra assignments. Places are limited and not all eligible applicants receive an offer.",
+  selection: ["Each study option sets its own criteria, which may include relevance of previous studies, academic performance, motivation and, for art, design and architecture, a portfolio. Some programmes use interviews or extra assignments. Places are limited and not all eligible applicants receive an offer."],
   tips: [
     "Do not leave submitting the form or uploading documents to the last day; you cannot save a draft of the form.",
     "Upload each document to the correct section, since incorrect uploads can lead to rejection.",
@@ -1662,7 +1662,7 @@ const parts = [
   aboutOrg: [
     "Gonville & Caius College is a college of the University of Cambridge and a registered charity (number 1137536). Successful candidates become college members and are expected to be in residence in October; the College can normally accommodate postgraduates for three years.",
   ],
-  selection: "First consideration goes to candidates who name Gonville & Caius as their first-preference college. The college expects outstanding academic ability.",
+  selection: ["First consideration goes to candidates who name Gonville & Caius as their first-preference college. The college expects outstanding academic ability."],
   tips: [
     "Name Caius as your first-choice college; those applicants are considered first.",
     "Keep the application form text within the set boxes and do not exceed five pages.",
