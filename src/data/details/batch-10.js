@@ -1885,6 +1885,135 @@ const parts = [
   ],
 },
 
+},{
+"mastercard-foundation-afox-scholarship-oxford-mba-2027-28": {
+  aboutOrg: [
+    "The AfOx Graduate Scholarships sit within Oxford Saïd Business School’s work with Africa. They fund African citizens, or people ordinarily resident in Africa, who want to take the Oxford MBA and contribute to Africa’s development.",
+  ],
+  process: [
+    "There is no separate scholarship form. You apply to the Oxford MBA, and the scholarship is considered from that application. Applications are reviewed in stages, and the 6 January 2027 stage is the one this call uses.",
+    "Shortlisted candidates are contacted for interview. The school does not publish a separate scholarship timetable, so confirm timing with the MBA recruitment team (oxfordmba@sbs.ox.ac.uk).",
+  ],
+  tips: [
+    "Do not look for a scholarship form: your Oxford MBA application is the scholarship application, so submit it by the 6 January 2027 stage.",
+    "Show your commitment to Africa’s development inside your MBA application, because that is a stated requirement of the award.",
+    "You must be ordinarily resident in Africa and must not already hold a master’s degree, so check both before you apply.",
+    "Up to three awards are available, so talk to the MBA recruitment team early about your suitability.",
+  ],
+},
+"france-excellence-eiffel-scholarship-2027": {
+  aboutOrg: [
+    "The Eiffel Excellence Scholarship Program was created by the French Ministry for Europe and Foreign Affairs to help French higher education institutions attract top foreign students to master’s and PhD programmes. Campus France manages it. The aim is to train future foreign decision-makers in the public and private sectors in priority fields.",
+  ],
+  process: [
+    "Only French higher education institutions can submit applications, so students apply through the institution that wants to host them. The institution chooses which international students to put forward on grounds of excellence.",
+    "Campus France must receive applications by 6 January 2027, and results are published from 12 April 2027. First-time institutions need to contact Campus France (candidatures.eiffel@campusfrance.org) to get access to the application files.",
+  ],
+  tips: [
+    "Candidates cannot apply directly: secure a French institution’s support well before the 6 January 2027 date, when Campus France must receive its file.",
+    "Master’s applicants must be 29 or under and PhD applicants 35 or under, so check your age before approaching institutions.",
+    "Read the 2027 programme rules (PDF) linked from the Campus France page before your institution files.",
+    "The Campus France news item gives both 8 January and 6 January 2027 as the deadline; plan for 6 January and ask your institution to confirm.",
+  ],
+},
+"harding-distinguished-postgraduate-scholars-programme-2027": {
+  aboutOrg: [
+    "The Harding Distinguished Postgraduate Scholars Programme is a scholarship fund at the University of Cambridge, set up with the support of David and Claudia Harding. It funds PhD students in any discipline at Cambridge, and awards can be held at most Colleges apart from Trinity and St John’s, with some held at St Catharine’s.",
+  ],
+  process: [
+    "You tick the funding box in the Applicant Portal and apply by your course’s funding deadline, which is early December 2026 or early January 2027. Your department or faculty assesses applications for academic excellence between December 2026 and February 2027, looking at transcripts, references, experience and potential to succeed.",
+    "The most academically outstanding applicants are put forward. Scholarship selection is in late February 2027, with offers from late February to early March (possibly later), and you usually accept within 7 days.",
+  ],
+  selection: [
+    "Applicants must be assessed as academically excellent by their department or faculty, and be expected to live in the UK for most of their studies, with time abroad allowed for fieldwork, internships or other long-term academic work.",
+  ],
+  tips: [
+    "Tick the funding box in the Applicant Portal; without it you are not considered.",
+    "Check your own course’s funding deadline in the course directory, since it is either early December 2026 or early January 2027.",
+    "Make sure your application is complete for departmental assessment: your transcripts and references are what the department reviews.",
+    "The programme says it cannot advise on improving your chances, including choice of College, or give feedback on unsuccessful applications.",
+  ],
+},
+"centa-nerc-phd-studentships-in-environmental-science-2027-entry": {
+  aboutOrg: [
+    "CENTA, the Central England NERC Training Alliance, is a consortium of research-intensive universities and research institutes providing doctoral training in Earth and Environmental Sciences. It holds NERC Doctoral Training Partnership funding and a Doctoral Landscape Award.",
+  ],
+  process: [
+    "A university-based recruitment team reviews applications. Shortlisted applicants are invited to an online interview, normally in early February, and conditional offers are typically made in late February or early March.",
+    "The expected universal acceptance deadline for NERC PhD offers is 12 noon GMT on Wednesday 17 March 2027. UKRI limits international students to 30% of a cohort, and CENTA funds only Home-level tuition fees and cannot reimburse relocation or visa costs.",
+  ],
+  tips: [
+    "Treat the CENTA Studentship Application Form as the main assessment and put your effort there rather than into the host portal’s personal statement.",
+    "Applications without the CENTA Studentship Application Form are automatically rejected, and every section must be completed.",
+    "Complete the form without supervisor coaching or help; you may use AI to help draft, but generic, copied answers are likely to score low.",
+    "You can apply to only one project per university, but to several projects at different universities.",
+    "International applicants should budget for relocation and visa costs themselves, since CENTA covers only Home-level fees.",
+  ],
+},
+"oxford-pershing-square-graduate-scholarships-2027": {
+  aboutOrg: [
+    "The Oxford-Pershing Square Graduate Scholarships are offered through Oxford Saïd Business School for students on the Oxford 1+1 MBA. They are full scholarships covering both the master’s degree and the MBA year, with up to five awards listed on the official page.",
+  ],
+  process: [
+    "You apply to the 1+1 MBA and your chosen master’s by 6 January 2027 and write one essay of up to 500 words in the Funding section: “How do you intend to change the world and what does this tell us about you as a person?”",
+    "You must be admitted to both a 1+1 partner programme and the MBA; waitlisted applicants are not considered. Applicants admitted to a partnering master’s programme are considered first, and current Oxford partner-programme students applying to the MBA fall in a third priority group.",
+  ],
+  selection: [
+    "Candidates are assessed on their intention to focus on world-scale social challenges, ability to envision scalable and sustainable solutions, leadership potential, academic achievement (degree results, GMAT/GRE, prizes), strong character and integrity, and a clear vision of how the 1+1 MBA helps meet their objectives.",
+  ],
+  tips: [
+    "Answer the 500-word essay question directly: how you intend to change the world and what that says about you.",
+    "Show a scalable, sustainable approach to a world-scale social challenge, since that is a named criterion.",
+    "Remember you need offers for both the master’s and the MBA; waitlisted applicants are not considered.",
+    "Evidence of academic achievement, such as degree results, GMAT/GRE and prizes, is explicitly weighed.",
+  ],
+},
+"greenano-erasmus-mundus-joint-master-2027-29-nanomaterials-for-green-and-digital-transition": {
+  aboutOrg: [
+    "GREENANO is an Erasmus Mundus Joint Master run by a European consortium that includes the University of Lorraine (Mines Nancy), the University of Rome Tor Vergata and the Jožef Stefan International Postgraduate School in Ljubljana. Applications run through the University of Lorraine’s GREENANO application platform.",
+  ],
+  process: [
+    "The 2027 application campaign runs from 15 October 2026 to 6 January 2027, closing at 23:59 Paris time.",
+  ],
+},
+"oxford-skoll-scholarship-for-social-entrepreneurship-oxford-mba-2027-28": {
+  aboutOrg: [
+    "The Skoll Scholarship is offered by Oxford Saïd Business School and its Skoll Centre for Social Entrepreneurship. It funds entrepreneurs who have set up or worked in initiatives with a social purpose, or who have pursued an impact career, and who plan to keep creating positive social impact after the MBA.",
+  ],
+  process: [
+    "Scholarship essays are reviewed after each MBA admissions stage. Final shortlisting takes place in late March 2027, and shortlisted candidates are invited to interview in April or May.",
+    "There is no separate application: the Skoll essay is part of the Funding section of your Oxford MBA application, and you must apply by the 6 January 2027 stage deadline to be considered for University scholarships.",
+  ],
+  selection: [
+    "Scholarships go to candidates with a strong track record in social entrepreneurship who intend to continue creating positive social impact after their studies.",
+  ],
+  tips: [
+    "Write the Skoll essay in the Funding section of the MBA form; it is reviewed after each admissions stage.",
+    "Lead with your track record in social entrepreneurship or an impact career, since that is what the award rewards.",
+    "State clearly how you will keep creating social impact after the MBA.",
+    "Up to four scholarships are available, and interviews only happen in April or May for those shortlisted.",
+  ],
+},
+"gates-cambridge-scholarship-2027-international-round": {
+  aboutOrg: [
+    "The Gates Cambridge Trust runs the Gates Cambridge Scholarship programme, which funds postgraduate study at the University of Cambridge. Its admissions are needs-blind, so applicants are judged on academic qualifications, commitment and potential, not on financial circumstances.",
+  ],
+  process: [
+    "Selection has two stages. First, Cambridge departments nominate a small number of eligible applicants who meet all four criteria to a very high level. Second, nominated candidates attend a 25 to 30 minute interview, in person or virtual, before one of four subject panels (Arts, Biological Sciences, Physical Sciences, Social Sciences). Panels include academics and practitioners, and may include alumni and a Trust representative.",
+    "Departments rank applicants between December and February, and you are told the outcome by 11:59pm UK time on 8 March 2027. Panels meet on 22 and 23 March 2027, offers follow by early April and you have 72 hours to accept. Unsuccessful applicants receive an email and no feedback.",
+  ],
+  selection: [
+    "Four criteria: academic excellence; your reasons for choosing the course, including contacting a potential supervisor and outlining a research project for PhD and most research MPhil applicants; commitment to improving the lives of others, which applicants define themselves; and capacity for leadership.",
+  ],
+  tips: [
+    "PhD and most research MPhil applicants must contact a potential supervisor and outline a research project; taught applicants should explain how the course supports their career plans.",
+    "Define “commitment to improving the lives of others” yourself, with past, current and future examples from your communities.",
+    "Describe your leadership experience to date and how it will make an impact in your future career.",
+    "Check your course’s Course Funding Deadline (usually 8 December 2026 or 6 January 2027); some courses have an earlier Application Deadline.",
+    "Prepare for a 25 to 30 minute interview that may probe intellectual or ethical questions.",
+  ],
+},
+
 },
 ]
 export const batch = {}
