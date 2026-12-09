@@ -152,6 +152,7 @@ export const directLinks = {
  * discontinued, or no official page at all) — taken off the site.
  */
 export const retiredSlugs = new Set([
+  'swe-scholarship-program-collegiate-graduate-scholars', // official page gives close date 1 Feb 2027 (listed 31 Jan), no award amounts, and no international eligibility beyond the India Scholars track
   'undp-washington-representation-office-internship', // duplicate call; official page gives no closing date or stipend amount
   'undp-washington-representation-office-internship-spring-2027-paid-graduate-students', // official page gives no closing date or stipend amount
   'amsterdam-merit-scholarship-2027', // UvA amount and deadline vary by faculty (15 Jan or 15 Feb); no single call

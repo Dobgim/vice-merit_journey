@@ -2077,6 +2077,97 @@ const parts = [
     ],
   },
 
+},{
+"sci-innovation-award": {
+  "eligibility": [
+    "An individual or team working in a company of any size or country",
+    "You must show collaboration with a person, team, company or academic institution that produced an innovative outcome (global and domestic partnerships are both welcome)",
+    "The company’s main focus must be products or processes that need chemistry or chemistry-related science",
+    "The innovation must relate to SCI’s themes of Global Health, Climate Change and Sustainability"
+  ],
+  "documents": [
+    "Online nomination form (self-nominated)",
+    "Partnership details answered through the electronic application form",
+    "Evidence of measurable outcomes and of the innovation’s impact on society"
+  ],
+  "about": [
+    "The SCI Innovation Award (Enabled by Partnership) recognises industrial scientific innovation that came directly from collaboration, whether inside one company or across organisations including universities. It was established in 2023 and is open to teams from companies of any size and any country.",
+    "Entries must relate to SCI’s themes of Global Health, Climate Change and Sustainability, and the company must work in a chemistry-related field. Each contributing team receives a framed certificate and the winning teams share a trophy; the page mentions no cash prize.",
+    "Nominations opened on 1 September 2026 and close at midday on 15 January 2027. The shortlist is announced in April 2027 and the awards dinner is in May 2027."
+  ],
+  "benefits": [
+    "Framed certificate for each contributing team",
+    "Trophy shared between the winning teams"
+  ],
+  "howToApply": [
+    "Read the downloadable list of application questions on the SCI award page so you can prepare your answers in advance.",
+    "Self-nominate your team using the online nomination form linked from the award page.",
+    "Complete the partnership details in the electronic application form, describing who collaborated and what innovation resulted.",
+    "Give evidence of measurable outcomes and the material impact on society.",
+    "Submit before midday on 15 January 2027; questions go to awards@soci.org."
+  ],
+  "aboutOrg": [
+    "The Society of Chemical Industry (SCI) manages this award. It is the organisation behind the SCI awards programme, and the award is presented by a judging panel member or an invited guest at the awards event."
+  ],
+  "process": [
+    "Nominations opened on 1 September 2026 and close at midday on 15 January 2027. A shortlist is announced in April 2027, and the winners are recognised at an awards dinner in May 2027 (contact conferences@soci.org to attend)."
+  ],
+  "selection": [
+    "The page gives no scoring rubric. It states that applicants must provide evidence of measurable outcomes and that applications showing a material impact on society are favoured."
+  ],
+  "tips": [
+    "Show the partnership itself: the page asks for evidence of collaboration that led to the innovation, not just the innovation.",
+    "Tie the work to Global Health, Climate Change or Sustainability, as the award requires.",
+    "Back claims with measurable outcomes; applications with material societal impact are favoured.",
+    "The award is self-nominated, so prepare answers from the published question list before opening the form."
+  ]
+},
+"international-kids-owl-art-contest": {
+  "eligibility": [
+    "You must be 18 or younger on the date the entry is mailed",
+    "Open to entrants from any country, with no entry fee",
+    "One entry per person (schools may mail up to 50 entries in one package)",
+    "No help from adults or AI with any part of the piece",
+    "Age categories: 0-5, 6-9, 10-14 and 15-18"
+  ],
+  "documents": [
+    "Original two-dimensional owl artwork on mailable paper that can be hung with tape (no digital art, frames or mattes)",
+    "Printed entry form PDF: small label taped to the bottom right of the front, larger form taped to the back",
+    "Online entry form completed when mailing (individual form, or school form with a student spreadsheet)",
+    "A short video (about 1 minute) of the artist creating the piece, as proof of creation may be required"
+  ],
+  "about": [
+    "The International Kids’ Owl Art Contest is run by the International Festival of Owls and the International Owl Center in Houston, Minnesota, USA. It is open to young people aged 18 and under from any country, and there is no entry fee.",
+    "Entries must be original owl images, drawn or painted by hand without adult or AI help. Entrants compete in four age categories: 0-5, 6-9, 10-14 and 15-18. The 1st, 2nd and 3rd place and Honorable Mention winners in each category receive a framed, signed certificate with a custom wax seal.",
+    "Entries opened on 15 August 2026 and must be received by 15 January 2027. Winners are notified by email by mid-February, winning images are posted online by mid-March and certificates are mailed by the end of March."
+  ],
+  "benefits": [
+    "Framed, customised, signed certificate with a wax seal for 1st, 2nd, 3rd and Honorable Mention in each age category"
+  ],
+  "howToApply": [
+    "Create an original owl artwork that is two-dimensional, on mailable paper, with no plant or animal materials and no frame or mat.",
+    "Print the entry form PDF from the contest page. Tape the small label to the bottom right corner of the front (tape on the sides only) and the larger form to the back with one piece of single-sided tape along its top.",
+    "Complete the online form: individuals use the individual form; schools use the school form and upload a student spreadsheet.",
+    "Mail the original (no photocopies or emailed entries) with enough postage to International Festival of Owls, PO Box 536, Houston, MN 55943, USA, or by DHL, UPS or FedEx to International Owl Center, 126 E Cedar St, Houston, MN 55943, USA.",
+    "Make sure it is received by 15 January 2027 and pay any tariffs or fees; postage-due entries are not accepted."
+  ],
+  "aboutOrg": [
+    "The contest is run by the International Festival of Owls and the International Owl Center in Houston, Minnesota, USA. Entries become property of the International Owl Center and may be used for decoration, fundraising, sales, merchandise and exhibitions."
+  ],
+  "process": [
+    "Entries open on 15 August 2026 and must be received by 15 January 2027. Late entries count only if they were mailed in a way that could reasonably have arrived by that date. Winners are notified by email by mid-February, winning images are posted by mid-March and certificates are mailed by the end of March."
+  ],
+  "selection": [
+    "A panel of area artists judges properly labelled entries on innovative presentation, unusual perspective or viewpoint, a clear message or idea, skill appropriate to the age group, colour coordination or contrast for emotional impact, design elements that work together, and humour."
+  ],
+  "tips": [
+    "Digital artwork, frames, mattes and plant or animal materials (grasses, seeds, fur, feathers) are not accepted.",
+    "Use only tape on the sides of the small label; glue, double-sided tape, staples, putty and sticky squares are not allowed.",
+    "Entries are not returned, even if disqualified, so do not send your only copy.",
+    "Check postage carefully: postage-due entries are rejected, and the sender pays any tariffs or fees.",
+    "Film a short video of the artist at work in case proof of creation is requested."
+  ]
+},
 },
 ]
 export const batch = {}
