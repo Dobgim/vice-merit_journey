@@ -152,6 +152,10 @@ export const directLinks = {
  * discontinued, or no official page at all) — taken off the site.
  */
 export const retiredSlugs = new Set([
+  'undp-washington-representation-office-internship', // duplicate call; official page gives no closing date or stipend amount
+  'undp-washington-representation-office-internship-spring-2027-paid-graduate-students', // official page gives no closing date or stipend amount
+  'amsterdam-merit-scholarship-2027', // UvA amount and deadline vary by faculty (15 Jan or 15 Feb); no single call
+  'doha-institute-for-graduate-studies-scholarship', // official scholarships page says no scholarships; no call details
   'vienna-shorts-2027-film-submissions', // fee-based: submission fee EUR 5-19 per entry
   'harvard-international-economics-essay-contest-2027-for-high-school-students', // fee-based: entry fee $25 (US) / $35 (non-US)
   'nyu-abu-dhabi-need-based-financial-aid-for-undergraduates-class-entering-2027', // official page gives CSS Profile dates 10 Jan / 1 Feb, not the listed 5 Jan; no matching closing date

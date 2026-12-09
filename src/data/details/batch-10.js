@@ -2014,6 +2014,69 @@ const parts = [
   ],
 },
 
+},{
+"neville-shulman-challenge-award": {
+    aboutOrg: [
+      "The Royal Geographical Society (with IBG) is a registered charity (No. 208791) based at 1 Kensington Gore, London. Its grants programme funds expeditions and field research, and the Neville Shulman Challenge Award is one of the named awards it administers, established in 2001 by Neville Shulman CBE.",
+    ],
+    process: [
+      "Applications go by email to grants@rgs.org by the 8 January 2027 deadline, using the RGS application form with a one-page CV and two referee forms. Shortlisted applicants are interviewed on 22 February 2027. The official page gives no result date.",
+    ],
+    selection: [
+      "The RGS looks for a project that is challenging both physically and in the issue it studies, with new insights expected. It also looks for local and global interest, a clear purpose to advance geographical knowledge, sound data-collection methods and ways to share findings widely.",
+    ],
+    tips: [
+      "Show clearly how the project is challenging in both physical and research terms; the award is built around that double test.",
+      "Do not submit work directly tied to PhD or MSc research; these proposals are not accepted.",
+      "Explain how you will share your findings widely, as this is a stated selection point.",
+      "Read the RGS guidance for Society grant applicants before writing the form, as it sets the conditions and what is expected of successful applicants.",
+      "The page’s email subject line mentions the “Ralph Brown Expedition Award”; confirm the right subject line with grants@rgs.org before sending.",
+    ],
+  },
+
+  "hansen-leadership-institute": {
+    eligibility: [
+      "You must be 20 to 25 years old on 1 July 2027 (at least 20 and not yet 26)",
+      "You must have completed at least one year of college or university by the time you apply",
+      "If you are not currently enrolled, you must be a recent graduate (2025 or 2026)",
+      "International and U.S. applicants can apply; a U.S. visa is not needed to apply",
+      "You must attend the whole programme, 29 June to 20 July 2027, with no late arrival or early departure",
+    ],
+    documents: [
+      "Online application on the Hansen Leadership Institute awards platform, with all materials and references in by the deadline",
+      "An academic referee who completes an emailed questionnaire; this also verifies your English proficiency, and you provide nothing extra",
+    ],
+    benefits: [
+      "International airfare",
+      "Room and board",
+      "All programme costs; you pay only for your passport and spending money",
+    ],
+    about: [
+      "The Hansen Leadership Institute runs a three-week summer leadership programme for young people from the United States and around the world. It is fully funded by the Fred J. Hansen Foundation: the funding covers international airfare, room and board and all programme costs, so fellows pay only for a passport and spending money.",
+      "It is open to students and recent graduates aged 20 to 25 on 1 July 2027 who have completed at least one year of university. Non-enrolled applicants must have graduated in 2025 or 2026. Fellows must attend the whole programme, from 29 June to 20 July 2027.",
+      "International applicants apply by 11:55 PM Pacific Time on 15 January 2027, and U.S. applicants by 15 March 2027. The committee starts reviewing international applications in February and emails results in early March. Selected fellows receive the documents needed for a visa through the University of San Diego.",
+    ],
+    howToApply: [
+      "Apply through the Hansen Leadership Institute’s online platform (hansenleadershipinstitute.awardsplatform.com), where the 2027 application is open.",
+      "Submit all materials, including references, by 11:55 PM Pacific Time on 15 January 2027 if you are an international applicant (U.S. applicants have until 15 March 2027).",
+      "Make sure your academic referee can answer the emailed questionnaire; it also confirms your English proficiency, so you add nothing yourself.",
+      "Watch your email in early March 2027, when results are sent to all applicants.",
+      "If selected, use the acceptance letter, financial support letter, DS-2019 from the University of San Diego and SEVIS fee receipt the institute sends to apply for your U.S. visa.",
+    ],
+    aboutOrg: [
+      "The Hansen Leadership Institute is funded by the Fred J. Hansen Foundation and runs a summer leadership programme with the University of San Diego, which issues the DS-2019 forms for international fellows. The site lists Fellows and Alumni pages and is managed by Brad Frazier, PhD, as Managing Director.",
+    ],
+    process: [
+      "International applications close on 15 January 2027. The committee begins reviewing them in February and emails results to all applicants in early March. Selected fellows travel for the programme from 29 June to 20 July 2027 and receive the visa support documents once chosen. The FAQ does not mention interviews.",
+    ],
+    tips: [
+      "Check the age rule against 1 July 2027: you need to be 20 or older and not yet 26 on that date.",
+      "International applicants have an earlier deadline (15 January 2027) than U.S. applicants (15 March 2027); references count too, so chase referees early.",
+      "Your academic referee’s questionnaire doubles as your English proficiency check, so choose a referee who knows your academic work.",
+      "Plan to be free for the full 29 June to 20 July 2027 period; late arrivals and early departures are not allowed.",
+    ],
+  },
+
 },
 ]
 export const batch = {}
