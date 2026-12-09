@@ -152,6 +152,8 @@ export const directLinks = {
  * discontinued, or no official page at all) — taken off the site.
  */
 export const retiredSlugs = new Set([
+  'youth-diplomacy-convention-2027-funded-seats-brussels', // official page shows no closing date (countdown only) and charges a processing fee
+  'karsh-international-scholars-program-at-duke-university-first-year-entry-fall-2027', // official page gives no closing date; no separate application
   '81st-college-photographer-of-the-year', // CPOY81 entry window closed; judging finished 24 Oct 2026
   'brazil-pec-pg-sandwich-phd-scholarship', // CAPES calendar (Edital 12/2025) is all past; no 30 Dec 2026 deadline
   'lshtm-commonwealth-shared-scholarship-msc-public-health-for-eye-care-2027-28', // LSHTM deadline was 16:00 GMT on 8 Dec 2026 and has passed
