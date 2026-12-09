@@ -152,6 +152,8 @@ export const directLinks = {
  * discontinued, or no official page at all) — taken off the site.
  */
 export const retiredSlugs = new Set([
+  'vienna-shorts-2027-film-submissions', // fee-based: submission fee EUR 5-19 per entry
+  'harvard-international-economics-essay-contest-2027-for-high-school-students', // fee-based: entry fee $25 (US) / $35 (non-US)
   'nyu-abu-dhabi-need-based-financial-aid-for-undergraduates-class-entering-2027', // official page gives CSS Profile dates 10 Jan / 1 Feb, not the listed 5 Jan; no matching closing date
   'youth-diplomacy-convention-2027-funded-seats-brussels', // official page shows no closing date (countdown only) and charges a processing fee
   'karsh-international-scholars-program-at-duke-university-first-year-entry-fall-2027', // official page gives no closing date; no separate application

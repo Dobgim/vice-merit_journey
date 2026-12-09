@@ -1823,6 +1823,68 @@ const parts = [
     ],
   },
 
+},{
+"harvard-loeb-fellowship-2027-28": {
+  aboutOrg: [
+    "The Loeb Fellowship is part of Harvard’s Graduate School of Design (GSD). Jamie Blosser is the Curator, appointed in May 2026 by Dean Sarah Whiting, with Susan Ocitti Mahoney as Program Director and Rosana Restrepo as Program Coordinator.",
+    "The programme offers up to 10 fellowships a year and has more than 450 alumni, drawing fellows from across the US and the world.",
+  ],
+  process: [
+    "Apply through the SlideRoom portal linked from the Loeb Fellowship website by 11:59 PM ET on 5 January 2027.",
+    "Three letters of recommendation are due a week later, on 12 January 2027.",
+    "Fellows spend an academic year in Cambridge auditing classes at Harvard and MIT, with weekly forums and dinners and study tours.",
+  ],
+  tips: [
+    "There are no degree or educational requirements and transcripts are not reviewed, so put your effort into your resume and supplementary materials.",
+    "Practitioners with experience in diverse community settings are encouraged to apply.",
+    "Applying from abroad: check early that you can qualify for a J-1 visa.",
+    "Ask your three referees now; their letters are due 12 January 2027, seven days after the application.",
+    "Plan for the money: the $57,500 stipend is taxable and does not cover health insurance or child care.",
+  ],
+},
+"reagan-fascell-democracy-fellows-program-2027-28": {
+  aboutOrg: [
+    "The programme is run by the National Endowment for Democracy (NED) at its International Forum for Democratic Studies in Washington, D.C. It also serves as NED’s “Democracy Accelerator”, linking fellows to NED’s institutes and regional teams.",
+  ],
+  process: [
+    "It is an annual competition. Create an account on the online portal (nedfellowships.org), submit applicant information, a project proposal, letters of recommendation and a CV and biography, all in English, by 5 January 2027.",
+    "Recommendation letters are due by 12 January 2027.",
+    "Finalists are selected by NED’s Board of Directors after evaluation. The page does not give a date for 2027–28 results.",
+    "Fellows spend five months in residence in Washington, D.C., completing an independent research project with seminars, roundtables, field trips and a final presentation.",
+  ],
+  selection: [
+    "NED does not list scoring criteria. It says fellows are chosen for their track record in building democracy and their potential to advance democratic learning at a strategic and practical level.",
+  ],
+  tips: [
+    "Choose the right track: practitioner (substantial experience, no degree needed) or scholarly (doctorate, publication record and a detailed research outline).",
+    "Your project must be about democratic development and should have a product, such as an article, report, toolkit or video.",
+    "Check the J-1 rules: you cannot have held a J-1 research scholar status in the previous 24 months, and J-1 fellows usually must return home for two years afterwards.",
+    "Do not paste AI-generated answers wholesale; limited use for ideas, editing guidance and translation is acceptable.",
+    "Deferrals are generally not offered, so apply only if you can be in Washington for the full five months with no other job or fellowship.",
+  ],
+},
+"sony-world-photography-awards-2027-single-image-and-youth-competitions": {
+  aboutOrg: [
+    "The Sony World Photography Awards are run by the World Photography Organisation, operated by Creo Arts Group Limited in London. Winners are announced online and at a ceremony in London.",
+  ],
+  process: [
+    "Enter through the World Photography Organisation website by 16:00 GMT on 5 January 2027.",
+    "Judging runs from 6 to 31 January 2027.",
+    "Shortlists (up to 15 per category) and category winners are announced before April 2027; the overall winner is announced in April 2027.",
+    "Shortlisted entrants must supply a high-resolution file of at least 5MB at 300ppi, or risk disqualification.",
+  ],
+  selection: [
+    "Judges look for good composition, creativity and clear photographs, and judge each single image, not a series. Judges may move a successful entry to a different category, and their decisions are final.",
+  ],
+  tips: [
+    "Entry is free for up to three images; more need paid image bundles.",
+    "Use JPEG files of 1MB to 5MB in sRGB with the EXIF data left in.",
+    "Describe any manipulation in your entry; computer-generated content is not permitted and originals may be requested.",
+    "Enter under your real name, and get permission from anyone shown; entrants under 16 need parental or guardian consent.",
+    "Entrants keep copyright but grant the organisers a non-exclusive licence for three years after the April 2027 announcement.",
+  ],
+},
+
 },
 ]
 export const batch = {}
