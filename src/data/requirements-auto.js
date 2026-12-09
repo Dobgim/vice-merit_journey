@@ -12164,3 +12164,660 @@ export const backfill2026Dec08 = {
 for (const [slug, extra] of Object.entries(backfill2026Dec08)) {
   autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
 }
+
+// Backfill 2026-12-09: details written from each listing's official page.
+const backfill2026Dec09 = {
+"chinese-government-scholarship-university-program-csc-type-b-at-fudan-university-2027": {
+  aboutOrg: [
+    "Fudan University is a public university in Shanghai, founded in 1905. Its International Students Office, at 220 Handan Road, Yangpu District, handles admissions and scholarships for international students, and lists the Chinese Government Scholarship, the Shanghai Government Scholarship and the Confucius Institute Scholarship as the awards open to them.",
+  ],
+  process: [
+    "You make two applications: the CSC form at campuschina.org (Type B, agency number 10246) and the programme application at istudent.fudan.edu.cn/apply, where you upload the signed CSC form. The first-round window runs from 5 November to 10 December 2026, Beijing time, and a RMB 800 application fee is paid online.",
+    "Your programme department may invite you to an assessment. Admission results appear in the system from early March 2027 and scholarship results are emailed to admitted students. Registration is in late August or early September 2027.",
+  ],
+},
+"shanghai-government-scholarship-at-fudan-university-2027": {
+  aboutOrg: [
+    "Fudan University is a public university in Shanghai, founded in 1905. Its International Students Office, at 220 Handan Road, Yangpu District, handles admissions and scholarships for international students, and lists the Chinese Government Scholarship, the Shanghai Government Scholarship and the Confucius Institute Scholarship as the awards open to them.",
+  ],
+  process: [
+    "You apply once, through Fudan’s postgraduate application system at istudent.fudan.edu.cn/apply: choose “Self-support” as the fund source, select “Shanghai Government Scholarship” in the Scholarship section and upload the signed scholarship form. The first-round window runs from 5 November to 10 December 2026, Beijing time, and a RMB 800 application fee is paid online.",
+    "Your programme department may invite you to an assessment. Admission results appear in the system from early March 2027 and Fudan emails scholarship results to admitted students.",
+  ],
+},
+"iter-organization-internships-2027-first-batch": {
+  aboutOrg: [
+    "The ITER Organization is an intergovernmental organization created by a 2006 international agreement and formally established in 2007. It promotes cooperation among its members (China, Euratom, India, Japan, South Korea, Russia and the United States) on the ITER Project, which aims to show that fusion energy is scientifically and technologically feasible for peaceful use. It is the project’s overall integrator and nuclear operator, based in Saint Paul-lez-Durance, France.",
+  ],
+  process: [
+    "Choose up to five internship topics, create a profile and complete the questionnaire in the ITER SuccessFactors portal, which logs you out after 40 minutes, so save often. Upload a CV, a cover letter stating your preferred dates and proof of nationality (a passport or national ID card; driving licences, university cards and Aadhaar cards are rejected). Only applications submitted through the website are considered, and you can track yours under “Job Management”.",
+    "Start dates and length are usually agreed during interviews. Internships last up to six months, extendable to one year depending on category. ITER prepares the internship agreement, which the intern, the head of ITER Human Resources and the university representative sign before the start date. Candidates who are not selected receive a consolation letter.",
+  ],
+  selection: ["ITER says it looks for strong academic performance, fluent English and the ability to work in an international team. Competition is intense and only a limited number of applicants are selected."],
+  tips: [
+    "You must hold a passport from an ITER member (China, EU, India, Japan, Korea, Russia or the US) and be enrolled at an accredited institution there; recent graduates and UK applicants are not currently accepted.",
+    "Pick the category that matches your level: A for Master’s or final two engineering years, B for Bachelor’s or two-year post-secondary, S for PhD or agreement-based programmes.",
+    "Upload a passport or national ID as proof of nationality; other documents are rejected.",
+    "State your preferred dates in the cover letter, as start dates and length are agreed at interview.",
+    "Interns are not ITER staff, and an internship does not guarantee a staff job.",
+  ],
+},
+"edinburgh-cdt-in-machine-learning-systems-phd-studentships-2027-entry": {
+  aboutOrg: [
+    "The EPSRC Centre for Doctoral Training in Machine Learning Systems is based at the University of Edinburgh’s School of Informatics, with supervisors from other schools including Engineering and Mathematics. It focuses on machine learning methods and the systems that enable them. The EPSRC is funding five intakes of about 12 PhD students each, from 2024 to 2028, and the centre works with a range of industry partners.",
+  ],
+  process: [
+    "Applications move through four stages: application, screening, supervisor selection and offer. You first submit the online first-stage form (Round 1 is open to all applicants, with the form due on 14 December 2026), then the full EUCLID application, due in the third week of January. Shortlisting and interviews run from late January to late February, first offers go out in early March, and acceptance and post-offer visits fall in mid to late March; reserve-list offers continue to the end of May.",
+    "Interviews last about an hour, in person or online, led by your prospective supervisor with an independent CDT interviewer. In-person attendees can claim up to £150 in expenses. You can accept firmly, which triggers the formal EUCLID offer, or provisionally if you are waiting on other outcomes. Round 2 is for Home applicants only and depends on studentship availability.",
+  ],
+  selection: ["Assessment is evidence-based and covers ten competencies, including research experience, mathematical and computational ability, scientific writing and collegiality."],
+  tips: [
+    "Contact suitable supervisors before applying and confirm they are interested in supporting your application; the apply page lists this as a step.",
+    "Check whether any company-linked studentships suit you before you apply.",
+    "Use the downloadable first-stage form template to prepare your answers, then submit the online form.",
+    "Competition is strong: 385 people applied for 2026 entry, 74 were interviewed and 15 were appointed.",
+  ],
+},
+"eea-civil-society-fund-greece-organisational-grants-call-3": {
+  aboutOrg: [
+    "The EEA Civil Society Fund Greece is funded by Iceland, Liechtenstein and Norway through the EEA Grants and supports civil society organisations in Greece, with €14.3 million in total. SolidarityNow is the fund operator, with the Bodossaki Foundation involved as a partner. It backs three areas: human rights, democratic values and the rule of law, and civil society resilience.",
+  ],
+  process: [
+    "The call was published on 16 September 2026. Questions were due by 1 December 2026 and applications close on 15 December 2026, submitted through the application portal linked from the call page. The full Open Call text (English and Greek PDFs) and the FAQs page set out the stages and assessment rules.",
+  ],
+  tips: [
+    "Check the turnover rule first: you need an average annual turnover of at least €200,000 over 2024 and 2025, and financial data for both years.",
+    "Your organisation must have been legally established in Greece by 15 December 2023.",
+    "Only a single project promoter may implement each grant; partnerships do not apply to this call.",
+    "Capacity building is a required objective of every project, and grants fund core actions and strategic organisational development based on multiannual plans.",
+  ],
+},
+"eea-civil-society-fund-greece-advancing-human-rights-social-justice-and-anti-discrimination-call-2": {
+  aboutOrg: [
+    "The EEA Civil Society Fund Greece is funded by Iceland, Liechtenstein and Norway through the EEA Grants and supports civil society organisations in Greece, with €14.3 million in total. SolidarityNow is the fund operator, with the Bodossaki Foundation involved as a partner. It backs three areas: human rights, democratic values and the rule of law, and civil society resilience.",
+  ],
+  process: [
+    "The call was published on 16 September 2026. Questions were due by 1 December 2026 and applications close on 15 December 2026, through the application portal linked from the call page. Rapid Response grants are not part of this round: they are invited through a separate announcement later. The full Open Call text (PDF) sets out the stages and assessment rules.",
+  ],
+  tips: [
+    "Choose the right project size: Large 24–36 months, Medium 12–24 months, Small 6–12 months; grants range from €10,000 to €200,000.",
+    "Small projects are only for CSOs established by 31 December 2024 with 2025 annual revenue under €80,000, with a single promoter and no partners.",
+    "Large and Medium projects need a Greek CSO established by 31 December 2023 with 2024 and 2025 financial data, and allow up to two eligible partners.",
+    "Partnerships with entities from Iceland, Liechtenstein or Norway are encouraged, and up to 15% can go to capacity building.",
+  ],
+},
+
+"mopga-visiting-fellowship-program": {
+  aboutOrg: [
+    "MOPGA (Make Our Planet Great Again) is funded by the French Ministry for Europe and Foreign Affairs in partnership with the Ministry of Higher Education, Research and Space, and implemented by Campus France. The 2027 edition is the tenth call.",
+  ],
+  process: [
+    "Applications are submitted online through the Campus France SMApply portal between 15 September and 15 December 2026; email applications are not accepted. Selection has two stages: scientific experts appointed by the Ministry of Higher Education, Research and Space assess applications, then a scientific committee makes the final selection. Results are notified in May to June 2027 and fellows start between September and December 2027.",
+  ],
+  selection: ["The call aims to strengthen scientific contributions to the issues addressed at the Conferences of the Parties (COPs). Eligible areas are Earth system sciences, climate change and sustainability, energy transition, societal challenges related to environmental issues, and One Health projects with an integrated environmental or animal health dimension. Innovative approaches using advanced technologies receive particular consideration."],
+  tips: [
+    "Write the project description in English or French within each section’s limit.",
+    "A One Health project needs a real environmental or animal health dimension to be considered.",
+    "International travel is not covered and host labs receive no programme funding, so confirm your host’s support before applying.",
+    "Questions go to mopga@campusfrance.org.",
+  ],
+},
+"fine-arts-work-center-writing-fellowship-2027-28": {
+  about: [
+    "The Fine Arts Work Center in Provincetown runs a residential fellowship for emerging writers and visual artists. Writers apply in poetry or fiction, and the fellowship runs from 1 October to 30 April.",
+    "Fellows receive an apartment and a monthly stipend of $1,300 plus a $1,000 exit stipend, according to the 2027–2028 fellowship FAQ. Each year 20 fellows are chosen, 10 writers and 10 visual artists. Writing applications close on 15 December 2026 and are submitted through SlideRoom.",
+  ],
+  aboutOrg: [
+    "The Fine Arts Work Center in Provincetown, Massachusetts, supports emerging artists and writers through its seven-month fellowship and related awards, including the Rona Jaffe Foundation Fellowship for an emerging woman writer and a Fellowship Access Fund of $500 to $2,500 for extraordinary expenses.",
+  ],
+  process: [
+    "Applications go through SlideRoom and are read by a jury for each genre. The 2026–2027 cohort was chosen from more than 1,300 applicants. The application fee is tiered by date, and a limited number of fee waivers are offered, generally for international applicants outside North America and Western Europe and for people supporting dependents.",
+  ],
+  tips: [
+    "Send your writing sample with no name, publications or awards on it, as the call requires.",
+    "If you write in both poetry and fiction, you need two applications, each with its own fee.",
+    "Ask about a fee waiver if the fee is a barrier, especially if you are an international applicant.",
+    "Selected fellows who face extraordinary expenses can request a Fellowship Access Fund award of $500 to $2,500.",
+  ],
+},
+"harvard-program-on-u-s-japan-relations-postdoctoral-fellowship-2027-28": {
+  about: [
+    "The Program on U.S.-Japan Relations at Harvard’s Weatherhead Center for International Affairs offers a postdoctoral fellowship for 2027–28 to recent PhDs whose research focuses on Japan or Japan’s international role. Fellows work full-time on one major research project at Harvard.",
+    "Applicants need a PhD received in 2022 or later, in a related field such as economics, history, political science or sociology; Japanese language is not required. The program’s application page lists a closing time of 5:00pm EST on 18 December 2026, with recommender letters due 8 January 2027. A funding page elsewhere on the Harvard site gives 15 December, so confirm the date before applying.",
+  ],
+  aboutOrg: [
+    "The Program on U.S.-Japan Relations is part of the Weatherhead Center for International Affairs at Harvard University. It supports research on Japan and U.S.-Japan relations and hosts postdoctoral fellows. Questions go to rijspostdoc@fas.harvard.edu.",
+  ],
+  process: [
+    "Submit the online application with your supplemental answers; your three recommenders send letters by 8 January 2027. If your PhD is not finished at application time, your advisers must send a formal letter by 1 August confirming completion. The funding page lists a $70,000 stipend plus shared office space and access to Harvard facilities; an older page cites $60,000 over 10 months, so confirm the current amount.",
+  ],
+  tips: [
+    "Do not confuse this with the Weatherhead Scholars Program, which has a separate postdoctoral track and a different deadline.",
+    "Your PhD must be dated 2022 or later; if still in progress, line up the adviser completion letter due by 1 August.",
+    "Remind your three recommenders that their letters are due 8 January 2027.",
+    "Plan to work full-time on one project at Harvard; fellows cannot work elsewhere during the fellowship.",
+  ],
+},
+"wwf-russell-e-train-fellowship-2027-uganda-master-s-fellowship-on-human-elephant-conflict-murchison-falls": {
+  about: [
+    "This WWF fellowship supports a Ugandan master’s student researching human–elephant conflict along the northern edge of Murchison Falls National Park, with up to US$15,000 a year for up to two years. It aims to strengthen in-country capacity for conservation leaders and scientists.",
+    "Eligibility covers Ugandan nationals with a relevant bachelor’s degree who are enrolled in, admitted to, or applying to a master’s programme at an accredited Ugandan institution. A previous Uganda call was supported by the Gerald A. and Karen A. Kolschowsky Foundation. Applications close on 15 December 2026.",
+  ],
+  aboutOrg: [
+    "The Russell E. Train Education for Nature Program at World Wildlife Fund has given financial support to conservation leaders in Africa, Asia and Latin America for 30 years, through fellowships and alumni grants.",
+  ],
+  process: [
+    "Apply online through the WWF Russell E. Train Fellowships page by 11:59 PM US Eastern Time on 15 December 2026. The listing notes decisions are communicated in February 2027. Final award amounts depend on the scope and needs of each proposal.",
+  ],
+  tips: [
+    "Budget the proposal against the cap of US$15,000 a year; final amounts are set by the scope and needs of each proposal.",
+    "Keep the research focused on elephant crop-raiding and human–elephant conflict at the northern border of Murchison Falls National Park.",
+    "Other Russell E. Train fellowships on the same page are for other countries; only the Uganda call fits this listing.",
+  ],
+},
+"qnx-global-hackathon-2026": {
+  aboutOrg: [
+    "The hackathon is sponsored by QNX and administered on Devpost. QNX makes the QNX 8.0 real-time operating system the projects must target.",
+  ],
+  process: [
+    "Projects must be newly created between 2 November and 15 December 2026, or significantly updated in that period if they already existed. Judging has two stages: Stage One is a pass/fail check that the project fits the theme and uses the required APIs or SDKs; Stage Two scores passing entries. The rules reserve the sponsor’s and administrator’s sole right to set judging methods, which may include automated AI-driven analysis.",
+  ],
+  selection: ["Stage Two scores entries on four equally weighted criteria: Technological Implementation, Design, Potential Impact, and Innovation and AI Creativity."],
+  tips: [
+    "Show that the project really builds for or runs on QNX 8.0; naming it in the README is not enough.",
+    "Judges are not required to watch beyond three minutes of the demo video, so put the key proof first.",
+    "Pick one of the five categories: Robotics and Medical, Automotive and Mobility, Low-level Software, Developer Tooling and Host Tools, or Open-Source Contribution and Ports.",
+    "Include an open-source license in a public repository.",
+  ],
+},
+"global-schools-prize-2027": {
+  aboutOrg: [
+    "The Varkey Foundation is a London-based registered charity (No. 1145119). It also runs the Global Teacher Prize and the Global Student Prize; the Global Schools Prize was founded in 2025 by Sunny Varkey.",
+  ],
+  process: [
+    "Online judges score and read applications to pick a longlist. After online interviews and possible school visits, a Prize Council meets in 2027 to select ten finalist schools, one per category. The Global Schools Prize Academy then chooses the overall winner through a secure online vote, subject to screening and reference checks. Schools can apply directly or be nominated, but a nominated school must still complete an application. The Top 50 finalists are announced in March 2027 (the prize page says April) and the winner in May 2027.",
+  ],
+  selection: ["Entrants are judged against category-specific criteria and can apply to more than one category. One example category is AI Transformation, which recognises schools that integrate AI effectively, inclusively and responsibly. See the Eligibility and Categories page for the rubric."],
+  tips: [
+    "Schools can enter several categories; read each category’s criteria on the Eligibility and Categories page.",
+    "A nominated school must still complete its own application.",
+    "Preschools, nurseries and higher education institutions are not eligible.",
+  ],
+},
+"full-international-master-on-wine-tourism-innovation": {
+  about: [
+    "The International Master on Wine Tourism Transitions and Innovations (WINTOUR) is an Erasmus Mundus Joint Master coordinated by Rovira i Virgili University (URV) and funded by the Erasmus+ programme of the European Union. Up to 26 students are admitted per edition.",
+    "Scholarship holders receive a full waiver of participation fees and a non-taxable monthly stipend of €1,400 for up to 24 months. The 2027–2029 cohort is the last intake with Erasmus Mundus scholarships under the 2023–2029 funding period. Four scholarships are reserved for candidates from the Western Balkans (Albania, Bosnia and Herzegovina, Kosovo, Montenegro).",
+    "The first call, for scholarship applicants, runs from 10 November to 17 December 2026 at 23:59 CET, with results by the end of April 2027. A second call for self-funded students has dates still to be confirmed.",
+  ],
+  howToApply: [
+    "Read the Application step by step section on the WINTOUR site, then use the “APPLY HERE” form during the first call (10 November to 17 December 2026, 23:59 CET).",
+    "Submit the required documents showing a bachelor’s degree of at least three years and 180 ECTS, and English at CEFR B2 or above.",
+    "If shortlisted, submit a two-minute video introducing yourself and your plans after the master’s.",
+    "Wait for results by the end of April 2027.",
+  ],
+  aboutOrg: [
+    "Rovira i Virgili University (URV) in Catalonia, Spain, coordinates the WINTOUR master. The programme is funded by the European Union’s Erasmus+ programme, with scholarships managed by the EACEA.",
+  ],
+  process: [
+    "Selection has four steps. Staff first check that documents are complete and minimum requirements are met. Applications then receive a document assessment and provisional ranking. Shortlisted candidates submit a two-minute video. Scores produce a single ranked list, and scholarships go to the highest-ranked candidates in the first call, with reserve lists covering withdrawals. No more than 10% of scholarships can go to students of the same nationality. You must not have already received an Erasmus Mundus Joint Masters scholarship.",
+  ],
+  selection: ["Criteria are academic background and grade average, English proficiency, skills in Spanish, French and Portuguese, work experience and international mobility, and a motivation letter with a professional project."],
+  tips: [
+    "Apply in the first call to be considered for an Erasmus Mundus scholarship; the second call is for self-funded students.",
+    "Skills in Spanish, French and Portuguese score in the ranking, so list them.",
+    "Prepare the two-minute video on your plans after the master’s in case you are shortlisted.",
+    "Previous Erasmus Mundus Joint Masters scholarship holders are not eligible.",
+  ],
+},
+
+"mozilla-foundation-fellowship-2027-2028": {
+  process: [
+    "Applying is a two-stage process. The first stage is a Letter of Intent, due Thursday 17 December 2026 at 11:59 PM Pacific; late submissions are not accepted and no extensions are given. Primary review happens at this stage, and only a small number of shortlisted applicants are invited to submit a full application. Invitations go out on 16 February 2027, full applications are due 12 March 2027 and final applicants are notified by 30 April 2027.",
+    "The Fellowship starts on 1 June 2027 and runs for 12 months. Mozilla plans to fund 10 Fellows across two tracks: Embedded Fellows receive $100,000 in total ($75,000 stipend plus a $25,000 project budget) and Independent Fellows receive $125,000 in total ($100,000 stipend plus a $25,000 project budget). Stipends are paid monthly with no taxes withheld, and Fellows can claim up to $500 for tax advice.",
+  ],
+  selection: [
+    "Mozilla says it looks for people who are trailblazing, rigorous and community-driven. On rigor it wants proof that you can build, that people use what you built, and the discipline to get through the unglamorous part of the work; your authority comes from what you have made, not your title. On community, it wants you to build with communities, not for them.",
+  ],
+  tips: [
+    "Only individuals can receive funding, and you must be able to receive money from a U.S.-based 501(c)(3) and hold a bank account in your own name that accepts U.S. funds. U.S. citizenship or residency is not required.",
+    "You can apply with an early idea or wireframe, but the proposal must include a pathway to a prototype or working tool that the public can benefit from by the end of the Fellowship.",
+    "A project tied to a for-profit entity is allowed only if you clearly make the public benefit case and its outputs are openly usable without buying a commercial product.",
+    "Fellows can be students or employed during the Fellowship.",
+  ],
+},
+
+"guizhou-normal-university-chinese-government-scholarship-2027-28-type-b": {
+  process: [
+    "You apply online through the Chinese Government Scholarship system at campuschina.org, using Agency Number 10663 and Type B. The university runs an eligibility review, which may include a written exam or interview, then recommends candidates to the China Scholarship Council (CSC), whose review decides the final result. Results are expected in about 2 to 3 months and can be checked in the Chinese Government Scholarship Information Management System (studyinchina.csc.edu.cn).",
+    "After admission you must register on time. If you cannot arrive on schedule, submit a written request in advance; failing to register within two weeks after the deadline without a valid reason forfeits the scholarship. Originals of your diploma and transcript, physical examination form, no-criminal-record certificate and language certificate are required at enrollment.",
+  ],
+  selection: [
+    "The process combines individual application, institutional recommendation, expert review and merit-based admission. The university looks at strong academic background, professional competence and future development potential. Outstanding HSK results, and relevant research or creative work such as papers or personal works, count in your favour.",
+  ],
+  tips: [
+    "Choose Type B and enter Agency Number 10663 when you apply on Campus China.",
+    "For Chinese-taught programmes you need HSK Level 4 with a score of 230 or above, unless you earned a Chinese-taught degree at a Chinese university; a higher HSK score gets priority.",
+    "You cannot hold another Chinese government or admitting-institution scholarship (one-time awards excepted); doing so means cancellation and repayment of all funds received.",
+    "Age guideline: generally under 35 for master’s and under 40 for doctoral applicants.",
+    "Questions go to Ms. Liu at lxs@gznu.edu.cn.",
+  ],
+},
+
+"gbd-fellowship-2027": {
+  aboutOrg: [
+    "The GBD Fellowship is run by the Institute for Health Metrics and Evaluation (IHME) in Seattle, which produces the Global Burden of Disease (GBD) estimates. Fellows are embedded in IHME research teams and contribute to GBD estimates and related publications. Visa sponsorship is available through the University of Washington.",
+  ],
+  process: [
+    "The programme page gives a deadline of 21 December 2026 at 11:59 PM Eastern for the September 2027 cohort, and applications are reviewed on a rolling basis. The page also carries a leftover banner about a different, earlier deadline, so confirm the date with IHME if in doubt. The fellowship runs two years in person in Seattle, with a possible third year that is renewed annually based on performance and funding. The published salary schedule is $105,000 in year one, $108,156 in year two and $112,488 in year three.",
+  ],
+  selection: [
+    "IHME looks for a strong quantitative foundation (for example epidemiology, demography, biostatistics, economics or computer science), research experience in data analysis and statistics, strong R or Python programming, and working familiarity with GBD concepts such as DALYs, YLLs and uncertainty intervals.",
+  ],
+  tips: [
+    "You need a PhD, MD, DPhil or foreign equivalent; current doctoral students may apply if they finish before the September 2027 start.",
+    "If GBD is new to you, IHME points applicants to its GBD Learning Center to learn DALYs, YLLs and uncertainty intervals.",
+    "The role is full time and in person in Seattle, not remote or hybrid, and fellows cannot be enrolled in another programme or hold another position.",
+    "Total postdoctoral appointment time is capped at five years.",
+  ],
+},
+
+"max-planck-weizmann-joint-postdoctoral-program-2027-starts": {
+  aboutOrg: [
+    "The Max Planck-Weizmann Joint Postdoctoral Program is a partnership between the Max Planck Society (MPG) in Germany and the Weizmann Institute of Science (WIS) in Israel, financed equally by both. Fellows work on joint projects hosted by researchers at a Max Planck Institute and at Weizmann.",
+  ],
+  process: [
+    "You first contact researchers at both MPG and WIS to agree a joint project, then submit the application online. After submission you receive an email with unique links so each referee can upload a recommendation letter. The programme has two application cycles a year; the next deadline is 21 December 2026 for positions starting between March 2027 and September 2027.",
+    "Funding runs for four years, with two years at each institution. At the Max Planck Society pay follows German guidelines (taxable annual salary of €67,311 at level 2 and €72,800 at level 3); at Weizmann fellows receive an untaxed fellowship of 212,088 NIS (level 2) or 220,920 NIS (level 3) a year. Fellows also get €3,000 a year for conferences, workshops and seminars.",
+  ],
+  selection: [
+    "The joint selection process is based on academic excellence, shown through publications and recommendations. Each host PI must also declare that funds are available to support the candidate.",
+  ],
+  tips: [
+    "Line up hosts at both institutions before applying; a joint support letter from the MPG and WIS hosts is required.",
+    "You need at least three recommendation letters, one from your PhD advisor, and a research statement of up to 2 pages plus a plan for splitting the four years between the two institutes.",
+    "You must start within four years of completing your PhD or MD, and you cannot apply in collaboration with your PhD advisor.",
+    "Candidates of any nationality may apply and there is no age limit.",
+  ],
+},
+
+"conservation-food-health-foundation-grants": {
+  aboutOrg: [
+    "The Conservation, Food & Health Foundation is administered through GMA Foundations in Boston, Massachusetts (2 Liberty Square, 5th Floor). It accepts grant applications through an online portal.",
+  ],
+  process: [
+    "The foundation uses a two-phase system: a short concept application, then a limited number of invited full proposals. Concept applications are accepted twice a year. Cycle 1 opens 15 October, concept deadline 22 December, invitations on 15 January, full proposals due 15 February and grants awarded on 1 July. Cycle 2 opens 1 May, concept deadline 15 June, invitations 15 July, full proposals 15 August and awards 1 December. You are told within a month of the concept deadline whether you are invited to submit a full proposal. If a deadline falls on a weekend or U.S. holiday it moves to the next business day.",
+  ],
+  tips: [
+    "Submit only one application per review cycle.",
+    "In the portal, click APPLY on your dashboard and enter the access code CFHgrants; the portal does not send a code automatically.",
+    "Non-U.S. organisations without a U.S. tax ID should enter 12-1234567 as the Tax ID to register.",
+    "Preview the concept questionnaire in the PDF linked on the How to Apply page before you start.",
+  ],
+},
+
+"ice-research-and-development-enabling-fund-2026-27-call": {
+  aboutOrg: [
+    "The Institution of Civil Engineers (ICE) runs the Research and Development Enabling Fund, which is funded through ICE member donations. It supports research projects that fit ICE’s themes.",
+  ],
+  process: [
+    "The fund reopened on 1 November 2026 and stays open until 30 December 2026. After that, all eligible submissions are reviewed by the Panel, and the outcome is communicated by the end of February 2027. You apply by emailing ICE your completed application form after reading the form and the terms and conditions.",
+  ],
+  selection: [
+    "The Panel is particularly interested in applications relating to ICE’s themes of net-zero carbon, supporting the Sustainable Development Goals and ensuring social value in infrastructure. Funding that directly answers one or more of the call themes is limited to a maximum of £25,000 in the first instance unless exceptional circumstances can be shown, with additional funding up to a total of £50,000 if appropriate.",
+  ],
+  tips: [
+    "Applications are open to any ICE member at any career level, including associate members.",
+    "Read the application form and the fund’s terms and conditions before you apply.",
+    "Link your project explicitly to one or more of the call themes, since that decides the funding limit.",
+  ],
+},
+
+"open-call-for-emerging-african-storytellers": {
+  aboutOrg: [
+    "Africa No Filter is an advocacy organisation that works to shift stereotypical narratives about Africa. The Kekere Storytellers Fund is its micro-grant for emerging African storytellers whose published work offers fresh perspectives on the continent.",
+  ],
+  process: [
+    "Applications are made through Africa No Filter’s grantmaking platform, where applicants get a portal to track their status. They are assessed on a rolling basis. The call stays open until the end of the year, or until 12 to 14 storytellers are selected, whichever comes first. Only one person per team submits and is responsible for completing the work; you can apply only once.",
+  ],
+  tips: [
+    "Join the African Narrative Collective before you apply; membership is a condition.",
+    "Budgets above USD 3,000 are not eligible, and equipment purchases and hosting or attending events are not funded.",
+    "Filmmakers are not eligible here; the page refers them to the Last Mile Film Fund.",
+    "Show past work such as published features or documentaries to prove related experience and a passion for narrative change.",
+    "Apply early: the call can close before the end of the year once 12 to 14 storytellers are chosen.",
+  ],
+},
+"jilin-university-bridging-medicine-programme-2027-pre-mbbs-self-funded": {
+  process: [
+    "You submit your application and materials through the Jilin University international student system. The College of International Education does a preliminary review of academic background, language, identity and health. The academic training unit then re-reviews your file and holds an online interview, and the College notifies you of the admission decision. Teaching runs from early March to June 2027.",
+  ],
+  tips: [
+    "This is a self-funded pre-medical course, not a scholarship: tuition is RMB 12,000 and the dormitory costs RMB 750 to 1,500 a month.",
+    "Any infectious or chronic condition must be fully cured before you apply, so prepare the Foreigner Physical Examination Form carefully.",
+    "Check the university’s “List of Application Materials for International Undergraduate Students” for the full document list.",
+    "Questions go to study@jlu.edu.cn.",
+  ],
+},
+"planthealth-erasmus-mundus-joint-master-2027-29-plant-health-in-sustainable-cropping-systems": {
+  aboutOrg: [
+    "PlantHealth is run by a consortium of five universities in four countries: Universitat Politècnica de València (Spain), Università di Padova (Italy), University of Göttingen (Germany), AgroParisTech and L’Institut Agro (France). The PlantHealth secretariat at Universitat Politècnica de València handles applications and questions (planthealth@upv.es).",
+  ],
+  process: [
+    "The first call for Master intake 12 (2027/2029) opens on 1 October 2026 and closes on 31 December 2026 (CET); the form is online only. Results are published at the end of February 2027. Only your latest application counts. A second round in May to June 2027 is for self-funded candidates only.",
+  ],
+  tips: [
+    "Apply in the first call: only it is considered for scholarships.",
+    "Nothing is accepted by post or email; upload every document and translation to the online form.",
+    "Referees must use the official PlantHealth template, signed and stamped by their institution or company.",
+    "The Board assigns mobility pathways, so your preferred pathway may not be granted.",
+  ],
+},
+"eu4m-erasmus-mundus-joint-master-in-mechatronic-engineering-2027-29": {
+  aboutOrg: [
+    "EU4M is delivered by a consortium that lists the University of Oviedo, Hochschule Karlsruhe, ENSMM and the University of Skövde (HiS). Applications and questions go to the Erasmus Mundus Office in Oviedo (secre_uo@eu4m.eu).",
+  ],
+  process: [
+    "Scholarship applicants apply by 15 January. Applicants get an informal notice of selection results between 1 and 15 March and the official decision on 15 April. Accepted students confirm their place by 30 June, complete enrolment documents by 15 July, and enrolment ends 31 July. Self-paying applicants apply by 15 May and get a decision on 15 June. The site gives these as an indicative calendar for each edition, so dates may change.",
+  ],
+  tips: [
+    "Apply by 15 January to be considered for the EMJM scholarship; 15 May is for self-paying students only.",
+    "Final-year students must add a written statement from their degree office confirming enrolment and expected completion date.",
+    "Plan your language certificates: B1 in your first-year country’s language and A2 in the second-year country’s.",
+    "Validated paper copies and a legalised diploma are needed only if you are selected.",
+  ],
+},
+"nus-medicine-graduate-studies-award-phd-august-2027-intake": {
+  aboutOrg: [
+    "The award is offered by the Yong Loo Lin School of Medicine at the National University of Singapore, through its graduate research programmes.",
+  ],
+  process: [
+    "There is no separate award application. You apply for a full-time PhD at NUS Medicine through GradApp by 31 December for the August intake, and the school’s admission committee picks up to 10 top candidates a year from its admission applicants. Late applications move to the next intake.",
+  ],
+  tips: [
+    "Do not look for an award form: the award is decided from your programme admission application.",
+    "You need First Class Honours or the highest distinction, or an equivalent, and must be eligible for the Ministry of Education subsidy.",
+    "Winners may not take a job or hold another scholarship without approval.",
+    "Hard copies of documents are not needed; apply online.",
+  ],
+},
+"chinese-government-scholarship-csc-type-b-at-zhejiang-university-2027": {
+  aboutOrg: [
+    "Zhejiang University describes itself as a comprehensive, research-oriented institution with 13 disciplines. Most graduate programmes are taught in Chinese, with some English-taught options. Master’s programmes run 2 to 3 academic years and doctoral programmes 3 to 4. Applications are handled by its International College.",
+  ],
+  process: [
+    "Complete the online application in the university’s system and pay the non-refundable RMB 800 application fee before the 31 December 2026 deadline (Beijing time, inclusive). The university reviews materials, and qualified applicants take a video interview arranged by their academic school. Admission results are released in batches in the application system, and the admission notice is downloaded there; hard copies are no longer provided. New students are expected to enrol in early September 2027.",
+  ],
+  selection: [
+    "For admission the university looks at research ability, academic performance, language proficiency and video interview performance.",
+  ],
+  tips: [
+    "Submit materials only once, by the earliest applicable deadline, and select every scholarship you want at that time; scholarships cannot be added later.",
+    "Your passport must be valid on or after 1 March 2028.",
+    "Materials must be in Chinese or English, or come with notarised translations; nothing is accepted by email or hard copy.",
+    "Budget for the non-refundable RMB 800 application fee.",
+  ],
+},
+"waho-doctoral-and-master-s-scholarships-in-public-health-2026-2027-36-awards": {
+  aboutOrg: [
+    "The West African Health Organisation (WAHO) describes its mission as “Promoting better health through regional integration.” It is headquartered in the Biotechnology, ICT Free Zone, north of Grand-Bassam. This call is run with the Association Galien Africa and offers 36 scholarships (12 PhD, 24 Master’s) in public health.",
+  ],
+  process: [
+    "The deadline was extended to 31 December 2026. The full rules and themes are in the Master’s and PhD calls for application PDFs on the WAHO page. Technical problems go to research.grants@wahooas.org before the deadline.",
+  ],
+  tips: [
+    "Read the separate Master’s and PhD call PDFs: they hold the full rules and the list of public health themes.",
+    "The deadline was extended to 31 December 2026, so use the extended date but do not wait.",
+    "Applicants must be nationals of the 12 ECOWAS Member States and under 40.",
+  ],
+},
+"emle-erasmus-mundus-european-master-in-law-and-economics-2027-28": {
+  aboutOrg: [
+    "EMLE is an Erasmus Mundus Joint Master with a history of more than 30 years. Its directorship is hosted at the Institute of Law and Economics, Law Faculty, University of Hamburg. Students study at two or three partner universities and come from around 30 countries.",
+  ],
+  process: [
+    "Applications are fully online and open on 1 September 2026; non-European applicants close on 31 December 2026 and European applicants on 15 January 2027 (23:59 CET). A reviewing committee assesses the documents, then a joint selection committee decides admissions from the final ranking. You learn your status (admitted, waiting list or rejected) by email in March, with waiting-list offers in April. Appeals go to application@emle.org within four weeks of the decision and can use only information already in the application. Originals are needed only after admission.",
+  ],
+  selection: [
+    "Applications are scored 40% on quality of university career, 25% on the motivation letter (one page maximum), 25% on affinity to law and economics, and 10% on letters of recommendation. Erasmus+ scholarships go to the highest-ranked students.",
+  ],
+  tips: [
+    "Recommenders must submit through the EMLE platform with the standard form; letters you send yourself are not accepted.",
+    "A passport does not count as proof of residence.",
+    "Rejected applicants get no individual feedback, and offers cannot be deferred to the next year.",
+    "Tuition is €7,500 for European and €12,000 for non-European students, and a non-refundable first instalment secures the place.",
+  ],
+},
+
+"cityuhk-dongguan-international-undergraduate-entrance-scholarship-2027-full-scholarship": {
+  eligibility: [
+    "Non-Chinese foreign citizen aged at least 18 as of 20 August 2026",
+    "Completed high school with a strong academic record and meeting the general entrance requirements",
+  ],
+  documents: [
+    "Application form",
+    "Passport copy and proof of identity and nationality",
+    "Official transcripts and educational qualification certificate",
+    "English proficiency proof",
+    "High school certificate or enrolment certificate",
+    "CV and personal statement",
+    "Digital photo",
+    "Optional: reference letter, proof of special talents, competition awards, publications",
+  ],
+  about: [
+    "City University of Hong Kong (Dongguan) offers two entrance awards to international undergraduates. The Full Scholarship covers full tuition for the four-year programme, on-campus accommodation each year, a living allowance of RMB 2,500 per month for 12 months a year, and General Medical Insurance. The International Talent Scholarship gives RMB 50,000 per year for the four years, plus General Medical Insurance.",
+    "The awards are for applicants with outstanding academic performance, exceptional achievements and comprehensive excellence. The page gives no separate scholarship deadline; the general application rounds close on 31 December 2026, 31 March 2027 and 31 May 2027 (Beijing Time).",
+  ],
+  howToApply: [
+    "Check you are a non-Chinese citizen aged 18 or over as of 20 August 2026 with a completed high school record.",
+    "Apply for admission through the university’s online system at intladmissions.cityu-dg.edu.cn; the page does not state a separate scholarship form, so ask the office whether consideration is automatic.",
+    "Upload the standard admission documents, adding optional proof of talents, awards or publications if you have them.",
+    "Apply by 31 December 2026 for the first round; contact intladmissions@cityu-dg.edu.cn with questions.",
+  ],
+  aboutOrg: [
+    "City University of Hong Kong (Dongguan) is a Mainland-Hong Kong joint-venture university established jointly by Dongguan University of Technology and City University of Hong Kong. Admissions questions go to its Global Engagement Office.",
+  ],
+  process: [
+    "After your materials are processed, qualified applicants receive an invitation to an online interview. Admitted students receive conditional or unconditional offer letters. The page does not state how scholarship recipients are chosen or give result dates; the university says it will notify applicants promptly if the scholarship is updated.",
+  ],
+  tips: [
+    "The page gives general round deadlines only (31 December 2026, 31 March 2027, 31 May 2027), so apply in the earliest round.",
+    "Confirm with the Global Engagement Office whether the scholarship needs a separate request.",
+    "Add evidence of special talents, competition awards or publications, which the page lists as optional supporting documents.",
+  ],
+},
+
+"nanyang-president-s-graduate-scholarship-npgs-2027-28-ntu-singapore": {
+  eligibility: [
+    "Open to all nationalities",
+    "Honours (Highest Distinction) or equivalent at Bachelor’s level",
+    "Final-year students must provide official university documentation showing they are on track for that result",
+    "For PhD study at NTU",
+  ],
+  documents: [
+    "Identification documents",
+    "Education qualifications in the original language with official English translation",
+    "Research proposal",
+    "Two referee reports",
+    "Résumé, research publications and test scores (IELTS, TOEFL, GRE, GMAT or GATE) where applicable",
+  ],
+  about: [
+    "The Nanyang President’s Graduate Scholarship is NTU’s premier PhD scholarship, granted by NTU’s President to recognise exceptional academic, research and leadership qualities. The annual tuition fee is covered, and the monthly stipend from January 2026 is S$4,300 for international students (S$4,800 for Singapore PRs, S$5,300 for citizens).",
+    "Other benefits are an overseas conference allowance of up to S$5,000 per financial year, a S$500 yearly book allowance, a one-time S$1,500 IT allowance, a one-time S$600 thesis allowance and priority for campus housing. It runs for one year, renewable on good progress for up to 4 years. There is no bond, but international students do teaching or lab supervision under the Graduate Assistantship Programme.",
+    "For academic year 2027–2028, applications run from 1 November to 31 December 2026 (2 November to 30 December 2026 for the National Institute of Education).",
+  ],
+  howToApply: [
+    "Confirm you hold, or are on track for, Honours (Highest Distinction) or an equivalent Bachelor’s result.",
+    "Apply to a PhD programme through the NTU online portal at gradadmissions.ntu.edu.sg/apply; National Institute of Education applicants use the NIE Graduate Programmes Application Exercise page.",
+    "Upload identification, qualifications with English translation, a research proposal, two referee reports and supporting documents.",
+    "Submit between 1 November and 31 December 2026 (NIE: 2 November to 30 December 2026).",
+  ],
+  aboutOrg: [
+    "Nanyang Technological University (NTU), Singapore, grants this scholarship through its President; applications go through the NTU graduate admissions portal.",
+  ],
+  process: [
+    "The page says the scholarship is by nomination only; it does not explain how nominations are made. Shortlisted candidates are invited for an interview and evaluated by the University. No result dates are listed; successful candidates are notified by email together with their offer of admission.",
+  ],
+  selection: ["NTU says the award recognises exceptional academic, research and leadership qualities; no detailed scoring is given."],
+  tips: [
+    "Final-year students need official university documentation showing they are on track for Highest Distinction Honours or equivalent.",
+    "Prepare a strong research proposal and two referee reports, which are both required uploads.",
+    "International students should expect teaching or lab supervision duties under the Graduate Assistantship Programme.",
+    "Check the portal for the exact window: NIE closes on 30 December 2026, a day earlier than other schools.",
+  ],
+},
+
+"emphid-erasmus-mundus-joint-master-in-public-health-in-disasters-2027-29-1-400-a-month": {
+  eligibility: [
+    "Bachelor’s degree (or equivalent) from a recognised institution with at least three years of study and 180 ECTS, in fields such as Health, Management and Administration, Laws, or Social or Technical sciences",
+    "English at CEFR C1: IELTS 6.5 overall (6.5 writing, at least 6.0 other sections), TOEFL iBT 79 (at least 20 writing) or TOEFL paper 550",
+    "Native English speakers from the UK, Ireland, USA, Australia, New Zealand or Canada taught in English are exempt; candidates from any country may apply",
+  ],
+  documents: [
+    "Personal information and recent ID photo",
+    "Passport copy",
+    "Diploma and transcripts, with average mark converted to a 0–100 scale",
+    "Syllabus or course descriptions in relevant fields",
+    "English proficiency certificate (and any other language certificates)",
+    "Motivation letter (250-word limit)",
+    "CV with documented work experience and training",
+    "At least two reference letters in English, signed or stamped (ideally one academic and one employer)",
+    "Certificate of residence from your municipality, workplace, school or training institution",
+  ],
+  about: [
+    "The Erasmus Mundus Joint Master in Public Health in Disasters (PHID) is delivered by a consortium in Spain, Sweden and Cyprus, with a maximum of 25 places. Candidates from any country can apply.",
+    "The applications deadline is 31 December each year (the page’s calendar also lists 1 October, so confirm the date with the coordinators). The scholarship amount is not stated on this admission page; the listing title cites €1,400 a month, which should be checked against the programme’s tuition fees and scholarships section.",
+  ],
+  howToApply: [
+    "Complete the online application.",
+    "Upload digital copies of all documents in English or officially translated; originals are not needed at this stage.",
+    "If you are admitted, send certified hard copies by post before the registration deadline.",
+    "If you hold several nationalities, choose one when applying. Incomplete applications may be rejected.",
+  ],
+  aboutOrg: [
+    "The programme is run by a consortium of universities in Spain, Sweden and Cyprus. The Academic Committee proposes admissions, scholarship recipients and reserve list places, and the consortium submits them to the European Commission for approval.",
+  ],
+  process: [
+    "Stage 1 is a pre-screening for formal requirements and minimum eligibility. Stage 2 scores each application: academic track record 30%, professional and research experience 30%, personal interview 40%. Only top-ranked candidates are interviewed, in English by video, and the interview is scored 0 to 10.",
+    "Approximate dates: informal results January–February; official decision on accepted students 15–31 March; enrolment opens mid-to-late May; deadline to confirm scholarship acceptance 20 June; enrolment documents due 30 June; reserve list confirmation 1 July.",
+  ],
+  selection: [
+    "Academic record: your average mark is weighted by 0.2, with up to 20 bonus points for degrees from top-500 ranked universities, additional relevant degrees or 240-ECTS degrees.",
+    "Experience: up to 3 points for relevant work (0.2 per month), up to 4 for publications and conference contributions, up to 2 for other languages and up to 2 for other academic merits.",
+    "Interview: assesses motivation, fit with the programme and prior knowledge.",
+  ],
+  tips: [
+    "Convert your average mark to a 0–100 scale; it drives the academic score.",
+    "Document every month of relevant work, publications and extra languages, since each earns points.",
+    "Keep the motivation letter within the 250-word limit.",
+    "Get the certificate of residence early, as it is a required upload.",
+    "Check the 31 December deadline with the coordinators because the calendar shows a conflicting 1 October date.",
+  ],
+},
+
+"microsoft-ai-economy-institute-open-call-4-ai-and-jobs-designing-for-augmented-work-2027": {
+  eligibility: [
+    "Researchers affiliated with accredited universities or research institutions worldwide",
+    "Up to two Principal Investigators per proposal, each with a PhD or equivalent terminal degree (such as MD, JD or DrPH) at the time of application",
+    "Interdisciplinary teams are encouraged",
+  ],
+  documents: [
+    "Applicant biosketch (11-point font): personal statement up to 300 words, one-page professional summary, up to three contributions to science, current research support and citation metrics",
+    "Project Overview Form covering research question, objectives, goals, milestones, alignment with AIEI themes, methodology, expected outcomes and impact, risks, and up to three target journals",
+  ],
+  about: [
+    "Open Call 4 of the Microsoft AI Economy Institute (AIEI) funds research on AI and jobs, focused on the organisational choices that shape whether AI augments, substitutes for, or creates human work. Each selected proposal receives one research gift of $75,000, plus a travel allowance for the in-person workshop of $7,500 (US, Canada, Mexico) or $20,000 (all others).",
+    "Proposals are due 31 December 2026 at 6:00 PM Pacific. Awards are notified in February–March 2027 and the research period begins in May 2027. Research is conducted independently and findings are the authors’ own, not Microsoft’s.",
+  ],
+  howToApply: [
+    "Confirm that each PI (maximum two) holds a PhD or equivalent terminal degree and that you are affiliated with an accredited institution.",
+    "Prepare the biosketch and the Project Overview Form.",
+    "Submit through the online proposal portal linked from the call page (“Submit Proposal”) by 6:00 PM Pacific on 31 December 2026.",
+  ],
+  aboutOrg: [
+    "The AI Economy Institute is a Microsoft research group. Selected PIs join its Senior Fellows cohort for about 12 months, with bi-weekly virtual workshops, a multi-day in-person workshop, a chapter in an edited trade book on the AI economy and a manuscript submitted to an open-access journal.",
+  ],
+  process: [
+    "Academic and industry subject-matter experts review proposals. Key dates: portal opened 19 October 2026; deadline 31 December 2026; notification February–March 2027; research starts May 2027; book chapter due June 2027; book publication January 2028; manuscript due March 2028.",
+  ],
+  selection: [
+    "Four criteria, each weighted 25%: scientific strength, feasibility, pragmatic applicability and PI productivity. All else equal, preference goes to proposals that are cross-, multi- or interdisciplinary, use novel methods (including AI-enabled approaches), use existing datasets, compare country or regional perspectives, or deliver actionable insights.",
+  ],
+  tips: [
+    "Address the call’s theme directly: organisational choices that decide whether AI augments, substitutes for or creates work.",
+    "Show feasibility with an existing dataset or established data relationship, which the call favours.",
+    "Include citation metrics (H-index, total citations, i-index) in the biosketch as required.",
+    "Plan for the commitments: a book chapter by June 2027 and a manuscript by March 2028.",
+  ],
+},
+
+"developpp-ventures-2026-call-100-000-non-dilutive-funding-for-african-start-ups": {
+  eligibility: [
+    "Start-up already active in, or planning to register in, Côte d’Ivoire, Egypt, Ghana, Kenya, Nigeria, Rwanda, South Africa or Tanzania before funding begins",
+    "Start-up phase completed and initial revenues generated",
+    "Privately owned, profit-oriented company with a viable business and financial plan and at least one annual financial statement",
+    "Business model delivers local economic, ecological or social benefits",
+    "No more than €2 million in funding received to date",
+    "High growth potential, reaching break-even within three years at most",
+    "Able to raise matching funds of at least the same amount from other sources",
+  ],
+  about: [
+    "develoPPP Ventures offers African start-ups non-dilutive capital of €100,000 through a matching-funds model, meaning you must raise at least the same amount from other sources. Start-ups also receive local technical assistance from sector experts, and the page mentions potential top-up funding without stating conditions.",
+    "Funding is only for business expansion in the target country and must be invested locally; it cannot pay for the start-up phase. Women-led start-ups and those promoting gender equality are especially encouraged to apply. The page says to apply before 31 December but does not state the year.",
+  ],
+  howToApply: [
+    "Check that your start-up meets the eligibility conditions, including revenue and the €2 million funding cap.",
+    "Prepare your business and financial plan and at least one annual financial statement, and line up matching funds.",
+    "Apply through the “Apply now” page of the develoPPP Ventures call before 31 December.",
+    "For questions contact beratung@wirtschaft-entwicklung.de or develoPPP@giz.de.",
+  ],
+  aboutOrg: [
+    "develoPPP Ventures is funded by the German Federal Ministry for Economic Cooperation and Development (BMZ) and implemented by KfW DEG Impulse and GIZ.",
+  ],
+  tips: [
+    "Secure at least €100,000 in matching funds from other sources before applying.",
+    "You must convince other financiers of your business model, so have investor or lender interest ready.",
+    "Funds must be spent locally on expansion, so show a clear in-country growth plan.",
+    "The page gives no documents list or selection details; ask the programme team early.",
+  ],
+},
+
+"antonio-champalimaud-vision-award-2027": {
+  eligibility: [
+    "Leading laboratories, organisations or collaborative projects, local, national, regional or international and of any size",
+    "Work in vision research; preserving or restoring vision, or making these measures accessible to underserved populations; fighting blindness in the field; or developing new technologies for visually impaired people",
+    "Odd-year awards focus on fighting blindness, mainly in developing regions, and/or innovations that improve quality of life for blind and visually impaired people",
+  ],
+  documents: [
+    "Entry form (published online each year)",
+    "Supporting material, bibliography and letters",
+  ],
+  about: [
+    "The António Champalimaud Vision Award carries €1,000,000, usable for any purpose that benefits the laureate group or organisation except commercial purposes. This can include basic, translational or clinical research, clinical practice or public health programmes.",
+    "Applications and nominations for the 2027 cycle are open under a widened scope until 31 December 2026. Entries remain active for three award cycles, and supporting material is accepted in the first half of January of the award year if the Foundation is notified.",
+  ],
+  howToApply: [
+    "Download the 2027 entry form and guidelines from the Vision Award page.",
+    "Complete the form for your organisation or nominate one, adding supporting material, bibliography and letters.",
+    "Make sure it reaches the Foundation by 31 December 2026.",
+    "Send an update sheet or revised materials later if needed; questions go to award@fchampalimaud.org.",
+  ],
+  aboutOrg: [
+    "The Champalimaud Foundation (Portugal) launched the award during the “Vision 2020 – The Right to Sight” initiative with the World Health Organization and the International Agency for the Prevention of Blindness.",
+  ],
+  process: [
+    "An international jury of world-renowned scientists and public figures judges candidates; the Foundation may request more information, and not being contacted does not mean a candidate is out of consideration. Laureates are announced each September on the Foundation’s website and social media.",
+  ],
+  selection: ["The jury judges the quality and distinction of the work, achievements, measurable impact and lasting effects."],
+  tips: [
+    "Emphasise measurable impact and lasting effects, which are named judging criteria.",
+    "The award goes to groups and organisations, not individuals, so present a team or institution.",
+    "Entries stay active for three cycles, so a strong entry can be updated rather than rewritten.",
+  ],
+},
+
+}
+
+for (const [slug, extra] of Object.entries(backfill2026Dec09)) {
+  autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
+}
