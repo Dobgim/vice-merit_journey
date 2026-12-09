@@ -1544,6 +1544,285 @@ const parts = [
       "Partner universities (Heidelberg, Groningen, Uppsala, Tartu) may add their own criteria.",
     ],
   },
+},{
+"duke-kunshan-university-global-leaders-full-scholarship-2027-undergraduate-class-of-2031": {
+  documents: [
+    "Completed Common Application, submitted by 2 November (Early Decision) or 4 January 2027 (Regular Decision)",
+    "CSS PROFILE and supporting financial documents, due 5 November (ED) or 15 January 2027 (RD)",
+    "Full Scholarship Application form in the student portal, including an essay of 250–500 words, due 15 November (ED) or 1 February 2027 (RD)",
+  ],
+  about: [
+    "The DKU Global Leaders Full Scholarship is awarded by Duke Kunshan University’s International Admissions office to first-year international applicants entering in Fall 2027. Up to three awards are given to the Class of 2031, so competition is intense.",
+    "It is for applicants who show low income and considerable financial hardship, outstanding accomplishments with global leadership potential, and a record of academic excellence, ranked in the top 10% of the application pool. It is open to all nationalities, cultural identities and backgrounds.",
+    "The award is tuition-free study for four consecutive years, with subsidies for DKU-charged books, campus housing and the required insurance plan, a dining meal stipend, a yearly round-trip flight, a one-time laptop stipend and a semester at Duke University in junior year. Regular Decision deadlines run from 4 January to 1 February 2027.",
+  ],
+  aboutOrg: [
+    "Duke Kunshan University (DKU) is a Sino-American university in Kunshan, China, run through its International Admissions office for international undergraduate applicants. It offers a four-year undergraduate programme with a junior-year semester at Duke University.",
+  ],
+  process: [
+    "Selection has four stages: screening for full financial need, academic achievement and leadership potential; ranking within the top 10% of the applicant pool; an interview for invited candidates (November–December for Early Decision, February–March for Regular Decision); and final selection. Interview invitations arrive by email.",
+    "Scholarship decisions are included in the admission offer letter; no separate date is given. Ranked Regular Decision alternates are typically notified by late May if an award becomes available. Recipients sign a Media Release Consent Form with their offer letter.",
+  ],
+  selection: "DKU looks for demonstrated full financial need, exceptional academic achievement and leadership potential. The essay asks what you hope to achieve after graduation and how your leadership will benefit your community.",
+  tips: [
+    "Answer “Yes” to the need-based financial aid question on the Common Application; this is required to be considered.",
+    "The Full Scholarship Application form appears in the student portal only after you submit the Common Application.",
+    "Keep your essay within 250–500 words and answer the specific question about your goals and your leadership benefiting your community.",
+    "Applicants who meet the financial hardship criteria but are not selected will not be admitted to DKU, so have a funding plan for the full programme.",
+    "Applicants who do not meet the full scholarship criteria may still be considered for merit and need-based awards.",
+  ],
+  howToApply: [
+    "Submit the Common Application and required documents by 2 November (Early Decision) or 4 January 2027 (Regular Decision), answering “Yes” to the need-based financial aid question.",
+    "Submit the CSS PROFILE and supporting financial documents by 5 November (ED) or 15 January 2027 (RD).",
+    "Complete the Full Scholarship Application form in the student portal (it appears after you submit the Common Application) by 15 November (ED) or 1 February 2027 (RD), including the 250–500 word essay.",
+    "If invited, attend the admissions interview (November–December for ED, February–March for RD).",
+    "Find the scholarship decision in your admission offer letter and sign the Media Release Consent Form that comes with it.",
+  ],
+},
+"stanford-king-center-predoctoral-research-fellowship-2027-2029": {
+  eligibility: [
+    "Open to students from all disciplines whose work will help prepare them for PhD applications in their field",
+    "Bachelor’s or master’s degree holders can apply; you must not have started or already hold a doctoral degree",
+    "You must finish your undergraduate degree by June 2027",
+    "Adequate spoken and written English is required; non-native speakers need TOEFL scores unless their degree was taught only in English (scores are needed before admission, not with the application)",
+    "Foreign degrees are assessed under Stanford’s guidelines and no exceptions are made",
+  ],
+  documents: [
+    "Online application via SlideRoom (no application fee), in English",
+    "At least two letters of recommendation from faculty or other references, due about a week after the application deadline",
+    "Transcripts (unofficial copies are accepted at application)",
+    "For non-English transcripts: originals plus complete literal English translations",
+    "GRE scores are not required but may be included",
+  ],
+  about: [
+    "The Predoctoral Research Fellows Program of the Stanford King Center on Global Development places recent graduates as full-time research assistants to Stanford faculty on global development and poverty research. It prepares fellows for PhD applications in their field.",
+    "The 2027 intake closes on 4 January 2027. Fellows receive a living stipend of $62,990 a year (2026–27 rate), tuition for up to one class (6 units or fewer) per quarter, university health insurance, and up to $1,500 for one-way travel to Stanford. Fellows are non-matriculated and receive no degree, and admission to a Stanford PhD is not guaranteed.",
+    "In the application you can rank up to four research opportunities. Fellows must be on campus by 30 June for a 1 July start. The King Center sponsors J-1 Research Scholar visas but not H-1B visas.",
+  ],
+  aboutOrg: [
+    "The Stanford King Center on Global Development supports research across nine thematic areas and a set of research initiatives. Its predoctoral, postdoctoral, graduate and undergraduate fellowship programmes place researchers on faculty projects.",
+  ],
+  process: [
+    "Shortlisted candidates are typically contacted by mid-February for a phone or video interview and complete a short data manipulation and analysis exercise in Stata, R or another programming language. The King Center communicates all admissions decisions by the end of February.",
+  ],
+  tips: [
+    "Confirm each recommender is willing to write before entering their name, and submit names early; SlideRoom emails them a link to upload letters.",
+    "The data exercise is a key stage, so show you can handle data work; short bootcamps are offered in the first months of the fellowship.",
+    "If you lack research experience, explain in your application how your skills and background will help you succeed.",
+    "Check the research opportunities list each year, since projects, mentors and desired skills (such as languages) change.",
+    "Read Stanford’s guidelines early if your degree is international or your transcripts are not in English.",
+  ],
+  howToApply: [
+    "Review the current list of research opportunities and rank up to four in the application.",
+    "Apply through SlideRoom by the 4 January 2027 deadline (no fee), in English, with unofficial transcripts.",
+    "Enter your recommenders’ names after confirming they agree; they upload letters about a week after the deadline.",
+    "If shortlisted (typically mid-February), do the interview and the Stata/R data exercise.",
+    "Expect a decision by the end of February and, if accepted, arrive on campus by 30 June for a 1 July start.",
+  ],
+},
+"underwater-photographer-of-the-year-2027": {
+  aboutOrg: [
+    "Underwater Photographer of the Year (UPY) is an annual international competition run by the UPY team, with sponsors including The Crown Estate, Save Our Seas Foundation and DIVEVOLK. Results are announced at a private London ceremony and on stage at the UK Go Diving show.",
+  ],
+  process: [
+    "Entries close at midnight GMT on 4 January 2027. A panel of judges meets in person from 6 to 15 January, with no pre-judging: every image entered is seen multiple times by all judges. RAW and hi-res files are requested from shortlisted photographers on 10 January and due by 15 January.",
+    "Results are sent to all entrants on 16 January 2027, with a feedback system showing how far images progressed. Winners supply captions and shooting information by 30 January. The private ceremony is on 25 February, results go public on 26 February and winners are announced on stage on 27 February 2027.",
+  ],
+  tips: [
+    "No confirmation email is sent after entering; the uploaded thumbnails confirm success.",
+    "You can change or replace entries until the deadline, but no images are accepted after it.",
+    "Only send RAW and hi-res files when requested after shortlisting; do not send other files before then.",
+    "If you will be unavailable in January, upload your files to a file-sharing service and send a link; they are only reviewed if you are shortlisted.",
+    "Do not contact the organisers about results before 16 January, and keep results confidential until publicly announced.",
+  ],
+},
+"aalto-university-excellence-scholarship-2027": {
+  aboutOrg: [
+    "Aalto University in Finland offers two-year master’s programmes in art and design, business and economics, and technology and engineering, with applications accepted once a year through Studyinfo.fi.",
+  ],
+  process: [
+    "The application form opens 7 December 2026 and closes 5 January 2027 (23:59 Finnish time); all documents must be uploaded by 12 January 2027. Non-EU/EEA applicants pay a €100 application fee within seven days of submission, with no waivers. Some art, design and architecture options use two stages, with first-stage results on 12 March 2027.",
+    "Admission results are published on 30 March 2027 and you must accept by 21 April 2027 (23:59 UTC+3). Admission is conditional until certified documents arrive, by 13 May or 17 August 2027 depending on admission date. Applicants with an incomplete degree must graduate by 31 July 2027.",
+  ],
+  selection: "Each study option sets its own criteria, which may include relevance of previous studies, academic performance, motivation and, for art, design and architecture, a portfolio. Some programmes use interviews or extra assignments. Places are limited and not all eligible applicants receive an offer.",
+  tips: [
+    "Do not leave submitting the form or uploading documents to the last day; you cannot save a draft of the form.",
+    "Upload each document to the correct section, since incorrect uploads can lead to rejection.",
+    "Check whether your programme requires GMAT or GRE scores, especially for business programmes in admission group 2.",
+    "Indicate interest in the scholarship on the application form during the application period.",
+    "You may accept only one offer if you receive several for the same term.",
+  ],
+},
+"w-m-tapp-studentships-in-law-llm-cambridge-2027-28": {
+  about: [
+    "The W.M. Tapp Studentships in Law are offered by Gonville and Caius College, Cambridge, to law graduates of outstanding academic ability, from any UK or overseas university, who will study in the Cambridge Faculty of Law. Criminology courses are not eligible, and applications for the Master’s in Corporate Law are unlikely to succeed.",
+    "The value depends on each candidate’s income from other sources. It can include approved University and College fees, a maintenance award meeting the Postgraduate Admissions Office entry conditions, an additional £500 a year college scholarship, a travel contribution for overseas students, a dependants’ allowance and research expense grants. PhD studentships are renewable annually for up to three years.",
+    "Applications must reach the Postgraduate Admissions Office by 23:59 GMT on 5 January, ahead of the October start. The award depends on acceptance by the Postgraduate Admissions Office and may depend on final degree results.",
+  ],
+  aboutOrg: [
+    "Gonville & Caius College is a college of the University of Cambridge and a registered charity (number 1137536). Successful candidates become college members and are expected to be in residence in October; the College can normally accommodate postgraduates for three years.",
+  ],
+  selection: "First consideration goes to candidates who name Gonville & Caius as their first-preference college. The college expects outstanding academic ability.",
+  tips: [
+    "Name Caius as your first-choice college; those applicants are considered first.",
+    "Keep the application form text within the set boxes and do not exceed five pages.",
+    "Ask referees to write specifically for the Tapp studentship, supporting your academic fitness and suitability for your course or research.",
+    "You are expected to also apply for other awards you may be eligible for, such as AHRC funding, Gates Cambridge Scholarships or Cambridge Trust awards.",
+  ],
+  howToApply: [
+    "Apply to the University of Cambridge Postgraduate Admissions Office for a course in the Faculty of Law, naming Gonville & Caius as your first-preference college.",
+    "Download and complete the Tapp studentship application form (PDF, no more than five pages, text kept within the boxes).",
+    "Send the form, your academic transcript and two Tapp-specific references so they reach the Postgraduate Admissions Office by 23:59 GMT on 5 January.",
+    "Also apply for any state studentships or other research awards you are eligible for.",
+  ],
+},
+
+},
+{
+"gund-institute-phd-research-fellowships-2027-university-of-vermont": {
+    aboutOrg: [
+      "The Gund Institute for Environment is a research center at the University of Vermont, based in Farrell Hall in Burlington. It works on critical environmental challenges with government, business and society, and brings together more than 300 scholars in Vermont and worldwide across the natural and social sciences, business, health, technology, engineering and the humanities.",
+      "UVM was founded in 1791 as Vermont’s land-grant university and is an R1 research institution, drawing about $260 million in research funding a year and enrolling about 14,000 students from 50 states and 75 countries.",
+    ],
+    process: [
+      "You first talk to potential advisors, then make two applications: a PhD application through the UVM Graduate College to your advisor’s college or school (by that program’s deadline and no later than the Gund deadline of 5 January 2027), and a separate Gund PhD Research Assistantship application in InfoReady. Your primary advisor must be a Gund Faculty Fellow with an appointment in the college you apply to; Gund Affiliates cannot be primary advisors.",
+      "Gund makes offers in March and April 2027, students accept in the same period, and the fellowship starts in the fall 2027 semester.",
+    ],
+    selection: [
+      "Applications are reviewed on five criteria: academic qualifications, research experience, clearly articulated research interests, a research focus on interconnected environmental problems and integrated solutions, and commitment and contributions to diversity and inclusiveness. Applicants who already hold a master’s are preferred (but those without one may apply), and applicants who previously studied at UVM are less preferred.",
+    ],
+    tips: [
+      "Contact Gund Faculty Fellows yourself before applying: Gund does not match students with advisors, and a Gund Affiliate cannot serve as your primary advisor.",
+      "Mention in your Graduate College statement of purpose that you are also applying for the Gund Institute PhD Research Assistantship.",
+      "Name the exact PhD degree you want in your Gund statement of interest and describe your first conversations with potential advisors.",
+      "Do not forget the separate InfoReady application: the Graduate College application alone does not enter you for the fellowship.",
+      "Only applicants who have not yet started a PhD are eligible; low-residency students may apply but their funding package may differ.",
+    ],
+  },
+"nyu-abu-dhabi-need-based-financial-aid-for-undergraduates-class-entering-2027": {
+    process: [
+      "Aid is requested through the College Board CSS Profile using NYU school code 2785; without the code NYU cannot see your application. If your parents are divorced, separated or unmarried, each parent submits a separate CSS Profile by the same deadline, or you submit a Noncustodial Parent Waiver Request to ncpwaiver@nyu.edu with supporting documents.",
+      "If more financial documents are needed, the Office of Financial Aid emails you and you upload them through the College Board’s IDOC service by the date in that email. Documents must be in English (or translated) and figures converted to US dollars.",
+    ],
+    tips: [
+      "Use NYU code 2785 on the CSS Profile; otherwise NYU will not know you applied for institutional aid.",
+      "Failing to submit the CSS Profile or noncustodial parent waiver to NYU makes you ineligible for institutional aid for your whole time at NYUAD.",
+      "Save your CSS Profile username and password (the Office of Financial Aid cannot retrieve them) and keep a copy of the application and every supporting document for later verification.",
+      "If the fee is a hardship, request a fee payment code after applying for admission and activating your NYU Applicant Portal; codes are limited and first come, first served.",
+    ],
+  },
+"imprs-on-interdisciplinary-plant-biology-7-fully-funded-phd-positions-2027-mpi-for-plant-breeding-research-cologne": {
+    aboutOrg: [
+      "The International Max Planck Research School on Interdisciplinary Plant Biology is a joint programme of the Max Planck Institute for Plant Breeding Research (MPIPZ) and the University of Cologne, Germany. Doctoral researchers are supervised by an advisory committee, receive training in professional skills and are supported in presenting their research. All training is in English.",
+      "More than 30 research groups take part, working on topics such as reproductive development, organ geometry and growth, innate immunity and the effects of microbiomes on plant performance, with methods from genetics and genomics to structural biochemistry, advanced imaging and computational modelling.",
+    ],
+    process: [
+      "Apply online at gradschool.mpipz.mpg.de by 5 January 2027. Shortlisted applicants are invited to interviews from 15 to 19 March 2027, and selected applicants start between summer 2027 and 1 October 2027.",
+      "Positions are funded for three years with a possible extension, on a Max Planck Society doctoral contract paid on the TVöD 13 scale at 65%.",
+    ],
+    tips: [
+      "Browse the project list at www.mpipz.mpg.de/imprs/proposals before applying, to see the host groups and match your interests.",
+      "The call does not list the required documents, so check the application portal at gradschool.mpipz.mpg.de for the exact upload list.",
+      "Keep 15 to 19 March 2027 free for interviews.",
+      "Send questions to the IMPRS coordinator, Dr. Monika Schlosser, at gradschool@mpipz.mpg.de.",
+    ],
+  },
+"sussex-ai-phd-studentships-2027-university-of-sussex": {
+    eligibility: [
+      "Open to UK and overseas applicants; fees are waived at either the UK or the International rate",
+      "You normally need an upper second-class (2:1) undergraduate honours degree or equivalent in a related field",
+      "You must explain clearly how your skills and achievements so far suit your proposed project",
+    ],
+    documents: [
+      "Application for the full-time PhD programme starting September 2027 (the studentship cannot be applied for directly)",
+      "Two academic referees (references may still be pending when you submit)",
+      "Nominated supervisor(s) and the correct PhD subject in the Academic Interests section",
+    ],
+    about: [
+      "Sussex AI is the University of Sussex’s hub for artificial intelligence and data science, and it offers up to 3 postgraduate research studentships for September 2027. Proposals are welcome on theoretical challenges in AI and data science, methodological developments that enable new applications, and complex problems that need interdisciplinary research across traditional boundaries.",
+      "Each studentship lasts 3.5 years and pays a tax-free stipend of £21,805 a year at the standard rate, waives fees at the UK or International rate, and adds a one-off £2,000 Research and Training Support Grant. A list of suggested projects and supervisors is published, but it is not exhaustive and you do not have to choose from it.",
+      "The deadline is 5 January 2027 at 23:59 GMT, with interviews in February 2027 and a September 2027 start.",
+    ],
+    howToApply: [
+      "Apply for the full-time PhD programme starting September 2027 through the University of Sussex application portal; you cannot apply for the studentship itself.",
+      "Choose the correct PhD subject and nominate your supervisor(s); errors here may delay processing.",
+      "In the Finance Information section, say you have applied or will apply for funding, enter the award title as given in the application guidance (“Sussex AI Studentship”), enter the month after the interview period as the expected decision date, and copy the funding amount from the “What you get” section.",
+      "Add two academic referees; references can still be pending at submission.",
+      "Submit by 5 January 2027, 23:59 GMT, and keep February 2027 free for interviews.",
+    ],
+    benefits: [
+      "Stipend of £21,805 a year (standard rate, tax-free) for 3.5 years",
+      "Tuition fees waived at UK or International rate",
+      "One-off £2,000 Research and Training Support Grant",
+    ],
+    aboutOrg: [
+      "Sussex AI is the University of Sussex’s hub for artificial intelligence and data science, with a broad, multidisciplinary focus. The university welcomes applicants from all backgrounds and encourages candidates from underrepresented groups.",
+    ],
+    process: [
+      "You apply for the PhD through the university portal, naming the studentship in the Finance Information section. Applications close on 5 January 2027 and interviews are held in February 2027. The PhD starts in September 2027.",
+    ],
+    tips: [
+      "Apply for the PhD, not the studentship: the studentship is not a separate application.",
+      "Check the award title in the Finance Information section: the guidance gives “Sussex AI Studentship”, which differs slightly from the advertised title.",
+      "Read the university’s step-by-step PhD application guide before starting, and pick the right PhD subject and supervisor to avoid delays.",
+      "Contact the relevant supervisor for questions on eligibility or your proposal; use fosem-pgr@sussex.ac.uk for general application help and phd.applicants@sussex.ac.uk for portal problems.",
+    ],
+  },
+"codas-erasmus-mundus-joint-master-in-communications-engineering-and-data-science-2027-29": {
+    eligibility: [
+      "A bachelor’s degree equivalent to 180 ECTS or three years of full-time study, qualifying you for master’s study in the awarding country, from a recognised and accredited institution",
+      "A master’s degree cannot be the basis of your application (exceptions for long-cycle degrees awarded without a bachelor’s)",
+      "A bachelor’s in communications engineering, computer science, electrical engineering (communications major) or software engineering is required",
+      "No nationality or residence restrictions",
+      "If your degree is incomplete you must graduate by 31 July 2027",
+      "Proof of English: IELTS Academic 6.5 (writing 6.0), PTE Academic 62 (writing 54), Cambridge C1/C2 or TOEFL iBT, unless exempt; tests taken on or after 1 December 2024",
+    ],
+    documents: [
+      "Online application form (Opintopolku), submitted between 1 December 2026 and 5 January 2027",
+      "Scanned colour copy of your bachelor’s degree certificate (not needed if your degree is incomplete)",
+      "Scanned colour copy of your official transcript showing the standard study period, total credits and grading system",
+      "Official English translations of the degree and transcript if they are not in English",
+      "Passport personal information page or government photo ID showing citizenship (not a driver’s licence)",
+      "Proof of English proficiency, sent directly to Aalto University by the test provider by 12 January 2027",
+      "Motivation video of at most 1 minute (max 100 MB), submitted as a link",
+      "Motivation letter of at most 500 words, written in the online form",
+      "Curriculum vitae",
+      "Links to official course descriptions for relevant courses",
+      "If your degree is incomplete: a list of planned courses",
+      "Optional: recommendation letter(s), work certificates, publications and other transcripts",
+    ],
+    about: [
+      "CoDaS is an Erasmus Mundus joint master’s programme in communications engineering and data science run by five universities: Aalto University, Grenoble INP-UGA, Técnico Lisboa, TU Braunschweig and UPC BarcelonaTech. Each student has a Home University for year 1 and a Host University for year 2, both assigned during admission.",
+      "Applications are open to students of any nationality with a relevant bachelor’s degree. A one-minute motivation video is mandatory, and applications with a missing or inaccessible video link are rejected. You list your preferred universities, but preferences do not affect admission or scholarship decisions.",
+      "The application form closes on 5 January 2027 at 15:00 (GMT+2), and all documents must be uploaded by 12 January 2027. Results are published at the end of March 2027.",
+    ],
+    howToApply: [
+      "Submit the online form on Opintopolku between 1 December 2026 (9:00 GMT+2) and 5 January 2027 (15:00 GMT+2). Drafts cannot be saved, only one application is allowed and deadlines are not extended.",
+      "Upload all documents, including the motivation video link, reference letters and language test results, by 12 January 2027, 15:00 (GMT+2).",
+      "Write your motivation letter (max 500 words, English) directly in the form: say why you apply, why you are a good candidate, and which partner universities you want and why.",
+      "Order your English test so the score reaches Aalto University directly from the test provider by 12 January 2027; claim a consortium-university exemption (CEFR B2) by 5 January 2027.",
+      "Keep your video link accessible to the admission office until the end of March 2027.",
+      "Accept an offer with a scholarship within 13 days of results, or by 31 May 2027 for an offer without one. Certified documents must reach Aalto by 13 August 2027.",
+    ],
+    aboutOrg: [
+      "CoDaS is delivered by a consortium of five universities: Aalto University (Finland), Grenoble INP-UGA (France), Técnico Lisboa (Portugal), TU Braunschweig (Germany) and UPC BarcelonaTech (Spain). Admission is coordinated through Aalto University’s School of Electrical Engineering; contact codas@aalto.fi.",
+    ],
+    process: [
+      "Applications are first checked for general eligibility and incomplete ones are rejected. Complete applications are then ranked, with previous studies and academic performance assessed first. There is no minimum quota, and not every eligible applicant is admitted.",
+      "Results are published at the end of March 2027 by email. Admission is conditional until certified documents are received and matched with your uploads. A written rectification request on an admission procedure error can be made within 14 days of results; scholarship decisions cannot be appealed.",
+    ],
+    selection: [
+      "Applicants are assessed on relevance of previous studies (mathematics, algorithms, software engineering, operating systems, networks, communications and wireless systems), academic performance (GPA and key course grades), the recognition and quality of the awarding institution, suitability (motivation and commitment to two years of full-time study at two partner universities) and other competence such as work experience, publications and recommendation letters.",
+    ],
+    tips: [
+      "The video is mandatory: use an unlisted or private link with the password if set, keep it under 1 minute and 100 MB, and keep it viewable until the end of March 2027.",
+      "Duolingo and EF SET are not accepted, and English scores must come directly from the test provider to Aalto by 12 January 2027.",
+      "Check the course requirements for your target universities: for example TU Braunschweig expects 60 ECTS in core computer science subjects, and UPC expects wireless communications and computer networks coursework.",
+      "Group related pages into one PDF per document rather than uploading one file per page.",
+      "The TOEFL iBT minimums shown for tests after 21 January 2026 look unusual, so confirm with the admission office before booking.",
+    ],
+  },
+
 },
 ]
 export const batch = {}

@@ -152,6 +152,7 @@ export const directLinks = {
  * discontinued, or no official page at all) — taken off the site.
  */
 export const retiredSlugs = new Set([
+  'nyu-abu-dhabi-need-based-financial-aid-for-undergraduates-class-entering-2027', // official page gives CSS Profile dates 10 Jan / 1 Feb, not the listed 5 Jan; no matching closing date
   'youth-diplomacy-convention-2027-funded-seats-brussels', // official page shows no closing date (countdown only) and charges a processing fee
   'karsh-international-scholars-program-at-duke-university-first-year-entry-fall-2027', // official page gives no closing date; no separate application
   '81st-college-photographer-of-the-year', // CPOY81 entry window closed; judging finished 24 Oct 2026
