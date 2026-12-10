@@ -1,4 +1,4 @@
-# Daily run (last run of the day, 23:00 UTC)
+# Daily run (last run of the day, 04:00 UTC = 05:00 Cameroon time)
 
 Read `routines/listing-rules.md` first and follow it.
 

@@ -1,6 +1,6 @@
-# Subject search run (evening, before the daily run)
+# Subject search run (early morning, 02:00 and 03:00 UTC, before the daily run)
 
-Read `routines/listing-rules.md` first and follow it. There are two subject runs a night, **A** and
+Read `routines/listing-rules.md` first and follow it. There are two subject runs a morning, **A** and
 **B**. The routine's prompt says which one this is. Find tonight's fields in the rotation below, using
 the UTC weekday from `date -u +%A`, and stay on them. A separate daily run covers everything else.
 
