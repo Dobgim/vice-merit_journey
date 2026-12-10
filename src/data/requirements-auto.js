@@ -14760,6 +14760,126 @@ const backfill2026Dec10 = {
   ],
 },
 
+"ki-global-master-s-scholarships-2027-karolinska-institutet-fee-paying-students": {
+  about: [
+    "The KI Global Master’s Scholarships cover tuition fees only, for fee-paying students admitted to a Karolinska Institutet master’s programme; living costs, accommodation and travel are your responsibility. The joint programmes in Molecular Techniques in Life Science and in Biostatistics and Data Science are not eligible.",
+    "Applications run from 8 to 24 February 2027, results are published on 26 April and the acceptance deadline is 30 April 2027. In 2026, 1,002 people applied and 12 were awarded.",
+  ],
+  howToApply: [
+    "Apply to a KI master’s programme through universityadmissions.se, ranking a KI programme as your first choice.",
+    "Apply separately to KI for the scholarship between 8 and 24 February 2027; only admitted students are considered.",
+    "Wait for the results on 26 April 2027, announced by email and on the page.",
+    "Accept the offer by 30 April 2027 using the form in the email.",
+  ],
+  aboutOrg: [
+    "Karolinska Institutet is a medical university in Stockholm. Questions go to Fredrik Hedman at tuitionfees@ki.se.",
+  ],
+  process: [
+    "Academic staff rate applicants’ KI CV forms and the top-rated applicant in each programme receives the scholarship; ties are decided by lottery. If an awardee declines, the offer goes to the next-best applicant.",
+  ],
+  tips: [
+    "You must pay tuition fees throughout your studies.",
+    "You remain eligible if you are admitted to a lower-ranked KI option.",
+  ],
+},
+
+"dalhousie-university-general-entrance-award-2027-28": {
+  about: [
+    "The Dalhousie General Entrance Award is part of Dalhousie’s entrance awards, which range from about $1,000 to $80,000 with over 2,000 available each year; some are one-time and others renew for up to four years. Domestic and international students applying directly from high school (or mature students with no transferable study) for a fall start are eligible, typically with an 80% average or 26 predicted IB points.",
+    "The application opens on 1 October 2026 and closes on 15 February 2027, and notifications are sent in the spring.",
+  ],
+  documents: [
+    "Undergraduate programme application (with the $70 CAD fee if you are not yet accepted)",
+    "General Entrance Award application in the portal",
+    "Official first-semester transcript, or your OUAC or Nova Scotia Student ID number, sent by your school to admissions.documents@dal.ca",
+    "Any financial or disability documents, uploaded in the application",
+  ],
+  howToApply: [
+    "Apply to a Dalhousie undergraduate programme through the application portal.",
+    "Complete the General Entrance Award application in the portal by 15 February 2027.",
+    "Have your school send your official first-semester transcript to admissions.documents@dal.ca.",
+    "Accept your award by accepting your admission offer and paying the admission deposit.",
+  ],
+  aboutOrg: [
+    "Dalhousie University is a university in Halifax, Nova Scotia, Canada.",
+  ],
+  selection: [
+    "Awards consider academic achievement, leadership and initiative, extracurricular involvement, community service, financial need and cultural identity, assessed individually using Grade 12 first-semester final grades.",
+  ],
+  tips: [
+    "No reference letters, résumé or SAT/ACT/IELTS scores are required.",
+    "Transfer students are generally not eligible.",
+    "Awards are paid in two equal instalments, mid-August and mid-December, to full-time registered students.",
+  ],
+},
+
+"intermaths-erasmus-mundus-joint-master-scholarship-2027-29-mathematics": {
+  about: [
+    "InterMaths is an Erasmus Mundus Joint Master in mathematics with 18 EMJM scholarships of €1,400 a month, at least 3 reserved for candidates from listed targeted regions. EMJM holders have tuition and mandatory costs waived but cover living expenses, and full insurance is included.",
+    "The online form opened on 6 November 2026 and the deadline is 1 pm CET on 17 February 2027, which is also the scholarship deadline. Referee letters are due by 3 March 2027 and results on 30 April 2027.",
+    "The programme is open to any nationality with a bachelor’s degree (or 180 ECTS) in mathematics, applied mathematics, physics, engineering or a closely related field.",
+  ],
+  documents: [
+    "ID-size photo",
+    "Detailed CV (Europass preferred)",
+    "Passport or national ID card",
+    "English certificate or Medium of Instruction proof",
+    "Transcript of records",
+    "Course description using the official template",
+    "Two academic reference letters, submitted by referees through the online system",
+    "Motivation letter, no more than one page",
+    "Official English translations of non-English documents",
+  ],
+  howToApply: [
+    "Register on the PICA platform and confirm your email.",
+    "Complete the application form and upload the documents as PDFs.",
+    "Verify your data, sign (a handwritten signature is recommended), upload the signed PDF and submit.",
+    "Send the reference invitations through the platform; referee letters are due by 3 March 2027, 1 pm CET.",
+    "Submit fully before 1 pm CET on 17 February 2027 to be considered for scholarships.",
+  ],
+  aboutOrg: [
+    "InterMaths is run by a consortium of universities, including the University of L’Aquila, which may offer a travel and installation contribution of around €3,000.",
+  ],
+  process: [
+    "A single ranking list covers all programmes in the network, with a preliminary list usually published by the end of April; appeals go to the Evaluation Committee by email. Consortium scholarships either waive costs fully (minus a €344 deposit) or reduce them to €3,000 in total.",
+  ],
+  selection: [
+    "Criteria are academic record and institution quality, CV and professional experience, English proficiency, the motivation letter and recommendation letters; ties are resolved by gender balance, then geographic balance.",
+  ],
+  tips: [
+    "English must be at least CEFR B2 and certificates no more than 4 years old; native speakers can self-declare.",
+    "You can apply before graduating but must hold the degree by 15 August to enrol.",
+    "A €344 non-refundable deposit is due within 30 days of selection; full participation costs are €18,000 over two years without a scholarship.",
+  ],
+},
+
+"caltech-summer-undergraduate-research-fellowships-surf-2027": {
+  about: [
+    "Caltech’s Summer Undergraduate Research Fellowships (SURF) fund undergraduates to do a summer research project with a Caltech faculty mentor. Awards depend on the strength of the application and available funding.",
+    "Applications and recommendations are due on 22 February 2027 and awards are announced on 1 April. Eligibility, including for international students, is on the separate Eligibility page.",
+  ],
+  documents: [
+    "Online application in SFP Online",
+    "Research proposal uploaded to the application",
+    "Unofficial transcript (visiting, non-Caltech applicants only)",
+    "Two recommendation letters, at least one from a faculty member",
+    "Mentor evaluation, submitted separately by the mentor",
+  ],
+  howToApply: [
+    "Get a Caltech faculty mentor’s approval first; the mentor must agree to support your application, help develop the project and contribute financially to the award.",
+    "Enter your recommenders’ contact details in SFP Online so they can submit letters by the deadline.",
+    "Submit the application and research proposal by 22 February 2027.",
+    "SFP contacts your mentor for a confidential evaluation; check your email for the decision on or after 1 April.",
+  ],
+  aboutOrg: [
+    "The Student-Faculty Programs (SFP) office at Caltech runs SURF.",
+  ],
+  tips: [
+    "The mentor should submit the evaluation, not a recommendation letter.",
+    "Check the Eligibility page for international applicants before applying.",
+  ],
+},
+
 }
 
 for (const [slug, extra] of Object.entries(backfill2026Dec09)) {
