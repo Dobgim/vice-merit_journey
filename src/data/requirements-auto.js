@@ -13512,6 +13512,209 @@ const backfill2026Dec10 = {
   ],
 },
 
+"ku-leuven-scholarship-for-africa-2027-28": {
+  aboutOrg: [
+    "KU Leuven is Belgium’s largest university, and its scholarships are listed on its central scholarships site. The Master Mind scholarship is funded by the Flemish Ministry of Education and Training.",
+  ],
+  process: [
+    "Applications opened on 15 October 2026 and close on 15 January 2027 at 23:59 CET. You submit a complete application for an eligible master’s programme with the KU Leuven Scholarships & Master Mind Candidacy Form as an annex, and register your scholarship candidacy through the online tool before the deadline. If you are nominated you are told by 10 March 2027 and must submit a one-minute motivational video by 16 March 2027. Results are posted at the end of March; only selected candidates are contacted and no individual feedback is given. One scholarship is available.",
+  ],
+  selection: [
+    "Academic performance and awards, motivation, relevant experience, leadership, commitment and an overall top applicant profile.",
+  ],
+  tips: [
+    "The award is €4,000 for the full programme plus a full tuition fee waiver (you pay only a €140 annual administration fee), and you must be a national of an eligible African country living there when you apply.",
+    "One application is considered for the Inspiring the Outstanding, Master Mind and, depending on nationality, the ASEAN, Africa and Central and South America scholarships; they cannot be applied for separately.",
+    "Your previous degree must be from an institution outside Flanders, and you cannot be currently enrolled at a Flemish higher education institution.",
+    "The scholarship cannot be combined with other full scholarships from KU Leuven, the Belgian governments or the European Commission; bridging and distance-learning programmes are excluded.",
+    "Non-native English speakers must show English proficiency; the test must be taken before 15 January but results can be added later.",
+  ],
+},
+
+"ku-leuven-master-mind-scholarship-2027-28": {
+  aboutOrg: [
+    "KU Leuven is Belgium’s largest university, and its scholarships are listed on its central scholarships site. The Master Mind scholarship is funded by the Flemish Ministry of Education and Training.",
+  ],
+  process: [
+    "Applications opened on 15 October 2026 and close on 15 January 2027 at 23:59 CET. You submit a complete application for an eligible master’s programme with the KU Leuven Scholarships & Master Mind Candidacy Form as an annex, and register your scholarship candidacy through the online tool before the deadline. If you are nominated you are told by 10 March 2027 and must submit a one-minute motivational video by 16 March 2027. Results are posted at the end of March; only selected candidates are contacted and no individual feedback is given. Three places are available, and the page notes the information is preliminary until January 2027.",
+  ],
+  selection: [
+    "Academic performance and awards, motivation, relevant experience, leadership, commitment and an overall top applicant profile.",
+  ],
+  tips: [
+    "The award is €10,750 for the full programme plus tuition of about €1,200 a year (EEA tariff), open to all nationalities.",
+    "One application is considered for the Inspiring the Outstanding, Master Mind and, depending on nationality, the ASEAN, Africa and Central and South America scholarships; they cannot be applied for separately.",
+    "Your previous degree must be from an institution outside Flanders, and you cannot be currently enrolled at a Flemish higher education institution.",
+    "The scholarship cannot be combined with other full scholarships from KU Leuven, the Belgian governments or the European Commission; bridging and distance-learning programmes are excluded.",
+    "Non-native English speakers must show English proficiency; the test must be taken before 15 January but results can be added later.",
+  ],
+},
+
+"ku-leuven-inspiring-the-outstanding-scholarship-2027-28": {
+  aboutOrg: [
+    "KU Leuven is Belgium’s largest university, and its scholarships are listed on its central scholarships site. The Master Mind scholarship is funded by the Flemish Ministry of Education and Training.",
+  ],
+  process: [
+    "Applications opened on 15 October 2026 and close on 15 January 2027 at 23:59 CET. You submit a complete application for an eligible master’s programme with the KU Leuven Scholarships & Master Mind Candidacy Form as an annex, and register your scholarship candidacy through the online tool before the deadline. If you are nominated you are told by 10 March 2027 and must submit a one-minute motivational video by 16 March 2027. Results are posted at the end of March; only selected candidates are contacted and no individual feedback is given. Only one scholarship is available.",
+  ],
+  selection: [
+    "Academic performance and awards, motivation, relevant experience, leadership, commitment and an overall top applicant profile.",
+  ],
+  tips: [
+    "The award is a full tuition fee waiver (about €140 annual administration fee) plus an allowance of €13,200 per academic year for up to two years, open to all nationalities.",
+    "One application is considered for the Inspiring the Outstanding, Master Mind and, depending on nationality, the ASEAN, Africa and Central and South America scholarships; they cannot be applied for separately.",
+    "Your previous degree must be from an institution outside Flanders, and you cannot be currently enrolled at a Flemish higher education institution.",
+    "The scholarship cannot be combined with other full scholarships from KU Leuven, the Belgian governments or the European Commission; bridging and distance-learning programmes are excluded.",
+    "Non-native English speakers must show English proficiency; the test must be taken before 15 January but results can be added later.",
+  ],
+},
+
+"ku-leuven-asean-scholarship-2027-28": {
+  aboutOrg: [
+    "KU Leuven is Belgium’s largest university, and its scholarships are listed on its central scholarships site. The Master Mind scholarship is funded by the Flemish Ministry of Education and Training.",
+  ],
+  process: [
+    "Applications opened on 15 October 2026 and close on 15 January 2027 at 23:59 CET. You submit a complete application for an eligible master’s programme with the KU Leuven Scholarships & Master Mind Candidacy Form as an annex, and register your scholarship candidacy through the online tool before the deadline. If you are nominated you are told by 10 March 2027 and must submit a one-minute motivational video by 16 March 2027. Results are posted at the end of March; only selected candidates are contacted and no individual feedback is given. One scholarship is available.",
+  ],
+  selection: [
+    "Academic performance and awards, motivation, relevant experience, leadership, commitment and an overall top applicant profile.",
+  ],
+  tips: [
+    "The award is a full tuition fee waiver plus €4,000, for nationals of Brunei, Cambodia, East Timor, Indonesia, Laos, Malaysia, Myanmar, the Philippines, Singapore, Thailand or Vietnam who live there when applying.",
+    "One application is considered for the Inspiring the Outstanding, Master Mind and, depending on nationality, the ASEAN, Africa and Central and South America scholarships; they cannot be applied for separately.",
+    "Your previous degree must be from an institution outside Flanders, and you cannot be currently enrolled at a Flemish higher education institution.",
+    "The scholarship cannot be combined with other full scholarships from KU Leuven, the Belgian governments or the European Commission; bridging and distance-learning programmes are excluded.",
+    "Non-native English speakers must show English proficiency; the test must be taken before 15 January but results can be added later.",
+  ],
+},
+
+"kth-scholarship-2027-master-s-tuition-fee-waiver": {
+  aboutOrg: [
+    "KTH Royal Institute of Technology in Stockholm awards the KTH Scholarship to fee-paying master’s applicants; admissions run through universityadmissions.se.",
+  ],
+  process: [
+    "Apply to a KTH master’s programme through universityadmissions.se first. The scholarship window opens on 1 December 2026 and closes on 15 January 2027; documents for universityadmissions.se are due by 1 February, and results are announced on 1 April 2027. You submit the scholarship form on the KTH page and no extra documents are needed, because evaluation uses your admissions documents. The scholarship covers full tuition for the first and second year if first-year results are satisfactory, and does not cover living costs.",
+  ],
+  selection: [
+    "Selection is based primarily on academic excellence, assessed alongside admissions: grades, ranking of the bachelor’s institution, research, publications, work or teaching experience, competition awards, extracurricular activities and motivation related to the Sustainable Development Goals. For 2026, 65 of 718 admitted applicants (9%) were nominated.",
+  ],
+  tips: [
+    "The KTH programme must be your first priority and you must have paid the application fee; scholarships are not available for second to fourth priority choices.",
+    "You must describe how you intend to contribute to sustainable development with a KTH master’s degree.",
+    "Joint Erasmus+ and EIT programmes and Computer Simulations for Science and Engineering are not eligible, though some may qualify for the KTH Joint Programme Scholarship.",
+  ],
+},
+
+"uppsala-university-global-scholarship-2027-master-s": {
+  aboutOrg: [
+    "Uppsala University in Sweden awards the Global Scholarship to international master’s applicants. Questions go to tuitiongrants@uu.se.",
+  ],
+  process: [
+    "You apply to the master’s programme through University Admissions before its deadline, with the application fee paid and complete documents received. The scholarship application period runs from 16 January to 1 February 2027. The scholarship pays the full tuition fee but not living expenses. It is highly competitive, with about 2% of applicants awarded.",
+  ],
+  selection: [
+    "The page describes selection in terms of academic talent and interest in an educational environment.",
+  ],
+  tips: [
+    "You must be a citizen of a country outside the EU/EEA and Switzerland.",
+    "The master’s programme must be your first priority of the four you rank at University Admissions.",
+    "Students admitted to certain programmes, such as IMIM and NOHA, are not eligible for Uppsala University scholarships; check the full list on the page.",
+  ],
+},
+
+"sciences-po-emile-boutmy-scholarship-2027-undergraduate-entry": {
+  aboutOrg: [
+    "Sciences Po is a French university in Paris specialising in social sciences. The Émile Boutmy Scholarship is awarded within the admissions review; questions go to the Student Services Centre.",
+  ],
+  process: [
+    "Foreign secondary school applicants indicate the scholarship request in the “Financial information” section of the Sciences Po application by 13 January 2027, with results in April. French secondary school applicants complete the Admission Office’s online form after Parcoursup validation, by 1 April 2027. Applications are not accepted after the deadline and only complete files are considered.",
+  ],
+  selection: [
+    "The scholarship is awarded on merit and fit with the programme’s profile, assessed only within the admissions review.",
+  ],
+  tips: [
+    "The award is a total tuition exemption or a €9,500 reduction, kept during the third-year year abroad.",
+    "You must be a first-time Sciences Po applicant and a non-EU citizen whose household does not file taxes in the EU; Swiss and Norwegian applicants, dual citizens with EU citizenship, and exchange students are excluded.",
+    "It cannot be combined with other Sciences Po or partner scholarships, but can be combined with external ones such as Eiffel.",
+    "Deferring admission or not validating the academic year forfeits the scholarship.",
+  ],
+},
+
+"hertie-school-human-rights-scholarship-master-of-international-affairs-berlin": {
+  aboutOrg: [
+    "The Hertie School in Berlin awards this full scholarship for its Master of International Affairs (MIA). Questions go to Ana Pérez at the Student Funding Office (studentfunding@hertie-school.org).",
+  ],
+  process: [
+    "You first submit a standard MIA application by the relevant deadline (Early Bird 1 December, or priority deadlines of 15 January for non-EU/EEA and 15 February for EU/EEA applicants). After you are admitted, you have two weeks from the admission offer to complete the Funding Application, including a one-page personal statement. Shortlisted candidates are interviewed by a faculty member.",
+  ],
+  tips: [
+    "At least two awards of €39,500 each are made, open to all nationalities, for students interested in protecting human rights within global governance and politics.",
+    "You must be admitted to the MIA before applying for scholarship funding, and may apply for only one full scholarship per year.",
+    "Your one-page statement should explain your interest in human rights and how the Hertie School could support it.",
+    "Recipients are also eligible for the TSH Talent Foundation Changemaker Scholarship.",
+  ],
+},
+
+"mipdal-erasmus-mundus-joint-master-in-intellectual-property-and-data-law-2027-28": {
+  aboutOrg: [
+    "MIPDaL is an Erasmus Mundus Joint Master in intellectual property and data law, delivered by a consortium that includes Queen Mary University of London and the University of Exeter.",
+  ],
+  process: [
+    "The application period opened on 1 October 2026. Scholarship applicants and early birds apply by 15 January 2027 and need a complete application to be eligible; everyone else applies by 15 March 2027, with late applications until 15 June 2027. Incomplete applications at the deadline are not forwarded for evaluation. Up to 60 Erasmus Mundus scholarships are available over five years (about 12 a year), covering tuition and monthly living costs.",
+  ],
+  selection: [
+    "Applications are scored out of 100: academic degree and grade 40, relevant coursework 10, motivation and fit 20, extracurricular and academic engagement 5, professional experience 10, international, intercultural and language profile 10, and references 5. Scholarships also follow geographic balance, with no more than 10% of holders from any one country across five cohorts.",
+  ],
+  howToApply: [
+    "Check you hold a law degree of at least 240 ECTS, or a law-related degree with at least 50% law courses (final-year students may apply conditionally if 80% of credits are proven).",
+    "Prepare your CV (Europass recommended), ID copy, degree certificates, certified transcript with official English translation, language certificate and Statement of Purpose using the official templates.",
+    "Get an academic reference letter (or a professional one if you have been out of university for at least three years).",
+    "Upload everything in the application portal by 15 January 2027 if you want to be considered for a scholarship.",
+  ],
+  tips: [
+    "Competition is intense: there were 541 scholarship applications for 2026/27, and successful applicants usually have a First Class degree and C1 English.",
+    "Your two countries of study must differ from your country of residence at enrolment.",
+    "Scholarships are more available for European partner pathways than UK pathways because of the differing fee structures.",
+    "Do not upload handwritten letters or secondary school certificates.",
+  ],
+},
+
+"digital-humanism-fellowship-2027-28-iwm-vienna-eur-3-400-a-month": {
+  aboutOrg: [
+    "The Institute for Human Sciences (IWM) in Vienna runs the fellowship, funded by Austria’s Federal Ministry of Innovation, Mobility and Infrastructure and Poland’s Ministry of Science and Higher Education. The coordinator is Kasper Nowak.",
+  ],
+  process: [
+    "Submit the application through the online form only, as one combined PDF with Latin-character filenames, by 14 January 2027, 23:59 CEST; email submissions are not considered. An expert jury awards four fellowships, seeks gender balance and reserves one for a Polish citizen. Decisions are emailed by 30 April 2027, and the jury gives no public justification or individual feedback. The fellowship lasts three consecutive months between September 2027 and June 2028.",
+  ],
+  howToApply: [
+    "Choose one theme: AI and (geo)politics, AI and society, or AI and culture.",
+    "Prepare, all in English: a motivation letter, a project description (max 550 characters with spaces), a project proposal (max 7,500 characters with spaces) covering objectives, state of research, methods and work plan, and a CV with publications list.",
+    "Ask two referees to send recommendation letters directly before the deadline.",
+    "Submit the combined PDF in the online form by 14 January 2027.",
+  ],
+  tips: [
+    "The stipend is €3,400 a month for postdocs and €2,750 for current doctoral candidates, covering living, travel, accommodation, insurance and research costs.",
+    "Projects that merely apply digital tools to humanities research are excluded.",
+    "Previous fellows must wait three academic years before reapplying, and multiple applications in the same year are not allowed.",
+    "The call page gives the PhD reference date as 14 January 2023, which looks like a typo; confirm it with the coordinator.",
+  ],
+},
+
+"margaret-mcnamara-educational-grants-usa-canada": {
+  aboutOrg: [
+    "Margaret McNamara Educational Grants (MMEG) supports women from developing countries who study and then work to improve the lives of women and children. It runs separate programmes for the US and Canada, Trinity Washington University, South Africa, Latin America and France.",
+  ],
+  process: [
+    "For the US-Canada programme, applications are open from 15 September to 15 January at 11:59pm Eastern, with results in April. You apply through the online portal and must select the correct programme in the first question; if yours is not listed it may be closed. Finalists are interviewed in English. All documents on the Application Checklist are required, and incomplete applications are not considered.",
+  ],
+  tips: [
+    "You must be a self-identifying woman aged at least 25 at the deadline, a national of a country on the MMEG country eligibility list, and registered at an accredited in-person institution.",
+    "For US-Canada you must already be enrolled full-time with a valid student visa and not be a US or Canadian citizen, permanent resident or landed immigrant.",
+    "Essays must be your own work: applications using generative AI are disqualified.",
+    "Recipients are expected to work in or with a developing country to improve the lives of women and children.",
+  ],
+},
+
 }
 
 for (const [slug, extra] of Object.entries(backfill2026Dec09)) {
