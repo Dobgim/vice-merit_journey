@@ -13920,6 +13920,175 @@ const backfill2026Dec10 = {
   ],
 },
 
+"caine-prize-for-african-writing-2027": {
+  about: [
+    "The Caine Prize for African Writing rewards a short story by an African writer. Entries for 2027 must be fiction of 3,000 to 10,000 words, already published between 24 October 2023 and 24 October 2026, and submitted by a publisher rather than the author.",
+    "The writer must be over 18 and a national of an African country or have an African parent. Translations into English are eligible if published in English; self-published and unpublished work, and stories by deceased authors, are not.",
+    "The submission window opens on 23 November 2026 at 00:01 GMT and closes on 25 January 2027 at 12:00 GMT, and the shortlist is announced in August 2027.",
+  ],
+  documents: [
+    "A PDF of the story (for digital publications)",
+    "Proof of publication: a PDF showing the title, imprint and table of contents pages of the anthology, or a PDF linking to the online publication",
+    "An AI and plagiarism declaration signed by the publisher on submission (shortlisted authors also sign one)",
+  ],
+  howToApply: [
+    "Check the story is fiction of 3,000–10,000 words, published between 24 October 2023 and 24 October 2026, by an African writer over 18.",
+    "Ask the publisher to submit it; entries must come from a publisher (book publisher, journal, magazine or arts website), not the author, with the author’s consent.",
+    "The publisher fills in the Google Form linked on the submissions page and uploads the story PDF and proof of publication, with the signed AI and plagiarism declaration.",
+    "Submit before 12:00 GMT on 25 January 2027.",
+  ],
+  aboutOrg: [
+    "The Caine Prize is run by Africa 95, a registered charity in England and Wales (No. 1039039).",
+  ],
+  process: [
+    "Publishers submit stories through the online form between 23 November 2026 and 25 January 2027. A panel of judges selects a shortlist, announced in August 2027. Shortlisted authors must sign an AI and plagiarism declaration.",
+  ],
+  tips: [
+    "A publisher can submit several stories but only one per author, and a story can be entered only once even if it was not shortlisted.",
+    "AI-generated and AI-translated stories are not accepted.",
+    "The page links to info@caineprize.com while the text gives submissions@caineprize.com; confirm which address to use.",
+    "The page does not state the prize amount.",
+  ],
+},
+
+"icj-judicial-fellowship-programme-2027-28-international-court-of-justice-the-hague": {
+  about: [
+    "The ICJ Judicial Fellowship Programme places young lawyers at the International Court of Justice in The Hague for about ten months, from early September to June, with up to 16 participants selected each year.",
+    "Only universities can nominate candidates; the Court does not accept individual applications. Candidates must be 31 or younger at the start (unless special circumstances justify a waiver), have excellent legal study results and an interest in public international law, and have an excellent command of English or French.",
+    "From the 2027–2028 edition, sponsoring universities must pay each selected candidate at least €3,500 a month net, with health insurance and travel covered. The deadline is 5 February 2027 and decisions are expected by April 2027.",
+  ],
+  documents: [
+    "Official nomination letter from the university",
+    "ICJ personal history form",
+    "Letters of reference",
+    "Official academic records",
+    "Writing sample",
+    "Candidate profile summary table",
+  ],
+  howToApply: [
+    "Ask your university to nominate you; individual applications are not accepted.",
+    "The university completes the online pre-screening questionnaire and designates a focal point.",
+    "The focal point receives a confirmation email with instructions, the ICJ personal history form and the candidate profile summary table.",
+    "The focal point emails the six documents per candidate, in the order listed, by 5 February 2027.",
+    "The university informs selected candidates; decisions are expected by April 2027.",
+  ],
+  aboutOrg: [
+    "The International Court of Justice is the principal judicial organ of the United Nations, based in The Hague, and runs the fellowship in its Registry.",
+  ],
+  process: [
+    "The nominating university completes the pre-screening and submits the six documents per candidate. The Court seeks candidates of diverse nationalities and informs selected candidates through their nominating university.",
+  ],
+  tips: [
+    "A trust fund reserves awards for nationals of developing countries who graduated from a university in a developing country, nominated by a university there that cannot fund sponsorship.",
+    "Universities may nominate one or more candidates.",
+    "Send the documents in the stated order.",
+  ],
+},
+
+"jan-patocka-fellowship-2027-28-iwm-vienna-five-months": {
+  about: [
+    "The Jan Patočka Fellowship brings scholars in the humanities and social sciences to the Institute for Human Sciences (IWM) in Vienna for five consecutive months between September 2027 and June 2028.",
+    "Applicants must be enrolled in a doctoral programme or hold a PhD obtained no more than four years before the deadline (not before 10 February 2023). The stipend is €3,400 a month for postdocs and €2,750 for doctoral candidates, covering living, travel, insurance, accommodation and research costs.",
+    "The deadline is 10 February 2027 at 23:59 CET and applicants are notified by 30 April 2027.",
+  ],
+  documents: [
+    "Motivation letter (in English)",
+    "Project description (up to 550 characters with spaces)",
+    "Project proposal (up to 7,500 characters with spaces) covering objectives, state of research, methods and work plan",
+    "CV with publication list",
+    "Two recommendation letters, submitted directly by the recommenders before the deadline",
+  ],
+  howToApply: [
+    "Prepare the motivation letter, project description, project proposal and CV with publications, all in English.",
+    "Combine all attachments into a single PDF with Latin-character file names.",
+    "Submit through the online form only; email applications are not accepted.",
+    "Ask two recommenders to submit their letters directly before 10 February 2027, 23:59 CET.",
+  ],
+  aboutOrg: [
+    "The Institute for Human Sciences (IWM) in Vienna is a research institute for the humanities and social sciences. It provides fellows with office space, internet, research facilities, administrative services and lunch on workdays.",
+  ],
+  process: [
+    "A jury of experts selects finalists and applicants are notified by email by 30 April 2027. The jury does not justify decisions or give individual feedback. The programme coordinator is Kasper Nowak.",
+  ],
+  tips: [
+    "Only one fellowship application is allowed per academic year, and previous fellows must wait three academic years before reapplying.",
+    "Email applications are not accepted.",
+  ],
+},
+
+"hult-scholar-grant-2027-full-tuition-bachelor-of-business-administration": {
+  about: [
+    "The Hult Scholar Grant covers full tuition for the entire undergraduate programme and goes to up to 10% of each incoming class.",
+    "It is for students currently in their senior year of high school who show academic achievement, the Hult DNA of leadership, growth mindset and entrepreneurialism, and significant financial need.",
+    "Materials are due on 3 February 2027 at 11:59pm PST, with award notifications on 5 April 2027.",
+  ],
+  documents: [
+    "Standard Hult application",
+    "Hult Scholar Grant essay",
+    "Letter of recommendation",
+    "CSS (College Scholarship Service) Profile",
+  ],
+  howToApply: [
+    "Complete the standard Hult application and tell your enrolment advisor you intend to apply for the grant.",
+    "Write the Hult Scholar Grant essay and arrange a letter of recommendation and your CSS Profile.",
+    "Email all materials to your enrolment advisor by 11:59pm PST on 3 February 2027; late materials are not accepted.",
+    "Take part in the written assessment (4 February to 5 March) and, if you are a finalist, an interview (8 March to 1 April).",
+    "Notifications are sent on 5 April 2027.",
+  ],
+  aboutOrg: [
+    "Hult International Business School awards the grant to its Bachelor of Business Administration applicants. Questions go to hult.scholar.grant.admissions@hult.edu.",
+  ],
+  process: [
+    "After the 3 February deadline, a written assessment runs from 4 February to 5 March 2027, finalist interviews from 8 March to 1 April, and award notifications are sent on 5 April 2027.",
+  ],
+  selection: [
+    "The grant looks for academic achievement and the Hult DNA of leadership, growth mindset and entrepreneurialism, together with demonstrated significant financial need.",
+  ],
+  tips: [
+    "Applying for the grant does not automatically enter you into regular admissions; if you are not awarded you can ask to be reviewed for regular admissions and alternative scholarships.",
+    "You must be in the senior year of high school.",
+  ],
+},
+
+"the-liveability-challenge-2027-more-than-s-5-5-million-in-grants-and-investment-for-climate-and-urban-solutions": {
+  about: [
+    "The Liveability Challenge 2027 offers more than S$5.5 million in grant funding, investments and development opportunities for solutions that make cities in the tropics more liveable. The top solution in the Oceans theme receives S$1 million in grant funding.",
+    "The three themes are Decarbonisation, Cool Earth and Oceans. Past editions drew entries from more than 100 countries and the page lists no formal eligibility rules.",
+    "The About section says submissions close on 12 February 2027, while a banner says the deadline was extended to 18 February; check the submission portal.",
+  ],
+  aboutOrg: [
+    "The Liveability Challenge is presented by Temasek Foundation and organised by Eco-Business. It was established in 2018.",
+  ],
+  process: [
+    "You submit through the “Submit your solution” page. Solutions are shortlisted, finalists are selected, and finalists pitch live at the Grand Finale during Ecosperity Week 2027 in Singapore.",
+  ],
+  tips: [
+    "The page gives two closing dates (12 and 18 February 2027); confirm the current one on the submission portal.",
+    "The page does not state the judging criteria.",
+  ],
+},
+
+"idfa-bertha-fund-classic-2027-documentary-grants-of-up-to-25-000-for-filmmakers-from-the-global-south-and-eastern-europe": {
+  about: [
+    "The IDFA Bertha Fund Classic supports documentary filmmakers from Africa, Asia, Eastern Europe, Latin America, the Caribbean and Oceania. Project Development grants go up to €7,500 and Production & Post-production grants up to €25,000 per project.",
+    "The application must be entered by a director or producer from a country on the IBF Classic Country List, and the director must be from and currently living and working in a listed country.",
+    "Entries open in late December 2026 and the deadline is 10 February 2027. The page describes the Production & Post-production section as development support, which looks like a copy error, so confirm the scope on the IBF Classic page.",
+  ],
+  aboutOrg: [
+    "The IDFA Bertha Fund is part of IDFA, the International Documentary Film Festival Amsterdam, with investment from the Bertha Foundation. Granted filmmakers may receive consultancies, talent development and access to IDFA’s markets and training programmes.",
+  ],
+  process: [
+    "Entries open in late December 2026 and close on 10 February 2027. The page gives no step-by-step process; the IBF Classic page has more detail.",
+  ],
+  selection: [
+    "The Fund says it values bold artistic vision, innovation in form and exploration of new perspectives.",
+  ],
+  tips: [
+    "Check the IBF Classic Country List first: both the applicant’s and the director’s country must be on it.",
+    "Confirm on the IBF Classic page whether you are applying for development or production support.",
+  ],
+},
+
 }
 
 for (const [slug, extra] of Object.entries(backfill2026Dec09)) {
