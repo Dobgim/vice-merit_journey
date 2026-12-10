@@ -14425,6 +14425,94 @@ const backfill2026Dec10 = {
   ],
 },
 
+"jane-coffin-childs-fund-postdoctoral-fellowship-2027": {
+  about: [
+    "The Jane Coffin Childs Fund Postdoctoral Fellowship supports early postdoctoral researchers in biomedical science. The 2027 cycle closes on 1 February 2027 and applications are made at application.jccfund.org.",
+    "You may have no more than 12 months of postdoctoral experience at the deadline, with a first postdoc not started before 1 February 2026. A PhD must not have been conferred before 1 February 2025 (an MD before 1 February 2024); PhD candidates may apply if the degree is conferred before the fellowship starts and the lab start is before 1 July 2027.",
+    "The fund is open to citizens of any country, but awards for non-US citizens must go to US sponsoring institutions.",
+  ],
+  documents: [
+    "Application through the online portal, including a section addressing any training at the same institution or department as your graduate work",
+    "Commitment from a sponsoring laboratory and institution (needed before applying)",
+  ],
+  howToApply: [
+    "Secure a sponsoring laboratory and institution before you apply.",
+    "Check you meet the timing rules for your degree and postdoctoral experience.",
+    "Complete the application at application.jccfund.org before 1 February 2027.",
+    "For stipend, documents and selection details, see the Application and Fellowship Dates and Information or FAQ pages, or contact jccfund@yale.edu.",
+  ],
+  aboutOrg: [
+    "The Jane Coffin Childs Memorial Fund for Medical Research funds postdoctoral fellowships; contact jccfund@yale.edu.",
+  ],
+  tips: [
+    "Training at the institution of your PhD is not preferred, and proposals in the same lab where you earned your PhD will not be funded.",
+    "Positions that depend on receiving this fellowship are discouraged.",
+    "Applicants who have accepted another postdoctoral research fellowship are not eligible; a T32 may be held at application but not concurrently.",
+    "Labs are limited to one fellow per award year and two concurrently funded fellows across years.",
+  ],
+},
+
+"edinburgh-law-school-and-ewen-cameron-phd-studentships-2027-28": {
+  about: [
+    "The Edinburgh Law School offers two full PhD studentships for 2027–28, one funded by a bequest from alumnus Ewen Cameron. Each covers tuition fees and an annual stipend at UKRI rates (about £21,805), paid monthly for up to three years subject to progress.",
+    "UK and international students can apply in law, socio-legal studies, criminology and other law-related subjects, starting in September 2027 or January 2028. International students who need visa sponsorship cannot study part time.",
+    "The scholarship deadline is 2 February 2027 and outcomes are notified by the end of April 2027.",
+  ],
+  documents: [
+    "Application for admission to the PhD Law programme",
+    "Online scholarship form in EUCLID (available only after you submit the programme application)",
+    "References, which are considered in the assessment",
+    "Research proposal that closely fits the School’s research",
+  ],
+  howToApply: [
+    "Apply for admission to the PhD Law programme at least five working days before the scholarship deadline, because system checks can take several days.",
+    "Log in to MyEd with the University User Name and password issued after you apply.",
+    "Complete the online scholarship form in EUCLID by 2 February 2027.",
+    "Outcomes are notified by the end of April 2027; questions go to phd.law@ed.ac.uk.",
+  ],
+  aboutOrg: [
+    "The University of Edinburgh’s Law School runs the studentships.",
+  ],
+  selection: [
+    "Selection considers academic achievements, the research proposal, fit with the School’s research expertise and the strength of references; financial status and nationality are not considered.",
+  ],
+  tips: [
+    "Successful candidates usually exceed the minimum entry requirements, often with the highest classification in at least one degree.",
+    "The award cannot be held with another fully funded scholarship, but can be held with a partial one, reduced pro rata.",
+  ],
+},
+
+"ghent-university-bof-doctoral-scholarships-for-candidates-from-the-global-south-2027-call": {
+  about: [
+    "The Ghent University BOF Doctoral Scholarships for the Global South fund 15 PhD sandwich scholarships per year, split between Ghent University (24 months) and a partner university in the Global South (24 months). Ghent funds only its own part; co-funding is mandatory, and the partner institution must provide a full-time local scholarship or salary for 24 months.",
+    "Applications involve a Ghent supervisor, a partner-university supervisor and the candidate, who must be a national of a country on the selected Global South list and a degree student at Ghent. At the 1 October 2027 start, at least 36 months of doctoral research must remain.",
+    "The English application form is due by 9 February 2027 and results are published from 12 May 2027.",
+  ],
+  documents: [
+    "English application form, sent electronically to BOFapplication@ugent.be",
+    "Candidate advice form from the Ghent promoter",
+    "Ethics/biosafety advice form from the Ghent promoter",
+    "Exception form, if you need an exception to the mobility rules (by 15 January 2027)",
+  ],
+  howToApply: [
+    "Team up with a Ghent supervisor and a partner-university supervisor, and confirm the partner will fund 24 months locally.",
+    "Plan the mobility: a 3–12 month stay at Ghent at the start and end, with at least 24 months of locally funded research in the Global South between them; the first stay begins between 1 October 2027 and 28 February 2028.",
+    "Request any exception to these rules by 15 January 2027 by emailing the exception form to BOF@ugent.be.",
+    "Email the application form to BOFapplication@ugent.be by 9 February 2027, and make sure the Ghent promoter submits the advice forms before the deadline.",
+  ],
+  aboutOrg: [
+    "Ghent University’s Special Research Fund (BOF) runs the scholarships; questions go to BOF@ugent.be.",
+  ],
+  process: [
+    "Results are announced online from 12 May 2027 and non-selected applicants receive feedback within 6 weeks of publication. A final scientific report is due within three months after the grant ends. The Ghent promoter receives €310 per month of research in Ghent plus an €8,000 travel budget.",
+  ],
+  tips: [
+    "Exchange students at Ghent cannot apply.",
+    "A Ghent supervisor may support at most two candidates, who must be of different genders.",
+    "Topics relevant to the South–North context are preferred, but no field is excluded.",
+  ],
+},
+
 }
 
 for (const [slug, extra] of Object.entries(backfill2026Dec09)) {

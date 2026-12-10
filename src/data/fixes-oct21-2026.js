@@ -152,6 +152,7 @@ export const directLinks = {
  * discontinued, or no official page at all) — taken off the site.
  */
 export const retiredSlugs = new Set([
+  'rsm-non-eea-scholarship-of-excellence-2027-28-bsc-international-business-administration', // official page says "This scholarship is unavailable for 2027-2028"
   'hkbu-admission-scholarships-for-non-local-undergraduates-2027-entry-hong-kong-baptist-university', // official page states no application deadline; no separate application, awards decided at admission
   'resco-erasmus-mundus-joint-master-2027-29-renewable-energy-and-sustainable-construction', // official deadlines page says only "February 2027", no exact closing date
   'khalifa-university-undergraduate-scholarships-fall-2027', // official page lists no Fall 2027 closing date or application window (only a 2022 ADNOC window); eligibility is assessed in admissions
