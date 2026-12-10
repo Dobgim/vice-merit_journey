@@ -152,15 +152,16 @@ export const directLinks = {
  * discontinued, or no official page at all) — taken off the site.
  */
 export const retiredSlugs = new Set([
-  'replay-european-game-design-masters-erasmus-mundus-joint-master-2027-29-scholarship': 'duplicate of RE_PLAY Erasmus Mundus Joint Master in Games 2027–29 (same call, URL and deadline)',
-  'fulbright-teaching-excellence-and-achievement-tea-program-2027-28-romania-six-weeks-in-the-usa': 'Romanian citizens living in Romania only (fulbright.ro)',
-  'eea-civil-society-fund-greece-organisational-grants-call-3': 'only organisations established in Greece can apply (eeagrants.org)',
-  'eea-civil-society-fund-greece-advancing-human-rights-social-justice-and-anti-discrimination-call-2': 'only organisations established in Greece can apply (eeagrants.org)',
-  'iter-organization-internships-2027-first-batch': 'open only to citizens of ITER members; page gives no deadline and says interns are not paid (iter.org)',
-  'daad-heilbronn-ai-fellowship-2027-for-international-postdoctoral-researchers': 'official DAAD page says "Currently you cannot apply for this programme"',
-  'waaw-foundation-need-based-scholarship-2026-2027-african-women-in-stem': 'one-off US$500 award, under the US$5,000 floor (waawfoundation.org)',
-  'aalborg-university-master-s-scholarships-for-non-eu-eea-students-2027-september-intake': 'official link returns 404; parent page has no scholarship or deadline info (en.aau.dk)',
-  'commonwealth-blue-charter-incubator-round-ii': 'lead applicant must be a government entity; individuals and NGOs cannot apply (thecommonwealth.org)',  'rsm-non-eea-scholarship-of-excellence-2027-28-bsc-international-business-administration', // official page says "This scholarship is unavailable for 2027-2028"
+  'replay-european-game-design-masters-erasmus-mundus-joint-master-2027-29-scholarship', // duplicate of RE_PLAY Erasmus Mundus Joint Master in Games 2027–29 (same call, URL and deadline)
+  'fulbright-teaching-excellence-and-achievement-tea-program-2027-28-romania-six-weeks-in-the-usa', // Romanian citizens living in Romania only (fulbright.ro)
+  'eea-civil-society-fund-greece-organisational-grants-call-3', // only organisations established in Greece can apply (eeagrants.org)
+  'eea-civil-society-fund-greece-advancing-human-rights-social-justice-and-anti-discrimination-call-2', // only organisations established in Greece can apply (eeagrants.org)
+  'iter-organization-internships-2027-first-batch', // open only to citizens of ITER members; page gives no deadline and says interns are not paid (iter.org)
+  'daad-heilbronn-ai-fellowship-2027-for-international-postdoctoral-researchers', // official DAAD page says "Currently you cannot apply for this programme"
+  'waaw-foundation-need-based-scholarship-2026-2027-african-women-in-stem', // one-off US$500 award, under the US$5,000 floor (waawfoundation.org)
+  'aalborg-university-master-s-scholarships-for-non-eu-eea-students-2027-september-intake', // official link returns 404; parent page has no scholarship or deadline info (en.aau.dk)
+  'commonwealth-blue-charter-incubator-round-ii', // lead applicant must be a government entity; individuals and NGOs cannot apply (thecommonwealth.org)
+  'rsm-non-eea-scholarship-of-excellence-2027-28-bsc-international-business-administration', // official page says "This scholarship is unavailable for 2027-2028"
   'hkbu-admission-scholarships-for-non-local-undergraduates-2027-entry-hong-kong-baptist-university', // official page states no application deadline; no separate application, awards decided at admission
   'resco-erasmus-mundus-joint-master-2027-29-renewable-energy-and-sustainable-construction', // official deadlines page says only "February 2027", no exact closing date
   'khalifa-university-undergraduate-scholarships-fall-2027', // official page lists no Fall 2027 closing date or application window (only a 2022 ADNOC window); eligibility is assessed in admissions
