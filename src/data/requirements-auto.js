@@ -12818,6 +12818,433 @@ const backfill2026Dec09 = {
 
 }
 
+const backfill2026Dec10 = {
+
+"mopga-visiting-fellowship-program": {
+  about: [
+    "MOPGA is France’s visiting fellowship for early-career researchers from outside France who want to spend 12 months in a French laboratory on climate, Earth system, energy or environment research. The 2027 call is funded by the French Ministry for Europe and Foreign Affairs, with the Ministry of Higher Education and Research as partner, and run by Campus France.",
+    "You must be a foreign national with a PhD defended between December 2021 and December 2026, not living and working in France, and never a previous MOPGA fellow. Themes are Earth system sciences, climate change and sustainability, the energy transition, societal challenges of environmental issues, and One Health with a genuinely integrated approach.",
+    "Applications open on 15 September 2026 and close on 15 December 2026 at 23:59 CET. Results come in May–June 2027 and fellows arrive between September and December 2027.",
+  ],
+  aboutOrg: [
+    "Campus France is the French agency that promotes higher education and welcomes international students and researchers. For MOPGA it runs the call, the application portal and the payment of fellows’ allowances on behalf of the French Ministry for Europe and Foreign Affairs.",
+  ],
+  process: [
+    "You apply only through the online SMApply portal; email applications are not accepted. Experts appointed by the Ministry of Higher Education and Research assess the applications, then a scientific committee makes the final selection. Results are announced in May–June 2027, and fellows start between September and December 2027.",
+  ],
+  selection: ["The call names its research themes and gives particular consideration to innovative projects using advanced technologies; it does not publish detailed scoring weights."],
+  howToApply: [
+    "Read the official call at campusfrance.org/en/mopga-2027 and the research themes page, and check your project fits.",
+    "Find a host laboratory in France and agree your project with a supervisor before you apply.",
+    "Create your account on the MOPGA SMApply portal and write the project in English or French within the character limits (2,000 characters for most sections, 4,500 for methodology and timeline).",
+    "Upload your CV with publication list (max 4 pages), PhD certificate or proof of defence, host supervisor’s CV (max 2 pages), the supervisor’s support letter co-signed by the lab director, one to three recommendation letters, and a passport or ID copy.",
+    "Submit before 15 December 2026, 23:59 CET. Questions go to mopga@campusfrance.org.",
+  ],
+  tips: [
+    "Check the date of your PhD defence first: it must fall between December 2021 and December 2026.",
+    "Projects focused only on medicine or human health are ineligible; One Health projects need a real link between human, animal and ecosystem health.",
+    "The supervisor’s letter must be co-signed by the lab director, or come with the director’s commitment letter.",
+    "The fellowship cannot be combined with a French employment contract or other individual French government funding, and it does not cover travel.",
+  ],
+},
+
+"changemakers-for-responsible-tech-ai-2027-1-200-stipend-and-paid-regional-summit": {
+  about: [
+    "Changemakers for Responsible Tech & AI is a 2027 programme for young founders who use or shape technology and AI responsibly. Each participant receives a €1,200 individual stipend to grow their initiative, plus a paid regional summit.",
+    "It is open to people aged 18–35 (with some case-by-case flexibility) who live, work and make impact permanently in an eligible country in Asia Pacific, Europe, MENA/SWANA, or the US and Canada. You must be a founder, co-founder or decision-making leader of a running initiative, with good spoken and written English.",
+    "Applications close on 6 January 2027. Interviews run from mid-January to mid-February, decisions come in mid-to-late February, and in-person summits take place between May and July 2027.",
+  ],
+  aboutOrg: [
+    "ChangemakerXchange is a global non-profit that connects and supports young social entrepreneurs through peer-to-peer programmes. The 2027 cohorts are supported by SAP, with EY also a programme supporter.",
+  ],
+  process: [
+    "Applications are checked against the eligibility criteria and programme principles. About 20–25 candidates per region are shortlisted for around 15 places, and each shortlisted candidate has a roughly 30-minute online interview with a regional team member. A final selection call confirms the cohort and all applicants are told the outcome. Interviews run mid-January to mid-February 2027; summits follow in May–July 2027 and a wrap-up session in autumn 2027.",
+  ],
+  howToApply: [
+    "Check that your country is in one of the four eligible regions and that you are 18–35 and lead a running initiative.",
+    "Fill in the application form on changemakerxchange.org/ai and submit it fully completed before 6 January 2027.",
+    "If shortlisted, book your 30-minute online interview for mid-January to mid-February 2027.",
+    "If selected, plan to attend your regional summit in May–July 2027. ChangemakerXchange can provide an invitation letter for visas, but you handle the visa application yourself.",
+  ],
+  tips: [
+    "Your initiative must already be running and fit the programme’s focus on responsible tech and AI.",
+    "Only about 15 places are available per region, so show clearly what impact you make where you live.",
+    "Use the subject line “Changemakers for Responsible Tech & AI” when you email the team.",
+    "Summit travel and visas are your responsibility; plan for them if you are shortlisted.",
+  ],
+},
+
+"openai-foundation-fellowship-2027-paid-two-year-ai-engineering-roles-at-nonprofits": {
+  about: [
+    "The OpenAI Foundation Fellowship places strong software engineers with applied AI skills in paid, full-time, two-year roles at nonprofit host organisations. Possible placements span 20 countries, including the United States, the United Kingdom, Kenya, Nigeria and India.",
+    "You need at least two years of relevant technical experience, hands-on experience building with AI, the ability to explain technical ideas clearly, and a real interest in the social sector. The host sets salary and benefits under its own norms, and fellows also receive OpenAI API credits.",
+    "Applications opened on 3 December 2026 and close on 6 January 2027 at 11:59 p.m. PST. Work authorisation affects placement because hosts do not sponsor visas.",
+  ],
+  aboutOrg: [
+    "The OpenAI Foundation runs the fellowship and matches candidates with nonprofit hosts. Application help is available at fellowship@openaifoundation.org.",
+  ],
+  process: [
+    "The process has an application review, a technical assessment and conversations with the Foundation team. The Foundation then matches candidates to potential hosts, and each host interviews candidates and makes its own hiring decision.",
+  ],
+  selection: ["Selection looks for software engineers with applied AI skills, clear technical communication and a commitment to the social sector, then matches them to hosts; each host decides whom to hire."],
+  howToApply: [
+    "Apply on fellowship.sites.openaifoundation.org/apply between 3 December 2026 and 6 January 2027 (11:59 p.m. PST).",
+    "Describe your experience, a project you built or improved using AI, and why you want to work in a nonprofit.",
+    "Complete the technical assessment and speak with the Foundation team if you advance.",
+    "Interview with the host nonprofits you are matched to; the host makes the hiring decision.",
+  ],
+  tips: [
+    "Choose a real AI project you built or improved; the application asks for one specifically.",
+    "Check your work authorisation for the host country: hosts do not sponsor visas.",
+    "Explain why you want a nonprofit role, not only your technical skills.",
+  ],
+},
+
+"mespom-erasmus-mundus-joint-master-in-environmental-sciences-policy-and-management-2027-29": {
+  aboutOrg: [
+    "MESPOM is run by a consortium coordinated by Central European University (Austria) with Lund University (Sweden), the University of Manchester (UK) and the University of the Aegean (Greece). Eleven associated partners in nine countries across four continents support it.",
+  ],
+  process: [
+    "You submit the online form and documents to Central European University, which runs the process for the consortium. The deadline is 7 January 2027 if you seek financial aid, 15 April 2027 for self-financing applicants (except those from visa-sensitive countries), and 15 July 2027 for self-financing applicants who can enter Austria without a visa. The programme is 120 ECTS over 24 months, with mobility across partner institutions and a thesis term.",
+  ],
+  selection: ["Admission is highly competitive and based on academic and intellectual excellence, motivation and prior experience."],
+  tips: [
+    "Apply by 7 January 2027 if you need financial aid; the later deadlines are for self-financing applicants only.",
+    "A GPA of 3.5 or above is expected; other first degrees are considered if you show commitment to environmental challenges, often through voluntary or professional work.",
+    "Questions go to coordinator@mespom.eu.",
+  ],
+},
+
+"erasmus-mundus-master-in-geospatial-technologies-scholarship-2027-28": {
+  aboutOrg: [
+    "The Erasmus Mundus Master in Geospatial Technologies is delivered by a consortium of the University of Münster (Germany), Universitat Jaume I in Castellón (Spain) and NOVA IMS in Lisbon (Portugal).",
+  ],
+  process: [
+    "You apply through the programme’s online application system by 7 January 2027, following its “How to apply” pages. About 17 Erasmus Mundus scholarships are awarded per intake, subject to final confirmation, and the programme starts at the beginning of September 2027. EU and associated-country applicants may apply provisionally with at least 120 ECTS and send the final degree and transcript by 15 July; applicants from non-associated countries must hold their bachelor’s degree by the deadline.",
+  ],
+  selection: ["Awards are competitive and follow the Erasmus Mundus eligibility and selection criteria, which are set out on the programme’s Selection Criteria page."],
+  tips: [
+    "The €1,400 monthly allowance (18 months, €25,200 in total) must also cover travel, visa and accommodation; there is no separate travel or installation allowance.",
+    "Scholarship holders must study in at least two consortium countries, both different from their country of residence at enrolment.",
+    "Previous Erasmus Mundus Joint Master scholarship holders and residents of the Russian Federation are not eligible; dual nationals must state which nationality they apply under.",
+    "HND holders need a recognised Top-Up B.Sc. with official proof.",
+  ],
+},
+
+"grenfin-erasmus-mundus-joint-master-in-greening-energy-market-and-finance-2027-29": {
+  aboutOrg: [
+    "The Master in Greening Energy Market and Finance (GrEnFIn) is a 24-month, 120 ECTS joint programme coordinated by the Università di Bologna (Italy), with Ludwig-Maximilians-Universität München (Germany) and Université Paris Dauphine (France) as full partners. It leads to a multiple degree from the three universities.",
+  ],
+  process: [
+    "The deadline is 7 January 2027 for both EU and non-EU candidates. Erasmus Mundus scholarships go to the best-qualified applicants; the application steps are on the programme’s official website, which the call page links to.",
+  ],
+  selection: ["Applicants are assessed on academic merit and curriculum vitae, described as adequate personal training."],
+  tips: [
+    "You need a good first-cycle degree in Mathematics, Physics, Economics, Statistical Sciences, Information Technology or Engineering.",
+    "Certified English proficiency of at least B2 is required.",
+    "The deadline of 7 January 2027 applies to both EU and non-EU applicants.",
+  ],
+},
+
+"nerc-gw4-doctoral-landscape-awards-phd-studentships-for-september-2027-entry": {
+  about: [
+    "The NERC GW4+ Doctoral Landscape Awards fund up to 24 fully funded PhD studentships in environmental science across the GW4 Alliance (Bath, Bristol, Exeter and Cardiff) and five research partners. Each award includes a stipend from £21,805 a year (2026/27), tuition fees, an £11,000 research training support grant and a £1,000 training budget.",
+    "You need a first or upper second-class UK honours degree or equivalent in a relevant NERC discipline, or in physics, engineering, mathematics, statistics or computer programming; a 2:2 may be considered alongside other relevant experience. A small international quota of 4 to 6 places applies this year, and the studentship covers the fee difference for international students.",
+    "The deadline is 7 January 2027 at 23:59 GMT. Shortlisting runs from 9 January to 14 February 2027 and interviews take place on 1–5 March 2027.",
+  ],
+  aboutOrg: [
+    "The GW4+ Doctoral Training Partnership is run by the GW4 Alliance (Bath, Bristol, Exeter, Cardiff) with five research partners: British Antarctic Survey, British Geological Survey, UK Centre for Ecology and Hydrology, Natural History Museum and Plymouth Marine Laboratory.",
+  ],
+  process: [
+    "Applications are made through the instructions in each project’s useful links, and the Personal Statement Form is provided by the institution you apply to. After the 7 January 2027 deadline, shortlisting runs from 9 January to 14 February 2027 and interviews are on 1–5 March 2027. CASE projects add a paid internship and extra research budget.",
+  ],
+  howToApply: [
+    "Browse the funded projects and contact the supervisor of any project you are interested in.",
+    "Apply to the host institution through the instructions in the project’s useful links; the Personal Statement Form comes from that institution.",
+    "Submit before 7 January 2027, 23:59 GMT.",
+    "If shortlisted, attend the interview on 1–5 March 2027.",
+    "Questions go to gw4plus-dtp@bristol.ac.uk.",
+  ],
+  tips: [
+    "International applicants compete for only 4 to 6 places this year, and pay their own visa, healthcare surcharge and relocation costs.",
+    "Check each project’s own page for its start date; the Exeter page mixes Autumn 2026 and 2027 entry wording.",
+    "Your English language requirement must be met by the project start.",
+  ],
+},
+
+"sustagri-erasmus-mundus-joint-master-2027-29-cutting-edge-technologies-for-sustainable-agriculture": {
+  aboutOrg: [
+    "SUSTAGRI is a two-year Erasmus Mundus Joint Master delivered by the Public University of Navarre (Pamplona, Spain), the Universidade de Trás-os-Montes e Alto Douro (Vila Real, Portugal) and the Agricultural University of Athens (Greece). It leads to a joint degree awarded by all three universities.",
+  ],
+  process: [
+    "There is a single application period for all student categories, from 23 November 2026 to 7 January 2027 at 23:59 CET, covering the Erasmus Mundus full scholarship, the tuition fee waiver and self-funded places. The application questionnaire asks whether you want to apply for one, two or all three categories. If places remain vacant after the deadline, a new deadline is published on the programme website. Contact: sustagri.em@unavarra.es.",
+  ],
+  tips: [
+    "Tick every category you want to be considered for in the questionnaire: scholarship, fee waiver and self-funded are chosen in the same application.",
+    "Apply by 7 January 2027, 23:59 CET, in the main application period.",
+    "Check the programme’s scholarships and fees pages for 2027–29 figures; older pages quote different numbers.",
+  ],
+},
+
+"human-response-erasmus-mundus-joint-master-in-coordinated-humanitarian-response-health-and-displacement-2027-29": {
+  aboutOrg: [
+    "Human Response is an Erasmus Mundus Joint Master run by a consortium of universities, with ISCTE in Lisbon handling applications. Mobility covers Portugal, Norway and Uganda, and dissertation fieldwork can take place at partner sites in countries such as Brazil, Cape Verde, Colombia, Greece, Mozambique and Nepal.",
+  ],
+  process: [
+    "Scholarship-round applications close on 7 January 2027. Incomplete applications are ineligible and no application fee is charged. Some candidates may be called for an interview to confirm their English level. Scholarship payments begin about 3 to 4 weeks after arrival in Lisbon, and you must provide your own bank account details and keep it active throughout the programme.",
+  ],
+  selection: ["Applications are scored on level of academic qualification (30%), relevance of academic qualification (15%), research experience (5%), professional experience (20%), statement of purpose (20%) and programme fit and cohort representation (10%)."],
+  tips: [
+    "Only candidates with a 180 ECTS bachelor’s degree can be admitted.",
+    "English proof is mandatory (for example IELTS Academic 6.5 with no band below 5.5, TOEFL iBT 92, PTE 76 or Duolingo 135 with no component below 100) and must be dated within 2 years and 5 months of your application; it is waived if you completed secondary education in an English-speaking country, did an IB or IGCSE programme, or studied your bachelor’s entirely in English.",
+    "Professional experience carries 20%, the same as the statement of purpose, so detail relevant work in your CV.",
+    "The €1,400 monthly scholarship has no additional payments; 15 scholarships are available per edition and former Erasmus Mundus scholarship holders are not eligible.",
+    "Two signed and dated recommendation letters are required.",
+  ],
+},
+
+"journalismfund-europe-european-cross-border-grants-7-january-2027-round": {
+  aboutOrg: [
+    "Journalismfund Europe vzw administers the European Cross-border Grants programme and selects the independent jury. Project advisors are assigned through SSE Riga, which pays them, and Journalismfund pays the experts.",
+  ],
+  process: [
+    "Journalismfund checks formalities for about one week, then an independent jury assesses applications. Decisions usually come about 40 days after the deadline. The 7 January 2027 round closes at 1 PM CET; another 2027 round closes on 11 March. Payment is in two instalments: two-thirds on signing the agreement and one-third after publication and submission of expense documents. Projects run up to 8 months (6 for the March round) and all 2026–2027 projects must be published by 31 October 2027.",
+  ],
+  selection: ["The jury weighs added value over mainstream coverage, societal relevance, newsworthiness, research and storytelling quality, feasibility, team experience, the cross-border aspect and watchdog value regarding EU institutions, and also considers diversity across regions, topics, methods, outputs and teams."],
+  tips: [
+    "Teams need at least two journalists or outlets based in at least two European countries, with at least 80% of the budget going to people based in EU member states.",
+    "You need letters of intent from at least two professional outlets in two different European countries.",
+    "Overhead, equipment, production, food, per diems and recoverable VAT are not eligible costs; working time needs a timesheet.",
+    "Environmental investigations go to a separate programme.",
+  ],
+},
+
+"learning-planet-youth-design-challenge-2026-27": {
+  aboutOrg: [
+    "The Learning Planet Institute is a Paris-based organisation. The challenge is supported by a UNESCO Category 2 centre and the United Nations University “Future of Learning with Youth” hub.",
+  ],
+  process: [
+    "You pitch a project online by 7 January 2027, 23:59 CET. An international jury selects 60 shortlisted projects, which take part in online training and mentorship from March to June 2027 and join a global Community of Practice. In July 2027, 12 ambassadors are selected, each receiving a $1,000 grant. All 60 shortlisted projects get masterclasses, tools, UNU FLY certification and a listing on the Learning Planet Institute’s projects platform.",
+  ],
+  tips: [
+    "Participants must be aged 15 to 26.",
+    "Your project must fit one of three themes: Peace & Democracy, Mental Health & Wellbeing, or Environment & Climate.",
+    "The page does not publish judging criteria; check the linked FAQ document before pitching.",
+  ],
+},
+
+"europubhealth-erasmus-mundus-scholarship-2027-29": {
+  aboutOrg: [
+    "Europubhealth+ is an Erasmus Mundus Joint Master in public health run by a consortium of eight partner universities, including Rennes (EHESP), Granada, Kraków, Liège, Dublin, Sheffield, Maastricht and Bordeaux.",
+  ],
+  process: [
+    "Applications go through the online platform at emundus.izp.cm-uj.krakow.pl, in English with all supporting documents uploaded. A committee with representatives from the partner universities ranks eligible applicants and selects those above the minimum score. Top-ranked January applicants may be interviewed for Erasmus Mundus scholarships on 18 February 2027, in a 15-minute online session with a week’s notice; times cannot be changed. Scholarship results are expected mid-March, within 9 weeks of the deadline, and self-funded results mid-May. Appeals are accepted only from applicants judged non-eligible, within 15 days of results.",
+  ],
+  selection: ["The committee looks at your reasons for the programme and motivation for the second-year specialisation, previous academic results and distinctions, public health, healthcare or social work experience (including volunteering and placements), international projects or prospects, and personal skills such as adaptability, autonomy, initiative and teamwork."],
+  tips: [
+    "The scholarship deadline is 8 January 2027, 1:00 pm CET; self-funded applications close 24 March 2027.",
+    "A language proficiency test is mandatory and your application cannot be reviewed without it; book early because test centres fill up.",
+    "Read the admission requirements page and the “Instructions for applicants” PDF before submitting.",
+    "Erasmus Mundus scholarships are limited and not guaranteed, so look at other funding from the start.",
+  ],
+},
+
+"ubc-sauder-mba-africa-regional-top-talent-scholarship-2027-intake": {
+  aboutOrg: [
+    "The UBC Sauder School of Business, through its Robert H. Lee Graduate School, runs the UBC MBA and awards the regional Top Talent scholarships to top MBA applicants.",
+  ],
+  process: [
+    "You do not need a separate scholarship application: applicants are automatically considered for the regional scholarships when they submit their UBC MBA application. The application deadline is 8 January 2027 and the document deadline is 30 June 2027. Awards range from $10,000 to full tuition.",
+  ],
+  selection: ["Regional awards go to top MBA applicants who show exceptional aptitude and academic excellence."],
+  tips: [
+    "Applying early is encouraged because consideration is automatic with your MBA application.",
+    "The page gives no further Africa-specific eligibility rules; contact the Robert H. Lee Graduate School with questions.",
+  ],
+},
+
+"ista-phd-programme-2027-institute-of-science-and-technology-austria": {
+  aboutOrg: [
+    "The Institute of Science and Technology Austria (ISTA) runs its PhD programme through the ISTA Graduate School Office, which handles admissions. Questions go to phd.admissions@ist.ac.at.",
+  ],
+  process: [
+    "Applications are submitted only through the ISTA portal; materials sent by other means are not accepted. The first review is in February, shortlisted candidates are invited to interviews from late February to early March (mostly remote, some onsite), and notification comes by early March. Offers follow the interviews, with acceptance or decline due on 15 April; the programme starts on 15 September and the start date is not negotiable. All decisions are final.",
+  ],
+  selection: [
+    "ISTA looks at undergraduate performance, reference letters (academic letters are prioritised), the statement of purpose, field-specific and transferable skills, and diversity.",
+  ],
+  tips: [
+    "The deadline is 8 January 2027, 3:00 PM CET; referee letters are due 12 January 2027, 11:59 PM CET.",
+    "Complete the form on a desktop browser; mobile browsers are not supported.",
+    "The three short answers (5–8 lines each) ask for up to three ranked research groups, the DOI of an ISTA professor’s paper you would have liked to work on, and your most meaningful research experience.",
+    "Provide transcripts and diplomas in English and in the original language, and contact details for three referees.",
+  ],
+},
+
+"ista-austria-fully-funded-phd-programme-2027-biology-chemistry-physics-mathematics-earth-science": {
+  aboutOrg: [
+    "The Institute of Science and Technology Austria (ISTA) runs its PhD programme through the ISTA Graduate School Office, which handles admissions. Questions go to phd.admissions@ist.ac.at.",
+  ],
+  process: [
+    "Applications are submitted only through the ISTA portal; materials sent by other means are not accepted. The first review is in February, shortlisted candidates are invited to interviews from late February to early March (mostly remote, some onsite), and notification comes by early March. Offers follow the interviews, with acceptance or decline due on 15 April; the programme starts on 15 September and the start date is not negotiable. All decisions are final.",
+  ],
+  selection: [
+    "ISTA looks at undergraduate performance, reference letters (academic letters are prioritised), the statement of purpose, field-specific and transferable skills, and diversity.",
+  ],
+  tips: [
+    "The deadline is 8 January 2027, 3:00 PM CET; referee letters are due 12 January 2027, 11:59 PM CET.",
+    "Complete the form on a desktop browser; mobile browsers are not supported.",
+    "The three short answers (5–8 lines each) ask for up to three ranked research groups, the DOI of an ISTA professor’s paper you would have liked to work on, and your most meaningful research experience.",
+    "Provide transcripts and diplomas in English and in the original language, and contact details for three referees.",
+  ],
+},
+
+"dahdaleh-global-health-graduate-scholarship-2027-28-york-university": {
+  aboutOrg: [
+    "The Dahdaleh Institute for Global Health Research at York University in Toronto funds the scholarship; applications are assessed by the Dahdaleh Global Health Research Scholarship Committee.",
+  ],
+  process: [
+    "Submit the completed application form with all attachments at go.yorku.ca/di-scholarship. The 2027–28 announcement says applications are open; the closing date is in the full programme PDF (DI-DGHGS_1Oct2026). Awards range from $5,000 to $30,000 CAD per student per year, depending on available funds and applicants’ excellence and need.",
+  ],
+  selection: ["The committee assesses academic excellence, research potential, excellence of the proposed research, and existing and potential innovation, leadership and initiative."],
+  tips: [
+    "Open to incoming or continuing domestic and international graduate research students, new or returning, with outstanding academic achievement in global health research.",
+    "The closing date is not on the scholarship page, so confirm it in the programme PDF before you prepare.",
+  ],
+},
+
+"re-play-erasmus-mundus-joint-master-in-games-2027-29-4th-intake": {
+  aboutOrg: [
+    "RE_PLAY is a two-year Erasmus Mundus Joint Master in game design split across four semesters in three countries: Lusófona University in Lisbon (Portugal, from September 2027), LUCA School of Arts in Genk (Belgium, from January 2028) and Aalto University in Helsinki (Finland, from September 2028). The fourth semester, from January 2029, is the thesis project at one of the campuses.",
+  ],
+  process: [
+    "Applications run from 7 October 2026 to 8 January 2027 through mundus.ulusofona.pt. Up to 24 students are admitted per intake, and Erasmus Mundus scholarships are awarded on the basis of excellence. Detailed admission requirements are on the programme’s Admissions and Requirements page.",
+  ],
+  tips: [
+    "The application window closes on 8 January 2027.",
+    "Read the Admissions and Requirements page first; the home page gives no detailed criteria.",
+    "Only 24 places are available per intake, so scholarship awards are competitive.",
+  ],
+},
+
+"iki-small-grants-8th-call-for-proposals-2027": {
+  aboutOrg: [
+    "IKI Small Grants is part of the International Climate Initiative (IKI) of the German Federal Government and is run by the IKI Small Grants team, with the German environment ministry and GIZ named on the site.",
+  ],
+  process: [
+    "Stage one is registration and submission of eligibility information by 8 January 2027. Eligibility confirmations go out by 2 February 2027, and eligible organisations submit full project proposals with a budget by 16 March 2027. Results are communicated as soon as possible, and successful applicants take part in a capacity development curriculum agreed after a needs assessment. Applications must be in English.",
+  ],
+  tips: [
+    "Grants are EUR 60,000 to EUR 200,000 and cannot exceed your average annual revenue over the past three years.",
+    "You need to be a local organisation in an ODA-eligible country, operating for at least three years, with average annual revenue of EUR 60,000 to EUR 500,000.",
+    "You need dedicated accounting staff, internal and external controls and a software-based accounting system.",
+    "Individuals, one-person organisations, government bodies and consortia are not eligible, and multi-country projects are not funded.",
+    "The call focuses on Nature-based Solutions, with projects of 12 to 24 months starting in Q2 2028 or later.",
+  ],
+},
+
+"rgs-kensington-fieldwork-grant-2027-royal-geographical-society": {
+  aboutOrg: [
+    "The Royal Geographical Society (with IBG) runs its expedition grants programme and awards the Kensington Fieldwork Grant. Awardees must take part in selected RGS and Kensington events and outreach.",
+  ],
+  process: [
+    "Read the Society’s guidance for grant applicants, then send your application or enquiries to grants@rgs.org by 8 January 2027. Four annual awards of £25,000 are made, and online interviews are held on 24 February 2027.",
+  ],
+  selection: ["There is no published scoring rubric. Strong projects combine local and global relevance with a clear purpose to advance knowledge, use robust data collection methods, share findings and data widely (ideally through creative storytelling), show strong links with local agencies and communities, and show the applicant’s relevant experience."],
+  tips: [
+    "At least one team member must be an RGS (with IBG) Fellow or member, both at application and throughout the project.",
+    "Open to individuals and teams living in any country.",
+    "Plan for outreach: awardees must take part in selected RGS and Kensington events.",
+  ],
+},
+
+"neville-shulman-challenge-award": {
+  about: [
+    "The Neville Shulman Challenge Award is a Royal Geographical Society (with IBG) grant for challenging fieldwork projects. Two awards are made each year, each up to £10,000, and the grant is expected to provide most of the project’s funding.",
+    "It is open to individuals and groups. Proposals directly related to PhD or MSc research are not accepted. The project must be challenging both physically and in the issue it studies, and have local and global interest.",
+    "The deadline is 8 January 2027 and interviews are held on 22 February 2027.",
+  ],
+  aboutOrg: [
+    "The Royal Geographical Society (with IBG) is the UK’s learned society for geography and runs an expedition and fieldwork grants programme.",
+  ],
+  process: [
+    "You email your application to grants@rgs.org by 8 January 2027 after reading the Society’s guidance for grant applicants, which covers the conditions, the application process and what happens if you are successful. Interviews are held on 22 February 2027.",
+  ],
+  selection: ["The Society looks for a project that is challenging physically and in the issue studied, has local and global interest, has a clear purpose to advance geographical knowledge with well-outlined data collection methods, and offers opportunities to share findings widely."],
+  howToApply: [
+    "Read the “Guidance for Society grant applicants” on the RGS website.",
+    "Check your project is not directly part of PhD or MSc research.",
+    "Email your application to grants@rgs.org by 8 January 2027.",
+    "If shortlisted, attend the interview on 22 February 2027.",
+  ],
+  tips: [
+    "The grant is meant to fund most of the project, so budget accordingly against the £10,000 maximum.",
+    "The page’s email subject line mentions the “Ralph Brown Expedition Award”; confirm the right award name when you write.",
+  ],
+},
+
+"rji-professional-innovation-fellowship-2027": {
+  aboutOrg: [
+    "The Reynolds Journalism Institute (RJI) at the University of Missouri runs the fellowships. Fellows work remotely with a couple of visits to RJI, and RJI covers travel costs.",
+  ],
+  process: [
+    "First-round applications close on 8 January 2027. Second-round applications go out in early to mid-February, with 2–3 weeks to complete, and finalist interviews run 5–23 April 2027. The eight-month fellowship begins on 28 June 2027 with an in-person kickoff at RJI. Stipends are paid in three instalments tied to deliverables: $75,000 for the institutional and individual tracks and $100,000 for the emerging technology track.",
+  ],
+  tips: [
+    "The final tool must be free, accessible and open source, and immediately available to any US journalist; tools focused on a single state or city are unlikely to be funded.",
+    "The fellowship is open to anyone anywhere, with no journalism credential required.",
+    "Q&A webinars were held 10 November and 6 January at 11 a.m. CT (registration required); contact Kat Duncan at duncank@rjionline.org.",
+  ],
+},
+
+"berkman-klein-center-fellowship-2027-28-at-harvard-up-to-75-000-stipend": {
+  aboutOrg: [
+    "The Berkman Klein Center for Internet & Society at Harvard runs the fellowship. Its research priorities for this call are Multi-Agent Environments, AI and Youth Safety, and Interpretability and Transparency.",
+  ],
+  process: [
+    "Apply at brk.mn/2728apply until 8 January 2027, 11:59 p.m. ET. Finalists may be asked for letters of recommendation or reference calls. The term runs from 1 September 2027 to 31 August 2028. Fellows must produce at least one significant public output and take part in community programming.",
+  ],
+  howToApply: [
+    "Choose your track: the full-time Fellowship (in Cambridge, MA, September 2027 to May 2028) or Fellows from Practice (three visits of one to two weeks).",
+    "Prepare PDFs under 5 MB each: CV, 1–2 page cover letter, 2–3 page project proposal, one to three work samples combined into one PDF, and a short questionnaire.",
+    "List two professional references; they are contacted only if you become a finalist.",
+    "Apply at brk.mn/2728apply by 8 January 2027, 11:59 p.m. ET.",
+  ],
+  tips: [
+    "The cover letter and proposal must be your own writing, and the questionnaire asks you to disclose any AI tools used.",
+    "International applicants must be lawfully present in the US with a status allowing research and stipends; an ESTA waiver or B visa does not qualify.",
+    "BKC-funded stipends go up to $6,250 a month, capped at $75,000 for 12 months, and are set case by case; Fellows from Practice receive $10,000.",
+    "Students are not eligible.",
+  ],
+},
+
+"knight-science-journalism-academic-year-fellowship-2027-28-mit": {
+  aboutOrg: [
+    "The Knight Science Journalism programme at MIT runs the fellowship for science, health, technology and environment journalists. Contact: knight-info@mit.edu.",
+  ],
+  process: [
+    "Applications opened on 15 November 2026 and close at 11:59 pm Eastern on 9 January 2027. A panel reviews applications from January to March, finalists are invited to video interviews in early March, and usually 10 fellows are announced in April. Fellows live full time in the Boston/Cambridge area from mid-August to May.",
+  ],
+  howToApply: [
+    "Confirm you are a full-time journalist with at least three consecutive years covering science, health, technology or the environment, and that you can obtain a US visa (typically J-1).",
+    "Prepare a statement of purpose (500 words or fewer), career summary (200 words), 30-second video introduction, CV, research project proposal (500 words) and five work samples (with translations for non-English work).",
+    "Arrange three letters of recommendation, submitted by your recommenders.",
+    "Submit before 11:59 pm Eastern on 9 January 2027.",
+  ],
+  tips: [
+    "Applications must be written solely by you: AI may be used only for minor editing and must be disclosed, and applicants who use AI to write their applications are disqualified.",
+    "Part-time journalists are not eligible, and you cannot have had a residential fellowship of four months or longer in the past two years.",
+    "Fellows take at least one science course per semester and need written permission for outside paid work.",
+    "The fellowship pays $87,500 over 9.5 months plus a $5,000 travel and housing stipend.",
+  ],
+},
+
+}
+
 for (const [slug, extra] of Object.entries(backfill2026Dec09)) {
+  autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
+}
+
+for (const [slug, extra] of Object.entries(backfill2026Dec10)) {
   autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
 }
