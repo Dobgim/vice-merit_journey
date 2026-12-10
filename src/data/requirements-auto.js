@@ -13815,6 +13815,111 @@ const backfill2026Dec10 = {
   ],
 },
 
+"durham-university-transformative-humanities-phd-studentships-october-2027-entry": {
+  aboutOrg: [
+    "Durham University offers up to eleven PhD studentships in Transformative Humanities, supported by an AHRC Doctoral Landscape Award and the Faculties of Arts & Humanities and Social Sciences. Up to six awardees may also be associated with the AHRC Northern Hub.",
+  ],
+  process: [
+    "Apply through Durham’s online system for the lead supervisor’s department by noon UK time on 15 January 2027, entering “Transformative Humanities” in the scholarship question under Programme Related Information. Successful applicants are notified in March 2027 and the studentships start in October 2027. A FAQs page is available, and the November information session slides and recording are on the site.",
+  ],
+  howToApply: [
+    "Contact potential supervisors before applying (recommended); supervision must span at least two departments and be led by Arts & Humanities or Social Sciences.",
+    "Prepare a research proposal of up to 1,000 words (including footnotes, excluding bibliography) covering research questions, context, approach and methods, relevance to transformative humanities and fit with Durham.",
+    "Add a CV of up to two pages, the equal opportunities monitoring form (keep the code as proof of submission) and contact details for two referees.",
+    "Apply online before noon UK time on 15 January 2027.",
+  ],
+  tips: [
+    "Up to nine awards are at home fee level and up to two at overseas fee level, so international competition is limited.",
+    "Funding is a tuition fee waiver plus a stipend at the UKRI rate for 3.5 years full time (7 part time).",
+    "Enter “Transformative Humanities” in the scholarship question or your application may not be considered for the studentships.",
+  ],
+},
+
+"dorothy-marchus-senesh-fellowship-2027-28-peace-and-development-studies": {
+  aboutOrg: [
+    "The IPRA Foundation (peace research) funds the Dorothy Marchus Senesh Fellowship; the administrator is Liz De Araujo (seneshfellowship@iprafoundation.org). Awards are made every other year.",
+  ],
+  process: [
+    "Email one copy of the application form (in English, Spanish or French) with your acceptance letter and three recommendation letters to the administrator by 15 January 2027; phone calls are not accepted. Recommenders email their letters directly, naming you and their affiliation with you. Awards are announced by the first week of April 2027, and funds are released only after you are admitted to an in-person graduate programme.",
+  ],
+  selection: [
+    "Awards are based on need, so applicants with substantial funding are less likely to be chosen.",
+  ],
+  tips: [
+    "Two women each receive $5,000 a year for two years ($10,000 in total).",
+    "You must be a woman from a Global South country with a bachelor’s degree, accepted into an in-person graduate programme (online programmes do not qualify) focused on issues related to the Foundation’s goals.",
+    "The fellowship is not intended for independent research proposals.",
+  ],
+},
+
+"letje-lips-amsterdam-merit-scholarship-llams-2027-28": {
+  aboutOrg: [
+    "The Graduate School of Humanities at the University of Amsterdam (UvA) awards the Letje Lips Amsterdam Merit Scholarship (LLAMS) to non-EU/EEA master’s students.",
+  ],
+  process: [
+    "Apply to the master’s through the UvA SIS system by 15 January 2027, 23:59 CET, and indicate your LLAMS interest; late or incomplete applications are not considered. Conditional admission notices go out by 15 February 2027, and conditionally admitted candidates are invited in mid-February to complete the LLAMS form within two weeks, stating whether they want the tuition scholarship, the full-ride or both. LLAMS results follow by mid-May 2027. Certified documents are due by 1 August 2027 and you must enrol full time by 31 August 2027.",
+  ],
+  tips: [
+    "Four tuition scholarships of €23,500 and one full-ride scholarship of €40,000 are available; the award does not cover all study and living costs.",
+    "You must apply for a one-year, non-selective, English-taught master’s at the Graduate School of Humanities; research and dual master’s are excluded.",
+    "You must be a non-EU/EEA national and a first-time student at a Dutch university or university of applied sciences, with no other scholarship.",
+    "You must be able to pay housing and immigration fees before arrival, and for the tuition scholarship fund the rest of your studies and stay.",
+  ],
+},
+
+"axel-adler-scholarship-2027-university-of-gothenburg": {
+  aboutOrg: [
+    "The University of Gothenburg in Sweden awards the Axel Adler Scholarship to fee-paying international students, with the scholarship foundations paying the university directly. Questions go to scholarships@gu.se.",
+  ],
+  process: [
+    "Submit your study application by 15 January 2027, and the application fee and entry-requirement documents at universityadmissions.se by 1 February 2027; an instructions email follows around 10 February. You write a CV and letter of motivation (max 3,000 characters each) directly in the scholarship system; uploads are not accepted. Results come by email on 12 April 2027 for master’s applicants and 15 April 2027 for bachelor’s applicants.",
+  ],
+  selection: [
+    "Academic staff rank applicants using the CV and letter of motivation, and academic merits may also count. One scholarship goes to each master’s programme and each eligible bachelor’s programme, and Artistic Faculty programmes share four scholarships, with up to ten more if funds allow.",
+  ],
+  tips: [
+    "The scholarship is a tuition fee waiver only and does not cover living expenses or travel.",
+    "The Gothenburg programme must be your first choice, and online programmes are not eligible.",
+    "To keep the scholarship you must complete at least 75% of each semester’s credits; it cannot be combined with another tuition-fee scholarship.",
+    "The separate Axel Adler Scholarship for Sustainability is for sustainability-focused master’s programmes.",
+  ],
+},
+
+"spacemaster-erasmus-mundus-joint-master-in-space-science-and-technology-2027-28": {
+  aboutOrg: [
+    "SpaceMaster is an Erasmus Mundus Joint Master in space science and technology, with the first year at Luleå University of Technology (LTU) in Kiruna, Sweden, starting on 30 August 2027.",
+  ],
+  process: [
+    "The online application closes on 15 January 2027, and documents and English test results must arrive by 1 February 2027. Documents are checked for authenticity, then LTU confirms eligibility. Results are notified on 1 April 2027 and first-semester fees are due on 15 May 2027.",
+  ],
+  selection: [
+    "Eligible applicants are ranked on four criteria: study grades 71%, consortium university position 1%, practical experience 14% and overseas study experience 14%.",
+  ],
+  howToApply: [
+    "Check you hold a bachelor’s degree of at least 180 ECTS in physics, astronomy, engineering or a related field, with at least 22.5 ECTS in university-level mathematics and English at the level of English 6/Course B.",
+    "Prepare a motivation letter naming your preferred second-year university and track, diplomas, transcripts, a CV, an ID page and two English recommendation letters from senior experts.",
+    "Have English proficiency proof sent directly from ETS (institution code Sweden 3477).",
+    "Apply online and pay the 900 SEK application fee by 15 January 2027 (EU/EEA and Swiss citizens, Nordic citizens and students already at a Swedish university are exempt).",
+  ],
+  tips: [
+    "The page does not cover scholarships; see the Tuition & Scholarships section of the site.",
+    "Study grades carry 71% of the ranking, so your transcript matters most.",
+  ],
+},
+
+"emabg-erasmus-mundus-joint-master-2027-29-animal-biodiversity-and-genomics": {
+  aboutOrg: [
+    "EMABG is an Erasmus Mundus Joint Master in animal biodiversity and genomics, open to applicants of any nationality or background who meet the admission requirements.",
+  ],
+  process: [
+    "The application round for the 3rd intake opened on 15 September 2026 and closes on 15 January 2027. Scholarship details, admission requirements, the application procedure and the selection and appeal procedure are on separate pages linked from the application page.",
+  ],
+  tips: [
+    "The programme is for students with a background in animal sciences, biology or a related field who are interested in animal breeding, biodiversity and genomics.",
+    "The page refers to the 3rd intake without naming a 2027–29 cohort; confirm the intake on the official site.",
+  ],
+},
+
 }
 
 for (const [slug, extra] of Object.entries(backfill2026Dec09)) {
