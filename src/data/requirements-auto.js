@@ -14880,6 +14880,91 @@ const backfill2026Dec10 = {
   ],
 },
 
+"lawgid-erasmus-mundus-joint-master-in-law-and-gender-intersectionality-and-diversity-2027-29-scholarship": {
+  about: [
+    "LAWGID is an Erasmus Mundus Joint Master in law and gender, intersectionality and diversity. Applications open on 1 December 2026 and close on 15 February 2027, with studies beginning in the 2027/2028 academic year.",
+    "You apply for the Erasmus Mundus scholarship through a separate scholarship form in the application. Dual citizens must state which citizenship they apply under, and previous EMJM scholarship holders are not eligible. You can also say whether you would enrol as a non-scholarship student, and at which partner university, if you do not receive a scholarship.",
+  ],
+  documents: [
+    "Diplomas for all academic degrees (temporary certificates accepted if studies are ongoing)",
+    "Diploma supplements, or transcripts if none was issued",
+    "Proof of citizenship (passport or ID)",
+    "CV, maximum 5 pages, with a headshot",
+    "Publications list, if applicable (links for online works; cloud-stored PDFs accessible for at least four months after the deadline)",
+    "Motivation letter, maximum 500 words, covering reasons for applying, relevant experience and expected benefits",
+    "Two recommendation letters, one from a member of your graduating university, dated no earlier than 17 November 2026, signed, with typed business contact details",
+    "Proof of B2-level English",
+  ],
+  howToApply: [
+    "Read the admission and eligibility requirements, then prepare digital copies of every document, in English or translated by an authorised translator.",
+    "Complete the application and the separate scholarship form between 1 December 2026 and 15 February 2027.",
+    "Applications missing any required item are excluded.",
+    "Keep a valid email address: all communication is by email.",
+  ],
+  aboutOrg: [
+    "LAWGID is delivered by a consortium of universities; applications run through the programme’s site at the University of Belgrade Faculty of Law.",
+  ],
+  tips: [
+    "English B2 can be shown by an internationally recognised test, a qualifying Swedish upper secondary course, English-medium high school or an English-taught degree.",
+    "The passport’s expiry date should ideally cover the full programme.",
+    "The page does not describe the selection process; see the Ranking and Selection page.",
+  ],
+},
+
+"edu-mig-erasmus-mundus-joint-master-in-education-migration-and-diversity-2027-29-scholarship": {
+  about: [
+    "EDU_MIG is a two-year Erasmus Mundus Master in Education, Migration and Diversity, starting in October in Schwäbisch Gmünd, Germany. About 25 places are offered per year, most scholarship-funded; scholarship holders receive a monthly allowance, covered tuition and health insurance.",
+    "Scholarship applicants apply from 15 December 2026 to 15 February 2027; self-funded applicants from 1 April to 31 May 2027 (the “At a glance” section says 15 April, so confirm the date).",
+    "You need a first degree in a field related to EDU_MIG and English at CEFR C1.",
+  ],
+  documents: [
+    "Updated CV",
+    "Motivation letter",
+    "Certified academic diplomas with transcripts",
+    "Proof of nationality",
+    "Professional references",
+    "Evidence of English proficiency (C1)",
+  ],
+  howToApply: [
+    "Check your first degree is related to education, migration and diversity and that you can show C1 English.",
+    "Prepare the CV, motivation letter, certified diplomas and transcripts, proof of nationality and references.",
+    "Apply between 15 December 2026 and 15 February 2027 as a scholarship applicant.",
+    "Questions go to edumig@ph-gmuend.de.",
+  ],
+  aboutOrg: [
+    "EDU_MIG is run by a university consortium coordinated at the Schwäbisch Gmünd University of Education (PH Schwäbisch Gmünd) in Germany.",
+  ],
+  selection: [
+    "Applicants are ranked on first-degree grades, motivation letter, relevant professional experience and an interview. Each contributes to a weighted final score, but the weights are not published.",
+  ],
+  process: [
+    "Individual rejection feedback is not provided. Applicants may email a signed, formal PDF appeal about procedural errors within one month of the decision.",
+  ],
+  tips: [
+    "The page lists no further eligibility criteria beyond the first degree and C1 English.",
+    "Self-funded students pay standard term fees and tuition rates, which vary.",
+  ],
+},
+
+"lascala-erasmus-mundus-joint-master-in-large-scale-accelerators-and-lasers-2027-29-scholarship": {
+  about: [
+    "LASCALA is a two-year Erasmus Mundus Joint Master run by five European universities, with mobility in up to four of them, a 6-month research internship and a double or multiple diploma. It has three paths: high-power lasers and laser-plasma interactions, accelerator physics, and gravitational wave detector physics.",
+    "Applications for the 2027–2029 class are open: the scholarship deadline is 23:59 CET on 17 February 2027 and the self-financed deadline is 23:59 CET on 30 April 2027.",
+  ],
+  howToApply: [
+    "Use the “Apply” link on the programme page to reach the 2027–2029 application portal.",
+    "If you already started an application, review your mobility choices and update your cover letter: the University of Szeged (Hungary) is a new partner offering mobility for Paths 1 and 3.",
+    "Submit before 23:59 CET on 17 February 2027 for scholarship consideration.",
+  ],
+  aboutOrg: [
+    "LASCALA is delivered by a consortium of five European universities.",
+  ],
+  tips: [
+    "Previously submitted applications remain valid.",
+    "Eligibility, documents and selection are in the Admission criteria, Application procedure and Scholarships sections of the site.",
+  ],
+},
+
 }
 
 for (const [slug, extra] of Object.entries(backfill2026Dec09)) {
