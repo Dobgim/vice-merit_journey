@@ -13239,6 +13239,84 @@ const backfill2026Dec10 = {
   ],
 },
 
+"knight-science-journalism-fellowship-for-advancing-science-journalism-in-africa-and-the-middle-east-2027-mit": {
+  aboutOrg: [
+    "The Knight Science Journalism programme at MIT runs this fall-semester fellowship for journalists based in Africa and the Middle East. Contact: knight-info@mit.edu.",
+  ],
+  process: [
+    "Applications opened on 15 November 2026 and close at 11:59 pm Eastern on 9 January 2027. Judges review submissions and interview finalists from January to March, and the final selection is announced in April. Fellows live full time in the Boston/Cambridge area for the fall semester (August to December), take at least one science course, attend seminars, field trips and training, and need written approval for outside paid work.",
+  ],
+  howToApply: [
+    "Confirm you are based in Africa or the Middle East, with at least three years reporting on science, health or environmental issues in the region, strong English and the ability to obtain a US visa (typically J-1).",
+    "Prepare a statement of purpose (500 words or fewer), a 30-second video introduction, a CV (freelancers list jobs from the past 12 months) and three work samples with translations for non-English work.",
+    "Make sure at least one reference letter is submitted by the deadline.",
+    "Submit before 11:59 pm Eastern on 9 January 2027. If you also qualify for the Academic-Year Fellowship you may apply to both, but must complete both applications.",
+  ],
+  tips: [
+    "The stipend is $40,000 over 4.5 months, plus a $5,000 travel and housing stipend; fellows must secure their own lease (about $2,000 to $5,000 a month).",
+    "Applications must be written solely by you: AI may be used only for minor editing such as grammar, must be disclosed, and applications written with AI are disqualified.",
+    "Citizens of countries where US visa issuance is suspended should wait until restrictions lift.",
+  ],
+},
+
+"michael-elliott-award-for-excellence-in-african-storytelling-2027": {
+  aboutOrg: [
+    "The award is organised by the International Center for Journalists (ICFJ), the ONE Campaign and the Elliott family.",
+  ],
+  process: [
+    "Submit one published story or broadcast clip through the application form linked on the ICFJ page by Friday, 8 January 2027. A distinguished international jury of media leaders from the US, UK and Africa selects the winner, and applicants are told their status by spring 2027. The prize is $5,000, a certificate and a two-week internship at The Economist in London (14–25 June 2027).",
+  ],
+  selection: ["Winners are chosen on the quality of the piece and its impact in communities; analytical skill and strong writing are valued, and all media formats are accepted."],
+  tips: [
+    "Your piece must have been published between 1 December 2025 and 1 December 2026, and non-English work needs an English translation.",
+    "You must be an English-speaking journalist working in Africa with no more than 10 years of experience.",
+    "The page’s two form links differ (the one in the text and the “Apply Now” button), so confirm which is current; questions go to programs@icfj.org.",
+  ],
+},
+
+"erasmus-mundus-journalism-media-and-globalisation-2027-29": {
+  aboutOrg: [
+    "Erasmus Mundus Journalism, Media and Globalisation is a joint master’s run by a consortium of universities, with applications handled through Aarhus University in Denmark, where the course starts on 1 September. The consortium receives about 700 applications each year.",
+  ],
+  process: [
+    "The application period runs from 1 November to 10 January, with the deadline at 13:00 CET on 10 January (IT support only until 8 January, 12:00 CET). Admission and Erasmus Mundus scholarship consideration use the same application. Results come on 1 March and admitted applicants must confirm by 15 March. Only complete applications that arrive before the deadline are evaluated.",
+  ],
+  selection: ["The Selection Committee reviews the application form, CV, academic and journalistic records, work samples and references. There is no separate motivation letter: motivation goes in the Application Reflections section, which is assessed for content, clarity and writing quality, and the consortium prioritises above-average academic merit."],
+  howToApply: [
+    "Create or reactivate your Aarhus University account and open the Online Registration Form from the confirmation email.",
+    "Choose your Year 2 specialisation; the choice is binding after final submission.",
+    "Build one application PDF in this order: signed application form, CV (max 2 pages), graduation certificates and transcripts, journalistic documents (employer statement and up to three work samples), language documents, and two signed reference letters (one academic, one professional) addressed to the Consortium.",
+    "Upload a passport copy for each nationality separately (max 10 MB each).",
+    "Submit the final version at least 24 hours before the deadline; only the last version counts.",
+  ],
+  tips: [
+    "English proficiency at CEFR C1 or above is required unless you are exempt by nationality or approved waiver.",
+    "Name the PDF “First name Surname – City – EU/EEA citizenship” or “– Non-EU citizenship”, using your Year 2 specialisation city.",
+    "The package PDF can be up to 100 MB.",
+  ],
+},
+
+"fujian-normal-university-csc-high-level-graduate-programme-2027-china-master-s-and-phd": {
+  aboutOrg: [
+    "Fujian Normal University in China runs this programme under the Chinese Government Scholarship (CSC) high-level graduate scheme, using CSC agency number 10394.",
+  ],
+  process: [
+    "Apply online at campuschina.org under Type B with agency number 10394 and email all electronic materials to jwszs@fjnu.edu.cn by 8 January 2027, with the subject “Name + CSC高水平研究生项目申请”. The university reviews applications and invites successful applicants to an interview, with details by email. Pre-admission notices are then issued and must be uploaded to the CSC system promptly, and CSC makes the final decision.",
+  ],
+  howToApply: [
+    "Fill in the CSC application form online at campuschina.org (Type B, agency number 10394).",
+    "Get an acceptance letter from an FNU professor and prepare the other documents, with notarised translations for anything not in Chinese or English.",
+    "Email all electronic materials to jwszs@fjnu.edu.cn before 8 January 2027.",
+    "Attend the interview if invited, then upload your pre-admission notice to the CSC system.",
+  ],
+  tips: [
+    "Funding covers tuition, on-campus housing, medical insurance and a monthly stipend of CNY 3,000 (master’s) or CNY 3,500 (doctoral).",
+    "Your passport must be valid beyond September 2027, and the medical form and non-criminal record certificate are usually valid for 6 months.",
+    "Doctoral study plans need the Chinese supervisor’s signature; plans must be at least 1,000 characters.",
+    "Chinese-taught programmes need HSK 5 with at least 180 points.",
+  ],
+},
+
 }
 
 for (const [slug, extra] of Object.entries(backfill2026Dec09)) {
