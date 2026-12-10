@@ -14291,6 +14291,140 @@ const backfill2026Dec10 = {
   ],
 },
 
+"amgen-scholars-program-at-karolinska-institutet-2027": {
+  about: [
+    "The Amgen Scholars Program at Karolinska Institutet (KI) offers up to 10 undergraduates from Europe a summer research placement. The stipend is SEK 11,000 a month, housing and round-trip travel to KI are covered, and so is travel to the Amgen Scholars European Symposium in Cambridge.",
+    "Applicants must be undergraduates at colleges or universities in Bologna Process countries, applying in the second year of a three-year degree or the second or third year of a four-year degree (medical students in their second or third year). No research experience is required but a strong academic record and an interest in a PhD are.",
+    "Applications open on 1 November 2026 and close at noon on 1 February 2027; only complete applications are considered.",
+  ],
+  documents: [
+    "Personal statement",
+    "Letter of recommendation",
+    "Application guide (read before applying)",
+  ],
+  howToApply: [
+    "Create an account on the PRISMA portal (prisma.research.se).",
+    "Complete the application, including the personal statement, and indicate up to three preferred research areas on the form and in the statement.",
+    "Arrange the letter of recommendation.",
+    "Submit by noon on 1 February 2027; notifications are expected from the end of March 2027.",
+  ],
+  aboutOrg: [
+    "Karolinska Institutet is a Swedish medical university in Stockholm. Contact: amgenscholars@ki.se. The Amgen Scholars Program is funded by the Amgen Foundation and gives undergraduates a summer research placement in a leading laboratory.",
+  ],
+  process: [
+    "The evaluation team matches students with mentors based on stated interests and available spaces. All parts of the programme are mandatory, including the full programme period and the Amgen Symposium in Cambridge.",
+  ],
+  tips: [
+    "First-year students are not eligible.",
+    "The page gives two sets of programme dates (21 June–13 August or 22 June–14 August); confirm the dates with KI before committing.",
+    "Good working knowledge of English is required.",
+  ],
+},
+
+"amgen-scholars-programme-at-the-university-of-cambridge-2027": {
+  about: [
+    "The Amgen Scholars programme at the University of Cambridge is an 8-week research placement hosted by a Cambridge academic, supported by the Amgen Foundation.",
+    "You must have a Cambridge supervisor who agrees to host you, found through the Find a Supervisor portal; supervisors can back no more than three applicants. Submit one application only, as multiple applications may all be rejected.",
+    "The deadline is 23:59 GMT on 1 February 2027, with referee and supervisor forms due by 5 February 2027, and outcomes by early March 2027.",
+  ],
+  documents: [
+    "Personal, contact and academic details (course and expected graduation year)",
+    "Awards and research experience",
+    "Referee details (preferably an academic who has taught you)",
+    "Supervisor details",
+    "Personal statement (500-word limit)",
+    "CV (one page)",
+    "Academic transcript (with a translation if not in English)",
+  ],
+  howToApply: [
+    "Use the Find a Supervisor portal to shortlist Cambridge academics and secure one who agrees to host you; do not list a supervisor who has not agreed.",
+    "Complete the one application with your details, personal statement, one-page CV and transcript.",
+    "The system emails your referee and supervisor a link; both forms must be submitted by 5 February 2027.",
+    "Submit by 23:59 GMT on 1 February 2027; outcomes by early March 2027.",
+  ],
+  aboutOrg: [
+    "The programme is run at the University of Cambridge. Contact: amgenscholars@admin.cam.ac.uk. The Amgen Scholars Program is funded by the Amgen Foundation and gives undergraduates a summer research placement in a leading laboratory.",
+  ],
+  process: [
+    "Only complete applications with both the referee and supervisor forms are considered. Do not send extra references or letters. The programme has a statement on generative AI use, linked on the page.",
+  ],
+  tips: [
+    "Funding details are on the programme’s “What’s Included” page, and eligibility on its Eligibility page.",
+    "Choose a referee who has taught you, preferably an academic.",
+  ],
+},
+
+"amgen-scholars-program-at-eth-zurich-2027-summer-research": {
+  about: [
+    "The Amgen Scholars Program at ETH Zurich places 10 to 12 undergraduate students from across Europe in a summer research project in one of ETH’s laboratories, supported by the Amgen Foundation.",
+    "Applications open on 1 November 2026 and close at 12:00 noon CET on 1 February 2027.",
+  ],
+  howToApply: [
+    "Check the programme’s news page for eligibility, documents and the application link.",
+    "Submit your application before 12:00 noon CET on 1 February 2027.",
+  ],
+  aboutOrg: [
+    "ETH Zurich is a Swiss technical university. The Amgen Scholars Program is funded by the Amgen Foundation and gives undergraduates a summer research placement in a leading laboratory.",
+  ],
+  tips: [
+    "The programme page gives no funding, eligibility or document details; confirm them with ETH Zurich before applying.",
+  ],
+},
+
+"kyoto-university-amgen-scholars-program-2027-summer-research-in-japan": {
+  about: [
+    "The Kyoto University Amgen Scholars Program is a summer research programme from 4 June to 5 August 2027 for undergraduates at Asian universities. About 10 students are selected and placed in labs according to their interests and available spaces.",
+    "Scholars receive a 180,000 yen scholarship in two instalments of 90,000 yen, an economy-class flight on a set route, accommodation in Kyoto for non-Kyoto University students and a commuting subsidy for the Katsura and Uji campuses.",
+    "Applications open on 1 November 2026 and close at 3 PM JST on 1 February 2027, when recommendation letters are also due.",
+  ],
+  documents: [
+    "Online application with personal information and a statement of purpose",
+    "Contact details of two recommenders, who upload recommendation letters by the deadline",
+    "Short video on your strengths, motivation, research enthusiasm and career goals (first-stage finalists only)",
+  ],
+  howToApply: [
+    "Read the guidelines and FAQ and create an online account.",
+    "Complete the application with your statement of purpose and your two recommenders’ details; tell the recommenders first because they receive an automatic email.",
+    "Submit before 3 PM JST on 1 February 2027; you cannot edit the application afterward.",
+    "If you pass the first stage (mid-February), submit the short video; final results come in late March 2027.",
+  ],
+  aboutOrg: [
+    "Kyoto University hosts the programme in Japan. The Amgen Scholars Program is funded by the Amgen Foundation and gives undergraduates a summer research placement in a leading laboratory.",
+  ],
+  process: [
+    "First-stage results come in mid-February 2027, with a short video requested from those advancing, and final results in late March. Placement depends on student interest and available lab spaces.",
+  ],
+  tips: [
+    "You must be an undergraduate at an Asian university, finished at least one year of study, and be resuming undergraduate study for at least one semester afterward.",
+    "English proof if needed: TOEFL iBT 72, IELTS 5.5, Cambridge FCE, TOEIC 1095, TOEIC L&R 785 or TOEIC S&W 310.",
+    "Do not contact prospective supervisors directly about their research.",
+    "You must arrange your own private health insurance.",
+  ],
+},
+
+"amgen-scholars-program-at-lmu-munich-2027-summer-research": {
+  about: [
+    "The Amgen Scholars Program at LMU Munich runs from 2 July to 4 September 2027, with a 9-week research project in an assigned lab. It is fully funded by the Amgen Foundation and the LMU International Office.",
+    "Scholars receive studio housing, a €1,700 stipend, health, accident and liability insurance, travel reimbursement of up to €350 for non-local scholars, at least part of visa costs, and the costs of the Opening Retreat and the Cambridge symposium (1–4 September 2027).",
+    "Applications and recommendations are due on 1 February 2027, with earliest offers on 1 March and final results by early April 2027.",
+  ],
+  howToApply: [
+    "Check you can stay in Munich for the entire programme; other applications are not considered.",
+    "Read the Programme Activities and Student Guide PDFs and use the Apply section of the programme site.",
+    "Submit your application and make sure your recommendations arrive by 1 February 2027.",
+  ],
+  aboutOrg: [
+    "Ludwig-Maximilians-Universität (LMU) Munich hosts the programme. The Amgen Scholars Program is funded by the Amgen Foundation and gives undergraduates a summer research placement in a leading laboratory.",
+  ],
+  process: [
+    "Earliest offers are made on 1 March 2027 and final results come by early April. Scholars present a poster in Munich and at the Cambridge symposium, and must arrange any necessary visas.",
+  ],
+  tips: [
+    "The programme page does not list academic prerequisites or recommendation requirements; check the Apply section.",
+    "Travel reimbursement needs original receipts and used boarding passes.",
+  ],
+},
+
 }
 
 for (const [slug, extra] of Object.entries(backfill2026Dec09)) {
