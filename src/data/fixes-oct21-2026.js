@@ -152,6 +152,8 @@ export const directLinks = {
  * discontinued, or no official page at all) — taken off the site.
  */
 export const retiredSlugs = new Set([
+  'hkbu-admission-scholarships-for-non-local-undergraduates-2027-entry-hong-kong-baptist-university', // official page states no application deadline; no separate application, awards decided at admission
+  'resco-erasmus-mundus-joint-master-2027-29-renewable-energy-and-sustainable-construction', // official deadlines page says only "February 2027", no exact closing date
   'khalifa-university-undergraduate-scholarships-fall-2027', // official page lists no Fall 2027 closing date or application window (only a 2022 ADNOC window); eligibility is assessed in admissions
   'swe-scholarship-program-collegiate-graduate-scholars', // official page gives close date 1 Feb 2027 (listed 31 Jan), no award amounts, and no international eligibility beyond the India Scholars track
   'undp-washington-representation-office-internship', // duplicate call; official page gives no closing date or stipend amount

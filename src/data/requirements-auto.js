@@ -14178,6 +14178,119 @@ const backfill2026Dec10 = {
   ],
 },
 
+"afepa-erasmus-mundus-joint-master-in-agricultural-food-and-environmental-policy-analysis-2027-intake": {
+  about: [
+    "AFEPA is an Erasmus Mundus Joint Master in agricultural, food and environmental policy analysis. Applications for the 2027 cohort are open from 15 October 2026 to 12 February 2027 through the online platform; email and post are not accepted.",
+    "The consortium offers 2 scholarships of €1,400 a month and 2 of €700 a month, each for 24 months; the EACEA funding period has ended. UCSC, through its own scholarships and Fondazione Invernizzi, offers full or partial tuition exemptions.",
+    "Non-European applicants must express scholarship interest by 12 February 2027; European applicants have until 30 June 2027.",
+  ],
+  documents: [
+    "Proof of nationality (ID or passport copy)",
+    "CV",
+    "Transcripts and diploma, with certified English translations if not in English",
+    "Diploma supplement explaining credits, if not ECTS-based",
+    "School-leaving certificate copy, with translation if needed",
+    "Language certificate copy",
+    "Motivation letter of no more than 300 words",
+    "APS certificate, for applicants from China, India and Vietnam",
+  ],
+  howToApply: [
+    "Check you hold a bachelor’s degree of at least 180 ECTS with an overall average of at least B, and at least 24 ECTS in economics including microeconomics and statistics (partner requirements vary; Bonn asks for 42 ECTS).",
+    "Combine the documents into one PDF of at most 4 MB.",
+    "Apply on the online platform between 15 October 2026 and 12 February 2027 and express scholarship interest in the application if you are non-European.",
+    "Results are emailed: non-European applicants in March, European applicants between April and June.",
+  ],
+  aboutOrg: [
+    "The master’s is run by a consortium that includes the University of Bonn and Università Cattolica del Sacro Cuore (UCSC).",
+  ],
+  process: [
+    "The coordinator pre-screens applications against the minimum requirements, then the consortium committee evaluates the remaining candidates and holds a selection meeting. Outcomes are accepted or not accepted. To appeal, send the appeal form to info@afepa.eu within 15 days of the results; new evidence is not considered.",
+  ],
+  tips: [
+    "English: TOEFL iBT 90 (minimum 20 on writing) or IELTS 6.5 with no section below 5.5; results must be under two years old and Duolingo is not accepted.",
+    "Final-year students may be provisionally admitted.",
+    "Applications must be complete: nothing can be added after the deadline.",
+  ],
+},
+
+"ipcvai-erasmus-mundus-joint-master-in-artificial-intelligence-for-image-processing-and-computer-vision-2027-29": {
+  about: [
+    "IPCV is an Erasmus Mundus Joint Master in artificial intelligence for image processing and computer vision. The call runs from 1 November 2026 to 2 February 2027 at noon Paris time, through the eMundus online system only.",
+    "Selected candidates may be offered a scholarship, placed on a reserve list or enrolled as self-funded; the page gives no scholarship amounts.",
+    "Paper or emailed applications are not accepted and data cannot be changed after submission.",
+  ],
+  documents: [
+    "Europass CV",
+    "Bachelor’s degree and transcripts, in English and the original language",
+    "Motivation letter of up to 1,000 words",
+    "English certificate or official university statement",
+    "Passport-type photo and passport copy",
+    "Work certificate, if applicable",
+    "Financial declaration, if self-funded",
+    "Second-round candidates only: a motivation video and two recommendation letters",
+  ],
+  howToApply: [
+    "Prepare the documents in English (or translated), as PDF or JPG files of at most 5 MB each.",
+    "Complete every required field in the eMundus system and submit before noon Paris time on 2 February 2027.",
+    "If you reach the second round, add a motivation video and two recommendation letters.",
+    "Send application questions to application-ipcv@u-bordeaux.fr before the deadline.",
+  ],
+  aboutOrg: [
+    "IPCV is delivered by a university consortium coordinated from the University of Bordeaux; applications run through eMundus.",
+  ],
+  tips: [
+    "Admission criteria are on separate pages linked from the call; read them before applying.",
+    "The page does not use the 2027–29 label, so confirm the intake on the programme site.",
+  ],
+},
+
+"erasmus-mundus-strains-joint-master-scholarship-2027-29": {
+  about: [
+    "STRAINS is an Erasmus Mundus Joint Master in mechanics and engineering. Applying to the call automatically applies you for an Erasmus Mundus scholarship.",
+    "The page describes the call opening on 3 November 2026 at 10:00 Brussels time and closing on 3 February 2027 at 23:59; late applications are not considered. The page is labelled 2026–2027, so confirm the 2027–29 intake on the official site.",
+    "Applicants need a Bachelor of Science or Engineering in mechanics, mechanical or civil engineering or equivalent, with a strong background in mechanics, physics and mathematics, and English at B2 or above.",
+  ],
+  documents: [
+    "Copy of a valid passport or ID card (European applicants)",
+    "Diploma, or enrolment certificate for final-year students",
+    "Transcripts for the whole degree, with grading scale",
+    "English language certificate (B2 minimum), such as TOEFL, IELTS, Cambridge, EF SET or a university language centre certificate",
+    "Two recommendation letters, with the referees’ official contact details",
+    "Proof of current residence with your name, address and issue date, dated within 12 months before the deadline",
+    "CV",
+    "Any other relevant documents, in English or officially translated",
+  ],
+  howToApply: [
+    "Check your degree and English level meet the requirements.",
+    "Prepare the PDFs; proof of residence cannot be a work certificate, birth certificate, passport or driving licence.",
+    "Apply online before 23:59 Brussels time on 3 February 2027; only your most recent application counts.",
+    "If shortlisted, attend an online interview. Questions go to master-strains@univ-lille.fr.",
+  ],
+  process: [
+    "Step 1 is the online application, evaluated by the consortium; step 2 is an online interview for shortlisted applicants. Incomplete or invalid applications are not considered.",
+  ],
+  tips: [
+    "Evaluation criteria are on the programme’s Selection Procedure page.",
+    "A letter confirming your class ranking is recommended if it is not on your transcript.",
+  ],
+},
+
+"europhotonics-erasmus-mundus-joint-master-in-photonics-2027-intake": {
+  about: [
+    "Europhotonics is an Erasmus Mundus Joint Master in photonics. Applications for the 2027–2029 intake are open from 1 November 2026 until 5:00 PM Paris time on 4 February 2027.",
+    "You create an account through the Register link on the application platform; if you applied in a previous call, log in and choose “Submit a new application”.",
+    "The application page does not list scholarship, eligibility or document details; they are on the programme’s website and FAQ.",
+  ],
+  howToApply: [
+    "Register on application.europhotonics.org, or log in and choose “Submit a new application” if you applied before.",
+    "Read the programme website and FAQ for eligibility, documents and scholarship details.",
+    "Submit before 17:00 Paris time on 4 February 2027.",
+  ],
+  tips: [
+    "The application page does not list required documents, so check the programme website before you start.",
+  ],
+},
+
 }
 
 for (const [slug, extra] of Object.entries(backfill2026Dec09)) {
