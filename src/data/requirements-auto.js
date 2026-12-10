@@ -14597,6 +14597,169 @@ const backfill2026Dec10 = {
   ],
 },
 
+"massey-university-master-s-research-scholarship-semester-one-2027": {
+  about: [
+    "The Massey University Master’s Research Scholarship gives $15,000 for one year, with multiple awards available, to master’s students enrolling in a research component of at least 90 credits. Domestic and international students can apply, but you must have completed the course component of your master’s.",
+    "Applications open on 22 November 2026 and close on 15 February 2027 for Semester One 2027. There are two rounds a year, closing at the start of Semester 1 and Semester 2.",
+  ],
+  documents: [
+    "Statement from your primary supervisor on your research quality and capability (one page maximum)",
+    "Research proposal showing how your research aligns with College and University strategy (one page maximum)",
+  ],
+  howToApply: [
+    "Apply for your master’s qualification first if you are not yet enrolled, so you can access the student portal.",
+    "Ask your primary supervisor for the one-page statement and consult them on College and University strategy for your proposal.",
+    "Apply through the Scholarships tab of the student portal between 22 November 2026 and 15 February 2027.",
+    "Questions: contact@massey.ac.nz or +64 6 350 5701 (international).",
+  ],
+  aboutOrg: [
+    "Massey University is a New Zealand university that funds the scholarship through its scholarships office.",
+  ],
+  selection: [
+    "Selection is based on your course-component academic achievement, your supervisor’s evaluation, and how well your research aligns with University strategy.",
+  ],
+  tips: [
+    "Your start date must match the scholarship’s closing date under the regulations; a regulations PDF is on the scholarship page.",
+    "The page lists “specific programmes only” and “high achievement” as restrictions, so check the regulations.",
+  ],
+},
+
+"stias-iso-lomso-fellowships-2028": {
+  about: [
+    "The STIAS Iso Lomso Fellowship brings early-career African researchers to the Stellenbosch Institute for Advanced Study for a residency in the first semester of 2028. Applicants must be nationals of an African country, 42 or younger on 1 January 2027, and hold a doctorate obtained after 1 January 2019.",
+    "You must be affiliated with a research or higher education institution in Africa and expect to remain so, have completed a postdoctoral fellowship or equivalent, and be able to begin residency during 2028.",
+    "The deadline is 12:00 UTC on 15 February 2027, and referees must submit their letters before then. The call page does not state the stipend; check the fellowship overview or FAQs.",
+  ],
+  documents: [
+    "Doctoral certificate",
+    "Letter of support from your institution",
+    "Project proposal (2–4 pages or up to 2,000 words)",
+    "CV with list of publications",
+    "One sample publication (required), plus an optional second",
+    "Project title and summary (summary max 200 words, written for readers outside your discipline)",
+    "Contact details for two referees, who each submit a reference letter",
+  ],
+  howToApply: [
+    "Check you meet every eligibility condition, including the age and doctorate date.",
+    "Complete the online form and attest that the information is accurate.",
+    "Your referees receive an emailed link to submit their letters, and you are notified when each one does.",
+    "Submit before 12:00 UTC on 15 February 2027; support: applicant-support@stias.ac.za.",
+  ],
+  aboutOrg: [
+    "The Stellenbosch Institute for Advanced Study (STIAS) in South Africa hosts fellows from around the world and runs the Iso Lomso programme for early-career African scholars.",
+  ],
+  selection: [
+    "Academic excellence and originality are the key criteria.",
+  ],
+  tips: [
+    "Write the project summary for readers outside your discipline.",
+    "Remind your referees early: letters must arrive before the deadline.",
+  ],
+},
+
+"royal-society-africa-prize-2027-nominations": {
+  about: [
+    "The Royal Society Africa Prize recognises scientists based in Africa for an innovative contribution to the biological or physical sciences that contributes to capacity building in Africa. It carries a bronze medal, a £15,000 research grant and a £2,000 personal gift.",
+    "It is open to African citizens at a senior stage of their research career with the potential to build a follow-on research project. Nominations remain valid across three nomination cycles.",
+    "The nomination window opens on 30 November 2026 and closes on 19 February 2027, with winners announced on 31 August 2027.",
+  ],
+  howToApply: [
+    "Read the terms and conditions and the 2027 nomination guidance.",
+    "Submit the nomination through the Royal Society nominator portal between 30 November 2026 and 19 February 2027.",
+    "Winners are announced on 31 August 2027.",
+  ],
+  aboutOrg: [
+    "The Royal Society is the UK’s national academy of sciences. The Africa Prize replaced the Royal Society Pfizer Award, last awarded in 2016.",
+  ],
+  process: [
+    "The selection committee considers nominations, which remain valid across three nomination cycles. Winners are announced on 31 August 2027.",
+  ],
+  tips: [
+    "This is a nomination-based prize: you are nominated, not self-applying.",
+    "The page does not describe selection criteria beyond the stated purpose and eligibility.",
+  ],
+},
+
+"joint-japan-world-bank-graduate-scholarship-program-2027-developing-country-nationals-window-1": {
+  about: [
+    "The Joint Japan/World Bank Graduate Scholarship Program (JJ/WBGSP) funds development professionals from developing countries to study at one of 44 participating master’s programmes at 24 universities. Coverage includes economy-class airfare, a US$600 travel allowance per trip, tuition, basic medical insurance and a monthly subsistence allowance, for the programme length or two years, whichever is shorter.",
+    "Window 1 runs from 18 January to 26 February 2027; window 2 runs from 29 March to 21 May 2027. The application link is sent only to candidates whom a participating university has admitted unconditionally (except for funding) and shortlisted as eligible.",
+    "Scholars must return to their home country after graduating to contribute to its development.",
+  ],
+  documents: [
+    "Application Guidelines and FAQ for the relevant window",
+    "Letter of admission from a participating programme (required before submission)",
+    "Other documents specified in the Application Guidelines",
+  ],
+  howToApply: [
+    "Apply for admission to a participating master’s programme outside your country of citizenship and residence.",
+    "Wait for the university to admit you unconditionally (except for funding) and shortlist you; the application link is sent only to those candidates.",
+    "Upload the admission letter and submit the application within window 1 (18 January–26 February 2027).",
+    "Winners are notified after the Steering Committee approves finalists.",
+  ],
+  aboutOrg: [
+    "JJ/WBGSP is administered by the World Bank and funded by the Government of Japan.",
+  ],
+  process: [
+    "Two assessors independently score each eligible application from 1 to 10. The Secretariat selects finalists using average scores plus geographic balance, gender balance, unusual hardships and limited access to financial resources, and the Steering Committee approves them.",
+  ],
+  selection: [
+    "Scores are weighted: professional experience 30%, professional recommendations 30%, commitment to home country 30% and education background 10%.",
+  ],
+  tips: [
+    "You need a bachelor’s degree earned at least 3 years before the deadline, a full-time paid development-related job at application time and at least 3 years of such paid work.",
+    "Not covered: visa costs, family expenses, extra courses, research or internships, educational equipment and resident permit fees.",
+    "A previously declined JJ/WBGSP offer, or an uncompleted previous scholarship, makes you ineligible.",
+  ],
+},
+
+"warwick-law-school-llm-scholarship-2027-28": {
+  about: [
+    "The Warwick Law School LLM Scholarship covers the full LLM fee, with up to three awards available for 2027–28. You must have submitted an application for one of the School’s LLM programmes, and the deadline is 26 February 2027.",
+  ],
+  howToApply: [
+    "Apply for one of Warwick Law School’s LLM programmes.",
+    "Click the “Apply Now” link on the scholarship page.",
+    "Submit before 26 February 2027.",
+  ],
+  aboutOrg: [
+    "Warwick Law School at the University of Warwick offers the scholarship to LLM applicants.",
+  ],
+  tips: [
+    "The page gives no selection criteria or decision timeline, so contact the Law School if you need them.",
+  ],
+},
+
+"the-whickers-podcast-pitch-2027-with-sheffield-docfest": {
+  about: [
+    "The Whickers Podcast Pitch with Sheffield DocFest offers a £15,000 production award to the winner and £5,000 to the runner-up. Five finalists get a free festival pass, 3 nights’ accommodation, reasonable travel expenses and access to industry professionals and commissioners.",
+    "It is open to independent podcast makers worldwide, aged 18 or over, with an original podcast (not a new season) in English or voiced-over dubbing. An executive producer or named mentor must be on board when applying.",
+    "Applications open on 5 November 2026 and close at 12pm GMT on 26 February 2027; the shortlist is announced in April 2027 and finalists pitch at Sheffield DocFest in June 2027.",
+  ],
+  documents: [
+    "Online form (free to enter) or the downloadable PDF form emailed in",
+    "Up to 4 minutes of taster audio and a still image",
+    "Name of your executive producer or mentor",
+    "Agreement to the Podcast Pitch Terms and Conditions",
+  ],
+  howToApply: [
+    "Check your podcast is original, in English (or dubbed), and plan roughly 6 episodes of 10 to 28 minutes each (a guideline).",
+    "Complete the online form (up to 2 proposals per applicant) with the taster audio, image and your executive producer or mentor.",
+    "Submit before 12pm GMT on 26 February 2027.",
+    "If you are a finalist, attend the pitch in person at Sheffield DocFest in June 2027.",
+  ],
+  aboutOrg: [
+    "The Whickers is an award for factual filmmakers and podcast makers, run with Sheffield DocFest.",
+  ],
+  process: [
+    "The Whickers pre-select the long list and Sheffield DocFest programmers choose the finalists. On pitch day, three judges from different parts of the podcast industry choose the winners, and their decision is final.",
+  ],
+  tips: [
+    "Single-episode proposals are considered.",
+    "Finalists must attend the final in person.",
+  ],
+},
+
 }
 
 for (const [slug, extra] of Object.entries(backfill2026Dec09)) {
