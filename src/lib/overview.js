@@ -93,7 +93,12 @@ const DEST_VERB = { scholarships: 'Studying in', fellowships: 'Life in', interns
 
 /** [{ heading, paragraphs?, bullets? }] for the Overview section.
  *  Sections with no text written for this call are left out, never filled with template text. */
-export function buildOverview(item, kind, config) {
+const arr = (v) => (v == null || v === '' ? [] : Array.isArray(v) ? v : [String(v)])
+
+export function buildOverview(rawItem, kind, config) {
+  // Routines sometimes write about/selection/tips/process/aboutOrg as one string: treat it as one paragraph.
+  const item = { ...rawItem }
+  for (const k of ['about', 'selection', 'tips', 'process', 'aboutOrg']) if (k in item) item[k] = arr(item[k])
   // Hand-written overview first, then paragraphs written from the official call (`about`).
   const curated = overviews[item.slug] ?? (item.about?.length ? { about: item.about } : null)
   const dest = DEST_VERB[kind] ? destinationFor(item.country) : null

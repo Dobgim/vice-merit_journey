@@ -284,7 +284,7 @@ function detailBody(entry, open) {
     ['Last verified', item.verified && prettyDate(item.verified)],
   ].filter(([, v]) => v)
   const overview = buildOverview(item, kind, config)
-    .map((part) => `<h3>${esc(part.heading)}</h3>${(part.paragraphs ?? []).map((p) => `<p>${esc(p)}</p>`).join('')}${part.bullets ? items(part.bullets) : ''}`)
+    .map((part) => `<h3>${esc(part.heading)}</h3>${[].concat(part.paragraphs ?? []).map((p) => `<p>${esc(p)}</p>`).join('')}${part.bullets ? items(part.bullets) : ''}`)
     .join('')
   const can = criteriaFor(item, kind)
   return [
