@@ -13715,6 +13715,106 @@ const backfill2026Dec10 = {
   ],
 },
 
+"university-of-reading-international-phd-studentships-2027": {
+  aboutOrg: [
+    "The University of Reading’s Doctoral and Researcher College runs the International PhD Studentship competition across science, life sciences, social sciences, arts and humanities, and Henley Business School.",
+  ],
+  process: [
+    "Apply for a PhD place online by Friday 15 January 2027 (you need to have applied, not received an offer; there is no application fee), entering “International Research Studentship Competition” in the scholarships field, and complete the separate International PhD Studentship Application Form. Each School nominates one candidate, nominees submit a research proposal of up to 700 words, and a final panel decides awards around late March 2027. Successful candidates receive an award letter around late April 2027.",
+  ],
+  tips: [
+    "The award covers International-rate tuition for up to 4 years full-time (6 part-time) plus a £1,000 yearly training allowance; the stipend (£21,805 in 2026/27) is only for applicants studying at Reading, and immigration costs are not covered.",
+    "Professional doctorates such as the Henley DBA and the EdD are not eligible.",
+    "The page mixes September and October 2027 starts and gives a nomination date of 26 February 2026, which looks like a typo; confirm with the university.",
+  ],
+},
+
+"eui-doctoral-programme-in-law-2027-28": {
+  aboutOrg: [
+    "The European University Institute (EUI) in Florence runs the doctoral programme in law as a residential programme at Villa Salviati.",
+  ],
+  process: [
+    "Apply online by 15 January 2027 at 14:00 CET (Italian time); later applications are not accepted. The programme starts on 1 September 2027. Funding, selection procedure and criteria, and information for applicants are on separate EUI pages linked from the call.",
+  ],
+  tips: [
+    "Do not contact potential supervisors; instead name one or more professors in the application form, using the research themes page.",
+    "Candidates with disabilities or specific educational needs should register with the Office of the Dean of Graduate Studies (DeanOfGraduateStudies@eui.eu) at the application stage.",
+  ],
+},
+
+"rotterdam-school-of-management-erim-full-time-phd-in-management-2027": {
+  aboutOrg: [
+    "The Erasmus Research Institute of Management (ERIM) at Rotterdam School of Management, Erasmus University, hosts this fully funded, English-taught, full-time PhD in management and economics, lasting 4–5 years from September.",
+  ],
+  process: [
+    "Applications open in November and the vacancy listings show a deadline of Friday 15 January 2027; apply online only, as email submissions are not accepted. The Full-Time PhD Office screens applications, supervisors review them and hold one or more interviews, and then nominate a preferred candidate, with the final decision made by the ERIM management team. A nomination does not guarantee admission. Decisions are expected by mid-March, with status updates by email.",
+  ],
+  howToApply: [
+    "Choose a maximum of two PhD projects from the vacancy list.",
+    "Prepare an English CV, certified diplomas and transcripts, two academic reference letters, a Statement of Purpose, and a Research Statement of at most two pages (11-point font, single-spaced).",
+    "Add GMAT/GRE scores sent directly by the test provider and English test results unless waived.",
+    "Submit everything in the online application by 15 January 2027.",
+  ],
+  tips: [
+    "Ideally score at least the 85th percentile on GMAT/GRE verbal and quantitative; without them other evidence of excellence may be considered.",
+    "English: IELTS Academic 7.5 overall with at least 6.5 per section, or the TOEFL iBT score listed on the page; tests must be under two years old unless waived.",
+    "Anyone who already holds or is pursuing a PhD cannot be admitted; a second PhD in a significantly different discipline needs EUR Doctorate Board approval.",
+  ],
+},
+
+"ceu-doctoral-scholarship-and-stipend-2027-central-european-university": {
+  aboutOrg: [
+    "Central European University (CEU) in Vienna offers financial aid to doctoral applicants; details are on its Funding Your Studies page.",
+  ],
+  process: [
+    "The deadline is 15 January 2027 at 23:59 CET, and you can apply to up to five programmes for a single €30 non-refundable fee. Pre-selected candidates are interviewed, and admission decisions are issued between 1 and 30 April 2027. If admitted, accept the Study Agreement within 14 days and pay the €500 registration fee, submit final academic records by 1 August 2027 and complete onboarding by 6 August 2027.",
+  ],
+  selection: [
+    "Committees weigh past achievement, recommendations, English competency, intellectual merit, work experience, future plans and fit with the unit.",
+  ],
+  tips: [
+    "You need 300 ECTS in total (a bachelor’s and a master’s in a related field, or a five-year master’s), and CEU master’s graduates need a GPA of 3.3 or higher.",
+    "Your referees must submit two or three recommendation letters in English within one week of your application.",
+    "Prepare written materials independently: generative AI may be used only for basic grammar and spelling checks.",
+    "Students receiving CEU financial aid must not be enrolled at another higher education institution at the same time.",
+  ],
+},
+
+"american-university-emerging-global-leader-scholarship-fall-2027": {
+  aboutOrg: [
+    "American University in Washington, DC awards the Emerging Global Leader Scholarship (EGLS) to international undergraduates. Questions go to intadm@american.edu.",
+  ],
+  process: [
+    "Submit the Common Application and documents by 15 January 2027, then complete the AU EGLS application and essays in the applicant portal by the same date; late applications are not considered. You upload a bank letter and signed AU Declaration of Finances Form confirming at least US $4,000, and official English scores must be sent directly by the testing agency by 15 January. Semifinalists and finalists may be asked for Zoom interviews or extra essays, and finalists are notified by 1 April 2027.",
+  ],
+  selection: [
+    "Preference goes to international students who have overcome obstacles or come from diverse, underrepresented or socioeconomically disadvantaged backgrounds, with a demonstrated commitment to leadership, volunteering, community service and serving home-country needs.",
+  ],
+  tips: [
+    "The full award covers tuition, room and board for two students, renewable for up to four years, with about US $4,000 a year out of pocket; partial awards of up to US $40,000 a year are also offered.",
+    "You must be in secondary school and graduating by June 2027; anyone who graduated before 2024 or has begun post-secondary study is ineligible.",
+    "Applicants need a non-immigrant visa, preferably F-1 or J-1, and US citizens and permanent residents are ineligible.",
+    "Regular Decision is recommended.",
+  ],
+},
+
+"barcelona-school-of-economics-ramon-areces-scholarships-2027-28-master-s-in-economics-or-finance": {
+  aboutOrg: [
+    "The Barcelona School of Economics (BSE) awards the Ramón Areces Foundation scholarships; questions go to admissions@bse.eu.",
+  ],
+  process: [
+    "There is no separate scholarship application: all applicants to the eligible programmes (Economics, and Finance) are automatically considered. Applications submitted by the first-round deadline of 15 January 2027 are considered for all funding; later applicants are considered only for remaining funds.",
+  ],
+  selection: [
+    "Only applicants with outstanding academic records receive a financial offer.",
+  ],
+  tips: [
+    "The scholarship covers 100% of tuition fees.",
+    "Only the BSE Economics and Finance (Financial Economics) programmes are eligible.",
+    "Apply in the first round to be considered for all funding.",
+  ],
+},
+
 }
 
 for (const [slug, extra] of Object.entries(backfill2026Dec09)) {
