@@ -82,6 +82,19 @@ console.log(`Scholarships fully funded: ${count(funding, 'Fully Funded')} (need 
 if (count(funding, 'Partially Funded') >= 5) console.log('Partially funded limit reached for today: add only fully funded scholarships now.')
 const short = ['fellowship', 'grant', 'internship', 'competition'].filter((t) => count(types, t) < 5)
 console.log('Other types still under 5:', short.length ? short.join(', ') : 'none')
+// These fields are lists. A plain string breaks the build, so every one must be an array: ['…', '…'].
+const notArrays = text
+  .split('\n')
+  .filter((line) => line.includes(`added: '${day}`))
+  .flatMap((line) =>
+    ['eligibility', 'documents', 'benefits', 'howToApply', 'about', 'aboutOrg', 'process', 'selection', 'tips']
+      .filter((k) => new RegExp(`\\b${k}: ['"\`]`).test(line))
+      .map((k) => [k, field(line, 'name')]),
+  )
+if (notArrays.length) {
+  console.log("WARNING: these fields must be arrays, for example selection: ['One paragraph.'], not a string. Fix these rows:")
+  for (const [k, name] of notArrays) console.log(`  ${k}: ${name}`)
+}
 if (badFunding.length) {
   console.log("WARNING: funding must be 'Fully Funded' or 'Partially Funded'. Fix these rows:")
   for (const [f, name] of badFunding) console.log(`  ${f}: ${name}`)

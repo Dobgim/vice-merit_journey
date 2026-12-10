@@ -207,6 +207,12 @@ Append rows to the right array in `src/data/listings-auto.js` (`scholarshipRows`
 `tags`, `added`, `eligibility`, `documents`, `benefits`, `howToApply`, `about`, `aboutOrg`,
 `process`, `selection`, `tips`.
 
+**List fields are arrays.** `eligibility`, `documents`, `benefits`, `howToApply`, `about`, `aboutOrg`,
+`process`, `selection` and `tips` must each be an array of strings, even with one item:
+`selection: ['One paragraph.']`, never `selection: 'One paragraph.'`. A plain string breaks the
+site build and stops every deploy. `node scripts/today-counts.mjs` warns about any such row; fix it
+before committing.
+
 **Every listing must describe that specific call, from its official page.** The owner does not
 want generic text: without these fields the page falls back to the same template for every
 listing. Read the funder's page (WebFetch) and write all of them for every row you add.
