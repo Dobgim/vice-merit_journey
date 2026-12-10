@@ -14513,6 +14513,90 @@ const backfill2026Dec10 = {
   ],
 },
 
+"durham-global-grand-challenges-hunt-raymond-phd-studentships-2027-sdg4-quality-education": {
+  about: [
+    "Durham University offers two Global Grand Challenges (Hunt-Raymond) PhD studentships for 2027 entry, one for a Home fees scholar and one for an International fees scholar, with research aligned to SDG4, Quality Education. Each covers full tuition fees, a tax-free UKRI-matched stipend (£21,805 at the 2026 rate) and a £5,000 Research Training Support Grant.",
+    "The PhD starts in October 2027 and lasts 3.5 years full time. You need a 1st or 2:1 undergraduate degree or comparable experience, a strong academic record and a manageable proposal with potential impact on SDG4, and must not be a currently registered doctoral student or have other major funding.",
+    "The deadline is 17:00 GMT on 8 February 2027 and outcomes are notified in the week commencing 5 April 2027.",
+  ],
+  documents: [
+    "Academic application for your doctoral programme, stating you want to be considered for the scheme",
+    "Scheme documents including the nomination form, or the scheme application form (Appendix 1) attached within the SITS application",
+    "Research proposal with potential impact on SDG4",
+  ],
+  howToApply: [
+    "Submit an academic application for your doctoral programme, stating you want to be considered for the scheme.",
+    "Submit the scheme documents, including the nomination form, to your department by 8 February 2027, or attach the scheme application form (Appendix 1) within the SITS application process.",
+    "International applicants must meet entry requirements, with a possible unconditional offer by the deadline.",
+    "Questions go to scholarships.advice@durham.ac.uk or your proposed department.",
+  ],
+  aboutOrg: [
+    "Durham University funds the studentships through its Global Grand Challenges scheme.",
+  ],
+  process: [
+    "Outcomes are notified in the week commencing 5 April 2027. The competition is student-led: working with a proposed supervisor is encouraged, but a supervisor cannot submit the same proposal for multiple students.",
+  ],
+  selection: [
+    "Assessment looks at qualifications and references, fit with SDG4, the research proposal, and research environment and training.",
+  ],
+  tips: [
+    "You are not expected to be in full-time work during the studentship.",
+    "Deferral is normally limited to January 2028 at the latest.",
+  ],
+},
+
+"vivian-leitner-global-south-llm-scholars-program-2027-28-fordham-law": {
+  about: [
+    "The Vivian Leitner Global South LL.M. Scholars Program at Fordham Law waives tuition for the LL.M. in International Law and Justice and covers some additional fees. Up to four scholars are selected each year.",
+    "It targets graduate students from the Global South with outstanding academic merit, leadership potential and a commitment to human rights and justice in their home countries. Applicants generally need a J.D. or a first law degree (LL.B. or equivalent) by enrolment, or to be admitted to practise law in a foreign jurisdiction.",
+    "The deadline is 15 February 2027.",
+  ],
+  documents: [
+    "LL.M. application",
+    "500-word essay on your commitment to international justice and human rights, your goals and the factors that shaped them",
+  ],
+  howToApply: [
+    "Apply through Fordham’s graduate admissions portal.",
+    "In the Scholarships section, answer “Yes” to being considered for the Vivian Leitner program.",
+    "Complete the 500-word essay prompt that appears.",
+    "Submit by 15 February 2027; the application fee is waived for this program.",
+  ],
+  aboutOrg: [
+    "The Leitner Center for International Law and Justice at Fordham Law runs the program; contact leitnercenter@fordham.edu.",
+  ],
+  tips: [
+    "You may also describe other relevant experience in the essay.",
+    "The page names only the application and the essay, so check the admissions portal for any other required documents.",
+  ],
+},
+
+"ceu-master-s-financial-aid-2027-28-round-2": {
+  about: [
+    "Central European University (CEU) awards institutional financial aid for its master’s programmes only in the first two admission rounds. Round 2 closes on 2 February 2027 at 23:59 CET, with decisions between 1 and 30 April 2027, and is open to all applicants except those from visa-sensitive countries.",
+    "You need a bachelor’s degree or equivalent: at least 180 ECTS for a two-year master’s or 240 ECTS for a one-year master’s. The page describes the 2026/2027 admissions cycle, so confirm the 2027–28 details with CEU.",
+  ],
+  documents: [
+    "Official bachelor’s transcript and diploma, in English",
+    "English proficiency proof unless exempt (for example TOEFL iBT 88 or IELTS Academic 6.5)",
+    "CV or résumé",
+    "Academic writing submission(s), as specified by your programme",
+    "Two recommendation letters in English, submitted by your referees through the online system",
+  ],
+  howToApply: [
+    "Apply through the online application for up to five programmes and tick the CEU financial aid application.",
+    "Pay the non-refundable €30 application fee.",
+    "Register your referees, who have one week after your submission to send their letters.",
+    "Track your status in the Applicant Portal; decisions come 1–30 April 2027.",
+  ],
+  aboutOrg: [
+    "Central European University in Vienna offers English-taught master’s and doctoral programmes and awards institutional aid in the first two rounds.",
+  ],
+  tips: [
+    "Write your materials yourself: generative AI may be used only for basic grammar and spelling checks.",
+    "External funding and other scholarships may be open in all rounds, each with its own deadline.",
+  ],
+},
+
 }
 
 for (const [slug, extra] of Object.entries(backfill2026Dec09)) {
