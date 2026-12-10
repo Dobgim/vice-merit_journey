@@ -13317,6 +13317,137 @@ const backfill2026Dec10 = {
   ],
 },
 
+"leakey-foundation-research-grants-spring-2027-cycle": {
+  aboutOrg: [
+    "The Leakey Foundation is a 501(c)(3) nonprofit in San Francisco that funds research on human origins and evolution. Its Grants Department handles applications, and its Scientific Executive Committee and Board of Trustees make the funding decisions. Questions go to grants@leakeyfoundation.org.",
+  ],
+  process: [
+    "The Grants Department checks completeness and eligibility, external peer reviewers with relevant expertise evaluate proposals, and the Scientific Executive Committee reviews proposals and reviews and recommends awards to the Board of Trustees. Applicants are notified and receive peer review feedback. The spring cycle deadline is 10 January and decisions are announced in mid-May.",
+  ],
+  selection: ["Proposals are judged on scientific merit, methods and feasibility, budget, investigator qualifications, relevance to human origins, the applicant pool and available funds."],
+  tips: [
+    "Awards are up to $20,000 for PhD candidates and up to $30,000 for post-PhD researchers; there are no citizenship requirements.",
+    "Salary, fringe benefits, tuition, equipment, conference travel, publication costs and overhead are not funded.",
+    "You may submit only one proposal as principal investigator per cycle, and from the Fall 2026 cycle a proposal may be resubmitted only once.",
+    "Students not yet advanced to candidacy may apply if they expect to advance before decisions in April.",
+  ],
+},
+
+"the-earth-prize-2027": {
+  aboutOrg: [
+    "The Earth Prize is run by the Earth Foundation. Its Adjudicating Panel is chaired by Agustín Ocaña Escobar, founder and chair of the Global Youth Coalition, and mentors give one-to-one support through the Earth Foundation Discord community.",
+  ],
+  process: [
+    "Stages are registration (closes 10 January 2027), blueprint submission (closes 31 January), scholar selection (35 teams advance, announced 3 March), a scholar phase in which teams submit an improved project with mentor support, regional winner selection by the Adjudicating Panel (3–9 May), public voting (10–23 May) and the awards ceremony on 28 May 2027. Seven regional winners each receive USD 10,000 to implement their project, and the global winner is chosen from the seven by public vote.",
+  ],
+  selection: ["The blueprint is scored out of 25: Problem Validation 5, Proof of Concept 5, Solution Quality 4, Next Steps & Commitment 4, Feasibility & Planning 4, and Communication & Inspiration 3."],
+  tips: [
+    "Participants must be 13 to 19 and currently in education, individually or in teams of up to five with one Team Lead.",
+    "Minors need parental consent before joining the Discord community or competing.",
+    "Problem validation and proof of concept carry the most points in the blueprint, so evidence your problem and show an early prototype.",
+  ],
+},
+
+"heinz-heinen-fellowships-2027-28-university-of-bonn-slavery-and-dependency-studies": {
+  aboutOrg: [
+    "The Bonn Center for Dependency and Slavery Studies (BCDSS) is a Cluster of Excellence at the University of Bonn, funded by the German Excellence Strategy. Contacts are Dr. Sarah Dusend (general) and Prof. Dr. Claudia Jarzebowski (content).",
+  ],
+  process: [
+    "Send one combined English PDF to the application address on the call page by 10 January 2027, 23:59 CET; referees send recommendation letters directly to the same address. Late or incomplete applications are not considered. Successful candidates are informed by April 2027, and the earliest start is 1 October 2027.",
+  ],
+  howToApply: [
+    "Pick your category: doctoral fellow (up to 6 months), junior postdoc or postdoc (up to 12 months), senior fellow (up to 6 months) or alternative knowledge producer (up to 6 months).",
+    "Prepare a personal statement (6,000 characters excluding spaces, or 9,000 for doctoral fellows), a CV of up to 2 pages, a publication list or work samples, and degree certificates and two recommendation letters as your category requires.",
+    "Combine everything into one English PDF and send it to the address on the call page before 10 January 2027, 23:59 CET.",
+    "Ask your referees to send their letters directly to the same address.",
+  ],
+  tips: [
+    "Projects must be historical research in slavery and dependency studies covering the period before 1900, preferably comparative and at the micro-level within a specific region or culture.",
+    "Monthly stipends are €1,700 (doctoral), €2,600 (junior postdoc), €3,100 (postdoc) and €3,600 (senior fellow), plus a travel allowance and accommodation lump sums of up to €1,000 for fellows from outside the Bonn area.",
+    "The full call PDF lists the exact requirements by category.",
+  ],
+},
+
+"global-undergraduate-exchange-program-global-ugrad-2027-28": {
+  aboutOrg: [
+    "Global UGRAD is sponsored by the U.S. Department of State with U.S. Government funds and administered by World Learning. It is a one-semester academic exchange at a U.S. college or university for undergraduates from participating countries.",
+  ],
+  process: [
+    "Apply through the “Apply Now” link on the globalugrad.smapply.us portal by 11:59 PM EST on 11 January 2027. Selection and notification timing is on the programme’s Timeline page.",
+  ],
+  tips: [
+    "Only undergraduates from participating countries or areas can apply; check the Student Eligibility page for your country first.",
+    "The apply page gives no stipend or cost details, so confirm what the award covers on the programme pages.",
+  ],
+},
+
+"vienna-biocenter-summer-school-2027-paid-life-science-research-internship": {
+  aboutOrg: [
+    "The Vienna BioCenter Summer School is run by the Vienna BioCenter training team and receives about 3,000 applications per call. It offers two programmes: the Open Program (1 July to 31 August 2027) and Talents for Future (1 June to 31 August 2027).",
+  ],
+  process: [
+    "The portal opens on 17 November 2026 and applications close on 11 January 2027 at 23:00 CET, with decisions on 1 March 2027. You complete the online form, which includes ranking up to three group leaders with motivations, and a Part 2 PDF completed offline and uploaded before the deadline; applications without Part 2 are incomplete.",
+  ],
+  selection: ["For Talents for Future, applicants are assessed on motivation and potential rather than their CV. The page does not describe detailed selection criteria for the Open Program."],
+  tips: [
+    "Open Program applicants need at least 2 full years of study by 30 June 2027 and at least 3 months of lab or research project experience.",
+    "Talents for Future is for students at universities with limited research infrastructure in eligible regions, with little or no prior research experience; it also needs a CV of up to 2 pages.",
+    "Submit an official enrolment certificate (a registry certificate, not a student card), a transcript, and proof of enrolment for the next academic year or a brief note.",
+    "You rank up to three research group leaders, so read their research before applying; full attendance is required.",
+  ],
+},
+
+"iwmf-alicia-c-shepard-legacy-fellowship-2027-up-to-3-500-for-women-and-nonbinary-journalists": {
+  aboutOrg: [
+    "The International Women’s Media Foundation (IWMF) runs the Alicia C. Shepard Legacy Fellowship for women and nonbinary journalists.",
+  ],
+  process: [
+    "Apply through the Submittable form linked on the IWMF page by 11 January 2027. Awards of up to $3,500 are made through a competitive application process, for reporting projects or professional development opportunities. The page does not list selection criteria, the number of awards or notification dates.",
+  ],
+  tips: [
+    "Open to women and nonbinary journalists of all nationalities; applicants from underrepresented backgrounds, including socioeconomic and educational diversity, are encouraged.",
+    "Funds are for reporting projects or professional development, so frame your request as one of those.",
+  ],
+},
+
+"fisher-family-summer-fellows-program-2027-stanford-cddrl-formerly-draper-hills": {
+  aboutOrg: [
+    "The Fisher Family Summer Fellows on Democracy and Development programme is run by the Center on Democracy, Development and the Rule of Law (CDDRL) at Stanford’s Freeman Spogli Institute. Contact: summerfellows@stanford.edu, only for questions not covered in the FAQ.",
+  ],
+  process: [
+    "The full application and at least two letters of recommendation are due by 11:59 PM PST on Tuesday, 12 January 2027. About 25 to 30 mid-career practitioners are selected, applicants are notified by April 2027, and the programme runs from 18 July to 6 August 2027 with full attendance required. Applications are saved automatically but cannot be edited after submission.",
+  ],
+  howToApply: [
+    "Check you meet the criteria: roughly 10 to 12+ years of experience, an active leadership role in democracy, development or rule of law, aged 28 or over by July 2027, and not in a full-time degree.",
+    "Complete the application sections: applicant and career information, CV (1–3 pages), nine essay questions of about 150 words each including a TED-style talk title and description, English proficiency, financial information and certification.",
+    "Record a video of up to 2 minutes (MP4 or MOV, max 250 MB) titled with your full name.",
+    "Arrange 2 or 3 reference letters in English, on letterhead and signed, at least one from your current supervisor.",
+    "Submit by 12 January 2027, 11:59 PM PST.",
+  ],
+  tips: [
+    "You must be from and residing in a country where democracy is not well established; applicants from the US, Canada, Australia, Japan and EU member states are not accepted.",
+    "Fellows typically pay round-trip airfare; Stanford covers accommodation, meals and programme transport, and a limited travel fund is prioritised by need.",
+    "You must give a 7-minute talk during the programme, so use the essay on your talk title seriously.",
+    "Letters from family or friends are not accepted; alumni nominations are viewed favourably.",
+    "Applications that do not meet the criteria are not reviewed.",
+  ],
+},
+
+"erc-consolidator-grant-2027": {
+  aboutOrg: [
+    "The European Research Council (ERC) funds frontier research across all fields in the EU and associated countries. Proposals are assessed by 28 panels across three domains (Life Sciences, Physical and Engineering Sciences, and Social Sciences and Humanities), each with a chair and 10 to 16 members, supported by external referees.",
+  ],
+  process: [
+    "The call opened on 24 September 2026 and closes on 12 January 2027; deadlines cannot be changed. You submit through the EU submission service and can update your submission until the deadline, receiving an acknowledgement email for each. After the deadline the ERC checks eligibility, external experts evaluate eligible proposals, and selected proposals undergo an ethics review in up to three stages: pre-screening, screening and assessment.",
+  ],
+  selection: ["Excellence is the sole criterion, assessing both the research project and the Principal Investigator. Proposals must pass a quality threshold and are then ranked, and funding goes to the highest-ranked proposals until the call budget runs out."],
+  tips: [
+    "You need 5 to 15 years of experience since your PhD, measured from the certified defence date; parental leave or illness can extend eligibility.",
+    "Grants are up to €2 million for 5 years, with an extra €1 million for justified costs or up to €2 million for PIs relocating from non-associated third countries.",
+    "The project must be hosted by an institution in an EU Member State or associated country, and a single PI submits the application.",
+  ],
+},
+
 }
 
 for (const [slug, extra] of Object.entries(backfill2026Dec09)) {
