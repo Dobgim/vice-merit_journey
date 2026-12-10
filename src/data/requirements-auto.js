@@ -13448,6 +13448,70 @@ const backfill2026Dec10 = {
   ],
 },
 
+"atlantic-fellows-for-social-and-economic-equity-lse-2027-28": {
+  aboutOrg: [
+    "Atlantic Fellows for Social and Economic Equity (AFSEE) is based at the London School of Economics and brings together people working to challenge inequalities. Applications are made through LSE’s Graduate Application System.",
+  ],
+  process: [
+    "Applications opened on 7 October 2026 and close at 5:00pm UK time on 11 January 2027; incomplete applications at the closing date are not considered. Interview invitations go out in mid-March 2027, final decisions in mid-April and the cohort is announced in mid-July 2027. You do not need to sit an English test before applying.",
+  ],
+  selection: ["Selection looks at your background, values and work in challenging inequalities; your clarity of vision and future impact; and your commitment and readiness to learn from and contribute to the AFSEE community."],
+  tips: [
+    "Both tracks need at least 7 years of relevant experience and must meet LSE’s English-language requirements; the residential track also requires you to qualify for LSE’s MSc in Inequalities and Social Science.",
+    "You need two referees, and both references must be in by the reference deadline.",
+    "Each track has its own guidance for the statement of academic purpose, and applicants without an undergraduate degree submit a document saying so instead of transcripts.",
+    "Start early: institutions may be closed over the winter break.",
+  ],
+},
+
+"novo-nordisk-foundation-postdoc-fellowship-for-research-abroad-2027-bioscience-and-basic-biomedicine": {
+  aboutOrg: [
+    "The Novo Nordisk Foundation funds the fellowship, and its Committee on Bioscience and Basic Biomedicine handles review. Grant enquiries go to Grant Manager Kristina Rohde Larsen.",
+  ],
+  process: [
+    "The call opened on 28 October 2026 and closes at 2:00pm Copenhagen time on 12 January 2027. You apply through the foundation’s application system with the “Apply” button; rules and FAQs are on its grant administration page, and eligibility criteria are in the application guidelines PDF. Results are announced in May 2027. Up to two grants of up to DKK 4.75 million each are awarded from a total of DKK 9.5 million.",
+  ],
+  tips: [
+    "The fellowship covers 2–3 years of research abroad, followed by up to 1 year reintegrating at a Danish institution; the final grant year is paid only if you return to Denmark.",
+    "Read the application guidelines PDF for the eligibility criteria, which the call page does not list.",
+    "Only up to two grants are awarded this year, so the competition is tight.",
+  ],
+},
+
+"imaging-erasmus-mundus-joint-master-2027-29-politecnico-di-milano-mid-sweden-university-tampere-university": {
+  aboutOrg: [
+    "The Erasmus Mundus Joint Master in Imaging is delivered by a consortium that includes Politecnico di Milano, Mid Sweden University and Tampere University. Contact: contact@emjm-imaging.eu.",
+  ],
+  process: [
+    "The first round runs from 23 November 2026 to 12 January 2027 (15:00 UTC+2) through the online portal; a second round, open only to EU/EEA and Swiss citizens and those with a right to reside and study in the partner countries, has dates to be announced. Stage 1 is an eligibility check and shortlisting by partner universities; stage 2 is a preliminary online interview in mid-March. Shortlisted applicants must also apply to Politecnico di Milano by 25 February 2027. A Selection Committee ranks candidates into a main list, a reserve list and a non-selected list for European Commission approval, and results come by email in April 2027 with offers to accept within two weeks.",
+  ],
+  selection: ["Academic excellence and CV, the motivation letter and the recommendation letters are each graded and combined into a weighted score out of 100."],
+  howToApply: [
+    "Check your degree: ICT, computer or electrical engineering or a related field, with at least 30 ECTS in mathematics (including probability, statistics and linear algebra) and 60 ECTS in computer engineering.",
+    "Prepare PDFs under 2 MB each: passport copy, CV (max 2 pages), motivation letter (max 2,000 characters), bachelor’s certificates, transcripts or diploma supplement, one recommendation letter and proof of English.",
+    "Apply in the online portal by 12 January 2027, choosing the Erasmus Mundus scholarship or self-funded status.",
+    "If shortlisted, attend the online interview in mid-March and apply to Politecnico di Milano by 25 February 2027.",
+  ],
+  tips: [
+    "No more than 10% of scholarships may go to one nationality, and previous Erasmus Mundus scholarship holders are not eligible.",
+    "Final-year undergraduates may apply for conditional acceptance.",
+    "Reserve-list applicants may be offered a self-funded place.",
+  ],
+},
+
+"gssi-phd-scholarships-in-mathematics-in-natural-social-and-life-sciences-2027-28-gran-sasso-science-institute-winter-round": {
+  aboutOrg: [
+    "The Gran Sasso Science Institute (GSSI) in L’Aquila, Italy is an international graduate school that runs the PhD programme in Mathematics in Natural, Social and Life Sciences.",
+  ],
+  process: [
+    "Submit the online application form at www.gssi.it/phd/ and attach the required documents by 3 pm Italian time on 12 January 2027. Six scholarships are offered in this round. The full call is available as an English extract and a signed Italian PDF, with updates on the Amministrazione Trasparente page.",
+  ],
+  tips: [
+    "Priority is given to mathematical modelling, including partial differential equations, statistical mechanics, numerical methods, network analysis and models in biology and social sciences.",
+    "The announcement does not state eligibility or the scholarship amount; read the full call before applying.",
+  ],
+},
+
 }
 
 for (const [slug, extra] of Object.entries(backfill2026Dec09)) {
