@@ -152,6 +152,7 @@ export const directLinks = {
  * discontinued, or no official page at all) — taken off the site.
  */
 export const retiredSlugs = new Set([
+  'khalifa-university-undergraduate-scholarships-fall-2027', // official page lists no Fall 2027 closing date or application window (only a 2022 ADNOC window); eligibility is assessed in admissions
   'swe-scholarship-program-collegiate-graduate-scholars', // official page gives close date 1 Feb 2027 (listed 31 Jan), no award amounts, and no international eligibility beyond the India Scholars track
   'undp-washington-representation-office-internship', // duplicate call; official page gives no closing date or stipend amount
   'undp-washington-representation-office-internship-spring-2027-paid-graduate-students', // official page gives no closing date or stipend amount

@@ -14089,6 +14089,95 @@ const backfill2026Dec10 = {
   ],
 },
 
+"vice-chancellor-s-international-scholarships-scheme-university-of-sydney": {
+  about: [
+    "The Vice-Chancellor’s International Scholarships (VCIS) at the University of Sydney give international students up to A$60,000 for coursework study. There are five tiers: A$60,000 and A$40,000 paid over one year in two semester instalments, and A$20,000, A$10,000 and A$5,000 paid for one semester.",
+    "No separate application is needed. International students who have applied for, but not started, a bachelor’s or coursework master’s degree and hold an unconditional offer by the round’s closing date are considered automatically. Australian Government scholarship recipients are not eligible.",
+    "For Semester 2, 2027 the rounds close on 15 February, 22 March and 3 May 2027. Funding is limited and offered subject to availability.",
+  ],
+  documents: [
+    "No scholarship application or extra documents: consideration uses your University of Sydney admission application and an unconditional offer of admission",
+  ],
+  howToApply: [
+    "Apply for a bachelor’s or coursework master’s degree at the University of Sydney as an international student.",
+    "Make sure you hold an unconditional offer by the round’s closing date (Semester 2, 2027: 15 February, 22 March or 3 May 2027).",
+    "Accept the offer by the round’s deadline and remain enrolled after census date, when payment is made.",
+  ],
+  aboutOrg: [
+    "The University of Sydney awards VCIS through its admissions teams. Decisions are made by a selection committee of three nominees: two from the Executive Director, Sydney Future Students, and one from the Admissions Office.",
+  ],
+  process: [
+    "Eligible students with unconditional offers by a round’s closing date are considered automatically, with payment on or after census date. Split payments continue if you keep a semester average mark of at least 65 and have no outstanding fees; exchange students must earn a Satisfied Requirements grade.",
+  ],
+  selection: [
+    "Selection is based on academic merit from the admission application.",
+  ],
+  tips: [
+    "Recipients of the Sydney International Student Award are capped at A$40,000.",
+    "The scholarship ends if you withdraw, become a domestic student or study part time without approval.",
+  ],
+},
+
+"beit-trust-postgraduate-scholarships-2027": {
+  about: [
+    "The Beit Trust Postgraduate Scholarships fund master’s study for citizens or permanent residents of Zambia, Zimbabwe and Malawi: a one-year taught MSc at partner UK universities, a two-year taught MSc in South Africa, or a four-year MMed in South Africa (one award per year). MBAs are not supported.",
+    "Support covers full tuition paid to the university, a living allowance, UK visa and Health Surcharge costs, TB test and biometric costs, arrival, laptop and departure allowances, and economy flights. Spouses and dependants are not supported.",
+    "Applications open on 1 December 2026 and close on 12 February 2027; no applications can be processed after that date. UK courses start in September 2027 and South African courses in January 2028.",
+  ],
+  documents: [
+    "Offer letter(s) from UK universities, or a PDF list of intended South African courses",
+    "Degree certificates and transcripts",
+    "Other academic certificates",
+    "CV",
+    "Personal statement (max 300 words) on how your studies will benefit your country",
+    "Recent photograph (not a passport photo)",
+    "Valid passport copy",
+    "Three references: academic, character, and employer if applicable",
+  ],
+  howToApply: [
+    "For UK universities, apply directly to them, say you are applying for Beit funding and wait for offers (conditional offers are acceptable).",
+    "For South African universities, you may apply before receiving an offer; if awarded, you must then apply there and the scholarship is withdrawn if no offer follows.",
+    "Upload all documents in one sitting in the online form and send your referees the reference link or forms.",
+    "Submit one application before 12 February 2027.",
+    "If shortlisted, attend an in-person interview, usually in April in Lusaka, Harare or Blantyre.",
+  ],
+  aboutOrg: [
+    "The Beit Trust is a UK charity supporting people in Zambia, Zimbabwe and Malawi. Partner universities are Cambridge, Edinburgh, Glasgow, Leeds, Oxford, the Blavatnik School, St Andrews (Computer Science only) and Strathclyde (engineering only) in the UK, and Rhodes, Stellenbosch, Cape Town and Pretoria in South Africa.",
+  ],
+  process: [
+    "Shortlisting considers merit, eligibility and alignment with Trust criteria. Interviews are usually held in April in person, with invitations two weeks in advance, and an interview does not guarantee an award.",
+  ],
+  selection: [
+    "Criteria include academic achievement, work experience, leadership, community engagement, references, course relevance and commitment to return.",
+  ],
+  tips: [
+    "You need an Honours degree, preferably a Distinction or Upper Second Class, and must not already have completed a postgraduate degree except in exceptional cases.",
+    "About three years of professional experience is a guideline, not a requirement; medical and veterinary applicants need 18 months of internship and a year of in-country posting.",
+    "You must live in, or intend to return to, your country after your studies.",
+    "No PhD ab initio except in exceptional cases.",
+  ],
+},
+
+"reef-marine-education-conservation-internship-summer-2027": {
+  about: [
+    "The REEF Marine Education & Conservation internship runs from 25 May to 21 August 2027 (three to four months). It pays a $400 monthly stipend plus housing, funded through the Oceans for All Fund.",
+    "Applicants should have completed at least two years of undergraduate study or recently graduated. International applicants may apply, but REEF cannot help with work visas.",
+    "Applications close at 5:00 PM Eastern Time on 1 February 2027.",
+  ],
+  howToApply: [
+    "Check you have completed at least two years of undergraduate study or recently graduated, and that you can arrange your own work authorisation.",
+    "Apply through the online application portal at reef.org/internship/application during the active application period.",
+    "Submit before 5:00 PM Eastern Time on 1 February 2027.",
+  ],
+  aboutOrg: [
+    "REEF is a marine conservation organisation whose internship is funded through its Oceans for All Fund.",
+  ],
+  tips: [
+    "The page does not list required documents, so check the portal for what to upload.",
+    "REEF cannot help with work visas for international applicants.",
+  ],
+},
+
 }
 
 for (const [slug, extra] of Object.entries(backfill2026Dec09)) {
