@@ -15855,6 +15855,283 @@ const backfill2026Dec11 = {
   aboutOrg: ["The fellowships are funded by the Novo Nordisk Foundation."],
 },
 
+"euroculture-erasmus-mundus-joint-master-scholarship-2027-29": {
+  eligibility: [
+    "Your bachelor’s degree must be completed by the deadline; an official document confirming completion is enough, not the diploma itself",
+    "You need an English test score: IELTS Academic 6.5 overall with no section below 6.5, or TOEFL iBT, Cambridge CAE/CPE, PTE Academic or LanguageCert Academic",
+    "Scholarship applicants whose test results are not in by 15 January 2027 are not considered",
+    "All documents must be in English, with sworn translations for any not originally in English",
+  ],
+  documents: [
+    "Application through the Online Application Tool (there is no separate scholarship form)",
+    "Proof that your bachelor’s degree is complete",
+    "English test results",
+    "2,000-word academic writing sample (an existing bachelor’s thesis, seminar paper or research essay is fine)",
+    "Two referees, at least one academic",
+  ],
+  benefits: ["€1,400 a month for living costs through the 24-month programme", "Full tuition fee waiver", "Health insurance"],
+  howToApply: [
+    "Apply through the Online Application Tool when applications open on 15 October 2026.",
+    "Make sure every mandatory document, including proof of your bachelor’s degree and your English test, is uploaded by 15 January 2027.",
+    "Ask two referees, at least one academic, to submit references.",
+    "Scholarship results are expected by the end of March 2027.",
+  ],
+  about: [
+    "Euroculture is a two-year Erasmus Mundus Joint Master on society, politics and culture in a global context, taught across several European universities. The Erasmus Mundus scholarship pays €1,400 a month for 24 months, waives tuition and covers health insurance.",
+    "You apply once through the Online Application Tool; there is no separate scholarship form. You need a completed bachelor’s degree, an English test, a 2,000-word writing sample and two referees.",
+    "Applications for the 2027–2029 intake opened on 15 October 2026. The scholarship deadline is 15 January 2027, with results by the end of March 2027.",
+  ],
+  aboutOrg: ["Euroculture is an Erasmus Mundus programme run by a consortium of European universities, including the Jagiellonian University in Kraków."],
+  tips: ["Confirm the proof-of-bachelor’s date with euroculture@rug.nl, because partner pages list slightly different dates."],
+},
+
+"south-coast-dtp-esrc-social-science-phd-studentships-2027-28": {
+  eligibility: [
+    "You need a first- or upper second-class honours degree from a UK institution, or an equivalent non-UK degree or mix of qualifications and experience",
+    "For +3.5 awards, ESRC expects research training that lets you go straight into a PhD, usually a previous social sciences master’s",
+    "Your discipline must be funded at your chosen institution (check the eligible pathways list)",
+    "Home fee status requires UK nationality or settled, pre-settled, indefinite leave to remain or indefinite leave to enter status",
+    "Applications are judged on academic potential, the proposed research, feasibility, aptitude and fit",
+  ],
+  documents: ["Application to your host university’s programme", "A separate South Coast DTP funding form (use your host application reference if you have no student ID)"],
+  howToApply: [
+    "Check the list of eligible disciplinary pathways and partner universities.",
+    "Apply to your host university’s programme; Brighton’s institutional form closes earlier, on 3 January at 11:59pm.",
+    "Complete the separate South Coast DTP funding form.",
+    "Make sure both forms are in by 16:00 GMT on 15 January 2027.",
+  ],
+  about: [
+    "The South Coast Doctoral Training Partnership offers ESRC-funded social science PhD studentships across its partner universities, for entry in 2027/28. +3.5 awards include a Research-in-Practice placement.",
+    "It is a two-part application: one to your host university and one funding form to the DTP. Your discipline must be funded at your chosen institution.",
+    "The main deadline is 16:00 GMT on 15 January 2027.",
+  ],
+  aboutOrg: ["The South Coast DTP is an ESRC Doctoral Training Partnership of universities on England’s south coast and in Wales."],
+  selection: ["Applications are assessed on academic potential, the proposed research, and feasibility, aptitude and fit."],
+},
+
+"ucd-iseult-honohan-doctoral-scholarship-2027": {
+  eligibility: [
+    "You need at least a 2.1 in a relevant master’s; if you have not finished your master’s you can still apply, but the award is conditional on the grade",
+    "You must apply for the PhD in Politics and International Relations, or the PhD in Quantitative and Computational Social Science with a supervisor based in SPIRe",
+    "Open to EU and non-EU applicants",
+    "Continuing students, students wanting a non-September start, students with a supervisor outside SPIRe and students transferring only part of their PhD to UCD are not eligible",
+  ],
+  documents: [
+    "The Google Application Form on the SPIRe page",
+    "Cover letter",
+    "Thesis proposal of 1,500–2,000 words",
+    "Evidence of English competence, for non-native speakers",
+  ],
+  benefits: ["Full fees (EU and non-EU)", "€25,000 annual stipend for up to four years"],
+  howToApply: [
+    "Submit the Google Application Form from the SPIRe scholarship page by 5pm Dublin time on 15 January 2027.",
+    "Include your cover letter, your 1,500–2,000-word thesis proposal and English evidence if needed.",
+    "You do not need to name a supervisor; colleagues express interest after the eligibility check.",
+    "Shortlisted candidates may be interviewed online; notifications usually come by mid-March.",
+  ],
+  about: [
+    "The UCD Iseult Honohan Doctoral Scholarship, from UCD’s School of Politics and International Relations (SPIRe), funds a PhD in politics and international relations or in quantitative and computational social science. It covers full fees and a €25,000 annual stipend for up to four years.",
+    "It is open to EU and non-EU applicants with at least a 2.1 in a relevant master’s. The start is September 2027, and you do not need to find a supervisor in advance.",
+    "Applications close at 5pm Dublin time on 15 January 2027, with interviews for shortlisted candidates and notifications usually by mid-March.",
+  ],
+  aboutOrg: ["The scholarship is offered by the UCD School of Politics and International Relations (SPIRe)."],
+  tips: ["The school cannot check grade equivalency or subject eligibility before you apply."],
+},
+
+"cuhk-maics-diversity-inclusion-scholarship-2027-28-ma-intercultural-studies": {
+  eligibility: [
+    "You must already have applied to the MA in Intercultural Studies through the CUHK Graduate School online system, paid the fee and received an application number",
+    "The scholarship is for members of underrepresented groups in postgraduate programmes in Hong Kong",
+    "Priority goes to applicants with financial need who are citizens of Belt and Road countries in Southeast Asia, South Asia, the Middle East, Latin America and Africa",
+    "The scheme looks for leaders or trailblazers in cultural work",
+  ],
+  documents: ["Scholarship application materials, including your work portfolio", "Your CUHK Graduate School application number"],
+  benefits: ["Full tuition scholarship of HKD 190,000 a year", "A monthly stipend (listed as HK$9,000)"],
+  howToApply: [
+    "Apply to the MA in Intercultural Studies on the CUHK Graduate School online system and pay the fee to get your application number.",
+    "Submit your scholarship materials by 15 January 2027.",
+    "Shortlisted applicants are invited to a panel interview.",
+    "Results are announced by March 2027.",
+  ],
+  about: [
+    "The CUHK MAICS Diversity & Inclusion Scholarship supports members of underrepresented groups to take the taught MA in Intercultural Studies at The Chinese University of Hong Kong. It pays full tuition of HKD 190,000 a year plus a stipend.",
+    "Priority goes to applicants with financial need from Belt and Road countries in Southeast Asia, South Asia, the Middle East, Latin America and Africa. Selection looks at academic qualifications, work portfolio, financial need and potential contribution.",
+    "Scholarship materials are due on 15 January 2027 and results come by March 2027. The programme may decide not to award it if no suitable candidate is found.",
+  ],
+  aboutOrg: ["The scholarship is offered by the MA in Intercultural Studies, Department of Cultural and Religious Studies, CUHK."],
+  selection: ["Academic qualifications, work portfolio, financial need and potential for contribution, followed by a panel interview for shortlisted applicants."],
+},
+
+"diw-berlin-graduate-center-phd-programme-in-economics-2027-funded": {
+  eligibility: [
+    "You need a master’s or diploma in economics or business studies; related fields such as statistics or industrial engineering can qualify with enough economics background",
+    "You can apply in the final year of your master’s if you finish before the programme starts",
+    "The application must be in English; send IELTS or TOEFL scores if they apply to you",
+    "The GRE General Test is recommended but not mandatory",
+  ],
+  documents: [
+    "Completed application form",
+    "Motivation letter of up to two pages",
+    "Detailed CV",
+    "Two academic recommendation letters, submitted by your referees before the deadline",
+    "Transcripts and certificates",
+    "IELTS or TOEFL scores, if applicable",
+  ],
+  benefits: [
+    "No tuition fees",
+    "Funding for five years",
+    "€1,650 a month stipend in the first (coursework) year",
+    "Years two to five normally paid through employment in a DIW research department (TVöD EG 13, 75%), conditional on meeting performance criteria",
+  ],
+  howToApply: [
+    "Apply through the DIW Berlin Graduate Center application portal; the window opened on 15 October 2026.",
+    "Write the whole application in English and upload your motivation letter, CV, transcripts and certificates.",
+    "Ask two academic referees to submit their letters before the deadline.",
+    "Submit by 23:59 CET on 15 January 2027.",
+  ],
+  about: [
+    "The DIW Berlin Graduate Center PhD Programme in Economics is a five-year funded doctoral programme. The first year is coursework with a €1,650 monthly stipend, and years two to five are normally paid employment in a DIW research department.",
+    "It is for graduates with a master’s or diploma in economics or business studies, or a related field with enough economics. There are no tuition fees.",
+    "Applications for the 2027 intake close at 23:59 CET on 15 January 2027, and your referees must also submit their letters before then.",
+  ],
+  aboutOrg: ["The programme is run by the Graduate Center of DIW Berlin (German Institute for Economic Research)."],
+  tips: ["The English page still shows “mid-January 2027, exact date tba”; the German page gives 15 January 2027 at 23:59 CET."],
+},
+
+"icma-scholarship-programme-2027-online-capital-market-diplomas-for-africa-asia-pacific-and-latin-america": {
+  eligibility: [
+    "You must be a citizen of a country in Africa, Asia Pacific or Latin America",
+    "You must be 19 to 30 at the time of application",
+    "A good level of education is required, but it need not be a university degree",
+    "You need an interest in financial markets and English proficiency",
+    "You may be in full-time education, already working in finance or wanting to move into it",
+  ],
+  documents: [
+    "Application form stating which diploma you want",
+    "500-word statement",
+    "CV showing your nationality and country of residence",
+    "Identity document",
+    "Academic records",
+    "Two reference letters",
+  ],
+  benefits: ["Course and examination fees for one ICMA Diploma: Debt Capital Markets, Securities & Derivatives, Financial Market Operations or Sustainable Finance"],
+  howToApply: [
+    "Choose the ICMA diploma you want to study online.",
+    "Put the form, 500-word statement, CV, ID, academic records and two reference letters in one email; a submission with documents sent separately is rejected.",
+    "Send it to scholarships@icmagroup.org by 15 January 2027; incomplete applications are not considered.",
+    "If chosen, finish within 12 months of starting your first course and pass the foundation and advanced exams to continue.",
+  ],
+  about: [
+    "The ICMA Scholarship Programme pays the course and exam fees for an online ICMA capital market diploma, for people aged 19 to 30 from Africa, Asia Pacific and Latin America. Diplomas cover debt capital markets, securities and derivatives, financial market operations and sustainable finance.",
+    "Courses run online over 12 months, mixing self-study with virtual classrooms and some online exams. A panel of ICMA staff chooses recipients on academic merit, evidence of interest in financial markets and financial need, among other things.",
+    "Applications close on 15 January 2027 and everything must go in a single email to scholarships@icmagroup.org.",
+  ],
+  aboutOrg: ["The programme is run by the International Capital Market Association (ICMA)."],
+  selection: ["A panel of ICMA staff chooses recipients based on academic merit, evidence of interest in financial markets and financial need, among others."],
+  tips: ["Send all documents in one email; otherwise the submission is rejected."],
+},
+
+"mads-vlisen-phd-scholarships-in-art-history-and-practice-based-artistic-research-2027": {
+  eligibility: [
+    "You must have a master’s degree or equivalent before you submit your application",
+    "Citizens of all countries can apply, but the project must mainly take place in Denmark (more than 50% if you are not Danish)",
+    "Practice-based applicants must show significant, well-documented artistic or curatorial practice",
+    "You must enrol at a doctoral-awarding institution, such as a university or the Royal Academy, and be anchored at a Danish host institution (a museum or art academy can host)",
+    "PhD projects that have already started are not eligible, and you must enrol within one year of the grant being awarded",
+  ],
+  benefits: ["Up to DKK 3.08 million per scholarship, for a project lasting up to three years", "Five scholarships: art history before or after 1900, practice-based research in art or curating, and one open “extraordinary potential” slot"],
+  howToApply: [
+    "Arrange a Danish host institution and a doctoral-awarding institution to enrol with.",
+    "Complete and submit your application in the Novo Nordisk Foundation’s application system, which opens on 29 October 2026.",
+    "Submit before 2 PM CET on 14 January 2027.",
+  ],
+  about: [
+    "The Mads Øvlisen PhD Scholarships, from the Novo Nordisk Foundation, fund doctoral projects in art history and practice-based artistic research, with the research based mainly in Denmark. Five scholarships are offered.",
+    "Each can reach DKK 3.08 million for a project of up to three years. Applicants need a master’s degree or equivalent, and practice-based applicants must show a documented artistic or curatorial practice.",
+    "The application system opens on 29 October 2026 and the deadline is 2 PM CET on 14 January 2027.",
+  ],
+  aboutOrg: ["The scholarships are funded by the Novo Nordisk Foundation."],
+},
+
+"chinese-government-scholarship-high-level-postgraduate-program-csc-type-b-at-tianjin-university-2027": {
+  eligibility: [
+    "You apply for a master’s or doctoral programme at Tianjin University under the Chinese Government Scholarship, Type B",
+    "You need proof of Chinese or English proficiency",
+    "An ordinary passport must be valid beyond September 2027",
+  ],
+  documents: [
+    "Diploma scan (or a pre-graduation certificate if your degree is not yet awarded)",
+    "Notarised transcripts",
+    "Passport photocopy",
+    "Chinese or English proficiency certificate",
+    "Study experience resume",
+    "The university may also ask for original or notarised hard copies",
+  ],
+  howToApply: [
+    "Apply on the CSC portal, using Agency Number 10056, Type B.",
+    "Also complete the online application on Tianjin University’s student system and upload your documents by 15 January 2027.",
+    "The university reviews applications and holds interviews between 15 January and 31 March 2027, then the CSC reviews.",
+    "Registration for successful students is from late August to early September 2027.",
+  ],
+  about: [
+    "The Chinese Government Scholarship at Tianjin University (CSC Type B) supports international students taking postgraduate degrees at Tianjin University, one of China’s leading universities.",
+    "You apply twice: through the CSC portal under Agency Number 10056, and through the university’s online student system. The university then reviews and interviews candidates before the CSC makes its decision.",
+    "The university’s application deadline is 15 January 2027.",
+  ],
+  aboutOrg: ["The scholarship is part of the Chinese Government Scholarship programme and is handled by Tianjin University’s International School of Education."],
+},
+
+"sony-world-photography-awards-2027-series-competition": {
+  eligibility: [
+    "Entry is free and open to photographers submitting a body of work; entrants must be over 18",
+    "Each entry is a series of five to ten images with a series description",
+    "Work must have been published between 1 January 2026 and the 12 January 2027 deadline, although it may have been taken at any time",
+    "Up to 20% of a series can already be on personal websites or social media: two images for an 8–10 image series, one for a 5–7 image series",
+    "You can enter up to ten categories, and you can also enter the Single Image competition with work from a different body of work",
+  ],
+  documents: ["A series of five to ten images with a series description, uploaded online"],
+  benefits: [
+    "Top prize of US$25,000, plus a solo show the following year at the London exhibition and Sony Digital Imaging equipment",
+    "Winners are included in the London and global exhibitions and the annual book, with a day of sessions with industry experts",
+  ],
+  howToApply: [
+    "Choose your categories (up to ten; the new Histories category is open this year).",
+    "Prepare a series of five to ten images and a series description.",
+    "Enter free of charge on the World Photography Organisation website before 16:00 GMT on 12 January 2027.",
+    "Entries are judged anonymously from 13 to 31 January 2027; finalists are announced before April and winners in April 2027.",
+  ],
+  about: [
+    "The Series competition of the Sony World Photography Awards, run by the World Photography Organisation, rewards a body of photographic work of five to ten images. It was previously called the Professional competition.",
+    "The top prize is US$25,000 plus a solo show at the following year’s London exhibition and Sony equipment. Winners also appear in the London and global exhibitions and the annual book. Entry is free.",
+    "The deadline is 16:00 GMT on 12 January 2027. Judging is anonymous from 13 to 31 January, with winners announced in April 2027.",
+  ],
+  aboutOrg: ["The awards are organised by the World Photography Organisation."],
+  tips: ["Judging is anonymous.", "Only your own recent work counts: it must be published between 1 January 2026 and the deadline."],
+},
+
+"animator-2027-international-animated-film-festival-competitions-poznan": {
+  eligibility: [
+    "Four competitions are open: International Short Film, International Feature Film, Polish Animated Film and International Animated Series",
+    "Films must have been completed after 31 December 2024",
+    "The Polish competition is for films made in Poland, by Polish artists abroad or co-produced by Polish producers, up to 40 minutes",
+    "The Series competition accepts only TV and web series, and you must show the submitted episode is part of a larger project",
+  ],
+  documents: ["Film or series submission through FilmFreeway"],
+  howToApply: [
+    "Choose the competition that fits your film or series.",
+    "Submit it through FilmFreeway; submission is free of charge.",
+    "Send it by 12 January 2027.",
+    "The festival runs from 3 to 11 July 2027 in Poznań, Poland.",
+  ],
+  about: [
+    "ANIMATOR is the International Animated Film Festival in Poznań, Poland, running from 3 to 11 July 2027. Its competitions cover international short films, feature films, Polish animated films and animated series.",
+    "Entries to all four competitions are free and go through FilmFreeway. The Grand Prize winner of the International Short Film Competition qualifies for the Oscar® nomination path.",
+    "The call for entries closes on 12 January 2027.",
+  ],
+  aboutOrg: ["ANIMATOR is organised in Poznań, Poland."],
+  tips: ["Submissions to all four competitions are free."],
+},
+
 // @@ENTRIES@@
 }
 
