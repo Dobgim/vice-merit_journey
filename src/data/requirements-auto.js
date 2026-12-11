@@ -16135,6 +16135,993 @@ const backfill2026Dec11 = {
 // @@ENTRIES@@
 }
 
+// Added 2026-12-11 (listing details backfill): written from each official call page.
+const backfill2026Dec11b = {
+"neville-shulman-challenge-award": {
+  about: [
+    "The Neville Shulman Challenge Award is run by the Royal Geographical Society (with IBG) and was established in 2001 by Neville Shulman CBE. It supports research projects and expeditions that expand understanding of the planet’s cultures, peoples and environments, and that promote personal development through challenge.",
+    "Two awards of up to £10,000 are made each year, and the grant is expected to provide most of a project’s funding. It is open to individuals and to groups. Proposals that are directly part of PhD or MSc research are not accepted.",
+    "Projects must be challenging both physically and in the issue studied, have local and global interest, set out sound data-collection methods and offer ways to share findings widely. The 2027 deadline is 8 January 2027, and interviews for shortlisted applicants are on 22 February 2027.",
+  ],
+  howToApply: [
+    "Read the RGS “Guidance for Society grant applicants”, which covers the conditions of grants and the application process.",
+    "Check that your project is not directly part of PhD or MSc research, and that it is challenging, has local and global interest and plans to share findings widely.",
+    "Complete the RGS grants programme application form and prepare a one-page CV and a justified budget, as the Society’s application guidance requires.",
+    "Email your application to grants@rgs.org by 11:59pm on 8 January 2027. The page’s email link carries a “Ralph Brown Expedition Award” subject line, so name the Neville Shulman Challenge Award clearly in your message.",
+    "Ask two referees to send their reference forms to grants@rgs.org by the same deadline.",
+    "If shortlisted, attend the interview on 22 February 2027.",
+  ],
+},
+
+"mrc-precision-medicine-phd-studentships-2027-universities-of-edinburgh-and-glasgow-international-applicants-welcome": {
+  aboutOrg: [
+    "The Precision Medicine PhD is a Doctoral Landscape Award run jointly by the Universities of Edinburgh and Glasgow. It trains scientists in ’omic data analysis and analytical methods to improve health equality, with the aim of matching the right treatment to the right patient.",
+    "Students work with Scotland’s electronic health record data, which covers about 5 million people since 1980 and is linked with consented cohort data, and use facilities at the Edinburgh BioQuarter, which hosts four MRC Centres. Training spans informatics, data analytics, genetics, genomics, epidemiology, imaging, clinical populations, liquid biopsy and molecular pathology.",
+  ],
+  process: [
+    "You apply through EUCLID, choosing the 4-year PhD with Integrated Study in Precision Medicine, and upload the programme’s recruitment form in the research proposal section. There is no application fee. Applications close on 11 January 2027 and shortlisting follows the deadline.",
+    "Shortlisted candidates are invited to an online interview of about 35 minutes. Before it you prepare a 5-minute presentation on why you want to do your chosen project and which of your skills are relevant to the project and the programme. Final decisions come by 30 April 2027, and outcomes are confirmed in the week after you receive a decision. The programme starts on 13 September 2027.",
+  ],
+  tips: [
+    "You can apply for up to three advertised projects. List each one on the recruitment form, and also name each Principal Supervisor on EUCLID.",
+    "A separate research proposal is not required when you apply for an advertised project; the recruitment form is what you upload in that section.",
+    "Prepare the 5-minute interview presentation early: it must cover why you want the chosen project and which of your skills are relevant to it.",
+    "English evidence has age limits: for example IELTS and TOEFL results must be no more than two years old, and if you are not a national of a majority English-speaking country your degree must be no more than five years old on the first of your start month.",
+    "The funding does not cover living costs (estimated at £18,504 a year for 2026–27) or the estimated £5,000 a year of additional programme costs, so discuss the latter with your supervisor.",
+  ],
+},
+
+"freedom-prize-2027-prix-liberte-nominate-a-freedom-fighter": {
+  aboutOrg: [
+    "The Prix Liberté (Freedom Prize) is run by the Normandy Region in France and is judged by young people. The 2027 call is the ninth edition. It honours a person or an organisation, well known or unknown, who has fought for freedom, and it ends with a ceremony in Caen.",
+    "An international jury of 24 members aged 15 to 25 meets in Caen in February to study all the proposals. A separate call for jury members runs from September to November, and the 2027 jury presidency has been given to journalist Paul Gogo.",
+  ],
+  process: [
+    "Proposals for the “Notre Prix Liberté 2027” call are collected from September to January, with young people presenting their nominee under the supervision of their teachers or trainers. The international youth jury meets in Caen in February, studies every proposal and chooses three nominees.",
+    "The three finalists go to an online vote planned for mid-March to mid-April, and the award ceremony is set for 3 June 2027.",
+  ],
+  tips: [
+    "The nominee must have carried out at least one concrete action for freedom in the last three years, so build your case around recent, specific actions.",
+    "The nominee can be a person or an organisation and can be known to the media or unknown.",
+    "Minors must name an adult referent for the proposal.",
+    "Remember there is a vote stage: the three finalists are put to an online vote from mid-March to mid-April, so a clear story about your nominee matters beyond the jury.",
+  ],
+},
+
+"mrc-capacity-building-clinical-research-training-fellowship-january-2027-round": {
+  aboutOrg: [
+    "The Medical Research Council (MRC) is part of UK Research and Innovation (UKRI). This fellowship supports the MRC’s remit to improve human health, from basic mechanisms through to clinical and global health research.",
+    "MRC science areas include infections and immunity, neurosciences and mental health, population and systems medicine, public health and methodology. UKRI follows the San Francisco Declaration on Research Assessment (DORA) and its Trusted Research and Innovation principles, and funding outcomes are published on the MRC board and panel outcomes page.",
+  ],
+  process: [
+    "Applications go through the UKRI Funding Service, and your research office submits them. They open on 21 October 2026 and close at 4:00pm UK time on 13 January 2027. An eligibility and scope check comes first, and you are told within about four weeks of closing if your application is out of scope.",
+    "Independent expert reviewers then score applications, and you cannot nominate reviewers. An expert panel reviews the comments and scores and shortlists applicants; those not shortlisted receive the reviews as feedback but cannot respond to them. Shortlisted applicants are interviewed for about 20 to 25 minutes, with interviews expected on 30 June to 1 July 2027, and the MRC makes the final decision. Fellowships start between October 2027 and January 2028.",
+  ],
+  selection: [
+    "Reviewers score against nine assessment areas: vision, approach, reproducibility and statistical design, career development, applicant capability, host organisation support, resources and costs, ethics and responsible research and innovation, and data management and sharing. The page gives no numeric thresholds. Career breaks and flexible working are taken into account.",
+  ],
+  tips: [
+    "Explain why a fellowship is the best way to regain research skills and how it fits a clinical academic career, with a coherent, integrated training plan.",
+    "Use the Résumé for Research and Innovation (R4RI) headings in the applicant capability section, each used once.",
+    "Choose a sponsor who is a senior member of the host department and can vouch for your research ability; sponsors should not be listed in the core team.",
+    "Paste sponsor and host statements into the text boxes rather than uploading them, and include a Gantt chart or diagram in your project plan.",
+    "If your research involves the NHS, public health or social care, complete the Schedule of Events Cost Attribution Tool (SoECAT) early, and contact your research office early for costings and internal deadlines.",
+  ],
+},
+
+"kaist-international-undergraduate-admission-with-kaist-scholarship-fall-2027": {
+  aboutOrg: [
+    "KAIST (Korea Advanced Institute of Science and Technology) was founded in 1971 in Daejeon, Republic of Korea. Its stated mission is to educate, research and take the lead in innovations to serve the happiness and prosperity of humanity, and its Vision 2031 plan aims to make it a “Global Value-Creative Leading University”.",
+    "KAIST has about 12,300 students, of whom about 4,000 are undergraduates, across 5 colleges, 7 schools, 13 graduate schools and 27 departments. It has about 82,000 alumni, and around 930 international students and 137 international faculty.",
+  ],
+  process: [
+    "Regular admission for the Fall 2027 intake accepts applications and documents from 10 November 2026 to 14 January 2027 (6:00 PM Korea time), with recommendation letters due by 21 January 2027. An online interview is held only if KAIST considers it necessary, planned for 3 March 2027, and selected applicants are contacted individually by email. Admission results are announced on 25 March 2027 at 10:00 AM Korea time, and you reply before May for Spring or before August for Fall. The academic year begins at the end of August 2027.",
+  ],
+  tips: [
+    "The application fee locks your track: once it is paid you cannot switch between Early and Regular admission, so decide first.",
+    "Recommendation letters have their own deadline, a week after the application closes (21 January 2027, 6:00 PM Korea time), so brief your referees early.",
+    "Interviews are not given to everyone. Check your email around early March in case KAIST contacts you.",
+    "KAIST’s timeline page still carries a “2023 Admissions” subtitle beside the 2027 dates, so confirm the dates with creative.adm@kaist.ac.kr if anything looks inconsistent.",
+  ],
+},
+
+"mads-vlisen-phd-scholarships-in-art-history-and-practice-based-artistic-research-2027": {
+  aboutOrg: [
+    "The Novo Nordisk Foundation is an independent Danish enterprise foundation that supports scientific, humanitarian and social causes. It is a non-profit that funds its philanthropic purposes from its ownership of, and investments in, companies and other financial assets.",
+    "Its focus areas are health, sustainability and the life science ecosystem. It supports projects through open competition and stand-alone initiatives, awards prizes for research and education, and has its headquarters in Hellerup, Denmark, with branch offices in Nairobi and New Delhi.",
+  ],
+  process: [
+    "The call opened on 29 October 2026 and closes at 2:00pm Copenhagen time on 14 January 2027. Applications are submitted through the Foundation’s NORMA system, in Danish or English, with separate calls for art history and practice-based research. The Committee on Research in Art and Art History assesses the applications, and results are announced in April 2027. The call recurs in October 2027.",
+  ],
+  tips: [
+    "Contact your university and host institution well before 14 January 2027, since they may have earlier internal deadlines.",
+    "Pick the right call: art history and practice-based research are submitted separately.",
+    "Do not apply for the extraordinary-potential scholarship directly; it is considered within the other categories.",
+    "If you live outside Denmark, your research plan must show that more than 50% of the work will take place in Denmark.",
+    "Practice-based applicants should document their artistic or curatorial practice thoroughly.",
+  ],
+},
+
+"euroculture-erasmus-mundus-joint-master-scholarship-2027-29": {
+  aboutOrg: [
+    "Euroculture was selected in 2005 as one of the first Erasmus Mundus Masters Courses and has received EU funding for 2006–2011, 2012–2017 and, as a Joint Master Course, for the 2018, 2019 and 2020 starts. It is based at Jagiellonian University in Kraków, Poland.",
+    "Erasmus Mundus joint programmes involve mobility between consortium institutions and lead to recognised joint, double or multiple degrees.",
+  ],
+  process: [
+    "You apply for the programme and the scholarship together in the Euroculture online application tool for the 2027–2029 intake. The consortium assesses complete and timely applications, and shortlisted candidates have a short interview of about 10 minutes. Results for scholarship applicants come between early March and the end of March 2027.",
+  ],
+  selection: [
+    "The consortium lists its assessment criteria without weights: educational background (at least a BA in a relevant field such as international relations, European studies, history, sociology, political science, anthropology or European law), expected academic potential, the academic quality of your degree-awarding institution, English proficiency and motivation. It also considers study or work experience abroad, Euroculture-related work experience, other languages (CEFR levels), student mobility, personal competences such as working in an interdisciplinary and intercultural setting, reference letters and relevant extra-curricular activities.",
+  ],
+  tips: [
+    "The scholarship follows the Erasmus Mundus rules: no more than 25% of scholarships go to programme-country students, and former Erasmus Mundus Joint Master or Master/Doctoral Course scholarship holders are not eligible for another scholarship.",
+    "You may apply to a maximum of three Erasmus Mundus joint programmes in one academic year.",
+    "Scholarship holders who spend part of the course in their country of residence do not receive the monthly allowance for that period.",
+    "The scholarship page states a monthly allowance of EUR 1,000 for 24 months; check this figure against the amount on the listing before you rely on it.",
+    "Your motivation and your experience abroad or in European affairs organisations are named assessment criteria, so address them directly.",
+  ],
+},
+
+"chinese-government-scholarship-high-level-postgraduate-program-csc-type-b-at-tianjin-university-2027": {
+  aboutOrg: [
+    "Tianjin University describes itself as a first-class university in China and has run this Chinese Government Scholarship programme since 2008, for over ten years. Admissions are handled by its School of International Education (SIE), at 92 Weijin Road, Nankai District, Tianjin.",
+    "The scholarship is run with the China Scholarship Council (CSC). The programme coordinators can be reached at graduate@tju.edu.cn.",
+  ],
+  process: [
+    "Selection follows the principle of individual application, institutional recommendation, expert review and merit-based admission. You apply on the CSC portal with Agency Number 10056 (Type B) and on the Tianjin University online application system by 15 January 2027.",
+    "Tianjin University reviews and interviews applicants from 15 January to 31 March 2027, with interview details sent by email; missing the interview counts as withdrawal. CSC review is normally 1 to 30 June 2027. Official results are posted on the university website, and Admission Notices and JW201 forms are issued from 1 to 31 July 2027. Registration is in late August to early September 2027.",
+  ],
+  selection: [
+    "The university states that selection is by individual application, institutional recommendation, expert review and merit-based admission. It does not publish scoring criteria or weights.",
+  ],
+  tips: [
+    "Recipients cannot hold other Chinese government or host-university scholarships; breaches can lead to revocation and repayment, and concealment can lead to a three-year ban.",
+    "Disclose all your previous study in China truthfully, and make sure your education history is continuous from senior high school.",
+    "Documents must be in Chinese or English or come with notarised translations, and the university may ask for original or notarised hard copies.",
+    "The physical examination form must be completed after 30 September 2026 and is valid for 6 months.",
+    "PhD applicants must include published papers or an acceptance notice, and the study plan must be at least 1,000 words signed by a Chinese supervisor.",
+  ],
+},
+
+"clark-university-presidential-scholarship-2027-bachelor-s-worcester-usa": {
+  aboutOrg: [
+    "Clark University, at 950 Main Street in Worcester, Massachusetts, describes itself as a small research university with a strong liberal arts core. Its motto is “Challenge Convention. Change Our World.”",
+    "Clark’s international students are supported by its International Students and Scholars Office, which helps with visas, arrival, academic support and career counselling. Clark says all applicants are eligible for merit-based aid.",
+  ],
+  process: [
+    "There is no separate scholarship application. The scholarship committee reviews admitted students on the basis of their admission application, finalists are chosen and invited to interview, and merit scholarship recipients are told at the time of admission. About five students receive the award each year, and it covers full tuition plus on-campus housing and meals for all four years.",
+  ],
+  selection: [
+    "Clark says the Presidential Scholarship recognises students with outstanding academic achievements and leadership potential, and that it is awarded regardless of a family’s financial situation. All admitted students are considered.",
+  ],
+  tips: [
+    "Your admission application is your scholarship application, so put your academic achievements and leadership into it from the start.",
+    "The scholarship page gives no deadline of its own. Confirm the deadline and any international-applicant steps with the Office of Financial Assistance at finaid@clarku.edu or +1 508 793 7478.",
+    "Be ready for a finalist interview if the committee selects you.",
+  ],
+},
+
+"stanley-park-climate-finance-scholarships-2027-ms-in-climate-finance-columbia-climate-school": {
+  process: [
+    "You first submit the admission application to the MS in Climate Finance by the 15 January priority deadline. Only applicants who meet that deadline get access to the separate scholarship application, which includes a statement of interest of up to 500 words, financial information and optional materials. Semi-finalists are then interviewed. Columbia’s other pages list 1 March 2027 as the final admission deadline, so check the current cycle on the official page.",
+  ],
+  tips: [
+    "Apply for admission by the 15 January priority deadline: Columbia Climate School says merit-based scholarships require applying by that date.",
+    "Keep the statement of interest to 500 words and tie your goals to climate finance in emerging and developing economies.",
+    "Write the statement yourself: generative AI may be used for brainstorming and editing but not to write full responses.",
+  ],
+},
+"telme-erasmus-mundus-joint-master-in-foreign-language-learning-for-a-multicultural-and-inclusive-environment-2027-29-scholarship": {
+  documents: [
+    "Passport (or national ID card if you have no passport)",
+    "Bachelor’s diploma and official transcript",
+    "Language certificates for both track languages",
+    "Cover letter of up to 1,000 words",
+    "Motivation video of up to 2 minutes, shared as a link that opens from Europe without a login",
+    "CV, preferably in Europass format",
+    "Two recommendation letters on institutional letterhead",
+    "Academic publications, if you have any",
+  ],
+  howToApply: [
+    "Choose one of the six language tracks (English & French, English & Spanish, English & German, Spanish & German, Spanish & French, or German & French); you submit one application per track.",
+    "Create an account and complete the application form on master-telme.fr.",
+    "Upload each document as a separate file, in English. AI tools are not allowed for the cover letter or the video.",
+    "Submit before 10 January 2027; the deadline is firm and incomplete or late applications are not examined.",
+    "There is no separate scholarship form: all applicants are considered for EU scholarships on the same file.",
+    "Expect results at the end of March 2027, then a webinar in early April (scholarship applicants are interviewed in the same session), and confirm your place by the end of April 2027.",
+  ],
+  aboutOrg: [
+    "TELME is run by five universities: Université Rennes 2 in France (the coordinator), Åbo Akademi in Finland, the University of Limerick in Ireland, the Universidad de Burgos in Spain and Adam Mickiewicz University in Poznań, Poland. Students study in two of these countries and receive two national master’s degrees, a joint diploma supplement and a TELME joint achievement certificate.",
+    "The first cohort had 22 students from 18 nationalities, chosen from 410 applications, and each cohort works on a research project that changes theme every year.",
+  ],
+  process: [
+    "Each eligible application is assessed by at least two evaluators from different partner universities. A joint jury then decides admissions, scholarships and mobility paths. Results are sent at the end of March 2027 and are conditional for all applicants.",
+    "Shortlisted applicants are invited to a webinar in early April 2027, and scholarship applicants have an interview in the same session. Students confirm acceptance by the end of April 2027 and teaching starts at the end of August 2027. Unsuccessful candidates may appeal in writing within 10 days of notification, but only for a procedural failure or unlawful discrimination.",
+  ],
+  selection: [
+    "Applications are scored on a 100-point grid: academic achievement and potential 30, motivation video 25, CV and experience 20, cover letter 15, and holistic merit 10 (originality of profile, interdisciplinary background and contribution to cohort diversity).",
+  ],
+  tips: [
+    "The motivation video carries 25 points, more than the cover letter, so give it as much care as the written parts.",
+    "You need B2 in both track languages (and B1 in English if English is not in your track); the programme says a higher level strengthens your file.",
+    "Past Erasmus Mundus Joint Master scholarship holders are not eligible for the EU scholarship, and scholarship holders cannot hold another EU-funded scholarship.",
+    "Self-funded places cost €6,500 a year, so apply even if you are not sure of winning a scholarship.",
+    "The video link must open from Europe without a login, or evaluators cannot see it.",
+  ],
+},
+
+"saba-international-development-grant-2027": {
+  aboutOrg: [
+    "The Society for the Advancement of Behavior Analysis (SABA) awards the International Development Grant “to promote behavior analysis worldwide”. SABA first made the grant in 1999 and supports individuals and organisations that develop or share behavior analysis internationally. Its office is at 550 West Centre Avenue, Portage, Michigan, and it can be reached at saba@abainternational.org.",
+  ],
+  process: [
+    "The SABA Board of Directors reviews all applications received by 13 January 2027, and applicants are notified in June 2027. Each grant ranges from US$1,000 to US$5,000, with up to 10 awarded a year.",
+    "Winners must send the SABA Board a brief report and an expenditure outline by 1 April of the following year. The travel grant for the top-scoring non-US winner is paid after the convention, and only if the grantee attends and presents.",
+  ],
+  selection: [
+    "Projects viewed most favourably address systems-level issues and create lasting infrastructure that improves behaviour analysis in a region over the long term. Preferred areas include expanding behaviour science into new areas, improving education, supporting research, advancing application, and meeting needs in communities with concentrated disadvantage. One-time events, such as a workshop that influences individuals but not systems, are normally not appropriate.",
+  ],
+  tips: [
+    "Frame your project as a lasting structure, such as a training system or programme, rather than a single event.",
+    "Do not budget for one-time events, for-profit workshops or seminars, stipends or admin support for applicants, or refreshments and hospitality; these costs are ineligible.",
+    "Your budget must detail all expenses.",
+    "You cannot apply if you currently hold a SABA International Development Grant.",
+    "If you are outside the United States, plan to attend and present at the convention to be considered for the travel grant of up to US$1,000.",
+  ],
+},
+
+"mrc-early-independence-clinician-scientist-fellowship-january-2027-round": {
+  about: [
+    "The Early Independence Clinician Scientist Fellowship is an MRC scheme, part of UKRI, for registered healthcare professionals who hold a PhD or equivalent and are ready to lead their own research. Research must fall within MRC’s remit to improve human health and be hosted by an eligible UK organisation.",
+    "MRC funds salary and project costs at 80% of full economic cost, plus 100% of permitted exceptions, for up to five years (pro rata if part-time). Joint funding is available with several charities, including Diabetes UK, Kidney Research UK, DEBRA and Parkinson’s UK, each with its own conditions.",
+    "The call opened on 21 October 2026 and closes at 4:00pm UK time on 13 January 2027. Interviews are expected on 30 June to 1 July 2027, and fellowships start between October 2027 and January 2028.",
+  ],
+  howToApply: [
+    "Check that you are a registered healthcare professional (doctors and dentists generally need specialty registrar or consultant status or equivalent, and veterinarians must be RCVS members) and that you intend to stay clinically active.",
+    "Read the MRC fellowship handbook for applicants and the data management plan template, and agree support with your host organisation, sponsors and mentors.",
+    "Complete the application in the UKRI Funding Service (Je-S cannot be used). Sections include Vision (750 words), Approach (2,800 words), Applicant Capability (2,000 words), Career Development (1,000 words) and a 550-word plain-English summary.",
+    "Ask your research office to check and submit the application before 4:00pm UK time on 13 January 2027; you cannot change it after submission.",
+    "For eligibility or scope questions email fellows@mrc.ukri.org; for technical problems contact the Funding Service helpdesk at support@funding-service.ukri.org.",
+  ],
+  aboutOrg: [
+    "The Medical Research Council (MRC) is part of UK Research and Innovation (UKRI). It funds research that improves human health and supports researchers’ careers through fellowships, including this scheme for early-career clinician scientists, with joint funding offered alongside several health charities.",
+  ],
+  process: [
+    "Applications are first checked against eligibility and scope; out-of-scope applications are notified about four weeks after closing. Independent expert reviewers then score each application, and you cannot nominate reviewers. An expert panel shortlists in May 2027 and unshortlisted applicants receive the reviews as feedback.",
+    "Shortlisted applicants attend an interview of about 20 to 25 minutes on 30 June to 1 July 2027, and MRC makes the final decision. Applicants are told the outcome within 10 working days of the funding decision meeting, and the assessment aims to finish within six months of receipt.",
+  ],
+  selection: [
+    "Reviewers score the application against these assessment areas: vision, approach, reproducibility and statistical design, career development, applicant capability, host organisation support, resources and costs, ethics and responsible research and innovation, and data management and sharing.",
+  ],
+  tips: [
+    "Demand management applies: only one UKRI fellowship application can be under consideration at a time, and there are limits on prior MRC applications.",
+    "Your plans must not significantly overlap with your current supervisors or group leaders.",
+    "The Applicant Capability section uses the R4RI format, so prepare it in that format.",
+    "Read the generative AI policy for applications before drafting.",
+    "Support from your host organisation is scored, so secure it before you start writing.",
+  ],
+},
+
+"geneva-graduate-institute-master-s-financial-aid-2027-28": {
+  aboutOrg: [
+    "The Geneva Graduate Institute describes itself as “a higher education institution and a pioneer in the exploration of global issues”. It grew out of the League of Nations in Geneva, has taught since 1927 and marks its 100th year in 2027. It offers one interdisciplinary master’s programme and five disciplinary master’s and PhD programmes.",
+    "The Institute says it aims to attract talented scholars “regardless of origin and financial ability”, and it invests over CHF 2 million a year in student support, funded by donors and a solidarity fund.",
+  ],
+  process: [
+    "Master’s financial aid is requested online at the same time as your master’s admission application, and the Financial Aid Committee assesses it. Donor-sponsored scholarships are also selected by the Committee, and the Institute notifies selected students; you should not contact donors or foundations yourself.",
+    "The decision is usually communicated with the admission letter and is final, with no review or appeal. Stipends are usually paid in monthly instalments and tuition reductions are applied directly to your student account. Master’s students reapply for renewal for their second year in April and May, showing continued financial need and academic progress.",
+  ],
+  selection: [
+    "Scholarships are awarded based on academic excellence, financial need and availability of funds.",
+  ],
+  tips: [
+    "Apply for aid in the same application as your admission; it cannot be added later.",
+    "Report any external scholarships or grants, because they may affect your aid.",
+    "If your total income exceeds CHF 32,000 in the academic year, your aid may be reduced; income from July and August does not count. Report any job or internship to the Scholarships Office.",
+    "Stipend holders must live in Switzerland or neighbouring France, and the Institute periodically checks this.",
+    "Apply for student housing early because demand is high; questions go to scholarships@graduateinstitute.ch.",
+  ],
+},
+
+"kamaran-awards-2026-10-000-story-of-the-year-for-photojournalists-worldwide": {
+  aboutOrg: [
+    "Metrography is a photojournalism agency co-founded by the photojournalist Kamaran Najm, who disappeared in 2014 while covering fighting near Kirkuk. The agency runs education and exhibition projects, including a first aid training workshop for photographers in Sulaymaniyah and the “Six Windows” photography exhibition in October 2023.",
+    "The Kamaran Awards are named after Najm and have three categories with $20,000 in total prizes, free to enter and open worldwide.",
+  ],
+  process: [
+    "Entries open on 6 December 2026 and close on 14 January 2027 at 23:59 UTC. There are two separate forms: one shared by Story of the Year and Young Photojournalist of the Year, and one for the Kurdistan Region and Iraq Grant. The page does not give a results date.",
+  ],
+  selection: [
+    "For Story of the Year, entries are judged on the effect the work had after publication. Young Photojournalist of the Year entries are judged against the same standard as all other entries.",
+  ],
+  tips: [
+    "Story of the Year must be a photo story completed in 2026, so check your work meets that date.",
+    "Young Photojournalist of the Year is for entrants aged 24 or under; they enter on the same form as Story of the Year.",
+    "Because Story of the Year is judged on the effect after publication, show what impact your story had.",
+    "The Kurdistan Region and Iraq Grant is for photojournalists or journalists from Iraq or the Kurdistan Region and funds future work such as a course, workshop, masterclass or a project you have not been able to start.",
+    "Entry is free, but use the correct form for your category.",
+  ],
+},
+
+"south-coast-dtp-esrc-social-science-phd-studentships-2027-28": {
+  aboutOrg: [
+    "The South Coast Doctoral Training Partnership is a collaboration between the Universities of Southampton, Brighton, Portsmouth and Chichester, funded by the Economic and Social Research Council (ESRC). It aims to deliver the latest developments in training in research methods and skills for social science PhD students.",
+    "The partnership awards a minimum of 34 studentships a year, for PhD study or master’s plus PhD study. Studentships cover programme fees and an annual maintenance grant of £21,805 (2026/27 UKRI rate), and PhD students can apply for extra funding for fieldwork, essential equipment and conferences.",
+  ],
+  process: [
+    "You submit one application to your host university and one to the DTP; both must be in by 16:00 GMT on 15 January 2027. The 2026/27 selection committee meets in March 2027 and applicants are expected to hear the outcome by mid-April 2027. The FAQs do not mention interviews.",
+    "Some awards are steered (ESRC, ring-fenced and strategic) and the rest are open. For steered awards you should contact the supervisor you wish to work with to express interest. Awards to non-UK residents are capped at 30% of the overall allocation under UKRI funding conditions.",
+  ],
+  selection: [
+    "Applicants are assessed on three criteria, to judge potential in a holistic way: the applicant’s academic potential, the proposed research, and feasibility, aptitude and fit.",
+  ],
+  tips: [
+    "The research proposal limit is 750 words for 1+3.5 applications and 1,500 words for +3.5 applications; references do not count toward the form’s word limits.",
+    "International students are not given funds for travel to the UK, visa costs or the Immigration Health Surcharge, and the DTP does not cover visa costs.",
+    "A master’s followed by a PhD (1+3.5) needs separate visas and two offer letters, and you cannot bring family members to the UK during the master’s.",
+    "Brighton’s own institutional deadline is earlier, at 11:59pm on 3 January 2027.",
+    "You must live within reasonable travel time of the university where you are registered.",
+  ],
+},
+
+"ucd-iseult-honohan-doctoral-scholarship-2027": {
+  documents: [
+    "Cover letter",
+    "Thesis proposal of 1,500 to 2,000 words, excluding the bibliography",
+    "Academic transcripts",
+    "CV",
+    "Two academic referees",
+  ],
+  about: [
+    "The Iseult Honohan Doctoral Scholarship is offered by the UCD School of Politics and International Relations (SPIRe) for September 2027 entry. You can apply for the PhD in Politics and International Relations, or for the PhD in Quantitative and Computational Social Science if your supervisor is based in SPIRe.",
+    "It covers full fees for EU and non-EU applicants and a living stipend of €25,000 a year for up to four years. You need a minimum grade of 2.1 (GPA 3.6) in a relevant master’s degree, though you can apply before finishing it and the award is then conditional on that grade.",
+    "The deadline is 5pm Dublin time on Friday 15 January 2027.",
+  ],
+  howToApply: [
+    "Check you qualify: continuing students, applicants seeking a non-September start, applicants whose supervisor is outside SPIRe, and students transferring only part of their PhD to UCD are not eligible.",
+    "Prepare your cover letter, thesis proposal (1,500 to 2,000 words excluding bibliography), transcripts, CV and the details of two academic referees. Incomplete applications are not considered.",
+    "Submit through the Google Application Form linked on the SPIRe scholarship page by 5pm Dublin time on 15 January 2027. You do not need to name a supervisor in advance.",
+    "Send questions about the process to dara.gannon@ucd.ie.",
+  ],
+  process: [
+    "After the initial eligibility check, all SPIRe colleagues have a chance to express their interest in candidates; you do not need to identify a supervisor beforehand.",
+  ],
+  tips: [
+    "You do not need to find a potential supervisor before applying.",
+    "Incomplete applications will not be considered, so send all five items together.",
+    "A UCD College of Social Sciences and Law page gives 9 February as the deadline, but the SPIRe pages say 15 January 2027; apply by 15 January and confirm with the School if in doubt.",
+    "If you have not finished your master’s you can still apply, but the award depends on reaching 2.1 (GPA 3.6).",
+  ],
+},
+
+"icma-scholarship-programme-2027-online-capital-market-diplomas-for-africa-asia-pacific-and-latin-america": {
+  aboutOrg: [
+    "The International Capital Market Association (ICMA) describes its members as having “worked together to promote the development of the international capital and securities markets” for almost 60 years. It has over 650 members in 73 jurisdictions, from both the buy-side and the sell-side.",
+    "The scholarship is part of its mission to raise standards and support inclusion in financial markets. Since 2021 over 100 people from more than 20 countries have received it, and its capacity-building partners for these regions include IFC, Frontclear and the Asian Development Bank.",
+  ],
+  process: [
+    "Applications are sent by email to scholarships@icmagroup.org by 15 January 2027. An ICMA staff panel shortlists candidates and makes the final selection in the last two weeks of January 2027, and shortlisted candidates may be invited to a virtual interview.",
+    "Recipients are announced by 5 February 2027. If you have not heard by then, ICMA advises you to assume you were not selected; unsuccessful applicants are not contacted individually and receive no feedback. Winners must complete the programme within 12 months of starting their first course, and must pass the foundation and advanced exams to continue, as failing to do so invalidates the scholarship.",
+  ],
+  selection: [
+    "Candidates must first meet the eligibility criteria. The panel then considers academic merit, evidence of interest in financial markets and financial need, among other factors.",
+  ],
+  tips: [
+    "Send all six items in a single email; ICMA will not consider applications that do not provide all requirements.",
+    "Use the 2027 application form (v2), not the 2026 form that is also linked on the page.",
+    "Show financial need in your 500-word statement, since it is one of the factors considered.",
+    "ICMA cannot reply to incomplete submissions because of the volume of applications.",
+    "ICMA pays exam fees once per level, so a failed exam can end the scholarship.",
+  ],
+},
+
+"us-embassy-self-help-funding-in-kenya": {
+  process: [
+    "The Ambassador’s Special Self-Help Fund takes applications on a rolling basis, but a completed application must reach the embassy office by the end of the calendar year (31 December). Applications are made on the official form, which you request by email, and sent in hard copy to the Nairobi embassy office.",
+  ],
+  tips: [
+    "Only proposals submitted on the official application form are considered, so request the current form from selfhelp@state.gov rather than writing your own.",
+    "The fund will not pay to start a project, and land, buildings, salaries, training and consumables are among the costs it excludes.",
+    "Your group and the community it serves must contribute at least 25% of the total project cost.",
+    "Water projects need a professionally prepared design report and drawings as well as the usual attachments.",
+  ],
+},
+
+"tim-david-prize-2027-royal-society-of-medicine-paediatrics": {
+  aboutOrg: [
+    "The Royal Society of Medicine (RSM) is a membership organisation and UK charity dedicated to advancing health, and a Royal Charter body. Its stated mission is to share learning and support innovation within and across all areas of healthcare.",
+    "Founded in 1805, the RSM brings together healthcare professionals across specialties and career stages. Its specialty Sections, including Paediatrics and Child Health, run the education programmes and prizes for their fields.",
+  ],
+  tips: [
+    "The entry route is the Apply here link on the RSM prizes page; the page gives no entry format or length, so check the RSM guidance before you start.",
+    "Entries close at 11:59pm on Sunday 10 January 2027.",
+    "Medical students, paediatric trainees (resident doctors) and International Medical Graduates can all enter.",
+    "If you win, claim your prize before 30 September of the academic year in which you gained it.",
+  ],
+},
+
+"sony-world-photography-awards-2027-series-competition": {
+  about: [
+    "The Series competition is part of the Sony World Photography Awards, run by the World Photography Organisation. It is for photographers over 18 who want to be judged on a body of work rather than a single frame, with each entry being a series of 5 to 10 images that work together.",
+    "Entry is free. You can enter as many categories as you like, but one series cannot be used in more than one category. Work can be unpublished, or published between 1 January 2026 and 12 January 2027. The overall winner receives US$25,000 and Sony imaging equipment, and category winners receive Sony equipment and travel to the London ceremony.",
+    "Entries close on 12 January 2027 at 16:00 GMT. Judging runs from 13 to 31 January 2027, and winners are announced in April 2027.",
+  ],
+  howToApply: [
+    "Upload your entry through the World Photography Organisation website or an official Sony World Photography Awards site, following the on-screen instructions, before 16:00 GMT on 12 January 2027.",
+    "Choose your category (you may enter up to ten, with a different series in each) and upload 5 to 10 images for the series.",
+    "Save each image as a JPEG in the sRGB colour model, 1MB to 5MB, with the EXIF data left in the file.",
+    "Write the series description and, in each image description, state how far the image was edited.",
+    "Enter under your real name; pseudonyms are not accepted.",
+    "If you are shortlisted, supply a high-resolution file of at least 5MB at 300ppi for each shortlisted image.",
+  ],
+  aboutOrg: [
+    "The World Photography Organisation (WPO) describes itself as a leading global platform dedicated to the development and advancement of photographic culture. It is the photography strand of Creo, which also runs film and contemporary art programmes.",
+    "The WPO’s principal programme is the Sony World Photography Awards, established in 2007 and described as one of the world’s biggest and most prestigious photography competitions, with exhibitions that draw tens of thousands of visitors a year around the world.",
+  ],
+  process: [
+    "Entries are judged between 13 and 31 January 2027. The finalists and shortlist are notified by email in January, and the category and overall winners are announced in April 2027, online and at a black-tie ceremony in London. The decision of the judges and the World Photography Organisation is final.",
+    "Each category has up to seven shortlisted entrants, who receive press exposure, exhibition inclusion and website promotion. Second and third place receive a certificate and book and exhibition inclusion.",
+  ],
+  selection: [
+    "Judging is based on the portfolio of work entered for each category, and the overall Series competition rewards outstanding projects and narrative excellence. Category guidance differs: Creative judges look for originality, experimentation and imagination, while Documentary Projects should weave a visual narrative that is informative and original.",
+  ],
+  tips: [
+    "The upload size is 1MB to 5MB per image, but shortlisted entrants must later supply files of at least 5MB at 300ppi, so keep your high-resolution masters ready.",
+    "Any image manipulation must be disclosed in the image description when you submit.",
+    "A series cannot be reused across categories, and your Series work must differ from anything you enter in the Single Image competition.",
+    "Every submission must come with a series description.",
+    "The Single Image and Youth competitions close earlier, on 5 January 2027, so do not confuse the dates.",
+  ],
+},
+
+"utsip-kashiwa-2027-university-of-tokyo-summer-institute-jpy-130-000-scholarship-and-accommodation": {
+  documents: [
+    "Online application, submitted by the due date of 13 January 2027 at 17:00 (Japan time)",
+    "Health certificate, submitted by the date the programme sets for selected participants",
+    "Confirmation of participation, due 13 February for selected applicants",
+  ],
+  about: [
+    "UTSIP Kashiwa is a summer research internship run by the University of Tokyo’s Graduate School of Frontier Sciences. Participants join a laboratory at the Kashiwa campus, develop a research proposal and then study under the guidance of their lab, in divisions such as Transdisciplinary Sciences, Biosciences and Environmental Studies.",
+    "It is for undergraduates enrolled at colleges or universities outside Japan who do not yet hold a bachelor’s degree. UTokyo provides a UTSIP scholarship of JPY 130,000 and accommodation, and the Program covers health insurance. A non-refundable participation fee of JPY 70,000 applies.",
+    "The 2027 programme runs from 21 June to 6 August 2027 (47 days). Applications close on 13 January at 17:00, and no late applications are accepted.",
+  ],
+  howToApply: [
+    "Complete the online application on the UTSIP Kashiwa page by 13 January 2027 at 17:00 Japan time. Late applications are not accepted, even from students who have won a scholarship elsewhere.",
+    "Check your email for the selection result, which is sent between 5 and 8 February 2027.",
+    "Return the confirmation of participation by 13 February if you are selected.",
+    "Pay the JPY 70,000 participation fee by the designated date. It is non-refundable once paid, for any reason.",
+    "Expect an official acceptance letter in early March, then submit the health certificate by the designated date and apply for a short-stay visa if your country has no visa exemption agreement with Japan.",
+    "Check in at your designated accommodation one day before the programme starts on 21 June 2027.",
+  ],
+  aboutOrg: [
+    "UTSIP Kashiwa was initiated by the Graduate School of Frontier Sciences (GSFS) of the University of Tokyo in 2013. It offers international undergraduates a hands-on research internship in GSFS laboratories at the Kashiwa campus.",
+  ],
+  process: [
+    "Applicants are notified of the selection result between 5 and 8 February 2027 and must confirm participation by 13 February. Selected applicants receive an official acceptance letter in early March and must pay the participation fee and submit a health certificate by the designated dates. On arrival, participants develop a research proposal and work under the guidance of their laboratory until 6 August 2027.",
+  ],
+  tips: [
+    "You must be enrolled in an undergraduate programme at an overseas college or university throughout the programme and must not already hold a bachelor’s degree.",
+    "The JPY 70,000 participation fee is non-refundable once paid, regardless of the reason, so confirm your travel and visa position first.",
+    "Accommodation is assigned by the Program, details arrive about a month before the start, and some participants may be moved to other accommodation during the programme.",
+    "Summer in Kashiwa is hot, averaging about 34 degrees Celsius from late July to early September.",
+  ],
+},
+
+"simons-foundation-fellows-to-faculty-award-2027-autism-neuroscience": {
+  aboutOrg: [
+    "The Simons Foundation, founded by Jim and Marilyn Simons, is a private philanthropy advancing mathematics and basic science. It states a commitment to advancing basic science and mathematics to benefit humankind.",
+    "This award is offered in three of its scientific areas: the Simons Foundation Autism Research Initiative (SFARI), SCPAB and SCENE. Applicants may apply to more than one area, but each requires a separate application tailored to that area’s scientific focus.",
+  ],
+  process: [
+    "Full applications are due through the Simons Award Manager (SAM) portal at noon Eastern Time on 13 January 2027. Simons Foundation scientific staff and an expert review committee evaluate them, and selected finalists are invited to a virtual interview with a panel of staff and expert reviewers.",
+    "Interviews are on 14 May 2027 (SCPAB), 26 May 2027 (SCENE) and 14 to 16 June 2027 (SFARI). Decisions are expected in early to mid July 2027 and the award starts on 1 September 2027. Fellows are expected to apply for faculty positions in September 2027 and start faculty roles in the 2028–2029 academic year.",
+  ],
+  selection: [
+    "Reviewers evaluate the applicant’s scientific vision for their future lab and their research plan, how clearly that plan relates to SFARI, SCPAB or SCENE, readiness for the academic job market, and the potential to contribute to and benefit from the scientific community.",
+  ],
+  tips: [
+    "Scope the application like a faculty job application, focused on your plans for your future lab; postdoctoral research aims or training goals should not be included.",
+    "The call is intended for applicants who are currently competitive for a faculty job, and most successful applicants have at least one publication or preprint from their current position.",
+    "If you apply to more than one scientific area, submit separate applications tailored to each.",
+    "Simons Foundation offices are closed 25 to 27 November 2026 and from 24 December 2026 to 1 January 2027, so ask questions well before the deadline.",
+  ],
+},
+
+"glocal-erasmus-mundus-joint-master-scholarship-2027-29-global-markets-local-creativities": {
+  documents: [
+    "Completed GLOCAL scholarship application form from the website, with your preferred study track marked",
+    "CV (Europass format preferred)",
+    "Two signed references on institutional letterhead, dated within 24 months of submission (one may be professional if you cannot get two academic references)",
+    "Transcripts and degree certificates for all university-level study",
+    "Colour scan of your passport photo page",
+    "Proof of English proficiency, submitted by the scholarship deadline",
+    "Personal statement of up to 1,200 words",
+  ],
+  about: [
+    "GLOCAL (Global Markets, Local Creativities) is a two-year Erasmus Mundus joint master’s taught by a consortium of seven universities, with study tracks that move students between European cities and partner institutions in Kyoto and Bogotá. Applicants from any country can apply for the Erasmus Mundus scholarship.",
+    "You make one application, through the University of Glasgow’s online portal, to both the programme and the scholarship, and you must include the scholarship form from the website. The programme does not accept applications or documents by email.",
+    "Scholarship applications for the September 2027 intake close on 14 January 2027 at 13:00 UK time, and scholarship results are due in April 2027.",
+  ],
+  howToApply: [
+    "Apply through the University of Glasgow’s online application portal before 13:00 UK time on 14 January 2027. This single application covers both the programme and the scholarship.",
+    "Download the GLOCAL scholarship application form from the programme website, mark your preferred study track and include it with your application.",
+    "Upload your CV, transcripts and degree certificates, passport photo page and personal statement (up to 1,200 words).",
+    "Arrange two signed references on letterhead, dated within 24 months of submission, and give proof of English proficiency by the scholarship deadline.",
+    "Do not send anything by email; the programme only accepts applications and documents through the portal.",
+    "Watch for the scholarship result in April 2027.",
+  ],
+  aboutOrg: [
+    "GLOCAL is run by a consortium of seven universities: Glasgow, Barcelona, Uppsala, Göttingen, Rotterdam, Kyoto and Los Andes (Bogotá). The homepage describes it as a 120 ECTS, full-time International Masters taught over two years, awarding joint or multiple degrees depending on the pathway.",
+    "The University of Glasgow coordinates the programme, and the homepage announces a September 2027 start and renewed EU funding for a third consecutive project.",
+  ],
+  process: [
+    "Applications and scholarship applications go through one portal. Scholarship applicants must supply proof of English proficiency by the scholarship deadline, and scholarship results are announced in April 2027. Self-funded applicants have later deadlines that depend on study track and residency.",
+  ],
+  selection: [
+    "Scholarship applications are scored with personal statement 40%, academic merit 30%, references 10% and other factors, such as research or professional experience, 20%. Applicants must not have previously held an Erasmus Mundus Joint Master scholarship.",
+  ],
+  tips: [
+    "The personal statement carries the most weight at 40%, ahead of academic merit at 30%.",
+    "References must be signed and on institutional letterhead, dated within 24 months of submission.",
+    "The scholarship form on the website must be included, and the programme does not accept documents by email.",
+    "English proof is needed by the scholarship deadline, unlike self-funded applicants who have later dates.",
+    "Study Track H is not recruiting for the 2026 intake, so check the current track list on the How to Apply page.",
+  ],
+},
+
+"margaret-mcnamara-educational-grants-usa-canada": {
+  documents: [
+    "Photo ID: a passport photo page showing your date of birth if you study outside your home country, or a government or university photo ID showing your birth date",
+    "Proof of current university registration (an acceptance letter does not count)",
+    "Most recent official transcripts or academic records (transcripts cannot replace proof of registration, and the reverse)",
+    "Visa or study permit page from your current passport, if you study outside your home country",
+    "Second passport photo page, only if you hold dual citizenship",
+    "Short personal story on your background, how your studies connect to your commitment to women and children in developing countries, and your future plans",
+    "Estimate of your costs for the coming academic year, including living expenses, and how you plan to cover them",
+    "Thesis summary, if applicable (objective, methodology, findings and link to your career goals)",
+    "Two reference letters: one from a faculty member at your current university and one from any non-family member; at least one referee must have known you for a year",
+  ],
+  about: [
+    "The US-Canada programme of Margaret McNamara Educational Grants (MMEG) supports women from developing and middle-income countries who are already studying full-time in the United States or Canada. Recipients are expected to work in or with a developing country after graduating to improve the lives of women and children.",
+    "You must be a self-identifying woman aged at least 25 at the deadline, hold a valid student visa, and not be a US or Canadian citizen or permanent resident. You must plan to study full-time for at least one academic semester after the award and graduate within three years.",
+    "Applications are accepted from 15 September to 15 January at 11:59pm Eastern, and successful candidates are personally notified in April.",
+  ],
+  howToApply: [
+    "Read the Application Checklist and FAQs on the MMEG website before you start.",
+    "Ask your two referees for confirmation first, then enter their email addresses in the application form; they receive a link from the Embark platform to upload their letters.",
+    "In the application portal, select the US-Canada programme in the first question. If it is not listed, the programme may be closed.",
+    "Upload every document on the checklist and write your own essays; applications that use generative AI are disqualified.",
+    "Submit by 11:59pm Eastern on 15 January 2027. Any application missing a document by then is excluded automatically.",
+    "If you are a finalist, be ready to interview in English. Results come in April.",
+  ],
+  selection: [
+    "Beyond the basic eligibility rules, committees consider academic excellence, financial need, a compelling personal narrative, a clear career path, a concrete plan for positive change in your community, and confidential references.",
+  ],
+},
+
+"eui-doctoral-programme-in-political-and-social-sciences-2027-28": {
+  aboutOrg: [
+    "The European University Institute (EUI) is an international postgraduate and research institute in Florence. Its Department of Political and Social Sciences offers PhD opportunities in politics and comparative politics, political theory, international relations and sociology, in a setting where ideas and research findings are easily shared across fields.",
+    "Doctoral researchers receive academic freedom and time for independent research. The programme is residential at Badia Fiesolana and starts on 1 September 2027.",
+  ],
+  process: [
+    "Applications and references close on 15 January 2027 at 14:00 CET. In mid-February, national pre-selection committees shortlist candidates, who are invited to interview in early March. Video-call interviews with departmental panels take place from 16 to 20 March 2027, and the Entrance Board decides on admissions in early April.",
+    "Formal admission letters are sent between May and July, new researchers register at the end of August, and the academic year begins on 1 September 2027. Most funding comes from national grant authorities, and your application is automatically an application for a national grant.",
+  ],
+  selection: [
+    "The EUI looks at your academic record, with sufficient background in theory and research methodology for your discipline; the quality of your research proposal, where originality and feasibility play a crucial role; whether the department can provide suitable supervision; and your English, with C1 of the CEFR as the expected minimum.",
+  ],
+  tips: [
+    "Do not contact potential supervisors; instead name three professors who could supervise your dissertation in the application form.",
+    "Referees’ letters must arrive by the same deadline as the application, 15 January 2027 at 14:00 CET (Italian time).",
+    "The deadline time is in Italy, so convert it carefully from your own time zone.",
+    "Applicants with disabilities or specific educational needs can contact the Office of the Dean of Graduate Studies (DeanOfGraduateStudies@eui.eu) before applying so adjustments can be arranged.",
+  ],
+},
+
+"cuhk-maics-diversity-inclusion-scholarship-2027-28-ma-intercultural-studies": {
+  process: [
+    "You must first apply to the MA in Intercultural Studies through the CUHK Graduate School online system and pay the fee to receive an application number. You then upload the scholarship form and your portfolio through the Graduate School online system by 15 January 2027. Shortlisted applicants are invited to a panel interview, and selection results are announced by March 2027.",
+  ],
+  selection: [
+    "Selection is based on the applicant’s academic qualifications, work portfolio, financial need and potential for contribution. The scholarship targets members of groups that are underrepresented in postgraduate programmes in Hong Kong, and priority goes to applicants with financial need who are citizens of Belt and Road Initiative countries in Southeast Asia, South Asia, the Middle East, Latin America and Africa.",
+  ],
+  tips: [
+    "You cannot apply for the scholarship until you hold an application number from the main programme application, so submit and pay for that application first.",
+    "The scholarship deadline is 15 January 2027, while the programme’s own page gives a later application date of 28 February 2027, so do not wait for the programme date.",
+    "Your portfolio should show critical, scholarly or creative work, or press coverage of your achievements.",
+    "The department may award no scholarship if it finds no suitable candidate. Questions go to maics@cuhk.edu.hk.",
+  ],
+},
+
+"sufonama-erasmus-mundus-joint-master-in-sustainable-forest-and-nature-management-2027-29": {
+  documents: [
+    "Official transcript of records from your qualifying bachelor’s programme (only one degree can be chosen as qualifying)",
+    "Self-assessment Excel form, only if your degree does not automatically meet the academic requirements",
+    "Course descriptions on the university’s mandatory PDF form, if you submit the self-assessment",
+    "Updated Europass CV with a chronological academic history (work experience is recommended for scholarship applicants)",
+    "Your national GPA, entered in the portal (enter 0 if your transcript has none)",
+    "Proof of English proficiency of an accepted type",
+    "Copy of your passport or national ID, due 31 August (a driving licence is not accepted)",
+    "Proof of residence on the programme’s form, issued no more than 8 weeks before you submit",
+    "Scholarship only: letter of motivation of about 500 words in English",
+    "Scholarship only: two signed recommendation letters on letterhead, at least one from an academic contact",
+  ],
+  about: [
+    "SUFONAMA is a two-year Erasmus Mundus joint master’s in sustainable forest and nature management. The Erasmus Mundus scholarship is a maximum of EUR 33,600 (EUR 1,400 a month for up to 24 months), and all scholarship holders receive a tuition fee waiver.",
+    "You apply for the scholarship in the same admission application; you cannot apply after being admitted. Applicants from outside the EU/EEA/Switzerland apply from 15 November to 15 January at 23:59 CET, and EU/EEA/Swiss applicants apply from 16 January to 1 March.",
+    "There is no application fee, and applications after the deadline are not accepted.",
+  ],
+  howToApply: [
+    "Create an application in the programme’s application portal, which is the only way to apply, using Firefox or Google Chrome and not a student email address.",
+    "Apply by 15 January 2027 at 23:59 CET if you are a non-EU/EEA/Swiss citizen; EU/EEA/Swiss citizens apply by 1 March.",
+    "Upload the required documents and, to be considered for the scholarship, add your motivation letter (about 500 words, explaining why you prioritised your chosen mobility tracks) and two recommendation letters.",
+    "Enter your national GPA in the portal; it cannot be changed after submission.",
+    "If a document is missing, you are notified through the portal and have one week to supply it; the deadline cannot be extended.",
+    "If you receive an offer, accept it within 5 days or you lose your place, and document your completed degree by 20 September.",
+  ],
+  aboutOrg: [
+    "SUFONAMA is an Erasmus Mundus joint master’s offered by a consortium of European universities. Second-year mobility is at Göttingen, SLU or Padua, and Bangor University is also a partner. Applications run through the University of Copenhagen’s online portal, and the programme says it receives hundreds of applications for a small number of places (517 applied and 20 were admitted in the 2026 intake).",
+  ],
+  process: [
+    "Non-EU/EEA/Swiss applicants receive offers from late February to mid-March, and EU/EEA/Swiss applicants from mid-May to mid-June. Offers must be accepted within 5 days. Scholarship holders must enrol full-time and complete at least 30 ECTS in two countries different from the one where they lived at application. The first instalment is expected at the end of September, after arrival.",
+  ],
+  selection: [
+    "Scholarship applications are scored from 1 to 5 on academic excellence (70%), personal motivation (10%), relevant work experience (10%) and recommendations (10%), and a weighted average is calculated. Academic excellence must score 4 or higher to pass Stage 1, and in Stage 2 a score below 3 on any criterion ends the assessment.",
+  ],
+  tips: [
+    "Academic excellence carries 70% of the score, so your transcripts and grades matter far more than the letter.",
+    "Proof of residence must be newly issued, no earlier than 8 weeks before you submit, and the deadline for it will not be extended.",
+    "You may submit up to 3 applications to University of Copenhagen master’s programmes for the same intake.",
+    "If you do not win the scholarship you may apply for the Erasmus Mobility Grant, expected at EUR 450 to 500 a month, for a second year at Göttingen, SLU or Padua; it is not available at Bangor.",
+  ],
+},
+"undp-seoul-policy-centre-internship-2027-applied-innovation-and-technologies-unit": {
+  aboutOrg: [
+    "UNDP is the United Nations lead agency on international development. It works in 170 countries and territories to eradicate poverty and reduce inequality, helping governments build policies, leadership skills, partnerships and institutions to reach the Sustainable Development Goals. Its work is concentrated in sustainable development, democratic governance and peacebuilding, and climate and disaster resilience.",
+    "The UNDP Seoul Policy Centre, set up in 2011, represents UNDP in the Republic of Korea. It shares Korea’s development experience with other countries and brokers partnerships between Korea and partner countries, working in four areas: digital and AI, governance and gender, green transition, and private sector engagement. It runs the SDG Partnership country-support programme.",
+  ],
+  process: [
+    "Applications go through UNDP’s online job page and close on 31 December 2026. The page does not state a selection timetable or an interview format, and it does not give the internship’s start date or length.",
+    "Selected interns are not UNDP staff. UNDP checks references and background for all selected candidates, and interns must show proof of enrolment in a health insurance plan before they start. Interns are expected to work full time, with some flexibility for study programmes, and earn leave at 1.5 days a month.",
+  ],
+  tips: [
+    "Fluency in written and spoken Korean is listed as required alongside English, so check this before you apply.",
+    "The internship is open only to people who already have the legal right to reside and work in the Republic of Korea; non-Korean applicants must meet Korean visa rules themselves.",
+    "Send one PDF that holds both your CV and a cover letter of one page at most. The letter should cover your interest in UNDP and the Seoul Policy Centre and in development cooperation, digitalisation or aid effectiveness.",
+    "About 60% of the role is building digital tools, so mention any Python, JavaScript, SQL, Git or data-visualisation (Power BI, Tableau, R) experience; the posting lists these as an advantage.",
+    "The stipend is KRW 1,169,728 a month in 2026 (the 2027 amount may change) and UNDP expects interns to fund their own accommodation, travel and visa.",
+  ],
+},
+"lvmh-prize-for-young-fashion-designers-2027-14th-edition": {
+  aboutOrg: [
+    "LVMH Moët Hennessy – Louis Vuitton, the luxury group based in Paris, created the LVMH Prize in 2013 to celebrate and support creative talent from around the world. The Prize expresses the commitment of the group and its Houses to today’s young designers, who it describes as the talents of tomorrow.",
+    "Alongside the main prize, the group has added the Karl Lagerfeld Prize (created in 2022 in honour of the former jury member) and the Savoir-Faire Prize (launched in 2024 for craftsmanship, technical innovation and sustainability). A separate LVMH Prize for Young Fashion Graduates rewards three fashion-school graduates a year.",
+  ],
+  documents: [
+    "Online application form on lvmhprize.com, completed in English",
+    "Company information: registered office, brand name(s), number of employees, sales figures for the last closed fiscal year, and places of manufacture and sales points if any",
+    "Identity, education and professional experience of the artistic director",
+    "Information on the collections submitted, including photographs of the last two collections",
+    "Awards won by the company or its artistic director, if any",
+    "Copies of press articles about the company or its artistic director",
+    "Formal approval of the Prize terms and conditions and the website terms of use",
+    "If AI was used in design or production of the collections, a precise description of the system and how it was used",
+  ],
+  howToApply: [
+    "Check you qualify: the candidate is a registered company that has produced ready-to-wear (womenswear, menswear or genderless) collections for at least two different seasons, each with at least six looks, and its artistic director is over 18 and under 40.",
+    "Read the 2027 terms and conditions for the LVMH Prize for Young Fashion Designers, linked from lvmhprize.com.",
+    "Fill out the application form on the Prize website, in English, before 10 January 2027 at 23:59 Paris time. You may make only one application, and there is no registration fee.",
+    "Keep the acknowledgement of receipt that LVMH sends to the e-mail address in your form.",
+    "If you are chosen as a semi-finalist, sign the affidavit and return it with any documents and content LVMH requests within 10 days of receiving each request.",
+  ],
+  about: [
+    "The LVMH Prize for Young Fashion Designers is the luxury group’s international award for emerging fashion brands. The 2027 edition is the 14th. The LVMH Prize winner receives a €400,000 endowment, and the Karl Lagerfeld Prize and the Savoir-Faire Prize each carry €200,000, with a year of mentoring by LVMH experts for each winner.",
+    "The Prize is awarded to the enterprise of at least two young designers selected by an international jury. The applicant is the company, not an individual: it must have produced ready-to-wear collections for at least two seasons of at least six looks each, and its artistic director must be over 18 and under 40. There is no place-of-establishment or nationality requirement.",
+    "The application closes on 10 January 2027 at 23:59 Paris time. Mentoring covers areas such as sustainable development, communication, copyright and corporate legal matters, marketing and finance.",
+  ],
+  process: [
+    "LVMH first reviews every application for completeness; late, incomplete or misleading applications are declared inadmissible without notice. It then shortlists semi-finalists (up to thirty under the 2027 terms; the Prize website describes twenty) on the quality of the collections submitted. Semi-finalists sign an affidavit and send any further documents or content requested within ten days. LVMH may also arrange a showroom presentation in France.",
+    "A committee of fashion experts then votes for its preferred semi-finalists, and a public online vote may add votes for the most popular ones. The eight to ten semi-finalists with the most votes become finalists. An international jury may audition finalists in Paris, where they present several creations, and chooses the LVMH Prize, Karl Lagerfeld Prize and Savoir-Faire Prize winners by majority vote. The jury’s decision is final, and it is not required to award a prize if quality falls short.",
+  ],
+  selection: [
+    "At every stage the terms name the same criteria: creativity, originality, innovation, technical sophistication and craftsmanship of the collections submitted. Applications are reviewed by fashion professionals on these qualitative criteria. The Savoir-Faire Prize also rewards excellence in craftsmanship, technical innovation at the service of creativity, and sustainability.",
+  ],
+  tips: [
+    "The applicant is a duly constituted and registered company, not a freelance individual; the artistic director must have authority to commit the company.",
+    "Each of the two collections must cover a different season and have at least six looks, and the form asks for photographs of the last two collections.",
+    "Any use of AI in designing or producing creations must be disclosed precisely, and use of virtual models in connection with the application is prohibited and can lead to exclusion or forfeiture of the prize.",
+    "Semi-finalists have only ten days to return the signed affidavit and again to return requested materials; missing either can mean being replaced by another candidate.",
+    "Finalists and semi-finalists must also take part in promotional content on LVMH’s production schedule, so be ready to give time to photography and interviews.",
+  ],
+},
+"animator-2027-international-animated-film-festival-competitions-poznan": {
+  aboutOrg: [
+    "ANIMATOR International Animated Film Festival is organised by Estrada Poznańska, a cultural institution in Poznań, Poland, with the City of Poznań as its main sponsor. The 20th edition runs from 3 to 11 July 2027 in Poznań.",
+    "The festival runs separate competitions for short films, feature films, animated series, Polish animated films and a sci-fi themed open call. Its Grand Prix winner in the short film competition is placed on a fast track toward Oscar consideration in Best Animated Short Film.",
+  ],
+  documents: [
+    "Completed online film entry form on the ANIMATOR profile at FilmFreeway",
+    "Full HD (1920x1080) digital video file of the film, MP4 or MOV, up to 1 GB",
+    "At least 3 film stills of good quality (minimum 300 dpi)",
+    "Brief film synopsis (maximum 1,000 characters)",
+    "Biographical note (500 to 1,000 characters) and the director’s photo (minimum 300 dpi)",
+    "Digitalised dialogue list in English",
+  ],
+  howToApply: [
+    "Choose the right competition (short, feature, series, Polish or Future Dreamers) and read its regulations on the call page; the details below are from the International Short Film regulations.",
+    "Submit through FilmFreeway on the ANIMATOR festival profile by 12 January 2027. Entry is free.",
+    "Upload the film file, three stills, the synopsis, the biographical note, the director’s photo and the English dialogue list with the entry form. If the form is incomplete you have 7 days from being notified to fix it.",
+    "If your film is selected, you are notified by e-mail and must send any missing promotional materials within 7 days (no later than 31 March 2027).",
+    "Send the festival copy (DCP preferred, or a high-quality digital file, without burned-in subtitles) to competition@animator-festival.com or the festival office within 7 days of selection, and no later than 18 May 2027.",
+  ],
+  about: [
+    "ANIMATOR is Poland’s international animated film festival, held in Poznań from 3 to 11 July 2027 for its 20th edition. The call covers five competitions: International Short Film, International Feature Film, Polish Animated Film, International Animated Series, and the Future Dreamers open call on a sci-fi theme.",
+    "All competitions accept any animation technique, provided at least 51% of the running time is animated. Short, feature and series entries must have been completed after 31 December 2024. The Short Film Grand Prix, the Golden Pegasus, is worth EUR 11,000 gross, with EUR 650 special awards for Best Music Film or Best Film Music and for Best Student Film.",
+    "Other prizes include EUR 8,000 gross for Best Feature Film, EUR 1,250 for Best Animated Series and EUR 650 for Best Kids Series. The call closes on 12 January 2027, and submissions are free.",
+  ],
+  process: [
+    "Entries go to the festival’s Selection Board, and the Programme Team nominates the films for competition screening; it may also invite films directly. Only entries filed on time and under the regulations are considered. The Selection Board does not have to explain its decisions, and the festival may reject a film for poor technical quality.",
+    "Selected entrants are told by e-mail at least 90 days before the festival begins, and the shortlist is published on animator-festival.com no later than 14 May 2027. Films not accepted to the short film competition may be screened twice in a non-competitive section, Animator Unscreened, where viewers pick one film to join the competition. Competition films are judged by an international jury, and films also take part in an audience vote.",
+  ],
+  tips: [
+    "A film already entered in any earlier ANIMATOR competition cannot be submitted again.",
+    "The festival does not pay screening fees, and entrants pay transport and customs costs for the festival copy.",
+    "Send films with dialogue in a ‘clean’ version, with English subtitles supplied as a separate SRT file or DCP supplement rather than burned in.",
+    "You must hold the rights to the film and its music; the entrant is responsible if a third party claims otherwise.",
+    "By entering a short film that is not selected, you grant a free licence to screen it twice in the Animator Unscreened section.",
+  ],
+},
+"mrc-professional-doctorate-clinical-research-training-fellowship-january-2027-round": {
+  documents: [
+    "Online application on the UKRI Funding Service, with a Summary (550 words), Vision (750), Approach (2,800) and Reproducibility and statistical design (500)",
+    "Applicant capability (2,000 words, in the R4RI format), Degree registration (250), and Clinical activities and training (500)",
+    "Career development (1,000 words), Supervisors (3,000) and Mentors (500)",
+    "Host organisation support (1,000 words), plus Second host (1,000) and Previous head of department (1,000) if they apply",
+    "Resources and cost (1,000 words), Ethics and responsible research and innovation, Data management and sharing (500 to 1,500), and Facilities (250)",
+    "Related applications (500 words), Joint funders (20) and Keywords (10), plus Industry Collaboration Framework (1,500) if applicable",
+    "Core team list, project partner details, and letters of support uploaded as a single PDF",
+  ],
+  about: [
+    "The Medical Research Council’s Professional Doctorate: Clinical Research Training Fellowship supports healthcare professionals who want a clinical academic career. It funds research training towards a PhD or MD, and the opportunity is ongoing, with rounds closing in January, April and September.",
+    "Applicants must be registered with a UK statutory regulator, for example as a nurse, midwife, allied health professional, doctor, dentist, pharmacist or veterinarian. The fellowship must be hosted at an eligible UK research organisation with at least one supervisor in the host department, and the applicant plans to be clinically active in the UK.",
+    "This round closes on 13 January 2027 at 4:00pm UK time. MRC funds 100% of justified costs, usually for three years, and start dates fall between October 2027 and January 2028.",
+  ],
+  aboutOrg: [
+    "The Medical Research Council (MRC) is part of UK Research and Innovation (UKRI). It funds research to improve human health across areas including infections and immunity, neurosciences and mental health, population and systems medicine, global health and public health.",
+  ],
+  process: [
+    "Applications are made through the UKRI Funding Service, not Je-S. The fellow completes the application and the research office of the lead research organisation submits it. After closing, an eligibility and scope check is made and applicants are notified about four weeks later. Applications then go to independent expert review, and you cannot nominate your own reviewers.",
+    "An expert panel shortlists applications, and shortlisting decisions are communicated within about 10 days of the meeting. Shortlisted applicants are interviewed by a clinical training and career development panel for 20 to 25 minutes; interviews are expected on 30 June to 1 July 2027. MRC aims to complete assessment within six months of receiving an application.",
+  ],
+  selection: [
+    "Applications are assessed against these criteria: vision, approach, reproducibility and statistical design, career development, applicant capability to deliver, host organisation support, resources and costs, ethics and responsible research and innovation, and data management and sharing.",
+  ],
+  tips: [
+    "You cannot apply if you applied for an MRC fellowship within the last year or have applied twice before, and only one UKRI fellowship of the same type can be under assessment at a time.",
+    "You must request at least 24 months of full-time-equivalent funding, and the fellowship can include up to two clinical sessions a week.",
+    "Doctors are expected to be in specialty training and to have completed the relevant Royal College exams; non-medical professionals need a research master’s or equivalent.",
+    "Estates, indirect costs, publication costs and mentor costs are not funded, so do not budget for them.",
+    "NHS-related research may require a SoECAT, and your research office submits the form, so contact them well before the 4:00pm UK deadline.",
+  ],
+},
+"jacobs-cifar-research-fellowship-2027-call-child-learning-and-development": {
+  documents: [
+    "Initial round, online form on the CIFAR portal in English: personal information, fields of expertise, employment details and career information, including any career breaks",
+    "Brief summary of your current research (max 220 words) and of your planned research (max 220 words)",
+    "Statement of how winning the fellowship will advance knowledge in your planned research area (max 100 words)",
+    "One published paper most relevant to the fellowship (PDF, 25 MB), with a note on its relevance (max 100 words)",
+    "List of your research publications (PDF, 25 MB); no CV or reference letter is needed at this stage",
+    "Extended round, if selected: research overview and significance (600 words), methodology and design (900), program alignment (300), fund utilisation and career advancement (300), impact and risk management (300), measuring success (150)",
+    "Extended round: narrative CV, budget, timeline and milestones, and a reference letter",
+    "Extended round: a five-minute flash talk video without slides or editing, aimed at a non-specialist audience",
+  ],
+  howToApply: [
+    "Check you hold a PhD or equivalent obtained in or after November 2016 and a full-time position (not postdoc) with independent research responsibility at a university or research institution that is secure from 1 January 2028 to 31 December 2031.",
+    "Apply through the CIFAR online portal (cifarportal.smapply.io) between 25 November 2026 and 13 January 2027, 12 PM Eastern.",
+    "Complete the initial application, with research summaries, one key paper and your publication list.",
+    "Take part in distributed peer review: you will be assigned 5 to 7 other applications to review, and your own application will not proceed if you cannot take part. Reviews are due 10 February 2027.",
+    "If invited, submit the extended application by 2 April 2027, including the flash talk video, then attend a 25-minute virtual interview between 31 May and 4 June 2027.",
+  ],
+  about: [
+    "The Jacobs CIFAR Research Fellowship is a partnership between CIFAR and the Jacobs Foundation. It supports early- and mid-career researchers whose work aims to improve the learning and development of children and youth worldwide, with a focus on pre-clinical or discovery research.",
+    "Fellows must have received their PhD within the past 10 years and may be based at research institutions worldwide. The grant is worth CHF 150,000 over three years and goes to the fellow’s institution; it can cover part of the salary and research costs. The 2028 to 2030 cohort starts on 1 January 2028.",
+    "The call closes on 13 January 2027 at 12 PM Eastern. Selected fellows also join a network of fellows and alumni, with annual meetings and leadership training.",
+  ],
+  aboutOrg: [
+    "The Jacobs Foundation seeks to improve children’s learning and education by promoting the generation and translation of evidence into policy and practice. Its Strategy 2030 focuses on ensuring that evidence shapes how children learn, and it has committed CHF 500 million, working with researchers, educators and policymakers in Switzerland, Ghana, Côte d’Ivoire and Colombia.",
+    "CIFAR is a research organisation based in Canada that brings together researchers across disciplines and career stages to advance knowledge and tackle major problems. It is supported by the governments of Canada, Alberta and Québec, as well as foundations, individuals, corporations and partner organisations.",
+  ],
+  process: [
+    "Selection takes about six months after the deadline. Initial applications are assessed by distributed reciprocal peer review: every applicant reviews 5 to 7 other proposals, with conflict-of-interest checks and internal moderators who may exclude markedly divergent scores. Selected applicants advance to the extended application on 1 March 2027, which is due 2 April and reviewed by fellowship alumni from 12 April to 10 May.",
+    "Shortlisted candidates are interviewed virtually in the week of 31 May to 4 June 2027 by a Selection Committee of CIFAR and Jacobs Foundation administrators and external experts. Shortlisted candidates are informed of final results in September 2027, and the 2028 cohort is announced publicly in November 2027.",
+  ],
+  selection: [
+    "Extended-round reviewers assess scientific quality of methods and data, creativity, potential for real-world applications, international relevance of the planned work, and willingness to engage with the fellowship’s goals, alongside your overall track record. Interviewers score curiosity and engagement, interpersonal skills, adaptability and flexibility, and potential for impact. Reviewers look for high-quality, interdisciplinary work on individual development and variability in children’s learning.",
+  ],
+  tips: [
+    "Postdoctoral fellows are not eligible, and positions in non-profit or for-profit institutions do not qualify.",
+    "Plan for peer review: you must review 5 to 7 other applications between 27 January and 10 February 2027 or your own application will not proceed.",
+    "Link your work to the Jacobs Foundation learning agenda and to learning variability, and show potential for interdisciplinary collaboration beyond your own field.",
+    "Be free for the virtual interview between 31 May and 4 June 2027, and be ready to give a five-minute flash talk video with no slides, for a non-specialist audience.",
+    "You must be able to obtain travel visas to attend the annual meeting each June, and fluent English is required.",
+  ],
+},
+"mads-vlisen-postdoc-fellowships-2027": {
+  documents: [
+    "Online application in the Foundation’s NORMA system, in Danish or English",
+    "Hosting letter from the Danish host institution",
+    "Supervisor’s statement, if your PhD is not yet approved at the deadline (due 29 March 2027)",
+    "Documentation of substantial research activity, if you apply without a PhD",
+    "Research plan showing that more than 50% of the work will be done in Denmark, if you live outside Denmark (the appendix title must start with “Research plan”)",
+  ],
+  howToApply: [
+    "Choose the right one of the three art-related calls: art history, practice-based art or curating, or art history and natural sciences.",
+    "Contact a Danish university, museum or research institution early to agree to host you; it may have an internal deadline earlier than the Foundation’s.",
+    "Apply through the Foundation’s electronic system, NORMA, by 14 January 2027 at 2:00pm Copenhagen time. Only one application per call is allowed.",
+    "Upload the hosting letter and, as they apply to you, the supervisor’s statement, documentation of research activity and, if you live abroad, the research plan.",
+    "Wait for results in May 2027.",
+  ],
+  about: [
+    "The Mads Øvlisen Postdoc Fellowships fund two-year postdoctoral projects in art-related research at a Danish institution. Up to five fellowships are awarded: two in art history, two in practice-based artistic research or curating, and one in art history and natural sciences.",
+    "Each grant is up to DKK 2,220,000. Applicants need a PhD or equivalent, with no limit on years since the PhD; practice-based applicants may qualify with a master’s degree plus substantial professional artistic or curatorial practice. Applicants of any nationality can apply, but they must be affiliated with a Danish university, museum or knowledge institution.",
+    "The call opens on 30 October 2026 and closes on 14 January 2027 at 2:00pm Copenhagen time, with results in May 2027. A new call is expected in November 2027.",
+  ],
+  aboutOrg: [
+    "The Novo Nordisk Foundation is an independent Danish enterprise foundation that supports scientific, humanitarian and social causes. Its three focus areas are Health, Sustainability and the Life science ecosystem.",
+  ],
+  process: [
+    "Applications are assessed by the Foundation’s Committee on Research in Art and Art History, primarily using the criteria in the application guidelines. Results are announced in May 2027. If your PhD is not yet approved at the deadline, the fellowship starts only after the PhD is awarded.",
+  ],
+  selection: [
+    "The page states that projects must show relevance both to the visual arts and to the research environment at the Danish host institution; the committee assesses applications primarily on the criteria in the application guidelines.",
+  ],
+  tips: [
+    "Projects already under way are not eligible, and each grant is an individual one that cannot be shared between applicants.",
+    "If you live outside Denmark, the research plan must show that more than 50% of the work takes place in Denmark.",
+    "Ask your host institution about its internal deadline well before 14 January 2027.",
+    "Select the correct call in NORMA; there are three separate art-related calls.",
+  ],
+},
+"swedish-institute-scholarships-for-global-professionals-2027": {
+  aboutOrg: [
+    "The Swedish Institute (SI) is a Swedish public agency. Its mission is to strengthen, protect and track how Sweden is perceived abroad, which it sees as essential to promoting and safeguarding Swedish interests, prosperity and security.",
+    "SI awards academic scholarships for master’s study in Sweden, runs leadership programmes and funding for international exchange, and keeps a network of scholarship holders and alumni. All applications it receives are in the public domain.",
+  ],
+  documents: [
+    "Curriculum vitae on SI’s 2027/2028 template, no longer than three pages",
+    "Proof of work and leadership experience on SI’s template, typed, printed, signed and stamped by the referee’s organisation or a notary, uploaded as one PDF",
+    "Two letters of reference from two different referees on SI’s template, signed and stamped, uploaded as one PDF; one must be based on work experience",
+    "Photocopy of a valid passport or national ID card",
+    "Motivation, written in the application portal (applicants may be randomly asked to record a short video presentation)",
+    "Your eight-digit University Admissions application number (Stockholm School of Economics and Konstfack applicants do not receive one)",
+  ],
+  howToApply: [
+    "Check you are a citizen of one of the 34 eligible countries and have the required work experience (at least 3,000 hours before February 2027 for most countries) and leadership experience.",
+    "Apply for up to four eligible English-taught master’s programmes at UniversityAdmissions.se between 16 October 2026 and 15 January 2027, and pay the application fee on time. Save the eight-digit application number.",
+    "Prepare the CV, work and leadership form, and two reference letters on SI’s templates, as they will be published on 13 November 2026.",
+    "Submit one scholarship application in SI’s portal between 8 and 24 February 2027; the portal closes at 14:59 CET on the last day and no late applications are accepted.",
+    "Be admitted or conditionally admitted to an eligible programme on 1 April 2027 and do not change your admission result.",
+    "Look for the scholarship announcement on si.se on 22 April 2027; only those offered a scholarship are notified, by e-mail by the end of April.",
+  ],
+  about: [
+    "The SI Scholarship for Global Professionals funds full-time one- or two-year master’s studies at Swedish universities in governance, public health, entrepreneurship and innovation, or STEM. It is for professionals with leadership experience who want to drive sustainable development in their home country and region.",
+    "It is open to citizens of 34 listed countries, including Bangladesh, Brazil, Egypt, Ethiopia, Indonesia, Kenya, Mexico, Nigeria, the Philippines, South Africa, Ukraine and Vietnam. You must be liable to pay tuition fees in Sweden, hold work and leadership experience, and be admitted to an eligible programme for autumn 2027.",
+    "The scholarship covers full tuition, SEK 12,000 a month, and a one-time travel grant of SEK 15,000 (SEK 10,000 for some countries). The University Admissions step closes on 15 January 2027, and the SI portal is open from 8 to 24 February 2027.",
+  ],
+  process: [
+    "The process has two applications. After applying for master’s programmes at University Admissions, you apply to SI in February. From 25 February to 31 March 2027, SI screens all applications and disqualifies those that are ineligible or incomplete, for example for using the wrong forms or missing a valid stamp. It scores the remaining applications before admissions results are known.",
+    "On 1 April 2027 SI receives the admission results from University Admissions; only applicants admitted or conditionally admitted to an eligible programme stay in the running. SI then makes a final evaluation of those applications and announces recipients on 22 April 2027. Recipients receive an official offer by e-mail by the end of April.",
+  ],
+  selection: [
+    "SI scores applications with particular regard to the aim of the scholarship programme and the government strategy it reports to. It looks for talented professionals with capability, an existing platform and the ambition to contribute to the development of their home country and region, and the quality of the application is crucial. Work experience in line with your chosen field is prioritised, as is strong, relevant leadership experience from employment. SI aims for equal gender representation and to include as many eligible countries as possible, but it has no quotas for countries, fields or universities.",
+  ],
+  tips: [
+    "Using the wrong template, or missing a valid stamp or signature on the work, leadership and reference forms, leads to disqualification; use SI’s 2027/2028 templates.",
+    "A wrong University Admissions application number disqualifies your SI application, so check it before you type it in.",
+    "Applicants who miss the 15 January University Admissions deadline or the application fee are not eligible, and there are no scholarships for late admissions or for programmes where you are only a reserve.",
+    "The scholarship does not include insurance, additional grants for family members or the University Admissions application fee, and the awarded programme cannot be changed.",
+    "Do not wait until the last days of the two-week portal window; SI warns the portal may be under heavy pressure.",
+  ],
+},
+"mastercard-foundation-scholars-program-at-carnegie-mellon-university-africa-2027-master-s-in-ai-engineering-and-it": {
+  documents: [
+    "Online application form on the CMU-Africa portal",
+    "Written essay responses and one video essay on the portal",
+    "CV or resume as a PDF, no longer than two pages",
+    "Names, titles and e-mail addresses of three recommenders (MS ECE recommenders submit an online form; MSIT and MS EAI recommenders are contacted only if needed)",
+    "Unofficial transcripts for all colleges attended in a single PDF, with a grading scale or key",
+    "Optional: Duolingo English Test, TOEFL or IELTS score report (self-reported scores are not accepted)",
+  ],
+  howToApply: [
+    "Choose one of the three programmes: MSIT, MS in Engineering Artificial Intelligence (EAI) or MS in Electrical and Computer Engineering (ECE).",
+    "Create an account on the CMU-Africa application portal and submit the application, essays, video essay, CV, transcripts and recommender details by the 15 January 2027 final deadline (the early deadline is 15 December).",
+    "Send test scores, if you have them, directly through the testing agency (Duolingo, ETS or IELTS), naming Carnegie Mellon University Africa as recipient.",
+    "Do not submit a separate scholarship form; the programme page says scholars are chosen from students admitted to CMU-Africa. Questions go to africa-admissions@andrew.cmu.edu.",
+  ],
+  about: [
+    "The Mastercard Foundation Scholars Program at Carnegie Mellon University Africa has operated since 2016 and supports students on the master’s programmes in Information Technology, Electrical and Computer Engineering and Engineering Artificial Intelligence at the Kigali campus. CMU-Africa is one of 33 partner institutions in the Mastercard Foundation Scholars network.",
+    "Scholars are described as talented students who face social and economic barriers, show a commitment to giving back and have leadership potential. Support includes full tuition and fees, health insurance, travel and basic living expenses, plus project and entrepreneurship support, career preparation and leadership development.",
+    "You must first be admitted to a CMU-Africa degree programme. Applications opened on 1 October 2026, with an early deadline of 15 December 2026 and a final deadline of 15 January 2027.",
+  ],
+  aboutOrg: [
+    "Carnegie Mellon University Africa is Carnegie Mellon’s campus in Kigali, Rwanda, at Kigali Innovation City. Its mission is to deliver transformative educational programmes that develop future technology leaders, entrepreneurs and innovators across Africa.",
+    "The campus runs the Mastercard Foundation Scholars Program, set up in 2016, which aims to develop leaders who are active contributors in their communities.",
+  ],
+  process: [
+    "Admissions run in one cycle: applications open on 1 October, the early deadline is 15 December and the final deadline is 15 January. After 15 January you cannot change your application, although you can still update your CV and test scores, and MS ECE applicants can update recommender details. Admitted students are considered for the Mastercard Foundation Scholars Program; the pages do not give a date for results.",
+    "Admitted applicants must later provide an official hard copy of their undergraduate transcripts from their university registrar.",
+  ],
+  selection: [
+    "For the scholars programme the page says scholars face social and economic barriers and show academic talent, a commitment to giving back, and potential to lead. For admission, there is no GPA cut-off, though most students have a GPA of 3.0 or above, and test scores and GPA are read in the context of the whole application.",
+  ],
+  tips: [
+    "The programmes are tailored to people with a strong background in computer science or engineering; applicants without one are advised it is unlikely they will succeed.",
+    "Applying by the 15 December early deadline lets first-time applicants receive a complimentary Duolingo English Test from CMU-Africa.",
+    "Final-year undergraduates must submit transcripts showing at least three-quarters of the degree completed, including the first-term transcript of the final year.",
+    "Keep the CV to two pages; extra pages are not considered.",
+    "Choose recommenders who know you well, such as a professor, a work supervisor or a community leader.",
+  ],
+},
+"diw-berlin-graduate-center-phd-programme-in-economics-2027-funded": {
+  documents: [
+    "Motivation letter, maximum 2 pages",
+    "Detailed CV without a photo",
+    "Two academic recommendation letters, uploaded by the referees themselves through the recommendation portal",
+    "Transcripts and other certificates",
+    "Completed application form (PDF)",
+    "IELTS or TOEFL scores, if applicable",
+    "GRE General Test score report (strongly recommended, not required)",
+  ],
+  howToApply: [
+    "Check that you hold, or will complete before the programme starts, a master’s degree or diploma in Economics or Business Studies; related fields with strong economics content may qualify.",
+    "Prepare everything in English and fill in the PDF application form.",
+    "Submit through the online application portal between 15 October 2026 and 15 January 2027 at 23:59 CET; e-mail submissions are not considered.",
+    "Ask two academic referees to upload their letters through the recommendation portal before the deadline.",
+    "If shortlisted, attend a video interview, and do not ask about your status until at least six weeks after the deadline.",
+  ],
+  about: [
+    "The DIW Berlin Graduate Center runs a five-year, full-time PhD programme in economics, taught in English in Berlin. There are no tuition fees. In the first year, the course phase, you receive a stipend of 1,650 euros a month.",
+    "In years two to five, the research phase, funding is normally employment at a DIW research department (TVöD, EG 13, 75%), conditional on meeting performance criteria. You do not need to choose a supervisor before applying.",
+    "Applications for the 2027 intake open on 15 October 2026 and close on 15 January 2027 at 23:59 CET. Enrolling at a Berlin university costs about 380 euros per semester and includes free public transport and student health insurance.",
+  ],
+  process: [
+    "After the deadline a committee makes an initial selection. Selected applicants are invited to a video interview, and final decisions follow shortly after the interviews. DIW asks applicants not to enquire about their status until at least six weeks after the deadline.",
+  ],
+  tips: [
+    "Referees must upload their recommendation letters themselves through DIW’s recommendation portal, so give them time before 15 January.",
+    "Submit through the portal only; e-mailed applications are not considered.",
+    "A bachelor’s degree alone is not accepted; you need a master’s degree or diploma, or to complete one before the programme starts. DIW does not review degree programmes in advance.",
+    "The page strongly recommends submitting GRE results, although applications are considered without them.",
+    "The page is not consistent on whether an IELTS or TOEFL score is required or only recommended for non-native speakers; check the page and contact DIW if unsure.",
+  ],
+},
+"m3ep-erasmus-mundus-master-in-european-environmental-economics-and-policy-2027-29": {
+  aboutOrg: [
+    "M3EP is the Erasmus Mundus Joint Master’s in European Environmental Economics and Policy, a two-year MSc run by five partner universities, with the University of Copenhagen as the application host. It combines environmental economics with policy and politics, using a challenge-based, interdisciplinary approach within the 4EU+ Alliance’s Environmental Transitions framework.",
+    "Year one is foundational study at the University of Copenhagen and year two is specialisation at one of four European partner universities. Graduates receive an official double degree, with diplomas from Copenhagen and from the second-year university. The programme aims to prepare students to lead the green transition.",
+  ],
+  process: [
+    "Applications go through the University of Copenhagen application portal and there is no application fee. Offers for non-EU/EEA/Swiss citizens are sent from late February to mid-March 2027. You receive only one offer, for your highest-ranked programme that has space, and you must accept within 5 days or you lose your place.",
+    "Admitted students send a copy of their passport or national ID by 31 August and proof of the completed bachelor’s degree by 20 September, and the first-semester tuition payment is due on 15 April for those who pay. Appeals on legal grounds must be submitted within two weeks of a decision; academic assessments cannot be appealed.",
+  ],
+  selection: [
+    "Scholarship applicants are scored on academic excellence (75%), personal motivation (10%) and relevant work experience (15%). Academic excellence must score at least 4 to advance, and motivation and work experience must each score at least 3.",
+  ],
+  tips: [
+    "A separate letter of motivation of about 500 words is needed only if you are applying for the scholarship.",
+    "Scholarship holders must study full time and complete at least 30 ECTS in two countries other than their country of residence at the time of application.",
+    "Nationality, a native-speaker claim, a diploma taught in English or a passport does not count as proof of English; IELTS and TOEFL results must be no more than two years old on 1 September.",
+    "Proof of residence must use the programme’s form and include a full street address, not a PO Box.",
+    "Applicants not selected for the scholarship can be offered an Erasmus Mobility Grant of about 450 to 500 euros a month for 10 to 12 months of the second year.",
+  ],
+},
+
+}
+
 for (const [slug, extra] of Object.entries(backfill2026Dec11)) {
+  autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
+}
+for (const [slug, extra] of Object.entries(backfill2026Dec11b)) {
   autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
 }
