@@ -16137,6 +16137,162 @@ const backfill2026Dec11 = {
 
 // Added 2026-12-11 (listing details backfill): written from each official call page.
 const backfill2026Dec11b = {
+"holohil-grant-program-for-conservation-research-january-2027-cutoff": {
+  aboutOrg: [
+    "Holohil Systems Ltd. is a wildlife radio-transmitter maker based in Carp, Ontario, Canada. It describes itself as a trusted wildlife tracking solutions provider and says it has supported endangered species research and education for more than 40 years, mainly by donating transmitters for bat and raptor studies.",
+    "The Holohil Grant Program was launched in 2016 to extend that support to other species. Holohil says it has awarded more than $100,000 in transmitters worldwide.",
+  ],
+  process: [
+    "You can submit at any time to enter the current quarterly cycle. The cutoffs are 15 January, 15 April, 15 July and 15 October, with winners notified on 1 March, 1 June, 1 September and 1 December. For this round, the deadline is 15 January 2027 and the notification date is 1 March 2027.",
+    "An outside, impartial Review Committee of skilled researchers and experienced professionals judges applications, while Holohil staff advise on whether a project suits the transmitters. Only winners are notified, by email, and their names are posted on Holohil’s website and social media. Winners acknowledge Holohil in presentations and publications and send a one-page report of about 500 words with photos of the transmitters in use.",
+  ],
+  selection: [
+    "Reviewers assess need, project design, public education, scientific merit, overall scope, project potential, urgency, popularity or fundability, accessibility and achievability. You do not have to address every category, but projects that combine science with conservation education are rated more highly. No numeric scoring system is described.",
+  ],
+  tips: [
+    "Keep the combined project summaries to 500 words and one page; longer applications are not accepted.",
+    "Show how the project combines science with conservation education and public outreach, since that is rated more highly.",
+    "Work out carefully how many transmitters you need. If you need less than the full amount, Holohil may split the award between applicants; if you need more, the award becomes a credit on your order.",
+    "Budget for import duties and taxes, which the recipient pays; Holohil covers shipping only.",
+    "If you are unsuccessful you can reapply in a later quarter, one project per quarter.",
+  ],
+},
+
+"wayfinder-society-student-mini-grant-2027-plastic-pollution": {
+  aboutOrg: [
+    "Algalita is a nonprofit based in Long Beach, California. The Wayfinder Society is its youth programme for students and educators, built around Actions, Hours and Pathways that guide young people through learning about and acting on plastic pollution.",
+  ],
+  process: [
+    "Create an individual account (or a student account through your teacher), complete the two required Actions and submit the application by 5:00 pm Pacific on 15 January 2027. Finalists and their advisors are contacted for a one-on-one Zoom call to discuss the project, and winners are announced in late February 2027.",
+    "Ten awards of $500 each are made, totalling $5,000. Grantees get ongoing support from Algalita staff with periodic check-ins and must document how the funds were spent within one year of receiving them.",
+  ],
+  selection: [
+    "Selection looks at your participation in the Wayfinder programme and completion of the required Actions, your demonstrated commitment to continuing plastic-reduction work, how compelling your explanation is of why you should receive the award, and whether you have a qualified adult advisor. Your total Hours, shown in your profile, may also be considered.",
+  ],
+  tips: [
+    "Hours count only if earned on your individual account, so do not use a team account.",
+    "Your advisor must be an adult who can support you through the school year and cannot be a family member; name them with title and contact details.",
+    "State a specific dollar amount and how you would spend it in your essay.",
+    "The page gives the expense report date as “August 2026”, which looks like an error; ask the Wayfinder team through the contact page before you rely on it.",
+    "The page does not give essay word limits or recommendation requirements, so contact the Wayfinder team if you need them.",
+  ],
+},
+
+"alliance-for-medical-access-2027-call-for-proposals": {
+  aboutOrg: [
+    "The Alliance for Medical Access (AMA) is a U.S. 501(c)(3) nonprofit, founded in 2025 and registered in Wyoming. It designs, finances and conducts healthcare access programmes across Sub-Saharan Africa and South Asia.",
+    "Its current locations are Nigeria, Kenya, the Democratic Republic of the Congo, Burkina Faso, Togo and South Sudan.",
+  ],
+  process: [
+    "Applications are submitted online on the call page in English or French until 15 January 2027 inclusive. Upload one PDF of up to 10 MB containing your project dossier and provisional budget; there is no separate form or email address. Only shortlisted organisations are asked for a registration certificate and two years of financial statements.",
+    "Selected organisations receive funding and support from AMA, from project structuring through implementation. The call page does not give a results date or the funding amount per project.",
+  ],
+  tips: [
+    "Read the application guide first (English or French PDF); it holds the evaluation criteria, stream details and FAQs.",
+    "Choose one stream only: Maternal & Child Health or Digital Health. Projects outside the two streams are not covered.",
+    "Prepare the dossier and budget as a single PDF in advance, since the upload accepts PDF only and a maximum of 10 MB.",
+    "Keep your registration certificate and last two years of financial statements ready in case you are shortlisted.",
+  ],
+},
+
+"padi-foundation-grants-2027": {
+  aboutOrg: [
+    "The PADI Foundation funds projects that enrich understanding of aquatic environments and encourage protection of ecosystems, as well as work on the physics and physiology of sport diving and hazards from climate change in coastal and ocean environments.",
+    "In 2026 it received over 600 grant applications and made 44 grants totalling $197,104.",
+  ],
+  process: [
+    "Proposals are submitted through the Common Grant Application, a web-based system. The 2027 window opens on 1 November 2026 and closes on 15 January 2027. Applicants are told the outcome by 1 May 2027, with funds disbursed shortly after.",
+    "Questions about the platform go to the Common Grant Application through its contact tab or by phone at +1 (310) 490-1277.",
+  ],
+  tips: [
+    "Competition is strong: in 2026 only 44 of more than 600 applications were funded, so aim your proposal squarely at the Foundation’s priorities.",
+    "Keep the budget at or below $12,000; larger budgets are considered only for diving physiology proposals related to diver safety.",
+    "Do not budget for overhead, indirect costs, salaries, dive training or standard diving equipment, which are generally not funded.",
+    "Register early on the Common Grant Application site, since new users must create an account before starting a proposal.",
+  ],
+},
+
+"cambridge-africa-climate-collaborative-research-fund-2026-27-call": {
+  aboutOrg: [
+    "Cambridge-Africa is a University of Cambridge programme that supports African researchers and promotes mutually beneficial collaborations and equitable partnerships between Africa and Cambridge. It also runs the ALBORADA Research Fund, awarded annually since 2013, and a PhD scholarship scheme for Cambridge-Africa Scholars.",
+    "The Africa Climate Collaborative Research Fund is funded by the Mastercard Foundation and the University of Cambridge.",
+  ],
+  process: [
+    "The Cambridge-based applicant registers online with a @cam.ac.uk email address, then uses the “Invite a 2nd applicant” option so the Africa-based partner can register and edit the form. Both applicants can edit, save and submit the form, and the deadline is 15 January 2027.",
+    "The amount you can request depends on how well you justify it, within the caps for each grant type. Eligibility rules and the assessment details are in the Guidance for Applicants 2026-27 and the FAQs, which the call page directs applicants to read before applying.",
+  ],
+  tips: [
+    "Both partners must be at postdoctoral level or above, one at Cambridge and one at an African university.",
+    "The Cambridge applicant must register with a @cam.ac.uk email address to start the form, so agree who leads before you begin.",
+    "Read the Guidance for Applicants and the FAQs PDF first; the call page leaves eligibility rules, documents and assessment to them.",
+    "Match your request to the grant type: Research Catalyst up to £25,000, Research Project up to £80,000, Workshop up to £50,000, and justify the amount.",
+    "If the Cambridge applicant cannot register, email africaclimatecollaborative@cambridge-africa.cam.ac.uk.",
+  ],
+},
+
+"sage-impact-entrepreneurship-europe-2027-grants-of-us-10-000-to-us-50-000-for-software-startups": {
+  aboutOrg: [
+    "Village Capital supports impact-driven startups that address major global problems, aiming to unlock social and financial capital for them. Its focus areas are Climate Innovation and Adaptation, Economic Mobility, and Equitable Access to Essential Services.",
+    "It runs accelerator programmes, partners with locally led entrepreneur support organisations to co-deliver programmes, and structures and deploys impact investment funds through equity, debt and revenue-share arrangements.",
+  ],
+  process: [
+    "Apply through the Apply now link on the programme page; applications opened on 23 November 2026 and close on 15 January 2027. Selection runs from January to February 2027, and applicants are assessed on maturity stage and eligibility to decide whether they join the Core or Community Cohort. The cohort is announced in March 2027.",
+    "The Core Cohort starts with a virtual sprint week on 6 to 8 April 2027, followed by three workshops (27 to 29 April, 18 to 20 May and 8 to 10 June) and an in-person programme summit in London, with a date still to be confirmed. Core startups also get mock board meetings, one-to-one financial analysis coaching, mentorship and two years of free or discounted Sage products.",
+  ],
+  tips: [
+    "The country conditions are mandatory: you need headquarters or operations, and at least one full-time founder, in France, Germany, Portugal, Spain or the UK.",
+    "You need a working product (MVP) and less than US$1.5 million raised in equity, plus meaningful customer or business validation.",
+    "Show that some of your customers are small and medium-sized businesses and that your impact focus fits a listed vertical such as environmental progress or social resilience.",
+    "The US$50,000 goes only to the top two peer-selected startups and US$25,000 to the next two; the rest of the Core Cohort gets US$10,000 for milestone support.",
+    "The page encourages startups to apply even if they do not meet every non-country requirement.",
+  ],
+},
+
+"cancer-research-institute-lloyd-j-old-star-program-2027": {
+  documents: [
+    "Abstract of 300 words in non-technical English",
+    "Research proposal of up to 4 pages on past work and the next 5 years of research",
+    "Five publications of note, each with a citation and a summary of 300 words or fewer (do not attach the papers)",
+    "CV and bibliography limited to relevant publications from the past 5 years",
+    "List of current research support",
+  ],
+  aboutOrg: [
+    "The Cancer Research Institute (CRI) is a New York-based 501(c)(3) nonprofit that funds cancer immunotherapy research. The STAR Program is named for Lloyd J. Old, CRI’s founding scientific and medical director.",
+  ],
+  process: [
+    "Apply through the CRI online portal by 11:59 p.m. Eastern Time on 15 January 2027 (applications are accepted through the following Monday if the date falls on a weekend). Upload five single-spaced PDFs in 12-point font or larger, then submit and keep the application number and confirmation email. Incomplete applications are not considered.",
+    "Applicants are told in early March 2027 whether they are invited to interview. Virtual interviews with CRI Scientific Advisory Council leadership are expected in spring 2027. Awards activate on the first of a month, with 1 July the earliest start. Reviewers sign confidentiality agreements, which CRI keeps on file.",
+  ],
+  selection: [
+    "CRI describes the ideal candidate as someone who uses deep expertise and curiosity to frame non-obvious questions, connects ideas across disciplines to generate and test new hypotheses, and pursues unconventional research, accepting the risk of failure for the chance of major success. Awardees are expected to advance fundamental or translational discoveries that shape immune-based therapies.",
+  ],
+  tips: [
+    "Check the appointment dates: for the January 2027 deadline, assistant professors must have been appointed on or before 1 July 2024, and associate professors on or after that date.",
+    "Adjunct or acting positions are not eligible, and research cannot take place at for-profit institutions.",
+    "Write the abstract in non-technical English and give each of the five publications a summary of 300 words or fewer, without attaching the papers.",
+    "Submit early to leave time to fix any missing materials, since incomplete applications are excluded.",
+    "Check the FAQ page linked from the program page for further guidance.",
+  ],
+},
+
+"cshl-undergraduate-research-program-2027-cold-spring-harbor-laboratory-us-7-000-stipend": {
+  aboutOrg: [
+    "Cold Spring Harbor Laboratory was founded in 1890 in Cold Spring Harbor, New York, and describes its purpose as advancing the frontiers of biology. It is a private, not-for-profit institution with about 1,000 employees, including 600 scientists, students and technicians, and eight Nobel Prize winners are associated with it.",
+    "Its research focuses on cancer, neuroscience, plant biology and quantitative biology. It also runs a Meetings and Courses Program that hosts more than 12,000 scientists each year, an academic publishing house, a graduate school and programmes for students and teachers.",
+  ],
+  process: [
+    "Apply online through the Embark system by 11:59 pm Pacific time on 15 January 2027; late applications are not reviewed. Your referees upload their two recommendation letters by the deadline. Notifications are sent by the end of March 2027.",
+    "The programme runs from 7 June to 7 August 2027 with about 20 students. Participants carry out an original project with a CSHL faculty mentor, write a manuscript, give two research talks and a symposium presentation, and must be at CSHL for the full cohort dates, though arrangements can be made for conflicts such as final exams.",
+  ],
+  tips: [
+    "Convert grades that are not on a 4.0 scale; there is no minimum GPA, but successful applicants typically have science and maths GPAs around 3.5 or higher.",
+    "Brief your two referees early, preferably maths or science professors, because they must upload the letters themselves by the deadline.",
+    "International students must be full-time at a US college on a student visa, or in limited cases at a university with a CSHL partner agreement.",
+    "The NSF-funded Bioinformatics and Computational Neuroscience places are for US citizens and permanent residents only; other students can apply for the non-restricted URP funding.",
+    "Lab experience helps but is not required, and TOEFL or IELTS scores are not needed.",
+  ],
+},
+
 "imprs-for-genome-science-phd-positions-2027-gottingen-max-planck-and-university-of-gottingen": {
   aboutOrg: [
     "IMPRS for Genome Science is an interdisciplinary doctoral programme run with the University of Göttingen. Its PhD projects sit at the interface of molecular genetics, development, evolution and bioinformatics, and English is the official language.",
