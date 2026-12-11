@@ -16137,6 +16137,214 @@ const backfill2026Dec11 = {
 
 // Added 2026-12-11 (listing details backfill): written from each official call page.
 const backfill2026Dec11b = {
+"dtu-tuition-fee-waivers-for-non-eu-eea-msc-students-autumn-2027": {
+  aboutOrg: [
+    "The Technical University of Denmark (DTU) was founded in 1829 and describes its purpose as creating value for the benefit of society. It is an independent, self-governing university with a Board of Governors as its highest authority.",
+    "DTU is based in Kongens Lyngby, north of Copenhagen, with campuses and research and test facilities across Denmark. Its focus is the technical and natural sciences, with a business-oriented approach, sustainability and research-based education and innovation.",
+  ],
+  process: [
+    "Your MSc application is first assessed for admission through DTU’s normal process. Only if you are admitted is your separate waiver personal statement assessed. If you are awarded a waiver, it is formally granted once you accept your admission offer. The page gives no results dates or number of waivers beyond “a limited number”.",
+  ],
+  selection: [
+    "DTU lists what it weighs for the waiver: grades (GPA or equivalent), the ranking of the university that awarded your bachelor’s degree, research experience or publications, relevant work experience, relevant teaching experience, and awards from academic competitions or extracurricular activities.",
+  ],
+  tips: [
+    "Submit by 15 January even if your MSc programme otherwise allows a later deadline; the waiver deadline overrides it.",
+    "Without a separate personal statement that clearly says you are applying for the waiver, you will not be considered.",
+    "Write the statement about your bachelor’s-level academic achievements, not your motivation for DTU or the programme.",
+    "Waivers are offered only for the autumn intake, not spring.",
+    "Questions go through the “Questions for MSc-Admissions” form on the DTU website.",
+  ],
+},
+
+"xi-an-shiyou-university-chinese-government-scholarship-2027-28-high-level-postgraduate-program-petroleum-and-geology": {
+  aboutOrg: [
+    "Xi’an Shiyou University (Xi’an Petroleum University) is a multidisciplinary university in Xi’an, Shaanxi, with a petroleum and petrochemical focus. It describes itself as the only such university in Northwest China and was co-built by the Shaanxi provincial government and three major national oil companies.",
+    "It has about 1,870 staff, more than 640 doctoral and master’s supervisors, 59 admission majors across seven disciplines and three campuses (Yanta, Mingde and Huyi). It is a Shaanxi “Double First-Class” cultivation university and a China Scholarship Council self-admission institution for international students.",
+  ],
+  process: [
+    "You register on the China Scholarship Council platform (campuschina.org) and also submit your materials on the XSYU online application platform (xsyu.at0086.cn/student), paying the non-refundable 1,000 RMB application fee. Both close on 15 January 2027. After that, watch the application system, your registered email and admission updates. The page does not give interview or result dates.",
+  ],
+  tips: [
+    "You need an XSYU supervisor’s acceptance letter for master’s and doctoral applications; supervisor information and the letter template are on the CIE website, so contact a supervisor first.",
+    "Only four programmes are offered: master’s in Petroleum and Natural Gas Engineering, Geology, and Geological Resources and Geological Engineering, and a PhD in Petroleum and Natural Gas Engineering.",
+    "The physical examination form and the non-criminal record certificate are each valid for only 6 months, so date them close to submission.",
+    "Passport must be valid for at least 1 year, and the study plan must be at least 1,000 words.",
+    "Chinese-taught programmes need HSK 4 with at least 180; English-taught need IELTS 6.0, TOEFL 75 or Duolingo 100.",
+  ],
+},
+
+"murcs-erasmus-mundus-joint-master-in-urban-climate-and-sustainability-2027-scholarship": {
+  about: [
+    "MUrCS is an Erasmus Mundus Joint Master of Science in Urban Climate and Sustainability. The two-year programme gives a critical understanding of urban sustainability and local action on global climate change, with pathways in urban climate adaptation and mitigation.",
+    "It is open to working urban professionals and to people with multidisciplinary environmental backgrounds, and prepares graduates for senior roles in public and private sectors. The European Commission has awarded continued financing for MUrCS 2026–2029.",
+    "The MUrCS2027 call closes on 15 January 2027 at 12:00 CET. About 17 Erasmus Mundus scholarships are awarded each year, covering the €18,000 course fee plus a €33,600 living-cost grant.",
+  ],
+  aboutOrg: [
+    "MUrCS is delivered by a consortium led by Glasgow Caledonian University (coordinator) with LAB University of Applied Sciences in Finland and the University of Huelva in Spain; HTW Dresden in Germany is listed for 2021–2025 only. The Erasmus+ project is named MUrCS^+ for 2025–2029.",
+    "Students start in Glasgow, move to Finland for the second semester and spend the third semester in Huelva, with summer school periods and placements with associate partners. Thesis work is done at the partner best aligned with your specialism.",
+  ],
+  process: [
+    "Selection runs in two stages. In pre-qualification you apply online with no certificates and are scored out of 15. About 40 pre-qualified candidates are then invited to send certified copies of their documents and attend an online interview of roughly 20 minutes with two Selection Committee members. Candidates are ranked, the committee appoints selected candidates and reserves, and the Erasmus+ secretariat must approve the list. Candidates can appeal at each step within one week of notification. The site gives no results dates.",
+  ],
+  selection: [
+    "Eligible candidates are scored 0 to 5 in each of Education, Work Experience and Motivation (maximum 15 points). The interview adds 0 to 5, for a maximum total of 20. Ties are broken in the order Interview, Education, Motivation, Work Experience. No more than three candidates per country are selected, and this limit is strictly enforced.",
+  ],
+  tips: [
+    "Gather your certified diplomas, proof of work experience, residence certificate and language certificate early; the time between the deadline and acceptance is short.",
+    "A degree taught entirely in English does not count as proof of English; you need IELTS, TOEFL, CEFR C1 or to be a native speaker.",
+    "The eligibility page gives a new TOEFL iBT requirement for tests from 26 January 2026 (4.5 overall, no component below 4.0) and the older 90 overall; check which scale your test uses.",
+    "Duplicate applications or fraudulent documents lead to automatic disqualification.",
+    "Competition is very strong; apply only if you are seriously interested, and note that previous Erasmus Mundus scholarship holders cannot receive another scholarship.",
+  ],
+},
+
+"nus-master-of-economics-scholarship-2027-up-to-nine-awards-singapore": {
+  aboutOrg: [
+    "The National University of Singapore (NUS) presents 1905 as its founding year, when a medical school was set up by local businessmen led by Tan Jiak Kim. The current university was formed in 1980 through a merger, and its mission is to educate, inspire and transform.",
+    "The Department of Economics, in the Faculty of Arts and Social Sciences, traces its story to 1934 and is one of the largest departments in the faculty, with around 70 full-time faculty members. It runs the Master of Economics coursework programme.",
+  ],
+  process: [
+    "No separate scholarship application is needed: applications to the Master of Economics (coursework) programme are automatically reviewed for the scholarship, and accepted applicants interested in the scholarship may be asked to provide additional information. The August (Semester 1) intake application window runs from 1 July to 15 January. To keep the award, a scholar must maintain a minimum GPA of 3.00 each semester.",
+  ],
+  selection: [
+    "The Department of Economics says the nine merit-based awards go to successful applicants who show academic excellence and strong leadership potential. They are split into three groups: Singapore citizens or permanent residents, ASEAN applicants (excluding Singapore), and other applicants.",
+  ],
+  tips: [
+    "The NUS Graduate School page and the Department of Economics page give different stipends (S$6,000 per semester for two semesters versus S$12,000 per semester for two semesters); confirm with econ-me@nus.edu.sg before relying on either.",
+    "You do not fill in a scholarship form; your admission application is your scholarship application, so make it complete.",
+    "Awards are split into three groups by nationality, so your competition is within your own group.",
+    "Plan to hold a GPA of at least 3.00 each semester to keep the award.",
+  ],
+},
+
+"stockholm-school-of-economics-phd-in-business-administration-2027-funded-sek-26-000-a-month": {
+  aboutOrg: [
+    "The Stockholm School of Economics (SSE) was founded in 1909. Its stated mission is to strengthen Sweden’s competitiveness through research and science-based education, and its vision is to be a world-class international business school based in Sweden.",
+    "SSE is an independent academic institution with 6 departments, 34 research centers and 4 research institutes. It is accredited by EQUIS and is a member of CEMS and PIM, and its faculty publish in leading academic journals and work with companies and policymakers.",
+  ],
+  process: [
+    "Applications open on 1 December and close on 15 January at 23:59 CET; late applications are not accepted and emailed materials are not considered. Test results must be available by the deadline, sent directly by the test provider, and referees are contacted automatically for a short evaluation. SSE may contact you with follow-up questions and invite you to a short interview. Selection results are sent by email in April, for a start in August 2027.",
+  ],
+  selection: [
+    "Applications are assessed holistically: academic background (courses and grades), GMAT or GRE scores if provided, English proficiency, CV and motivation. Meeting the minimum requirements does not guarantee admission, as places are limited and competition is high.",
+  ],
+  tips: [
+    "Make sure GMAT/GRE and TOEFL/IELTS scores reach SSE before 15 January; late test materials are a common problem. SSE’s codes are GMAT MFV-98-51, GRE 7016 and TOEFL 8175.",
+    "Confirm your referees will respond, because they are contacted automatically and you only enter their contact details.",
+    "Keep the statement of purpose in English and within 1,500 words, covering research interests, prior research experience, methods, possible PhD topics and motivation.",
+    "You cannot change the application after submitting it, though drafts can be saved, and each programme needs a separate application.",
+    "SSE does not give feedback on individual applications; questions go to phd.admissions@hhs.se.",
+  ],
+},
+"slu-scholarships-for-non-eu-master-s-students-2027-swedish-university-of-agricultural-sciences": {
+  aboutOrg: [
+    "SLU, the Swedish University of Agricultural Sciences, works to promote sustainable living through science and education. Its focus is the links between humans, animals, ecosystems and the responsible use of natural resources, and it describes its aim as creating the right conditions for a sustainable, thriving and better world.",
+    "Its experts cover environmental science, bioenergy, landscape architecture, land use, food, water, fish, livestock, game, agriculture, forestry and horticulture. SLU has main campuses in Alnarp, Umeå and Uppsala, plus research stations and educational sites across Sweden, and is certified to the ISO 14001 environmental standard.",
+  ],
+  process: [
+    "Scholarship applications run alongside your master’s application. First apply to an SLU programme on universityadmissions.se and put SLU as your first choice by 1 February 2027. Applicants who have paid the application fee receive scholarship instructions at the start of February, and the SLU scholarship application is due by 28 February 2027. Results are announced in mid-April.",
+    "Swedish Institute scholarships have their own application period, 8 to 24 February 2027, and also require that you have applied for a master’s programme in Sweden through universityadmissions.se. Pay your tuition fee on time even if you have applied for a scholarship; if you receive an SLU or SI scholarship you can request a refund.",
+  ],
+  selection: [
+    "SLU assesses your motivation letter and your previous university grades together. No CV or reference letters are required. Only about 1 per cent of applicants receive an SLU scholarship, out of hundreds of applicants, so competition is high.",
+  ],
+  tips: [
+    "The application fee cannot be waived, so you must pay it even if you are applying for a scholarship.",
+    "Pay your tuition fee on time anyway: international payments can take over a month, and holders of an SLU or SI scholarship can request a refund.",
+    "You must prove sufficient funds for your residence permit, at least SEK 10,656 a month for applications received from 1 January 2027, because the SLU scholarship covers tuition only.",
+    "If the Swedish Migration Agency denies your residence permit, you lose the scholarship.",
+    "Five programmes are excluded: Outdoor Environments for Health and Well-Being, EmPLANT+, EMABG, EnvEuro and Sustainable Development.",
+  ],
+},
+
+"multidiverse-erasmus-mundus-joint-master-in-multilingualism-and-cultural-diversity-2027-29": {
+  aboutOrg: [
+    "MultiDiverse is an Erasmus Mundus Joint Master’s degree offered jointly by the University of Konstanz (Germany), Aristotle University of Thessaloniki (Greece) and Jagiellonian University in Kraków (Poland). Graduates receive a joint master’s degree conferred by all three universities.",
+    "The programme is multidisciplinary and research-oriented, combining linguistics, education, sociology and psychology. It aims to foster excellence through academic mobility and cultural exchange, and to prepare graduates to engage critically with multilingualism, migration and cultural diversity, for doctoral study or work in education, media, health and language teaching.",
+  ],
+  process: [
+    "Applications for the 2027–2029 intake run from 23 November 2026 to 15 January 2027 through the University of Konstanz portal ZEuS. Choose the scholarship-linked application form; to also be considered as a self-paying student you must submit a separate application. Referees submit their references directly through the programme’s link, and an interview may be held if needed.",
+    "The Teaching & Learning Committee creates a ranking list and scholarships are awarded by rank. Offers are expected by mid-April 2027, and if a holder withdraws the place goes to the next eligible student on the waiting list. Appeals must be in writing within one month of the results and can only concern procedural errors.",
+  ],
+  selection: [
+    "Scholarship applicants are scored out of 100: previous degree grade (0–20), fit of your course content (0–30), relevant internships or experience (0–20), motivation letter (0–20) and references (0–10). No more than 10% of scholarships go to any single nationality. Applicants whose first degree matches less closely can still apply but score lower on content fit.",
+  ],
+  tips: [
+    "Submit a separate application if you also want to be considered as a self-paying student; the scholarship form alone does not do this.",
+    "The one-page English letter must answer four questions: why you apply, how your experience relates to the programme, how it fits your career goals, and why you chose your thesis discipline and university.",
+    "Documents not in English need a translation from a sworn translator, submitted with the originals.",
+    "Publications can be listed by DOI alone; conference presentations need a programme or verifiable weblink plus a certificate, and attendance without presenting does not count.",
+    "Referees’ submissions are confirmed by email, so check your spam folder. An online information session for applicants is on 21 December 2026, 3:00–4:30 pm CET.",
+  ],
+},
+
+"nipca-fellowship-2027-nippon-foundation-full-scholarship-university-of-tsukuba-master-s-for-central-asia-and-the-caucasus": {
+  aboutOrg: [
+    "NipCA, the Nippon Foundation Central Asia-Japan Human Resource Development Project, trains young professionals to help implement the Sustainable Development Goals in Central Asia and Azerbaijan. It runs fellowships at the University of Tsukuba in two fields: the Special Program in Japanese and Eurasian Studies (SPJES) and the Master’s Program in Public Health.",
+    "Applicants who demonstrate outstanding abilities are awarded full scholarships from the Nippon Foundation. The SPJES office handles questions about the Fall 2027 application at spca-info@ml.cc.tsukuba.ac.jp.",
+  ],
+  tips: [
+    "Any submission received outside 16 November 2026 to 15 January 2027, 23:59 JST, is disqualified, so aim to send it well before the last day.",
+    "The only selection criterion the call page states is “outstanding abilities”; the Application Guideline (Fall 2027) holds the full rules, so read it before you apply.",
+    "The Public Health master’s call on the same page has closed (it ran 15 May to 30 June 2026); apply to the SPJES route.",
+    "Email the SPJES office with questions before the deadline.",
+  ],
+},
+
+"nucphys-erasmus-mundus-joint-master-in-nuclear-physics-2027-29-scholarship": {
+  documents: [
+    "Completed application form (the 2027–2029 version from the website)",
+    "Scanned passport or ID card",
+    "Up-to-date CV",
+    "Photograph",
+    "Electronic copy of your bachelor’s degree, or a certificate stating the expected graduation date",
+    "Electronic copy of academic records",
+    "List of attended courses, grades obtained and courses still in progress",
+    "English proof for non-native speakers: TOEFL 78 minimum, IELTS Academic 6.0 with at least 5.7 in each part, Cambridge FCE B2 with minimum score 72, or a medium-of-instruction certificate if your bachelor’s was taught in English",
+    "Letter of motivation",
+    "Letter of commitment",
+    "At least two signed and stamped recommendation letters, one academic, sent by the referees to nucphysselection@us.es",
+  ],
+  aboutOrg: [
+    "NucPhys is a two-year, 120 ECTS joint European master’s in nuclear physics that began in 2017–2018 as an Erasmus Mundus / Erasmus+ Joint Master Course. It is run by six universities in Spain, France and Italy: Sevilla, Barcelona, Caen Normandie, Complutense de Madrid, Padova and Catania.",
+    "It has about 30 associated research institutions and companies worldwide, including CERN. Its aims are to prepare specialists for industry and students for PhD research, across nuclear structure and reactions, nuclear astrophysics, therapy and small-accelerator applications, and large-accelerator experiments. Graduates receive a master’s degree from each partner university.",
+  ],
+  process: [
+    "Create an account on the application portal (alojaapps.us.es/nucphysapp/login), which gives you an ID number to quote in all communication, then upload all documents at once. Only complete applications are considered. Referees must email their letters to nucphysselection@us.es with your ID number in the subject and file name.",
+    "After the deadline the Selection Committee selects candidates meeting the admission requirements and ranks them by merit, including a videoconference interview. For the 2027–2029 edition the site gives a prospective timeline: shortlisted candidates are notified in early March 2027, interviews are in the second half of March, the ranked list goes to EACEA by 15 April 2027 and notifications and grant assignments follow by the end of May 2027. Appeals go to nucphys@us.es.",
+  ],
+  selection: [
+    "The Selection Committee scores out of 100 points: academic results within your class and suitability of your background (up to 30), relevant CV merits (up to 10), motivation and recommendation letters (up to 10) and the interview (up to 50). The top-ranked candidates receive the Erasmus Mundus scholarship under EACEA rules, and a reserve list is kept.",
+  ],
+  tips: [
+    "The interview carries half of the 100 points, so prepare for it as much as for the written file.",
+    "Referee letters must be signed and stamped, and academic referees must send them from an official institutional email address or the letter will not be considered.",
+    "Quote your portal ID number in the subject line and file name of every referee email.",
+    "The homepage gives 15 January 2027 as the closing date but the selection page gives a prospective deadline of mid-December 2026; confirm on the portal and apply early.",
+  ],
+},
+
+"roskilde-university-tuition-fee-waiver-and-scholarship-2027-master-in-computer-science": {
+  aboutOrg: [
+    "Roskilde University is a Danish university at Universitetsvej 1, Roskilde, organised in four departments: Communication and Arts, People and Technology, Science and Environment, and Social Sciences and Business. It offers bachelor’s and master’s programmes and study guidance for applicants.",
+  ],
+  process: [
+    "There is no separate scholarship application. In the online master’s application you answer “Yes” to the scholarship question and upload a motivational letter and CV; if they are not received at submission the scholarship application will not be considered. Apply within the non-EU/EEA application deadline.",
+    "The university chooses the participating programmes before each admission round and awards a limited number of Danish state tuition fee waivers and scholarships once a year, for September entry only. The page does not state when results are announced. Awards run for a maximum of 22 months and you must follow your study plan without falling behind to keep them.",
+  ],
+  selection: [
+    "Applicants are ranked on academic performance, motivational letter and work experience. Family or social background is not taken into account. Being eligible does not guarantee an award because the number is limited.",
+  ],
+  tips: [
+    "Answer “Yes” to the scholarship question in the online form; this is how the university knows to consider you.",
+    "Upload your motivational letter and CV at the time of submission, otherwise the scholarship application is not considered.",
+    "You cannot apply for a waiver or scholarship for a later semester than your admission semester once enrolled.",
+    "Awards are for September entry only and cannot be requested after enrolment.",
+    "Four other master’s programmes also offer waivers for September 2027: Media and Communication, Environmental Science, Nordic Urban Planning Studies and Global and Development Studies.",
+  ],
+},
+
 "uc-merced-phd-in-public-health-fall-2027": {
   process: [
     "Applications go through the UC Merced Graduate Division and are routed to Public Health faculty. Faculty who could be your advisor recommend admit, deny or waitlist, and if you did not name a faculty member your file is routed by research fit. At least two Admissions Committee members read each file and give a recommendation with notes.",
