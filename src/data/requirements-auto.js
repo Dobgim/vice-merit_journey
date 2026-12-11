@@ -6863,6 +6863,7 @@ export const autoRequirements = {
 
   // Checked 2026-12-05 against each call’s official page.
   "imsiss-erasmus-mundus-international-master-in-security-intelligence-and-strategic-studies-2027-29": {
+  aboutOrg: ["IMSISS is an Erasmus Mundus programme coordinated by the University of Glasgow."],
     eligibility: [
       "You need a strict 2:1 UK Honours degree or an international equivalent, in a humanities or social science field such as politics, international relations, history, law, sociology or economics",
       "If your grades are lower but you have work experience, you can still be considered if your degree is in a listed subject",
@@ -7235,6 +7236,7 @@ export const autoRequirements = {
 
   // Checked 2026-12-05 against each call’s official page.
   "university-of-alberta-president-s-international-distinction-scholarship-and-international-leader-scholarship-fall-2027": {
+  aboutOrg: ["The scholarships are awarded by the University of Alberta."],
     eligibility: [
       "Entering the first year of an undergraduate degree at the University of Alberta on a student visa",
       "President’s International Distinction: a superior admission average and demonstrated leadership qualities",
@@ -7265,6 +7267,7 @@ export const autoRequirements = {
 
   // Checked 2026-12-05 against each call’s official page.
   "chinese-government-scholarship-high-level-graduate-program-csc-type-b-at-zhejiang-university-of-technology-2027": {
+  aboutOrg: ["The scholarship is part of the Chinese Government Scholarship programme and is applied for through Zhejiang University of Technology’s International Exchange College."],
     eligibility: [
       "You must not be a Chinese citizen, and you must be in good physical and mental health",
       "Master’s: a bachelor’s degree with excellent grades, and under 35",
@@ -7310,6 +7313,7 @@ export const autoRequirements = {
 
   // Checked 2026-12-05 against each call’s official page.
   "e-just-ticad9-scholarships-for-african-students-m-sc-and-ph-d-fall-2027": {
+  aboutOrg: ["The scholarships are offered by the Egypt-Japan University of Science and Technology (E-JUST) under its TICAD9 programme."],
     eligibility: [
       "You must hold the nationality of an African country other than Egypt, with a current home address in Africa",
       "You should preferably be a researcher or instructor, or expect to become one",
@@ -15373,11 +15377,12 @@ const backfill2026Dec11 = {
   about: [
     "E-JUST, the Egypt-Japan University of Science and Technology, offers TICAD9 scholarships to African students for M.Sc. and Ph.D. study starting in Fall 2027. There are 20 M.Sc. and 22 Ph.D. places.",
     "The scholarships are fully funded: tuition, a single dormitory room, a monthly stipend, medical care and round-trip flights, with up to six months of research visits to Japan for Ph.D. students.",
-    "They are for African nationals outside Egypt, preferably researchers or instructors, who meet the admission requirements and pass an interview and oral exam. The listed deadline is 10 January 2027.",
+    "They are for African nationals outside Egypt, preferably researchers or instructors, who meet the admission requirements and pass an interview and oral exam.",
   ],
 },
 
 "ssi2-erasmus-mundus-joint-master-in-semiconductor-chips-integration-and-innovation-2027-29": {
+  aboutOrg: ["SSI2 is a new Erasmus Mundus Joint Master delivered across three partner institutions."],
   eligibility: [
     "You need a bachelor’s degree worth 180 ECTS in electrical engineering, electronics, computer engineering, physics, materials science, mechanical engineering, biomedical engineering or a closely related field",
     "The programme expects grades of B or better on the ECTS scale, and no lower than C",
@@ -15393,6 +15398,7 @@ const backfill2026Dec11 = {
 },
 
 "iiasa-young-scientists-summer-program-yssp-2027": {
+  aboutOrg: ["The programme is run by the International Institute for Applied Systems Analysis (IIASA)."],
   eligibility: [
     "You must be enrolled in a PhD programme, ideally within one to two years of finishing it",
     "You need a research proposal that fits IIASA’s research areas",
@@ -15416,6 +15422,211 @@ const backfill2026Dec11 = {
     "It is for current PhD students with a proposal that fits IIASA’s research areas and interest in interdisciplinary work. The programme is full-time and in person and is not degree-granting.",
     "Applications for 2027 close at 23:00 CET on 10 January 2027.",
   ],
+},
+
+"deai-erasmus-mundus-joint-master-in-data-engineering-and-artificial-intelligence-2027-29": {
+  eligibility: [
+    "You need a bachelor’s degree (the equivalent of 180 ECTS) from an accredited university",
+    "Computer science is preferred, but mathematics, physics, statistics and other fields are accepted if you have a solid background or can gain it before the start",
+    "English at CEFR B2, for example IELTS Academic 5.5 or TOEFL iBT 72",
+    "Final-year bachelor’s students can apply before receiving their diploma; scholarship applicants must still upload proof of the degree by the stated deadline",
+    "Past Erasmus Mundus Joint Master scholarship holders cannot get the full scholarship",
+  ],
+  benefits: [
+    "Full scholarship: tuition, insurance and a monthly grant of €1,400 for up to 24 months",
+    "Partial scholarship: tuition covered, with no living allowance",
+    "Self-funded places are open to admitted applicants who get no scholarship",
+  ],
+  howToApply: [
+    "Apply through the online DEAI application form on deai.ulb.be; there is one application period for Erasmus+ scholarships and another for self-funded and partial-grant applicants.",
+    "Read the application manual on the DEAI site for the exact documents and upload them with your form before the scholarship deadline.",
+    "A joint committee scores and ranks applications; no more than 10% of selected applicants can share one nationality.",
+  ],
+  about: [
+    "DEAI is a two-year Erasmus Mundus Joint Master in Data Engineering and Artificial Intelligence, coordinated by the Université libre de Bruxelles. It trains students to build data systems and AI applications across several European universities.",
+    "A full scholarship covers tuition and insurance and pays €1,400 a month for up to 24 months. Partial scholarships cover tuition only, and academically selected applicants without a scholarship can still enrol as self-funded students.",
+    "Applications for the 2027–2029 cohort run in two periods, one for Erasmus+ grants and one for self-funded and partial-grant applicants.",
+  ],
+  aboutOrg: ["DEAI is coordinated by the Université libre de Bruxelles with partner universities."],
+  selection: ["A joint committee scores and ranks applications. Under Erasmus+ rules no more than 10% of selected applicants can have the same nationality."],
+},
+
+"senss-esrc-student-led-studentships-2027-social-sciences-phd": {
+  eligibility: [
+    "Open to all nationalities and residencies across the eight SENSS universities, but only about 10 studentships a year go to international applicants",
+    "Master’s plus PhD (up to 4.5 years): you need qualifications or experience equivalent to an honours bachelor’s degree",
+    "PhD only (3.5 years): you need a master’s degree or equivalent, or a master’s plus the research skills your project needs",
+    "If you have already started a PhD you can apply only if you have not completed a substantial part of it",
+    "You may make only one student-led application at one institution",
+  ],
+  documents: [
+    "SENSS studentship application on HEIApply",
+    "An application for a place at your chosen SENSS university (its own deadline applies)",
+    "Equal opportunities form, if you belong to a group SENSS prioritises",
+  ],
+  howToApply: [
+    "Speak to your proposed supervisor before you start.",
+    "Read the SENSS guidance notes, which set out the criteria you will be judged on.",
+    "Once your supervisor agrees, apply for a place at your chosen SENSS university by that university’s deadline.",
+    "Apply for SENSS funding on HEIApply by 12pm GMT on 11 January 2027.",
+    "Complete the equal opportunities form if it applies to you.",
+  ],
+  about: [
+    "The South and East Network for Social Sciences (SENSS) Doctoral Training Partnership offers ESRC-funded PhD studentships across eight universities and six interdisciplinary Thematic Areas. The student-led competition lets you propose your own project.",
+    "A PhD-only award lasts at least 3.5 years and a master’s-plus-PhD award up to 4.5 years. Both include a placement of about three months, and full-time and part-time study are possible.",
+    "Applications for October 2027 start close at 12pm GMT on 11 January 2027. You apply through HEIApply, after agreeing your project with a supervisor.",
+  ],
+  aboutOrg: ["SENSS is an ESRC Doctoral Training Partnership of eight universities in the South and East of England."],
+  tips: ["Talk to your supervisor before starting the online application.", "You can enter the student-led and collaborative studentship competitions at the same time."],
+},
+
+"south-west-dtp-esrc-studentships-2027-entry-social-sciences": {
+  eligibility: [
+    "You cannot be enrolled on a PhD programme now, or have been at any point in the three years before the deadline",
+    "You cannot already hold a PhD or equivalent doctorate, including a professional doctorate",
+    "UK nationals, people with settled or pre-settled status, indefinite leave and Irish nationals are home students; everyone else is international (up to 10 of the 34 studentships a year can go to international students)",
+    "You need a prospective PhD supervisor’s support and must be accepted onto a PhD at the institution",
+    "You must live within reasonable travel distance of your university and be able to start in September",
+  ],
+  documents: [
+    "Studentship Application (Annex A)",
+    "Supervisor Supporting Statement (Annex B), completed by your prospective supervisor",
+    "Transcript or marks profile",
+    "Letters of external collaboration support (optional)",
+  ],
+  howToApply: [
+    "Agree your proposal with a prospective supervisor at one of the South West DTP universities.",
+    "Follow the application procedure of the institution where you want to be based.",
+    "Submit the Annex A studentship application, the Annex B supervisor statement and your transcript by 12:00 noon GMT on 12 January 2027.",
+    "Institutions check applications by 18 January and shortlist in late January.",
+    "If you are offered funding, confirm acceptance by 26 March.",
+  ],
+  about: [
+    "The South West Doctoral Training Partnership (SWDTP) offers about 34 ESRC-funded social science PhD studentships a year across its partner universities, for entry in September.",
+    "You need a supervisor on side, a place at one of the universities and a complete application. Up to 10 studentships can go to international students.",
+    "The 2027 entry deadline is 12:00 noon GMT on 12 January 2027. Funding typically cannot be deferred, so you must be able to start in September.",
+  ],
+  aboutOrg: ["The SWDTP is an ESRC Doctoral Training Partnership of universities in South West England."],
+  tips: ["Funding typically cannot be deferred."],
+},
+
+"imperial-college-business-school-advisory-board-scholarship-2027-28-full-time-mba": {
+  eligibility: [
+    "You must be a self-funded applicant to the Full-Time MBA",
+    "You need exceptional academic merit and a record of professional achievement",
+    "You must show genuine financial need that would otherwise stop you enrolling",
+    "A strong, well-balanced GMAT or GRE score and professional references are required (the MBA asks for a minimum GMAT of 555)",
+  ],
+  documents: [
+    "Full-Time MBA application, submitted by the deadline",
+    "GMAT or GRE score",
+    "Professional references",
+    "A video assessment, which applicants who receive an offer are invited to submit",
+  ],
+  howToApply: [
+    "Submit your Full-Time MBA application by the next deadline, 12 January 2027. No separate scholarship application is needed.",
+    "Make sure your GMAT or GRE score and professional references are included.",
+    "If you receive an offer, you will be invited to submit a video assessment for the scholarship selection.",
+  ],
+  about: [
+    "The Advisory Board Scholarship at Imperial College Business School supports self-funded Full-Time MBA students with exceptional academic merit and a record of professional achievement who could not otherwise afford to enrol.",
+    "You do not fill in a separate form: you are considered when you apply to the MBA. Applicants who receive an offer are invited to submit a video assessment as part of scholarship selection.",
+    "To be considered for the September 2027 intake you must submit your MBA application by the deadline; the next is 12 January 2027.",
+  ],
+  aboutOrg: ["The scholarship is offered by Imperial College Business School, Imperial College London."],
+},
+
+"queen-elizabeth-commonwealth-scholarships-2027-28-cycle-1": {
+  eligibility: [
+    "You must be a citizen of a Commonwealth country, or hold refugee status in one",
+    "You need a first-class or strong second-class (minimum 2:1 or equivalent) undergraduate degree, already completed and graduated",
+    "You must apply for a host country other than your own",
+    "There is no age limit",
+    "Only courses on the published list for the cycle qualify for funding",
+  ],
+  documents: [
+    "QECS application for your chosen university and course, submitted through the myACU portal",
+    "Academic references",
+    "A separate application for admission to the host university",
+  ],
+  benefits: [
+    "Fully funded tuition fees",
+    "Living allowance (stipend) for the duration of the award",
+    "Return economy flights to the host country",
+    "One-off arrival allowance",
+  ],
+  howToApply: [
+    "Choose a host university and course from this cycle’s published list.",
+    "Click “Apply now” on the ACU page and submit the QECS application on myACU before 15:00 UTC on 13 January 2027.",
+    "Tailor your answers to each institution; copied text will not be considered.",
+    "Apply separately to the university for admission to your chosen course.",
+    "Make sure your referees send their academic references.",
+  ],
+  about: [
+    "The Queen Elizabeth Commonwealth Scholarships (QECS), run by the Association of Commonwealth Universities, fund master’s study for people from Commonwealth countries at a university in another Commonwealth country.",
+    "Awards cover tuition, a living allowance, return flights and an arrival allowance. Selection looks at academic history, plan of study, development impact and networks.",
+    "Cycle 1 for 2027–28 runs from 26 November 2026 and closes at 15:00 UTC on 13 January 2027. Cycle 2 follows in early 2027.",
+  ],
+  aboutOrg: ["The scholarships are run by the Association of Commonwealth Universities (ACU)."],
+  selection: ["The selection committee judges academic history, plan of study, development impact and networks."],
+},
+
+"msc-european-forestry-erasmus-mundus-joint-master-2027-29-august-2027-intake": {
+  eligibility: [
+    "You need a bachelor’s or comparable degree in forest sciences or a related discipline",
+    "You need a good command of English",
+    "You do not apply separately for the scholarship: all applications are automatically considered for Erasmus Mundus scholarships",
+  ],
+  documents: ["Online application on the national Studyinfo portal with scanned PDF copies of your original documents (late documents are not processed)"],
+  benefits: [
+    "Erasmus Mundus scholarship (competitive): participation costs including consortium fees and full insurance",
+    "Monthly subsistence allowance of €1,400 for up to 24 months",
+    "A limited number of programme-specific fee waivers for the best non-EU/EEA applicants without a scholarship",
+  ],
+  howToApply: [
+    "Wait for the call window: 2 December 2026 to 13 January 2027.",
+    "Fill in the online application on the Studyinfo portal and upload scanned PDFs of your original documents.",
+    "Submit before the deadline; paper copies are not needed during the application period.",
+    "The same form covers your study place and the scholarship.",
+  ],
+  about: [
+    "The MSc in European Forestry is a two-year Erasmus Mundus Joint Master coordinated by the University of Eastern Finland. Students study forestry in several European countries and graduate with a joint degree.",
+    "You apply once through the Studyinfo portal and are automatically considered for scholarships worth €1,400 a month for up to 24 months, plus insurance and participation costs. Fee waivers may also go to the best non-EU/EEA applicants without a scholarship.",
+    "The call runs from 2 December 2026 to 13 January 2027 for the August 2027 intake.",
+  ],
+  aboutOrg: ["The programme is coordinated by the University of Eastern Finland."],
+  tips: ["Scholarships are competitive, and documents that arrive late are not processed."],
+},
+
+"imlex-erasmus-mundus-master-in-imaging-and-light-in-extended-reality-2027-29": {
+  eligibility: [
+    "You need a bachelor’s degree of at least three years’ full-time study in IT, computer science, physics, mathematics, electrical engineering, photonics or a closely related field",
+    "English proof, for example TOEFL iBT 92, IELTS Academic 6.5 or PTE 68; an English-taught degree from an EU/EEA or listed country may exempt you",
+    "All nationalities are eligible for full Erasmus Mundus scholarships in the 2027 round",
+  ],
+  documents: [
+    "Degree certificate and transcript, with English translations",
+    "English test result",
+    "Two recommendation letters",
+    "CV",
+    "Passport copy",
+    "Motivation letter of one A4 page answering set questions (AI tools may be used for drafting)",
+  ],
+  benefits: ["Full Erasmus Mundus scholarship: tuition, insurance and €1,400 a month for up to 24 months", "Self-funded entry with partial or full fee waivers is also possible"],
+  howToApply: [
+    "Apply through Studyinfo.fi between 2 December 2026 and 11:59 p.m. (UTC+2) on 13 January 2027; there is no application fee.",
+    "Upload scanned PDFs of your documents with the application.",
+    "There is no separate scholarship application; scholarships are merit-based on the same criteria as admission.",
+    "Results are sent by mid-April 2027; verified educational documents are due by 31 May 2027.",
+    "Confirm your place by 13 July 2027; final certified degree documents are due by 30 July 2027 if you are still graduating.",
+  ],
+  about: [
+    "IMLEX is an Erasmus Mundus Master in Imaging and Light in Extended Reality for students of computing, physics, mathematics, electrical engineering and photonics. Up to 25 students are selected in 2027.",
+    "The programme issues full Erasmus Mundus scholarships to all nationalities in 2027, covering tuition, insurance and €1,400 a month for up to 24 months. There is no application fee and no separate scholarship form.",
+    "Applications open on 2 December 2026 and close at 11:59 p.m. (UTC+2) on 13 January 2027 on Studyinfo.fi.",
+  ],
+  aboutOrg: ["IMLEX is an Erasmus Mundus Joint Master delivered by a consortium of universities."],
+  tips: ["The pages differ on whether a motivation video is required, so check the current How to apply page before submitting."],
 },
 
 // @@ENTRIES@@
