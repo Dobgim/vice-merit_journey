@@ -152,6 +152,7 @@ export const directLinks = {
  * discontinued, or no official page at all) — taken off the site.
  */
 export const retiredSlugs = new Set([
+  'university-of-the-people-tuition-free-online-degrees-january-2027-term', // fee-based: uopeople.edu charges a $60 application fee and per-course assessment fees
   'replay-european-game-design-masters-erasmus-mundus-joint-master-2027-29-scholarship', // duplicate of RE_PLAY Erasmus Mundus Joint Master in Games 2027–29 (same call, URL and deadline)
   'fulbright-teaching-excellence-and-achievement-tea-program-2027-28-romania-six-weeks-in-the-usa', // Romanian citizens living in Romania only (fulbright.ro)
   'eea-civil-society-fund-greece-organisational-grants-call-3', // only organisations established in Greece can apply (eeagrants.org)

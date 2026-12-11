@@ -16137,6 +16137,78 @@ const backfill2026Dec11 = {
 
 // Added 2026-12-11 (listing details backfill): written from each official call page.
 const backfill2026Dec11b = {
+"uc-merced-phd-in-public-health-fall-2027": {
+  process: [
+    "Applications go through the UC Merced Graduate Division and are routed to Public Health faculty. Faculty who could be your advisor recommend admit, deny or waitlist, and if you did not name a faculty member your file is routed by research fit. At least two Admissions Committee members read each file and give a recommendation with notes.",
+    "The committee then works towards consensus and the Public Health Graduate Group votes to finalise the programme’s recommendation for each applicant. The programme does not formally interview applicants.",
+  ],
+  selection: [
+    "The committee reads your official transcripts, three letters of recommendation and statement of purpose, against a minimum undergraduate GPA of 3.0 and at least a B in an introductory statistics course. It may also weigh your preparation, analytical ability and motivation.",
+  ],
+  tips: [
+    "In the statement of purpose, describe your research involvement, name your research interests and methods, state your career goals and say which faculty members’ work fits yours.",
+    "The programme does not formally interview, but speaking with faculty beforehand can help both sides judge fit.",
+    "Do not spend time on the GRE; it is no longer required.",
+    "The deadline is 15 December 2026 at 11:59 pm Pacific time. The application fee is $135 for domestic and $155 for international applicants.",
+    "Some older UC Merced pages still show a January deadline; the programme’s own page lists 15 December 2026 for Fall 2027.",
+  ],
+},
+"gef-small-grants-programme-ethiopia-op8-tranche-2-call-for-proposals": {
+  tips: [
+    "Only locally registered not-for-profit NGOs, CSOs and CBOs with strong capacity to run an SGP grant can apply; check this before drafting.",
+    "Use the official OP8 project proposal template from the UNDP Ethiopia website and include a rough budget estimate for your activities.",
+    "Frame your project under one of the named areas: biodiversity, land degradation, sustainable forest management, climate change, chemicals and waste, or capacity development.",
+    "Check that your site falls in a priority landscape, such as the Central Rift Valley or the listed districts in Oromia, Sidama and Central Ethiopia.",
+    "Grants reach up to US$75,000 depending on your organisation’s capacity, so size the request to what you have shown you can manage. The deadline is 31 December 2026.",
+  ],
+},
+"nuffield-college-dphil-scholarship-in-global-governance-and-human-security-in-the-1990s-oxford-2027-28": {
+  aboutOrg: [
+    "Nuffield College is a graduate college of the University of Oxford, based in Oxford (OX1 1NF). Its research is organised around economics, politics (including political theory) and sociology, and it hosts research centres such as CHICGO, CASSM, Climate Econometrics, the Nuffield Politics Research Centre and the Centre for Social Investigation.",
+    "This scholarship is offered with the support of the Alfred Landecker Foundation and is linked to the Konrad Adenauer Synergy project “Rethinking Global Governance and Human Security”, a collaboration between Nuffield College and the Cologne Center for Advanced Studies in International History and Law.",
+  ],
+  process: [
+    "There is no separate scholarship application. You apply for the DPhil in History through the University of Oxford’s graduate admissions system by 12 noon UK time on 7 January 2027, and the selection uses only the materials in that application.",
+    "Representatives of Nuffield College and the Faculty of History choose the holder. The successful applicant receives an offer of a place at Nuffield College, and anyone placed at another college is moved to Nuffield. Holders are expected to take part in the Oxford Centre for Global History, for example by attending or helping with workshops, seminars and lectures.",
+  ],
+  selection: [
+    "The scholarship is awarded on academic excellence and on fit with the scholarship’s subject, both judged from the graduate application. The focus is the 1990s (or what led into or followed from the decade) within humanitarian aid, international development, human rights, peacekeeping and security.",
+  ],
+  tips: [
+    "Do not look for a scholarship form: your DPhil in History application is the scholarship application, and no extra documents are asked for.",
+    "Anchor your proposal in the 1990s and one of the named themes: humanitarian aid, international development, human rights, peacekeeping or security.",
+    "If your master’s is not in history, explicitly link your proposed topic to your previous expertise.",
+    "The named supervisor is Professor Andrew Thompson, and the holder joins the wider Konrad Adenauer Synergy project team.",
+    "Send scholarship questions to graduate.admissions@nuffield.ox.ac.uk. The deadline is 12 noon UK time, not end of day.",
+  ],
+},
+"ulster-university-department-for-the-economy-phd-studentships-2027-annual-phd-studentships-competition": {
+  about: [
+    "Ulster University’s Annual PhD Studentships Competition funds doctoral research across the University’s academic units for September 2027 entry. It is administered and coordinated centrally by the Doctoral College, and it is open to eligible applicants from the UK and overseas.",
+    "Studentships are funded through the Department for the Economy (DfE). They cover tuition fees, an annual stipend of not less than £21,805 and an annual research training grant of £900. Because the DfE terms include a residency condition, check the current terms before you apply.",
+    "The competition opened on 9 October 2026 and closes at 4pm GMT on 8 January 2027. Faculty interviews are expected in early to mid-February 2027, outcomes follow from late February to mid-March, and studentships start on 13 September 2027.",
+  ],
+  howToApply: [
+    "Browse the Ulster PhD Finder, filter by subject and choose the funded project you want. Check the project page, which can state its own deadline.",
+    "Contact the potential supervisor before applying.",
+    "Apply online by 4pm GMT on 8 January 2027, following the University’s step-by-step video guidance for the online application.",
+    "Upload all supporting documents (typically degree certificates, a research proposal, a CV and writing samples) by the closing date; items that arrive late mean the application is not treated as submitted on time.",
+    "Watch for a faculty interview invitation in early to mid-February 2027; outcomes follow from late February to mid-March.",
+  ],
+  process: [
+    "The competition runs across every academic unit and is coordinated centrally by the Doctoral College. After the 8 January 2027 closing date, faculties interview shortlisted applicants in early to mid-February 2027 and applicants are notified from late February to mid-March. Successful studentships begin on 13 September 2027.",
+  ],
+  selection: [
+    "Applications are considered on a competitive basis, with regard to your qualifications, skills, experience and interests. Individual project listings may add desirable criteria, such as a first-class degree or a master’s grade threshold, which can be used to shortlist for interview when applications are numerous.",
+  ],
+  tips: [
+    "Late supporting documents mean the application is treated as late, so upload everything before 4pm GMT on 8 January 2027.",
+    "Read the individual project page: some adverts state their own key dates or desirable criteria.",
+    "The ESRC NINE DTP route has a separate, earlier deadline and a supervisor-submitted nomination form; do not confuse it with this competition.",
+    "Contact potential supervisors early and read the DfE Terms and Conditions, including the residency condition, which are subject to change for 2027/28.",
+  ],
+},
+
 "neville-shulman-challenge-award": {
   about: [
     "The Neville Shulman Challenge Award is run by the Royal Geographical Society (with IBG) and was established in 2001 by Neville Shulman CBE. It supports research projects and expeditions that expand understanding of the planet’s cultures, peoples and environments, and that promote personal development through challenge.",
