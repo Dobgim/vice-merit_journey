@@ -14974,3 +14974,453 @@ for (const [slug, extra] of Object.entries(backfill2026Dec09)) {
 for (const [slug, extra] of Object.entries(backfill2026Dec10)) {
   autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
 }
+
+// Checked 2026-12-11 against each call’s official page.
+const backfill2026Dec11 = {
+"uc-merced-phd-in-public-health-fall-2027": {
+  eligibility: [
+    "You need a bachelor’s degree or equivalent from an accredited institution, with a satisfactory grade average (usually at least 3.0 on a 4.0 scale)",
+    "Most applicants already hold an MPH or other relevant graduate degree, or have two or more years of professional experience",
+    "You must have taken an introductory statistics course (undergraduate or graduate) and earned at least a B",
+    "The GRE is not required",
+    "You are encouraged to contact faculty whose research matches yours before applying",
+  ],
+  documents: [
+    "Online application to the UC Merced Graduate Division",
+    "Statement covering your research experience, research interests, career goals and the faculty whose work fits yours",
+    "Transcripts from your previous study",
+    "Proof of your introductory statistics course and grade",
+  ],
+  benefits: [],
+  howToApply: [
+    "Check your fit with the PhD in Public Health faculty and, if you can, email a professor whose research matches your interests.",
+    "Complete the online application to the UC Merced Graduate Division before 11:59 pm Pacific time on 15 December 2026.",
+    "Write your statement on your research experience, interests, career goals and the faculty you want to work with.",
+    "Upload your transcripts and show the statistics course you passed with a B or better.",
+    "Submit on time: late applications are not accepted.",
+  ],
+  about: [
+    "The PhD in Public Health at UC Merced trains researchers who want to work on the health of communities, with a strong focus on the San Joaquin Valley and rural, diverse populations. Students work closely with faculty and build the research skills to lead studies and shape policy.",
+    "The programme is built for applicants who already have a graduate degree such as an MPH or at least two years of professional experience. It does not ask for the GRE. Instead, it wants evidence of statistics training (a B or better in an introductory course) and a clear fit with a faculty member’s research.",
+    "For Fall 2027 entry the deadline is 15 December 2026 at 11:59 pm Pacific time. All applications go online through the Graduate Division, and late applications are not accepted.",
+  ],
+  aboutOrg: ["The programme is run by the Public Health department of the University of California, Merced, with applications handled by the UC Merced Graduate Division."],
+  tips: ["Contact faculty before you apply and name them in your statement.", "Applications are not accepted after the deadline."],
+},
+
+"merck-foundation-online-scholarships-for-doctors-in-underserved-specialties-2026-call": {
+  eligibility: [
+    "You must be a doctor from an African country, a developing country or an underserved community, based on the World Human Development Index list",
+    "Most courses require a medical degree (MBBS or MBChB) as the minimum entry qualification",
+    "Courses are taught only in English; doctors from French- and Portuguese-speaking African countries and Latin America must send an English proficiency certificate",
+    "You need a stable internet connection for the online course",
+    "Applications are made individually through the online form; the Foundation does not accept individual requests outside it",
+  ],
+  documents: [
+    "Completed Merck Foundation online scholarship application form",
+    "English proficiency certificate, if you come from a French- or Portuguese-speaking country or Latin America",
+    "Medical degree certificate (MBBS/MBChB or equivalent)",
+  ],
+  benefits: ["A scholarship for an online postgraduate diploma or course in a critical, underserved medical specialty"],
+  howToApply: [
+    "Choose your specialty from the online scholarship list on the Merck Foundation website.",
+    "Fill in the online application form on merck-foundation.com before the deadline of 15 December 2026.",
+    "Attach an English proficiency certificate if English is not the language of your studies and you are from a French- or Portuguese-speaking country or Latin America.",
+    "Submit once: the Foundation does not accept individual requests outside the form.",
+  ],
+  about: [
+    "Merck Foundation is the philanthropic arm of Merck KGaA, Germany. Its online scholarships train doctors in critical and underserved medical specialties such as diabetes, cardiology, neurology and family medicine, so that more patients in Africa and developing countries can reach a trained specialist.",
+    "The scholarships are for doctors from African countries, developing countries and underserved communities. Courses are taught in English, so you must prove your English if your country’s language is French or Portuguese, or if you are from Latin America.",
+    "The 2026 call closes on 15 December 2026. When many applicants come from one country, the scientific committee weighs the Human Development Index, the country’s population, how many eligible applications it sent and how many scholarships it has already received in that specialty.",
+  ],
+  aboutOrg: ["Merck Foundation is the philanthropic arm of Merck KGaA, Germany."],
+  selection: ["The scientific committee considers the Human Development Index, a country’s population, the number of eligible applications from it and the scholarships it already received in that specialty."],
+  tips: ["Check the current specialty list on the Merck Foundation site because it changes from year to year."],
+},
+
+"gsma-innovation-fund-for-ai-enabled-financial-health-2026-27-grants-of-100-000-to-250-000": {
+  documents: [
+    "Online application describing your AI-enabled solution and how it advances at least one of the fund’s financial health outcomes",
+    "Proof that your for-profit company operates in Africa, South Asia or Southeast Asia",
+    "Your commitment to carry out responsible AI assessments",
+  ],
+},
+
+"us-embassy-self-help-funding-in-kenya": {
+  eligibility: [
+    "You must be a registered self-help group (not an NGO), registered through the District Gender and Social Development Office",
+    "Your group should have worked together successfully for at least two years",
+    "The fund pays to expand an existing project; it does not support starting a new project",
+    "It does not pay for training",
+    "The group and community must contribute at least 25% of the total project cost, including unskilled labour and transport",
+  ],
+  documents: [
+    "The official application form (request it from the embassy by email)",
+    "Project description and a budget showing the group’s own contribution",
+    "Pro forma invoices for the items to be bought",
+    "A map to the project site",
+    "Your group registration certificate",
+    "Endorsement signatures from the district gender officer and the relevant technical officer",
+    "For water projects: a professionally prepared design report and bill of quantities",
+  ],
+  benefits: ["Grants of US$1,000 to US$10,000, with average awards of US$3,000 to US$7,000"],
+  howToApply: [
+    "Email selfhelp@state.gov to request the official application form; only proposals on that form are considered.",
+    "Fill it in with your project description and a budget that shows at least 25% from your group and community.",
+    "Get the signatures of the district gender officer and the relevant technical officer.",
+    "Attach the registration certificate, pro forma invoices, site map and, for water projects, the design report and bill of quantities.",
+    "Post the hard copy to Ambassador’s Self-Help Fund, U.S. Embassy, P.O. Box 606 Village Market, 00621 Nairobi so that it arrives by 31 December.",
+  ],
+  about: [
+    "The Ambassador’s Special Self-Help Fund is a small-grants programme of the U.S. Embassy in Nairobi. It backs community groups in Kenya that are already working together to improve their own lives, and it pays for the equipment or materials that let a successful project grow.",
+    "It is for registered self-help groups, not NGOs. Your group should have a two-year track record and must put in at least 25% of the cost, including labour and transport. Awards range from US$1,000 to US$10,000, with most between US$3,000 and US$7,000.",
+    "Completed applications must reach the embassy by 31 December. Questions can go to selfhelp@state.gov or telephone (20) 363-6284.",
+  ],
+  aboutOrg: ["The fund is run by the United States Embassy in Nairobi."],
+  tips: ["Only proposals on the official form are considered.", "The fund will not pay to start a project or to run training."],
+},
+
+"gef-small-grants-programme-ethiopia-op8-tranche-2-call-for-proposals": {
+  eligibility: [
+    "Only not-for-profit groups can apply: locally registered NGOs, civil society organisations and community-based organisations",
+    "You must show you can manage a Small Grants Programme project",
+    "Projects must fit the priority themes: biodiversity, land degradation, sustainable forest management, climate change, chemicals and waste, and capacity development",
+    "Priority landscapes include the Central Rift Valley, Adami Tullu Jido Kombolcha, Hawassa Zuria and Mareko",
+  ],
+  documents: [
+    "Project proposal on the OP8 project proposal template from UNDP Ethiopia",
+    "A rough budget estimate against your activities",
+  ],
+  benefits: ["Grants of up to US$75,000, depending on the organisation’s capacity to run the project"],
+  howToApply: [
+    "Download the Eighth Operational Phase project proposal template from the UNDP Ethiopia website.",
+    "Choose a priority theme and landscape and write your proposal with a rough budget against each activity.",
+    "Send it to the SGP Ethiopia team (national coordinator Dejene Biru) by 31 December 2026.",
+  ],
+  about: [
+    "The GEF Small Grants Programme, delivered by UNDP, gives small grants to community groups and local organisations that protect the environment while improving local livelihoods. In Ethiopia, Tranche 2 of the Eighth Operational Phase (OP8) is now taking proposals under its core fund.",
+    "The call is for locally registered NGOs, civil society organisations and community-based organisations. Grants go up to US$75,000 depending on your capacity, and proposals should address biodiversity, land degradation, forests, climate change, chemicals and waste, or capacity development.",
+    "Proposals are accepted until 31 December 2026.",
+  ],
+  aboutOrg: ["The programme is funded by the Global Environment Facility and implemented by UNDP in Ethiopia."],
+  tips: ["Use the official proposal template from UNDP Ethiopia."],
+},
+
+"university-of-the-people-tuition-free-online-degrees-january-2027-term": {
+  eligibility: ["Admission requirements are listed on the undergraduate and graduate admissions pages of uopeople.edu; the academic calendar itself sets only the dates"],
+  documents: [
+    "Online application at apply.uopeople.edu",
+    "Official transcripts and diplomas, due by 18 March 2027",
+  ],
+  benefits: ["Tuition-free online degree study at a non-profit university (fees are listed on its Fees page)"],
+  howToApply: [
+    "Read the “How to Apply” page on uopeople.edu for your programme level.",
+    "Submit the online application at apply.uopeople.edu by 7 January 2027 (early admissions deadline is 17 December 2026).",
+    "Register for courses between 10 and 30 December 2026; late registration runs 15 to 17 January 2027.",
+    "Send your official transcripts and diplomas by 18 March 2027.",
+    "Classes for the January 2027 term start on 28 January 2027.",
+  ],
+  about: [
+    "University of the People is a tuition-free, non-profit, online university. Students from anywhere in the world take degree courses online instead of paying tuition fees.",
+    "The January 2027 term is Term 3 of the 2026–27 year. The early admissions deadline is 17 December 2026 and the application deadline is 7 January 2027; later applications may be processed for the next term but this is not promised.",
+    "The term runs from 28 January to 31 March 2027, with final exams on 25–28 March and grades published by 7 April.",
+  ],
+  tips: ["Applications after 7 January 2027 may be processed for the next term, with no commitment."],
+},
+
+"weidenfeld-hoffmann-scholarships-and-leadership-programme-2027-28-university-of-oxford": {
+  eligibility: [
+    "You must be applying to start a new full-time graduate course at Oxford in 2027–28",
+    "The scholarships are meant for graduates and professionals from developing and emerging economies who could not otherwise afford to study at Oxford; eligible countries and courses are listed on the Oxford page",
+    "You must intend to return to your country of ordinary residence when your course ends",
+    "Holders of deferred offers for 2027–28 cannot apply",
+    "Current Oxford students cannot apply unless they already hold a Weidenfeld-Hoffmann scholarship",
+  ],
+  documents: [
+    "Oxford graduate application for an eligible course, with the Weidenfeld-Hoffmann scholarship selected in the scholarships section",
+    "A separate Weidenfeld-Hoffmann Scholarships Statement, uploaded with your application",
+  ],
+  benefits: [
+    "100% of your course fees",
+    "A grant for living costs (at least £20,780 on the figure given for the 2026 level)",
+    "Places on the Weidenfeld-Hoffmann Leadership Programme alongside your degree",
+  ],
+  howToApply: [
+    "Apply for your Oxford graduate course by its December or January deadline (the MBA deadline is 6 January 2027).",
+    "In the scholarships section of the application form, select Weidenfeld-Hoffmann Scholarships and Leadership Programme; MBA applicants tick the box in the funding section instead.",
+    "Upload the separate Weidenfeld-Hoffmann Scholarships Statement with your application.",
+    "If you are shortlisted, expect an online interview, likely in April 2027 for most courses.",
+    "Chevening-Weidenfeld-Hoffmann awards are applied for separately on the Chevening website.",
+  ],
+  about: [
+    "The Weidenfeld-Hoffmann Scholarships and Leadership Programme gives outstanding graduates and professionals from developing and emerging economies the chance to study at Oxford. Awardees get funding for their degree and join a leadership programme that prepares them to give back in their home countries.",
+    "There is no separate application: you apply to your Oxford course and select the scholarship in the application form, adding a short Weidenfeld-Hoffmann statement. The award covers 100% of course fees plus a grant for living costs.",
+    "For 2027–28 entry, apply by your course’s December or January deadline; the MBA deadline is 6 January 2027. Final shortlisting is in late March and interviews are mostly online in April.",
+  ],
+  tips: ["Deferred offer holders for 2027–28 are not eligible.", "Eligible countries and courses vary, so check Oxford’s scholarship page for your own."],
+},
+
+"nuffield-college-dphil-scholarship-in-global-governance-and-human-security-in-the-1990s-oxford-2027-28": {
+  eligibility: [
+    "You must apply for a DPhil in History at Oxford",
+    "Your research should concern humanitarian aid, international development, human rights, peacekeeping or security, seen from national governments, international organisations or both",
+    "You need a master’s degree with at least 68% overall and 68% for the dissertation, and an undergraduate degree at the same level, in history or a related discipline",
+    "If your master’s is not in history, you can still apply if your thesis links to your earlier expertise",
+  ],
+  documents: ["The standard Oxford graduate application for the DPhil in History; no separate scholarship application or extra documents are required"],
+  benefits: ["Course fees", "Living costs at the UKRI maintenance grant level, for the duration of your fee liability"],
+  howToApply: [
+    "Apply for the DPhil in History through Oxford’s graduate admissions system by 12 noon UK time on 7 January 2027.",
+    "Do not look for a separate scholarship form: you are considered automatically from your graduate application.",
+    "Make sure your proposal links clearly to the scholarship theme.",
+    "If successful, you will be moved to Nuffield College.",
+  ],
+  about: [
+    "This DPhil scholarship, offered by Nuffield College, supports research on global governance and human security in the 1990s. Topics include humanitarian aid, international development, human rights, peacekeeping and security, seen from national governments or international organisations.",
+    "It covers course fees and living costs at the UKRI maintenance level for the length of your fee liability. Holders are expected to take part in the activities of the Oxford Centre for Global History.",
+    "You apply only for the DPhil in History, by 12 noon UK time on 7 January 2027. Selection rests on academic excellence and fit with the scholarship’s subject, judged from your graduate application.",
+  ],
+  aboutOrg: ["Nuffield College, University of Oxford, funds the scholarship, and holders join the college."],
+  selection: ["Selection is based on academic excellence and fit with the subject of the scholarship, judged from your graduate application materials."],
+},
+
+"imsiss-erasmus-mundus-international-master-in-security-intelligence-and-strategic-studies-2027-29": {
+  benefits: ["Erasmus Mundus scholarship consideration for the 2027–29 intake (scholarship applications close 7 January 2027, 13:00 UK time)"],
+  howToApply: [
+    "Apply through the IMSISS application page at securityintelligence-erasmusmundus.eu/apply.",
+    "Submit your complete application, with every document uploaded, by 13:00 UK time on 7 January 2027 to be considered for a scholarship.",
+    "If you are self-funding, the deadlines are 8 July 2027 (EU and international applicants) and 24 August 2027 (home applicants), both 23:59 UK time.",
+    "Scholarship outcomes are normally announced in April.",
+  ],
+  about: [
+    "IMSISS is the International Master in Security, Intelligence and Strategic Studies, an Erasmus Mundus programme coordinated by the University of Glasgow. It is built for students who want advanced study of security, intelligence and strategy across more than one university.",
+    "Applications for the 2027–29 intake run through the programme’s own site. Scholarship applications close on 7 January 2027 at 13:00 UK time. Self-funded applicants have later deadlines: 8 July 2027 for EU and international applicants and 24 August 2027 for home applicants.",
+  ],
+},
+
+"ucl-epsrc-doctoral-landscape-award-uela-studentships-2027": {
+  eligibility: [
+    "You must meet UCL’s academic entry requirements and any extra requirements of the host department",
+    "Only prospective students can apply; if you are already enrolled in another research programme you would have to restart your PhD",
+    "Home and International (including EU) applicants can apply, but the number of International students is capped under EPSRC rules",
+    "You can apply for up to three projects from the UELA 2027–28 catalogue",
+  ],
+  documents: [
+    "Application through the UELA 2027–28 portal, for up to three projects",
+    "Two references submitted by the deadline",
+    "A formal UCL admissions application and offer are needed before the funding letter is issued",
+  ],
+  benefits: [
+    "Fully funded four-year studentship starting 1 October 2027 (about 50 are available)",
+    "Tuition fees",
+    "Stipend (estimated at £26,022 a year for 2027/28, rising each year)",
+    "Research Training Support Grant",
+  ],
+  howToApply: [
+    "Read the applicant guidance PDF and browse the UELA 2027–28 project catalogue.",
+    "Apply through the UELA 2027–28 portal for up to three projects by 12 noon UK time on 8 January 2027; UCL advises submitting by 16 December 2026 because it is closed over Christmas.",
+    "Make sure two references are submitted by the same deadline.",
+    "Shortlisting finishes at the end of January 2027, interview invitations go out in early February and offers are expected around mid-March 2027.",
+    "You must also receive a formal UCL admissions offer before you get the studentship funding letter.",
+  ],
+  about: [
+    "The UCL EPSRC Doctoral Landscape Award (UELA) funds about 50 four-year PhD studentships in engineering and physical sciences, starting on 1 October 2027. Each covers fees, a stipend and a research training support grant.",
+    "You choose from a catalogue of advertised and collaborative projects across UCL and can apply for up to three. International students can apply, but their numbers are capped under EPSRC terms, so UCL says it particularly welcomes Home applicants.",
+    "The deadline is 12 noon UK time on 8 January 2027, with early submission by 16 December 2026 strongly encouraged.",
+  ],
+  aboutOrg: ["The studentships are funded through the Engineering and Physical Sciences Research Council (EPSRC) Doctoral Landscape Award and run by UCL."],
+  tips: ["UCL is closed over Christmas with no email support, so submit by 16 December 2026 if you can."],
+},
+
+"ulster-university-department-for-the-economy-phd-studentships-2027-annual-phd-studentships-competition": {
+  eligibility: [
+    "You need a First or Upper Second Class Honours degree in a relevant subject, or an equivalent such as a Lower Second plus a Master’s with Distinction",
+    "You need an English language qualification that meets the university’s requirements",
+    "You cannot hold a doctorate already, or have been registered on a full-time doctoral programme for more than a year",
+    "The competition is open to UK and overseas applicants; some individual projects add their own residency or nationality conditions",
+  ],
+  documents: [
+    "Online application through the Ulster PhD Finder for your chosen project",
+    "Degree certificates and transcripts",
+    "Research proposal, CV and examples of academic writing, where the project asks for them",
+  ],
+  benefits: [
+    "Tuition fees for three years full-time (six part-time)",
+    "Non-taxable maintenance grant of roughly £22,000 a year (2026/27 figure)",
+    "Research Training and Support grant of £900 a year",
+  ],
+  howToApply: [
+    "Browse the PhD Finder and choose a funded project.",
+    "Prepare your documents in advance: degree certificates, research proposal, CV and writing samples.",
+    "Complete the online application by 4pm on 8 January 2027 (the competition opened on 9 October 2026).",
+    "Expect interviews in early to mid-February 2027 and outcomes from late February to mid-March.",
+    "Studentships start on 13 September 2027.",
+  ],
+  about: [
+    "Ulster University’s Annual PhD Studentships Competition offers funded PhD places supported by the Department for the Economy in Northern Ireland. You pick a project from the PhD Finder and apply for September 2027 entry.",
+    "Awards cover fees for three years full-time, a tax-free stipend of about £22,000 a year on the 2026/27 figures, and £900 a year for research costs.",
+    "The competition closes at 4pm on 8 January 2027. Interviews follow in early to mid-February, with outcomes from late February to mid-March and a start date of 13 September 2027.",
+  ],
+  aboutOrg: ["The competition is run by Ulster University’s Doctoral College."],
+  tips: ["Competition for funded places is high, so start early."],
+},
+
+"afdb-japan-africa-dream-scholarship-afdb-jads-at-apu-september-2027-entry": {
+  eligibility: [
+    "You must come from an African Development Bank member country",
+    "You must be applying to a graduate programme at APU in energy development or a related field",
+    "You must be 35 or younger",
+    "You need at least a bachelor’s degree in a relevant field and at least one year of paid work since the degree, within the past three years",
+    "You cannot already be enrolled in a graduate degree programme or be AfDB staff, board members or their close relatives",
+    "You must agree to return to your home country after the programme",
+  ],
+  documents: [
+    "APU online graduate application, with the AfDB-JADS scholarship requested in it",
+    "Research proposal, strongly recommended to align with the AfDB’s “High 5s” priorities",
+    "Curriculum vitae",
+  ],
+  benefits: [
+    "Admission fee and full tuition",
+    "Monthly allowance of JPY 150,000, including housing (amount subject to change)",
+    "Economy-class airfare to and from Japan",
+  ],
+  howToApply: [
+    "Apply to APU online and request consideration for the AfDB-JADS scholarship in the application.",
+    "Submit your research proposal and CV following APU’s Graduate Application Handbook, before the deadline of 8 January 2027 (an earlier round closes 5 November 2026).",
+    "APU selects eligible candidates and recommends them to the scholarship organisation.",
+    "The AfDB-JADS decides final awards by the end of June for September enrolment.",
+  ],
+  about: [
+    "The African Development Bank–Japan Africa Dream Scholarship (AfDB-JADS) sends young African professionals to Ritsumeikan Asia Pacific University (APU) in Japan for a graduate degree in energy development and related fields.",
+    "It pays admission fees and full tuition, JPY 150,000 a month including housing, and economy airfare. Candidates must be 35 or younger with at least a bachelor’s degree and a year of paid work in the past three years, and must return home after the programme.",
+    "You apply through APU’s online application for September 2027 entry; the deadlines listed are 5 November 2026 and 8 January 2027, and final awards are decided by the end of June.",
+  ],
+  aboutOrg: ["The scholarship is offered by the African Development Bank and Japan, with applications handled by Ritsumeikan Asia Pacific University."],
+},
+
+"university-of-alberta-president-s-international-distinction-scholarship-and-international-leader-scholarship-fall-2027": {
+  eligibility: [
+    "You must be a first-year undergraduate applicant studying in Canada on a student visa",
+    "The President’s International Distinction Scholarship needs a superior admission average and demonstrated leadership qualities",
+    "The International Leader Scholarship is for well-rounded applicants with strong academics and leadership roles and accomplishments",
+    "You must first apply to an undergraduate programme at the University of Alberta",
+  ],
+  documents: ["A single application through the Awards Portal, assessed for all application-based awards, after you have applied to your undergraduate programme"],
+  benefits: [
+    "President’s International Distinction Scholarship: up to CAN $120,000 paid over four years, for 25 students each year",
+    "International Leader Scholarship: up to CAN $15,000",
+  ],
+  howToApply: [
+    "Apply to your undergraduate programme at the University of Alberta.",
+    "Complete the scholarship application in the Awards Portal; it opened on 1 October 2026.",
+    "Submit it by the closing date of 10 January 2027.",
+  ],
+  about: [
+    "The University of Alberta’s international entrance scholarships reward outstanding new students. The President’s International Distinction Scholarship goes to 25 students each year and is worth up to CAN $120,000 over four years.",
+    "The International Leader Scholarship is worth up to CAN $15,000 and recognises well-rounded applicants whose academics are strong and who have taken leadership roles.",
+    "For September 2027 entry the scholarship application opened on 1 October 2026 and closes on 10 January 2027. One Awards Portal application is assessed for all the application-based awards.",
+  ],
+},
+
+"chinese-government-scholarship-high-level-graduate-program-csc-type-b-at-zhejiang-university-of-technology-2027": {
+  eligibility: [
+    "You apply for a master’s or doctoral programme at Zhejiang University of Technology (ZJUT) under the Chinese Government Scholarship High-Level Graduate Program",
+    "You need a degree certificate (graduating students can send a pre-graduation certificate) and an official transcript",
+    "Chinese-taught programmes need an HSK certificate; English-taught programmes need TOEFL or IELTS scores",
+    "Applicants who cannot provide the required certificates are disqualified",
+  ],
+  documents: [
+    "Passport copy with at least two years’ validity",
+    "Degree certificate (or pre-graduation certificate)",
+    "Official transcript",
+    "HSK certificate (Chinese-taught) or TOEFL/IELTS score report (English-taught)",
+    "Non-criminal record report issued within six months before submission",
+    "English physical examination form valid for six months",
+  ],
+  howToApply: [
+    "Register on the ZJUT online application system and choose Master or Doctoral Program, then “Chinese government scholarship High Level Graduate program”.",
+    "Complete the online application and upload your materials by 10 January 2027.",
+    "ZJUT may ask for extra materials or an interview.",
+  ],
+  about: [
+    "The Chinese Government Scholarship High-Level Graduate Program (CSC Type B) at Zhejiang University of Technology supports international master’s and doctoral students studying in Hangzhou for the September 2027 intake.",
+    "You apply directly to ZJUT through its international student online application system, uploading your passport, degree certificate, transcript, language certificate and health and police records.",
+    "The listed application deadline for this programme is 10 January 2027.",
+  ],
+},
+
+"e-just-ticad9-scholarships-for-african-students-m-sc-and-ph-d-fall-2027": {
+  eligibility: [
+    "You must hold nationality of an African country other than Egypt and have a current home address in Africa",
+    "You must be applying for an M.Sc. or Ph.D. in Engineering, Computer Science and IT, Basic and Applied Sciences, International Business or Humanities",
+    "You should preferably be a researcher or instructor, or expected to become one",
+    "You must not be serving in the military",
+    "You must meet the admission requirements and pass an academic interview and oral exam",
+  ],
+  benefits: [
+    "Tuition fees",
+    "A single dormitory room",
+    "Monthly stipend",
+    "Medical care",
+    "Round-trip flights",
+    "Ph.D. students may get up to six months of research visits to Japan, subject to prerequisites",
+  ],
+  howToApply: [
+    "Open the E-JUST international scholarships page and use the “Apply now” button under international admission.",
+    "Complete the online form and attach the required documents (such as a passport page and a formal photo).",
+    "Pass the academic interview and oral examination.",
+  ],
+  about: [
+    "E-JUST, the Egypt-Japan University of Science and Technology, offers TICAD9 scholarships to African students for M.Sc. and Ph.D. study starting in Fall 2027. There are 20 M.Sc. and 22 Ph.D. places.",
+    "The scholarships are fully funded: tuition, a single dormitory room, a monthly stipend, medical care and round-trip flights, with up to six months of research visits to Japan for Ph.D. students.",
+    "They are for African nationals outside Egypt, preferably researchers or instructors, who meet the admission requirements and pass an interview and oral exam. The listed deadline is 10 January 2027.",
+  ],
+},
+
+"ssi2-erasmus-mundus-joint-master-in-semiconductor-chips-integration-and-innovation-2027-29": {
+  eligibility: [
+    "You need a bachelor’s degree worth 180 ECTS in electrical engineering, electronics, computer engineering, physics, materials science, mechanical engineering, biomedical engineering or a closely related field",
+    "The programme expects grades of B or better on the ECTS scale, and no lower than C",
+    "You must show electronics coursework, for example through course descriptions",
+    "English: IELTS 6.5 with no band below 6.0, TOEFL iBT 92 with no section below 22, or CEFR C1",
+  ],
+  documents: ["Motivation letter", "CV", "Certified bachelor’s diploma", "Certified transcript", "Course descriptions showing electronics coursework"],
+  about: [
+    "SSI2 is a new Erasmus Mundus Joint Master in Semiconductor ChipS Integration and Innovation, starting in autumn 2027. It is a two-year, 120 ECTS programme taught across three partner institutions.",
+    "It is aimed at engineering and science graduates with a strong electronics background. Applications missing documents are not considered.",
+    "The programme’s site gives 10 January 2027 as the deadline for the 2027–29 intake.",
+  ],
+},
+
+"iiasa-young-scientists-summer-program-yssp-2027": {
+  eligibility: [
+    "You must be enrolled in a PhD programme, ideally within one to two years of finishing it",
+    "You need a research proposal that fits IIASA’s research areas",
+    "You must be able to work independently with a mentor’s guidance and be interested in interdisciplinary research",
+    "You need enough English to take part fully",
+    "You must be available full-time and in person for the three months, June to August",
+    "Equally qualified candidates from countries with an IIASA Member Organization are preferred",
+  ],
+  documents: [
+    "Application form with personal details, PhD topic and keywords, PhD dates, lab requirements and English level",
+    "Research proposal linked to an IIASA research area",
+    "CV",
+  ],
+  howToApply: [
+    "Contact the relevant IIASA research group and share your outline proposal ideas.",
+    "Write your proposal and gather your documents.",
+    "Upload everything to the Onlyfy application portal before 23:00 CET on 10 January 2027; progress cannot be saved, so submit it all in one session.",
+  ],
+  about: [
+    "The Young Scientists Summer Program (YSSP) at IIASA brings PhD students to Laxenburg, Austria, for three months of research from June to August. Participants work on their own proposals with an IIASA mentor.",
+    "It is for current PhD students with a proposal that fits IIASA’s research areas and interest in interdisciplinary work. The programme is full-time and in person and is not degree-granting.",
+    "Applications for 2027 close at 23:00 CET on 10 January 2027.",
+  ],
+},
+
+// @@ENTRIES@@
+}
+
+for (const [slug, extra] of Object.entries(backfill2026Dec11)) {
+  autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
+}
