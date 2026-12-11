@@ -16137,6 +16137,123 @@ const backfill2026Dec11 = {
 
 // Added 2026-12-11 (listing details backfill): written from each official call page.
 const backfill2026Dec11b = {
+"imprs-for-genome-science-phd-positions-2027-gottingen-max-planck-and-university-of-gottingen": {
+  aboutOrg: [
+    "IMPRS for Genome Science is an interdisciplinary doctoral programme run with the University of Göttingen. Its PhD projects sit at the interface of molecular genetics, development, evolution and bioinformatics, and English is the official language.",
+    "University participants are the Faculties of Biology and Psychology, Medicine (UMG), Physics, and Mathematics and Computer Science. Non-university partners are the MPI for Multidisciplinary Sciences, the MPI for Dynamics and Self-Organization, the German Center for Neurodegenerative Diseases (DZNE), the German Primate Center and GWDG.",
+  ],
+  process: [
+    "You register in the online tool, upload your documents as PDFs and name up to five potential supervisors from the project list. Applications are processed only after the 15 January 2027 deadline, and your two referees receive an online questionnaire directly, with their recommendations due by 18 January.",
+    "From late January to mid-February, potential supervisors hold online interviews with selected candidates. Shortlisted candidates are invited at the end of February, and final selection takes place at recruitment days in Göttingen on 6 to 8 April 2027. PhD projects start in fall 2027, and earlier starts may be possible depending on project funding.",
+  ],
+  selection: [
+    "Admission is based on academic excellence, research experience, motivation, communication skills, English proficiency, and the ability to think creatively and broadly across disciplines.",
+  ],
+  tips: [
+    "Only applications submitted through the online tool count; documents sent before the tool opened cannot be considered.",
+    "Tell your referees to expect the questionnaire email and to check their spam folder, since the request can land there.",
+    "You can list up to five potential supervisors from the project list, so read the projects before you register.",
+    "If you are shortlisted, apply for your travel visa immediately and check the visa conditions that apply to you.",
+    "Questions go to the programme coordinator at imprs-gs@mpinat.mpg.de.",
+  ],
+},
+
+"gem-erasmus-mundus-joint-master-in-geo-information-science-and-earth-observation-for-environmental-modelling-2027-29": {
+  aboutOrg: [
+    "GEM is a joint master’s programme co-funded by the European Union. The Joint Programme Board, which represents all consortium partners, makes the selection decisions, while the University of Twente runs the online application portal and may verify credentials.",
+    "Students start at a first-year host university, which handles visa and immigration guidance. The programme describes itself as an excellence programme with a limited number of places in each study track.",
+  ],
+  process: [
+    "After you submit, your file is checked for completeness, eligibility and programme compliance, and may be screened for plagiarism. Partners then assess academic achievements, relevance of prior education, English proficiency, CV and motivation independently, and the highest-ranked applicants in each track are shortlisted.",
+    "About the top 25 applicants per track are invited to a recorded online interview, normally invited in February and held between February and March 2027. Results, including Erasmus+ scholarship decisions, are announced on 31 March 2027. Admission becomes final once you provide tuition payment, official Erasmus+ confirmation or proof of another scholarship or sponsorship, and certified graduation documents are due by 31 July 2027.",
+  ],
+  selection: [
+    "Ranking considers academic merit, programme fit, overall application quality, available Erasmus+ funding, and geographic balance and diversity. The interview assesses motivation, understanding of the track, academic and professional goals, communication skills and overall suitability. Only applicants who are invited to and complete the interview remain eligible for an Erasmus Mundus scholarship.",
+  ],
+  tips: [
+    "Plan your English test early: it must be taken before the deadline and results received after it are not accepted.",
+    "Use the official CV template and keep to 2 pages; applications that use the wrong template or exceed the length may be declared inadmissible.",
+    "Do not upload documents that were not requested.",
+    "Give your financial plan in euros using an official currency converter; no separate proof of funds is needed.",
+    "Meeting the minimum requirements does not guarantee provisional admission, and you cannot change track after admission.",
+  ],
+},
+
+"ku-leuven-scholarship-for-central-and-south-america-2027-28": {
+  aboutOrg: [
+    "The scholarship is financed by the KU Leuven International Scholarship Fund, which is fully funded by donations from the KU Leuven community. It supports outstanding international students to study at KU Leuven in Belgium.",
+  ],
+  process: [
+    "You first submit a complete application for an eligible master’s programme with the Candidacy Form attached, then register your scholarship candidacy in the online tool; both steps close on 15 January 2027 at 23:59 CET. Nominated candidates are informed by 10 March 2027 at the latest and must submit a one-minute motivational video by 16 March 2027.",
+    "The selection result comes at the end of March 2027. If you have not received a personal message, you have not been selected, and personal feedback is not given because of the number of candidates.",
+  ],
+  selection: [
+    "The criteria are academic performance, academic awards, motivation, relevant experience, demonstrated leadership abilities, a sense of commitment and a top applicant profile. The page describes the scholarship as highly competitive.",
+  ],
+  tips: [
+    "Both steps, the master’s application and the candidacy registration, have the same deadline of 15 January 2027, 23:59 CET.",
+    "Take your English test before 15 January; the result can be submitted later.",
+    "One application also covers the Inspiring the Outstanding Scholarship and the Master Mind Scholarship, which cannot be applied for separately.",
+    "The award cannot be combined with other full scholarships from KU Leuven, Belgian governments or the European Commission.",
+    "Bridging programmes and distance-learning programmes are not eligible, and you must live in an eligible country when you apply.",
+  ],
+},
+
+"swedish-institute-pioneering-women-in-stem-scholarship-2027-28-full-tuition-plus-sek-12-000-a-month": {
+  aboutOrg: [
+    "The Swedish Institute (SI) is the Swedish public agency that promotes interest and confidence in Sweden abroad. It offers scholarships to international master’s students, such as this one and the SI Scholarship for Global Professionals, and runs the SI Network for Global Professionals for its recipients.",
+  ],
+  process: [
+    "You apply to up to four eligible master’s programmes at UniversityAdmissions.se, then apply to SI with your eight-digit application number. You stay in the running only if you are admitted or conditionally admitted to an eligible STEM master’s programme when university results are released on 1 April 2027.",
+    "SI then evaluates the applications that remain eligible and draws up a shortlist of the best candidates. The scholarship announcement is on 22 April 2027, and you must accept or decline the offer within the deadline stated in it.",
+  ],
+  selection: [
+    "In the final evaluation, priority goes to applicants with strong and relevant leadership from employment or entrepreneurship, as explained in the call.",
+  ],
+  tips: [
+    "Enter your eight-digit application number exactly; a wrong number disqualifies you.",
+    "Make sure the email address in your application is correct, because the offer must be accepted or declined by the deadline in it.",
+    "Use SI’s own templates where required, upload documents as single PDFs, and note that documents SI did not ask for will not be considered.",
+    "Citizenship counts, not residence: you do not need to live in your country of citizenship when you apply.",
+    "The travel grant does not apply if you already live in Sweden.",
+  ],
+},
+
+"waves-erasmus-mundus-joint-master-in-water-vulnerability-engineering-in-spatial-sciences-2027-29-1-400-a-month": {
+  aboutOrg: [
+    "MSc WAVES is an Erasmus Mundus Joint Master run by the University of Twente (Faculty ITC), the University of Padova and the University of Ljubljana. It leads to a double MSc degree of 120 ECTS over two years, with study in two countries and an optional research visit.",
+    "Every thesis is co-supervised by at least three partner institutions, fieldwork covers eight catchments on four continents, and the programme includes an internship semester in a working organisation. Associated partners are in Sweden, South Africa, India, Brazil and Denmark.",
+  ],
+  process: [
+    "You apply through the University of Twente’s DreamApply portal (utwente.dreamapply.com) in one online form; progress saves automatically and you can return at any time. The deadline is 15 January 2027 at 23:59 CET, and the page calls it firm.",
+    "Self-funded and sponsored candidates are assessed on exactly the same academic criteria, and ability to pay does not affect academic decisions. If a sponsor needs paperwork, WAVES issues a conditional admission letter, with conditional offer letters within ten working days.",
+  ],
+  tips: [
+    "Check the entry requirements on the admissions page before you start the form.",
+    "Upload documents as they arrive and submit only when your file is complete.",
+    "There is no application fee, ever.",
+    "If a sponsor deadline is close (for example Fulbright, DAAD or a Gulf ministry), ask for the conditional admission letter, which is issued within ten working days.",
+    "Contact admission-mscwaves@utwente.nl for admissions questions.",
+  ],
+},
+
+"discovery-foundation-awards-for-healthcare-in-rural-and-underserved-areas-2027-south-africa": {
+  aboutOrg: [
+    "The Discovery Foundation was set up in 2006 as an independent trust. It aims to train specialists for rural areas, develop academic medicine and research centres, and increase the number of sub-specialists in South Africa.",
+    "It states a goal of R300 million over 20 years toward specialised healthcare services, to train 600 healthcare specialists by 2026, and reports R340 million in grants since inception. Independent trustees decide grants in consultation with experts.",
+  ],
+  process: [
+    "The three Rural and Underserved Areas awards (Individual, Institutional and Distinguished Visitor) all close on 15 January 2027. You download the application booklet, which holds the criteria, and the form for the award you want. The page does not describe the submission method or the date results are announced, so follow the booklet.",
+  ],
+  tips: [
+    "There are five separate application forms; pick the one for the award you are applying for.",
+    "The Academic Fellowship and Sub-specialist awards closed on 30 October 2026, so they are not open now.",
+    "The full criteria are in the application booklet, not on the web page, and the booklet shown may be labelled 2026, so confirm it applies to the current round.",
+    "The page states no award values, so check the booklet for what each award pays.",
+  ],
+},
+
+
 "dtu-tuition-fee-waivers-for-non-eu-eea-msc-students-autumn-2027": {
   aboutOrg: [
     "The Technical University of Denmark (DTU) was founded in 1829 and describes its purpose as creating value for the benefit of society. It is an independent, self-governing university with a Board of Governors as its highest authority.",
