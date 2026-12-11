@@ -16137,6 +16137,120 @@ const backfill2026Dec11 = {
 
 // Added 2026-12-11 (listing details backfill): written from each official call page.
 const backfill2026Dec11b = {
+"amgen-scholars-program-at-institut-pasteur-2027-paris": {
+  documents: [
+    "Cover letter explaining your motivation and why you chose your research topic",
+    "CV (one page maximum)",
+    "All university transcripts in one file (e-documents from Everify are not accepted)",
+    "Enrolment certificate proving 2026/2027 enrolment",
+    "Signed recommendation letter on headed paper from a professor or previous internship supervisor",
+    "Photocopy of your passport or national ID showing your full name and nationality",
+  ],
+  about: [
+    "The Amgen Scholars Program at Institut Pasteur gives ten undergraduate students from European universities an eight-week supervised research internship in Paris. It is supported by the Amgen Foundation, runs in English, and suits students who are considering a PhD. Prior research experience is not required.",
+    "Scholars join daily life in a Pasteur laboratory, with general scientific training, social events and discussions with scientists from diverse backgrounds. The internship runs from 1 July to 3 September 2027, followed by the annual Amgen Scholars symposium in Cambridge on 1 to 3 September, where every scholar presents a poster.",
+    "Applications opened on 1 November 2026 and close on 1 February 2027, with results in April 2027. Pasteur’s FAQ still mentions 2026 dates, so confirm the 2027 schedule with amgenscholars@pasteur.fr before you plan travel.",
+  ],
+  howToApply: [
+    "Create an account on the programme’s online application portal using an email address you check regularly.",
+    "Complete the online questionnaire and enter the name and email of your recommender.",
+    "Choose one research topic from the list (for example immunology, microbiology, virology, neurosciences or applied mathematics for biology); you can select only one.",
+    "Upload your cover letter, one-page CV, transcripts, 2026/2027 enrolment certificate, signed recommendation letter and ID as PDFs.",
+    "Submit before 1 February 2027. Only one application per candidate is allowed, and you should not contact faculty directly.",
+    "Wait for results in April 2027. If selected, arrange your visa, health insurance and a convention de stage from your university.",
+  ],
+  aboutOrg: [
+    "Institut Pasteur is a recognised public non-profit foundation in Paris with three core missions: research, public health and teaching. It was founded more than a century ago and is guided by the humanist ideals of Louis Pasteur.",
+    "It is one of the world’s leading biomedical research centres, with multidisciplinary teams working in areas such as immunology, microbiology, genomics, neurosciences and virology, and about 3,000 staff committed to biomedical research. The Amgen Foundation supports the scholars programme across several European and Asian host institutions.",
+  ],
+  process: [
+    "You apply through the online portal by 1 February 2027. Applicants are judged on merit, academic record and interest in pursuing a PhD, and you may be asked for a short phone interview to check your working English. Results are sent in April 2027.",
+    "Selected scholars are matched with a laboratory according to the topic they chose and the places available. They then complete the full eight-week project, take part in seminars and workshops, prepare a poster and attend the Cambridge symposium, and must not do any other work or study during the programme.",
+  ],
+  selection: [
+    "Selection is based on merit: a strong academic record and interest in a PhD, with no research experience required. Candidates need a good working knowledge of English, and the matching of scholars to labs depends on their stated topic and available space.",
+  ],
+  tips: [
+    "Check your year of study carefully: second year of a three-year bachelor’s, or second or third year of a four-year programme. Medical students must be in year three or four, and anyone able to start a PhD in autumn 2027 is not eligible.",
+    "Choose your single research topic with care, because lab matching depends on it.",
+    "Request official transcripts early; they can take time, and Everify e-documents are not accepted.",
+    "Only apply if you can attend the whole programme, including the Cambridge symposium.",
+    "Health insurance is mandatory and not provided: EEA and Swiss students need a valid European Health Insurance Card, and others must buy private cover.",
+  ],
+},
+
+"livingston-awards-2027-young-journalists": {
+  documents: [
+    "Entry form completed online, including the entrant’s age confirmation",
+    "PDF of each complete article (print, online and data visualization entries), 8.5 x 11 in. with 10-point or larger type, showing outlet, headline, byline and publication date",
+    "Working URL for each submitted piece (both PDFs and URLs are required)",
+    "Transcript for video or audio entries, showing total running time and air or online date",
+    "English translation for non-English work",
+    "Contact details for the entrant, the editor or senior producer, and a contest coordinator if applicable",
+    "Optional description of the outcome or impact of the reporting (65 words or fewer)",
+    "Finalists only: a copy of a current US driver’s license, birth certificate or passport identification page",
+  ],
+  about: [
+    "The Livingston Awards recognise outstanding reporting by journalists younger than 35. They are administered by Wallace House at the University of Michigan and give $10,000 prizes in local, national and international reporting. The prize money is paid directly to the journalists, not to their news organisations.",
+    "Entries can be print, online, video, audio or data visualization. Still photography is not eligible. The work must appear in US-controlled media, but entrants do not have to be US citizens. There is no entry fee.",
+    "The 2027 cycle covers work published in calendar year 2026 and closes on 1 February 2027 at 11:59 p.m. ET. Finalists are notified by 1 April 2027, and winners are announced on Tuesday 8 June 2027 at a luncheon in New York City.",
+  ],
+  howToApply: [
+    "Confirm you will be 34 or younger on 31 December 2026 and that your work appeared in US-controlled media in 2026. Student work counts only if a general-audience news organisation published it.",
+    "Choose what to submit: one entry per person, either a single piece or up to three related pieces such as a series or a story with its follow-ups.",
+    "Prepare each piece as a PDF (one complete article per PDF) plus a working URL; for video or audio, prepare a transcript with running time and air date.",
+    "Complete the online entry form on the Wallace House site. You can enter yourself or be entered by your organisation. Add your editor’s or senior producer’s contact details and, for team work, each member’s role and share.",
+    "Submit by 11:59 p.m. ET on 1 February 2027.",
+    "If you become a finalist (notified by 1 April 2027), send the requested age identification.",
+  ],
+  aboutOrg: [
+    "Wallace House is the Center for Journalists at the University of Michigan. It is home to the Knight-Wallace Fellowships for Journalists and administers the Livingston Awards, which are chosen by a panel of respected national judges.",
+    "Alongside the main reporting prizes, the Livingston Awards run the Richard M. Clurman Award, which honours a senior journalist for on-the-job mentoring. Nominations for the 2027 Clurman Award are separate and close on 1 March 2027.",
+  ],
+  process: [
+    "Entries are submitted through the online form by 1 February 2027. The national judges, who are highly respected working journalists, read all final entries and meet to choose the winners in local, national and international reporting.",
+    "Finalists are notified by 1 April 2027 and must then provide identification confirming their age. Winners are announced at the Livingston Awards luncheon in New York City on 8 June 2027.",
+  ],
+  tips: [
+    "Age is judged on 31 December 2026: a journalist who turns 35 in 2026 does not qualify, and for team entries the clear majority of the reporting and writing must come from people under 35.",
+    "Only one entry per individual is accepted, so pick your strongest piece or a single tightly related set of up to three.",
+    "Make sure every PDF clip shows the outlet name, headline, byline and publication date, and include a live URL as well.",
+    "Work written specifically for the contest, or produced only for a class or college publication, does not qualify.",
+    "Use the optional 65-word field to state the outcome or impact of your reporting.",
+  ],
+},
+
+"washington-college-of-law-human-rights-essay-award": {
+  about: [
+    "The Human Rights Essay Award is run by the Academy on Human Rights and Humanitarian Law at American University Washington College of Law. The 2027 topic is Democracy, Human Rights and Participation, and essays must keep a clear link between all three or they will be disqualified. International humanitarian law and international criminal law count as part of human rights law.",
+    "The best essay in English and the best essay in Spanish each win a full-tuition scholarship to the Academy’s Program of Advanced Studies on Human Rights and Humanitarian Law, Diploma or Certificate of Attendance option. Travel, housing and per diem are not covered.",
+    "Essays are due by 11:59 p.m. Washington, D.C. time on 3 February 2027, and winners are announced by 1 April 2027. The two best essays and four honorable mentions may be published in the American University International Law Review.",
+  ],
+  howToApply: [
+    "Check you qualify: a law degree (J.D., LL.M., LL.B., S.J.D. or an accredited equivalent), demonstrated experience or interest in international human rights law, and not a past winner.",
+    "Write one unpublished, single-author legal essay in English or Spanish on the 2027 topic. Keep it to 35 pages including footnotes, in Times New Roman 12-point double-spaced with 10-point footnotes, Bluebook or Indigo Book citations, 1-inch margins and US Letter paper, as a Word file.",
+    "Remove your name and any identifying details from the essay, and prepare a separate CV or resume of no more than three pages.",
+    "Upload the essay and CV through the online submission form by 11:59 p.m. Washington, D.C. time on 3 February 2027. Email entries are not accepted.",
+    "After submitting, send an email with no attachment to notify the Academy, as the form instructions describe.",
+    "Watch for the Academy’s email confirming receipt. If nothing arrives within five business days, contact humanrightsessay@wcl.american.edu.",
+  ],
+  aboutOrg: [
+    "The Academy on Human Rights and Humanitarian Law is a programme of American University Washington College of Law in Washington, D.C. It teaches and promotes international human rights law and humanitarian law, including through its Program of Advanced Studies.",
+    "The Academy also organises the Inter-American Human Rights Moot Court Competition, whose 32nd edition is scheduled for 16 to 21 May 2027. Essay participants may also be invited to serve as judges in that competition.",
+  ],
+  process: [
+    "A pre-selection committee reviews all valid, non-disqualified essays and chooses the top three in each language. Essays go through a plagiarism review, and evidence of plagiarism leads to disqualification. An Honor Jury of international human rights law experts then selects the winners, and its decision is final and cannot be appealed.",
+    "Six awards are made in total: best essay, second place and third place in each of English and Spanish. All winners receive a certificate. The Academy may withhold the award if no essay meets the minimum requirements, and winners are announced by 1 April 2027.",
+  ],
+  tips: [
+    "Stay inside the topic, Democracy, Human Rights and Participation; off-topic essays are disqualified.",
+    "Essays over 35 pages are disqualified automatically, and non-compliant formatting is reformatted by the Academy with a 5-point penalty.",
+    "Do not add a bibliography, website list or other extras; they are discarded unreviewed. Missing footnotes or citations can lead to disqualification.",
+    "Keep your name out of the essay file and send the CV as a separate file.",
+    "The sources are not fully consistent on eligibility: the 2027 call says licensed attorneys only and excludes students, while the general rules say a law degree. Email the Academy before applying if you are unsure.",
+  ],
+},
+
 "stowers-institute-summer-scholars-2027": {
   about: [
     "The Stowers Institute Summer Scholars programme is an eight-week, full-time research internship at the Institute’s Kansas City campus, run by the Stowers Graduate School. Scholars are matched with a Principal Investigator or a senior lab member and work on a real project in the lab.",
