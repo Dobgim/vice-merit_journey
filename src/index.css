@@ -94,6 +94,19 @@
   .article ol {
     @apply list-decimal space-y-2 pl-5 marker:font-semibold marker:text-gold-600;
   }
+  .article .table-wrap {
+    @apply overflow-x-auto;
+  }
+  .article table {
+    @apply w-full border-collapse text-left text-base leading-snug;
+  }
+  .article th,
+  .article td {
+    @apply border border-navy-900/10 px-4 py-3 align-top;
+  }
+  .article th {
+    @apply bg-mist font-semibold text-navy-950;
+  }
   .article ul.checklist {
     @apply list-none rounded-xl bg-mist p-5 pl-5;
   }

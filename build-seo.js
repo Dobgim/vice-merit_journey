@@ -774,8 +774,12 @@ export default function buildSeo() {
         }))
       }
 
-      // Fixed pages, then the home page into index.html. Unknown addresses are also
-      // answered with index.html, so they carry the home page's canonical until the app loads.
+      // Addresses with no file of their own (the admin, a listing published since the
+      // last build, a mistyped link) get this empty app shell (see vercel.json). It has
+      // no canonical or home page text, so Google does not see them as copies of it.
+      fs.writeFileSync(path.join(outDir, 'app.html'), template)
+
+      // Fixed pages, then the home page into index.html.
       const fixed = staticPages({ open, landing, posts })
       const withJsonLd = withLd
       for (const p of fixed.pages) {

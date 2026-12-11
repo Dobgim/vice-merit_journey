@@ -9,7 +9,7 @@ Cover credit: Gamla stan, Stockholm. Photo: Holger.Ellgaard, CC BY-SA 3.0 (Wikim
 
 The **SI Scholarship for Global Professionals** is one of the most generous ways to study in Sweden: full tuition, a monthly allowance and a travel grant for a master's degree. The call for the 2027/28 intake is open, and the first date to remember is **15 January 2027**, when your master's application at University Admissions closes.
 
-One important note before you invest time: the scholarship is open only to citizens of 34 listed countries. **Cameroon is not on the list.** If you hold another eligible citizenship, read on. If not, the last section points you to other options.
+One important note before you invest time: the scholarship is open only to citizens of **34 listed countries**, so check that yours is one of them. If it is not, the last section points you to other options.
 
 ## What is the SI Scholarship for Global Professionals?
 
@@ -73,7 +73,7 @@ Our guides on [writing a statement of purpose](https://www.meritleaders.com/blog
 
 ## What if your country is not on the list?
 
-If you are Cameroonian, or from another country not listed, you cannot use this scholarship. SI itself suggests looking at the scholarship database on Study in Sweden. Also browse our other [open scholarships](https://www.meritleaders.com/scholarships) and run our [eligibility checker](https://www.meritleaders.com/eligibility) to see what fits your profile. Be wary of anyone who offers to "get you" an SI scholarship for a fee; SI applications are free to submit and any offer to sell a place is a scam (see [how to avoid scholarship scams](https://www.meritleaders.com/blog/avoid-scholarship-scams)).
+If your citizenship is not among the 34, you cannot use this scholarship. SI itself suggests looking at the scholarship database on Study in Sweden. Also browse our other [open scholarships](https://www.meritleaders.com/scholarships) and run our [eligibility checker](https://www.meritleaders.com/eligibility) to see what fits your profile. Be wary of anyone who offers to "get you" an SI scholarship for a fee; SI applications are free to submit and any offer to sell a place is a scam (see [how to avoid scholarship scams](https://www.meritleaders.com/blog/avoid-scholarship-scams)).
 
 ## Next steps
 

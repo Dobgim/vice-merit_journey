@@ -63,7 +63,7 @@
     },
     {
       "source": "/(.*)",
-      "destination": "/"
+      "destination": "/app"
     }
   ],
   "headers": [

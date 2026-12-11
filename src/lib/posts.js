@@ -3,7 +3,7 @@
  * starts with "Key: value" lines (Title, Meta description, Keywords, Tags,
  * Related, Published, Cover, Cover alt, Cover credit), a blank line, then the article in simple Markdown: ## and ###
  * headings, paragraphs, - lists, - [ ] checklists, 1. numbered lists, **bold**,
- * *italic* and [links](url). Plain functions so the build (build-seo.js) can
+ * *italic*, [links](url) and | tables |. Plain functions so the build (build-seo.js) can
  * pre-render the same HTML the site shows.
  */
 import { SITE_URL } from '../data/site.js'
@@ -28,6 +28,15 @@ export function markdownToHtml(md) {
   const out = []
   let list = null // { tag, items }
   let para = []
+  let rows = [] // table rows, each an array of cells; the first is the header
+  const flushTable = () => {
+    if (rows.length) {
+      const tr = (cells, tag) => `<tr>${cells.map((c) => `<${tag}>${inline(c)}</${tag}>`).join('')}</tr>`
+      const [head, ...body] = rows
+      out.push(`<div class="table-wrap"><table><thead>${tr(head, 'th')}</thead><tbody>${body.map((r) => tr(r, 'td')).join('')}</tbody></table></div>`)
+    }
+    rows = []
+  }
   const flushPara = () => {
     if (para.length) out.push(`<p>${inline(para.join(' '))}</p>`)
     para = []
@@ -46,7 +55,14 @@ export function markdownToHtml(md) {
   for (const raw of md.split(/\r?\n/)) {
     const line = raw.trim()
     let m
-    if (!line) {
+    if (!line.startsWith('|')) flushTable()
+    if (line.startsWith('|')) {
+      flushPara()
+      flushList()
+      const cells = line.replace(/^\||\|$/g, '').split('|').map((c) => c.trim())
+      // The |---|---| line under the header only marks the table.
+      if (!cells.every((c) => /^:?-+:?$/.test(c))) rows.push(cells)
+    } else if (!line) {
       flushPara()
       flushList()
     } else if ((m = line.match(/^(#{2,3})\s+(.*)$/))) {
@@ -65,6 +81,7 @@ export function markdownToHtml(md) {
       para.push(line)
     }
   }
+  flushTable()
   flushPara()
   flushList()
   return out.join('\n')
