@@ -16137,6 +16137,100 @@ const backfill2026Dec11 = {
 
 // Added 2026-12-11 (listing details backfill): written from each official call page.
 const backfill2026Dec11b = {
+"stowers-institute-summer-scholars-2027": {
+  about: [
+    "The Stowers Institute Summer Scholars programme is an eight-week, full-time research internship at the Institute’s Kansas City campus, run by the Stowers Graduate School. Scholars are matched with a Principal Investigator or a senior lab member and work on a real project in the lab.",
+    "It is for undergraduates in biology, chemistry, physics, computing, engineering, mathematics or a similar field who have finished at least one year of study. Domestic and international students can apply, and past scholars can re-apply. The programme pays a US$5,000 salary and covers round-trip travel to Kansas City and nearby accommodation.",
+    "The 2027 programme runs from 7 June to 30 July 2027. Applications opened on 1 October 2026 and close on 16 January 2027 at 11:59 pm Eastern time.",
+  ],
+  howToApply: [
+    "Create an account and start the Summer Scholars application in the GradCAS portal (opened 1 October 2026; the final deadline is 11:59 pm Eastern on 16 January 2027).",
+    "Fill in your biographical information and upload an unofficial transcript. Official transcripts are requested only if you are accepted.",
+    "Write the essay on your previous lab experience (school projects count) and the statement of your interest in Stowers labs. The personal statement is optional.",
+    "Ask two recommenders to upload letters through GradCAS. A third reference is optional.",
+    "Review everything before you submit, because the application cannot be changed afterwards.",
+    "Send questions to summerscholars@stowers.edu.",
+  ],
+  process: [
+    "Applications are accepted on a rolling basis from 1 October 2026 until the 16 January 2027 deadline. Accepted students are matched with a Principal Investigator or senior lab member for the eight-week programme, which includes weekly seminars, a weekly lunch with Stowers scientists and an all-Institute poster session at the end.",
+    "You must commit to the full programme dates. Moving the start or end date by up to a week is possible only with permission.",
+  ],
+  tips: [
+    "Apply well before 16 January 2027: applications are reviewed on a rolling basis from 1 October 2026.",
+    "Ask recommenders early. The FAQ warns that letters take time to write and requests may land in spam folders.",
+    "The best referees are a supervisor from outside-of-class research or a big class project, or a professor who taught a science course, preferably with a lab.",
+    "Class lab projects count as lab experience for the essay, so you do not need a prior research internship.",
+    "Ignore the 16 January 2026 deadline and 2025 timeline still shown on the FAQ page, and the 1 December 2026 date on the admissions page, which is for the PhD programme.",
+  ],
+},
+
+"leiden-swaantje-mondt-fund-scholarship-2027-28-international-children-s-rights-ll-m": {
+  about: [
+    "The Swaantje Mondt Fund Scholarship is a named fund at the Leiden University Fund for students of the Advanced LL.M. in International Children’s Rights at Leiden Law School. It is a study grant for admitted students who cannot afford the programme without help.",
+    "The award is €10,000 for one year, against a programme tuition fee of €22,300. It is not a full scholarship, so you must cover the remaining tuition plus travel, housing and living costs. It is open to all nationalities and can only be used for this one programme.",
+    "You must show financial need and a firm plan to return to your home country after graduation and apply what you learned to improve children’s rights there. The current page gives a deadline of 1 February 2027.",
+  ],
+  howToApply: [
+    "Apply online to the Advanced LL.M. in International Children’s Rights, pay the €100 application fee and upload a valid English test result.",
+    "Write a separate scholarship motivation letter that includes your full name and uSis student number, explains your financial situation and why you cannot study without a scholarship, and gives your reasons for wanting the programme.",
+    "Upload the scholarship motivation letter with your application.",
+    "Email the programme coordinator to express your interest in the scholarship and attach the scholarship letter.",
+    "Submit everything by 1 February 2027.",
+  ],
+  aboutOrg: [
+    "The fund is held at the Leiden University Fund, which aims to help students who will later contribute to civil society, government or development in their country of origin. The scholarship is for Leiden Law School’s Advanced LL.M. in International Children’s Rights.",
+  ],
+  tips: [
+    "The scholarship motivation letter must be separate from your programme motivation letter, and must carry your full name and uSis student number.",
+    "The award covers only €10,000 of the €22,300 tuition, so say in your letter how you will pay the rest.",
+    "Non-EEA applicants must still show enough funds for a student visa or residence permit.",
+    "Do not skip the email to the programme coordinator, which is a separate step from the online application.",
+    "The page showed a 2026 deadline in an older version, so confirm 1 February 2027 on the page before you apply.",
+  ],
+},
+
+"nus-amgen-scholars-asia-program-2027-singapore": {
+  documents: [
+    "Student status letter on official university letterhead, stating your particulars, enrolment status, degree programme and candidature period (start and expected completion date)",
+    "Most recent transcript, translated into English, on institution letterhead and showing your particulars and current programme",
+    "One-page CV with contact details, educational qualifications, research experience, technical or software skills and referees",
+    "One-page personal statement: why you are interested in the programme, your passion and research interests, and what you expect to learn and experience",
+    "Proof of English proficiency valid within one year of the result date: TOEFL iBT 72, IELTS overall 5.5, Cambridge English FCE, TOEIC 1095 (L&R 785 or S&W 310), or a letter from your university stating that classes are taught primarily in English",
+    "Reports from at least 2 referees, submitted by the referees themselves (professional email addresses only)",
+  ],
+  about: [
+    "The NUS Amgen Scholars Asia Program is a funded summer research attachment in the Department of Biological Sciences at the National University of Singapore, supported by the Amgen Foundation. Scholars spend about two months in a lab, present their findings to their supervisors and peers, and give a poster or oral talk at the closing symposium.",
+    "It is for undergraduates at Asian colleges or universities that award a bachelor’s degree in Biology, Biotechnology, Biomedical Sciences or Pharmaceutical Sciences, who have finished at least their first year. Prior research experience is preferred but not required.",
+    "The 2027 attachment starts on 31 May 2027. It pays a SGD 6,000 stipend and a travel grant of up to SGD 1,500. Applications run from 1 November 2026 to 1 February 2027, 18:00 Singapore time.",
+  ],
+  howToApply: [
+    "Prepare the six items on the NUS Amgen Application Checklist 2027 as PDFs, named exactly as the checklist says (for example <Applicant name>_Status, _Transcript, _CV, _Personal, _English).",
+    "Collate all documents into one ZIP folder labelled with your full name. Individual documents uploaded separately are not considered.",
+    "Complete the online application between 1 November 2026 and 18:00 Singapore time on 1 February 2027, and upload the ZIP folder.",
+    "Nominate at least 2 referees on the form, using their professional email addresses only. They receive instructions after you complete the form and submit their reports independently.",
+    "Follow up with your referees, since you are not notified when a letter arrives.",
+  ],
+  aboutOrg: [
+    "The Amgen Scholars Program is funded by the Amgen Foundation and gives undergraduates hands-on research experience at leading universities. In Asia it is hosted by NUS in Singapore and other partner universities, with scholars from the host institutions meeting at a joint Asia symposium.",
+    "At NUS the attachment is run by the Department of Biological Sciences in the Faculty of Science, in the areas of biomedical sciences and biotechnology.",
+  ],
+  process: [
+    "Applications are submitted online with a single ZIP file, and referees submit their reports separately. Applications that do not follow the checklist instructions are not considered. Shortlisted candidates are announced in mid-March 2027 on the NUS page, and the research attachment begins on 31 May 2027.",
+    "NUS initiates the Training Employment Pass application for selected scholars and covers the fees. Scholars arrange their own health and travel insurance.",
+  ],
+  selection: [
+    "NUS says it assesses your aptitude, attitude and curiosity towards life science research, the strength of your letters of recommendation, and your interest in pursuing further PhD training. Prior research experience is preferred but not required.",
+  ],
+  tips: [
+    "Name each file exactly as the checklist shows and send one ZIP folder labelled with your full name. Separately uploaded documents are rejected.",
+    "Keep the CV and personal statement to one page each, and put your referees in the CV.",
+    "Use professional (university) email addresses for referees. Personal emails are not considered.",
+    "Your English proof must be within one year of its result date. A letter from your university stating that classes are taught primarily in English is accepted.",
+    "Check that your field is Biology, Biotechnology, Biomedical Sciences or Pharmaceutical Sciences, which is what the NUS page lists.",
+  ],
+},
+
+
 "holohil-grant-program-for-conservation-research-january-2027-cutoff": {
   aboutOrg: [
     "Holohil Systems Ltd. is a wildlife radio-transmitter maker based in Carp, Ontario, Canada. It describes itself as a trusted wildlife tracking solutions provider and says it has supported endangered species research and education for more than 40 years, mainly by donating transmitters for bat and raptor studies.",
