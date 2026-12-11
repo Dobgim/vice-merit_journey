@@ -15629,6 +15629,232 @@ const backfill2026Dec11 = {
   tips: ["The pages differ on whether a motivation video is required, so check the current How to apply page before submitting."],
 },
 
+"saba-international-development-grant-2027": {
+  eligibility: [
+    "You must be formally affiliated with a university or institution",
+    "You must not currently hold a SABA International Development Grant",
+    "Coordinators and faculty of established international ABAI-recognised (including accredited) programmes can apply",
+    "People working to build an ABAI-recognised or accredited programme are encouraged to apply if they meet the programme requirements",
+    "Projects that bring behaviour science into new areas are especially encouraged",
+    "One-time events unlikely to have lasting impact, and for-profit workshops or seminars, are not funded",
+  ],
+  documents: [
+    "Online application form with your relevant experience",
+    "Project description with measurable goals",
+    "Project budget and any matching funds",
+  ],
+  benefits: [
+    "A grant for your behaviour analysis development project",
+    "The top-scoring non-US winner may receive up to US$1,000 to present at the annual convention",
+  ],
+  howToApply: [
+    "Open the International Development Grant page on saba.abainternational.org and click “Apply Now”.",
+    "Complete the form with your experience, a project description with measurable goals, a budget and matching funds; incomplete submissions are not reviewed.",
+    "Submit by 13 January 2027; decisions come in June 2027.",
+    "If you win, send a brief report with an expenditure outline by 1 April of the following year.",
+  ],
+  about: [
+    "The SABA International Development Grant, from the Science Advancement of Behavior Analysis (SABA), supports the growth of behaviour analysis in countries where it is still developing. It helps programmes improve education, research and applied practice.",
+    "It is open to coordinators and faculty of established international ABAI-recognised programmes, and to people building one. Preference goes to work that improves education, supports research, advances applied use or helps communities facing concentrated disadvantage.",
+    "Applications close on 13 January 2027 and decisions are made in June 2027.",
+  ],
+  aboutOrg: ["SABA is the Science Advancement of Behavior Analysis, linked to the Association for Behavior Analysis International (ABAI)."],
+  tips: ["Incomplete submissions will not be reviewed."],
+},
+
+"utsip-kashiwa-2027-university-of-tokyo-summer-institute-jpy-130-000-scholarship-and-accommodation": {
+  eligibility: [
+    "You must be enrolled in an undergraduate programme at an overseas university for the whole programme",
+    "You must not have finished your bachelor’s-equivalent degree",
+    "The programme is meant for students thinking about graduate study at the Graduate School of Frontier Sciences or elsewhere in Japan",
+    "You must attend all classes, lab work and special events",
+  ],
+  benefits: ["Scholarship of JPY 130,000", "Accommodation, both provided by the Graduate School of Frontier Sciences"],
+  howToApply: [
+    "Complete the online application on the UTSIP Kashiwa page before 17:00 on 13 January 2027; late applications are not accepted, even if you have a scholarship from another organisation.",
+    "Selection notices go out between 5 and 8 February 2027.",
+    "If selected, arrive on 20 June 2027; the programme starts on 21 June.",
+  ],
+  about: [
+    "UTSIP Kashiwa is the University of Tokyo’s summer programme for undergraduates from overseas universities, run by the Graduate School of Frontier Sciences at its Kashiwa campus. It lasts 47 days and takes about 14 students.",
+    "It suits students who are considering graduate study in Japan. The Graduate School provides a JPY 130,000 scholarship and accommodation.",
+    "Applications close at 17:00 on 13 January 2027 and the programme begins on 21 June 2027.",
+  ],
+  aboutOrg: ["The programme is run by the Graduate School of Frontier Sciences, The University of Tokyo."],
+},
+
+"mrc-professional-doctorate-clinical-research-training-fellowship-january-2027-round": {
+  eligibility: [
+    "You must be a registered healthcare professional at a suitable stage of training to start a PhD",
+    "Non-medical applicants such as nurses and allied health professionals need completed professional training and a research master’s or equivalent",
+    "Doctors are expected to be in specialty training and to have passed the relevant membership exams",
+    "You do not need to be registered for a PhD yet",
+  ],
+  benefits: ["Salary and project costs for three years"],
+  howToApply: [
+    "Apply through the UKRI Funding Service (not Je-S); your research organisation must be registered on it.",
+    "Write the application as the fellow and work with your research office on the costings.",
+    "The lead research organisation submits it before 4:00pm UK time on 13 January 2027; applications cannot be changed once submitted.",
+    "For eligibility questions, contact the MRC fellowships team at fellows@mrc.ukri.org.",
+  ],
+  about: [
+    "The MRC Professional Doctorate: Clinical Research Training Fellowship helps registered healthcare professionals, including doctors, nurses and allied health professionals, begin a research career with a PhD.",
+    "It funds salary and project costs for three years. You must be at a suitable stage of your professional training, and you do not need to be registered for a PhD yet.",
+    "The closing date for this round is 4:00pm UK time on 13 January 2027, through the UKRI Funding Service.",
+  ],
+  aboutOrg: ["The fellowship is funded by the Medical Research Council, part of UK Research and Innovation (UKRI)."],
+  tips: ["Only the lead research organisation can submit to UKRI, so involve your research office early."],
+},
+
+"simons-foundation-fellows-to-faculty-award-2027-autism-neuroscience": {
+  eligibility: [
+    "You need a Ph.D., M.D., M.D./Ph.D. or equivalent doctoral degree",
+    "You must be in a non-independent, mentored research training position, such as a postdoc, in a faculty member’s lab",
+    "You cannot hold substantial PI-level federal funding (for example an NIH R01) or other career development awards that help the move to independence",
+    "Most successful applicants have at least one publication or preprint from their current position",
+    "You cannot have accepted a tenure-track offer before award notification, and you can apply for a maximum of two years",
+    "Clinical trial proposals are not allowed",
+  ],
+  documents: [
+    "Proposal narrative of up to five pages on your vision for your future lab",
+    "One-page graphical abstract",
+    "Five-page biosketch",
+    "One-page personal statement",
+    "Three confidential letters of recommendation, at least one from your current scientific mentor",
+    "A statement from your current mentor on which part of the research you will take with you",
+    "Sign-off from your institution’s signing official",
+  ],
+  benefits: [
+    "Three-year, US$600,000 faculty research grant",
+    "Up to two years of postdoctoral support while you are on the job market",
+    "Professional development, mentorship and access to a network of investigators",
+  ],
+  howToApply: [
+    "Optionally email the SFARI team 3–5 sentences about your planned lab to check fit.",
+    "Start your application in the Simons Award Manager (SAM) under your own account and choose the “Autism Research – Fellows-to-Faculty Postdoctoral Award” call.",
+    "Upload the proposal, graphical abstract, biosketch and personal statement.",
+    "Ask three referees for letters, including your current mentor.",
+    "Have your institution’s signing official sign off and submit by 12 noon Eastern time on 13 January 2027.",
+    "Finalist virtual interviews are on 14–16 June 2027.",
+  ],
+  about: [
+    "The Simons Foundation Fellows-to-Faculty Award in Autism & Neuroscience helps promising postdocs move into independent faculty positions. Fellows receive a three-year, US$600,000 research grant after they land a job, plus up to two years of postdoctoral support while they search.",
+    "It is for researchers with a doctoral degree in a mentored training position who are competitive for faculty jobs. Association with the Simons Foundation is not required.",
+    "Applications opened on 13 October 2026 and close at 12 noon Eastern time on 13 January 2027.",
+  ],
+  aboutOrg: ["The award is run by the Simons Foundation through its Simons Foundation Autism Research Initiative (SFARI)."],
+  tips: ["Email SFARI a short description of your planned lab to check fit before applying."],
+},
+
+"jacobs-cifar-research-fellowship-2027-call-child-learning-and-development": {
+  eligibility: [
+    "You must be an early- or mid-career researcher within 10 years of your PhD",
+    "Your work must aim to improve the learning and development of children and youth worldwide, with a focus on pre-clinical or discovery research",
+    "Topics can cover health, growth and development, built and natural environments, and changing contexts",
+    "You need clear potential for interdisciplinary collaboration across the CIFAR and Jacobs Foundation networks",
+  ],
+  documents: [
+    "Application laying out your broader research vision and long-term priorities",
+    "Reference letters, publications and a record of awards, which reviewers use to judge your research achievement",
+  ],
+  benefits: ["A three-year fellowship (1 January 2028 to 31 December 2031 as listed) with flexible funding paid through your institution, usable for salary, research staff, equipment or travel"],
+  howToApply: [
+    "Read the programme overview on the CIFAR Jacobs CIFAR Research Fellowship page.",
+    "Prepare your research vision, reference letters, publications and awards record.",
+    "Submit your proposal by 12 PM EST on 13 January 2027.",
+    "Peer review follows in late January and applicant interviews are on 31 May to 4 June 2027.",
+  ],
+  about: [
+    "The Jacobs CIFAR Research Fellowship supports early- and mid-career researchers working to improve the learning and development of children and youth worldwide. Fellows join the CIFAR and Jacobs Foundation research networks.",
+    "Reviewers look for a strong record of achievement, a clear broader research vision and potential for interdisciplinary collaboration. Funding is flexible and paid through your institution.",
+    "The call opened on 25 November 2026. Proposals are due at 12 PM EST on 13 January 2027, with interviews between 31 May and 4 June 2027.",
+  ],
+  aboutOrg: ["The fellowship is run by CIFAR with the Jacobs Foundation."],
+},
+
+"geneva-graduate-institute-master-s-financial-aid-2027-28": {
+  eligibility: [
+    "You must apply for a master’s programme at the Geneva Graduate Institute in the January round; aid cannot be requested later",
+    "Aid is based on academic excellence, documented financial need and available funds",
+    "Aid is decided separately from admission, by the Financial Aid Committee, for admitted students",
+    "Roughly 10–15% of new master’s students receive aid each year",
+  ],
+  documents: [
+    "Cover letter explaining your financial need (in English or French)",
+    "Documents showing all your income sources, savings and family or outside contributions",
+    "Bank statements for the last three months",
+    "Proof of your spouse’s income, if relevant",
+  ],
+  howToApply: [
+    "Submit your admission application online by 14 January 2027, tick the financial aid request and pay the CHF 100 application fee through Flywire.",
+    "Submit your financial aid request online at the same time as your admission application.",
+    "Make sure your recommendation letters arrive a week after the deadline.",
+    "If admitted, the Financial Aid Committee reviews your request; aid can be renewed for year two by applying in April and May.",
+  ],
+  about: [
+    "The Geneva Graduate Institute offers financial aid to master’s students based on academic excellence, documented financial need and available funds. Roughly 10–15% of new master’s students receive aid each year.",
+    "You request aid in the same online form as your admission application, and only in the January round. Aid is decided separately from admission, by a Financial Aid Committee reviewing admitted students.",
+    "For 2027–28 entry the main application deadline is 14 January 2027, with recommendation letters due a week later. Aid can be renewed for the second year.",
+  ],
+  aboutOrg: ["The Geneva Graduate Institute’s Financial Aid Committee decides aid for admitted students."],
+  tips: ["Missing the January round means you cannot request aid later.", "Some special scholarships, such as the Geneva Refugee Scholarship, have their own criteria and a 15 January deadline."],
+},
+
+"glocal-erasmus-mundus-joint-master-scholarship-2027-29-global-markets-local-creativities": {
+  eligibility: [
+    "You need a conditional or unconditional offer from the University of Glasgow to be eligible for a scholarship",
+    "You cannot have received an Erasmus Mundus Joint Master scholarship before",
+    "You can apply for only one study track",
+    "You must send proof of English by the scholarship deadline",
+  ],
+  documents: [
+    "The GLOCAL scholarship application form from the website",
+    "CV",
+    "Two references, dated within 24 months of submission (at least one academic where possible)",
+    "Transcripts and degree certificates",
+    "English proficiency proof",
+    "Scan of your passport photo page",
+    "Personal statement of up to 1,200 words",
+  ],
+  howToApply: [
+    "Choose one study track; the GLOCAL team does not advise on which suits you.",
+    "Apply through the University of Glasgow’s online application system, one application for both the programme and the scholarship; emailed applications are not accepted.",
+    "Upload the scholarship form from the GLOCAL website with your documents by 13:00 UK time on 14 January 2027.",
+    "Results are announced in April 2027. Questions go to socpol-glocal@glasgow.ac.uk.",
+  ],
+  about: [
+    "GLOCAL (Global Markets, Local Creativities) is an Erasmus Mundus Joint Master with a scholarship route run through the University of Glasgow. You choose one study track and apply once for both the programme and the scholarship.",
+    "Scholarship applications are scored on the personal statement (40%), academic merit (30%), quality of references (10%) and other factors such as relevant experience (20%).",
+    "The scholarship deadline for September 2027 entry is 13:00 UK time on 14 January 2027, with results announced in April 2027. Self-funded applicants have later deadlines.",
+  ],
+  aboutOrg: ["The scholarship application is handled through the University of Glasgow."],
+  selection: ["Personal statement 40%, academic merit 30%, quality of references 10%, and 20% for other factors such as relevant research and professional experience."],
+},
+
+"mads-vlisen-postdoc-fellowships-2027": {
+  eligibility: [
+    "You need a PhD or equivalent, with no limit on years since your PhD",
+    "For the practice-based fellowship, a completed master’s plus substantial artistic or curatorial production can be considered",
+    "If your thesis is not yet approved, your supervisor’s statement must arrive by 29 March 2027, and you can only start once the PhD is awarded",
+    "You need a Danish host institution (university, museum or other knowledge institution) and the project must take place mainly in Denmark (more than 50% if you are not resident there)",
+    "The project must be relevant to the visual arts and the Danish host environment; projects already started are not eligible",
+    "You may submit only one application per call",
+  ],
+  documents: ["Application to the Novo Nordisk Foundation", "Hosting letter from your Danish host institution", "Supervisor’s statement, if your PhD thesis is not yet approved"],
+  benefits: ["A grant of up to DKK 2,220,000 for a two-year project (five fellowships across art history, practice-based art or curating, and art history with natural sciences)"],
+  howToApply: [
+    "Agree your project with a Danish host institution and get a hosting letter.",
+    "Apply through the Novo Nordisk Foundation’s application portal for the Mads Øvlisen Postdoc Fellowships 2027.",
+    "If your thesis is not yet approved, make sure your supervisor’s statement reaches the Foundation by 29 March 2027.",
+  ],
+  about: [
+    "The Mads Øvlisen Postdoc Fellowships from the Novo Nordisk Foundation fund two-year postdoctoral projects in art history, practice-based art or curating, and art history combined with natural sciences, hosted in Denmark. Five fellowships are on offer.",
+    "You can ask for up to DKK 2,220,000. There is no limit on years since your PhD, and practice-based applicants with a master’s and substantial production can also be considered.",
+    "You need a Danish host and a project that fits the visual arts and the host environment.",
+  ],
+  aboutOrg: ["The fellowships are funded by the Novo Nordisk Foundation."],
+},
+
 // @@ENTRIES@@
 }
 
