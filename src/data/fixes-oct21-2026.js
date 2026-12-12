@@ -152,6 +152,7 @@ export const directLinks = {
  * discontinued, or no official page at all) — taken off the site.
  */
 export const retiredSlugs = new Set([
+  'cuhk-master-of-public-health-admission-scholarships-2027-28', // official page (mph.cuhk.edu.hk) gives deadline 30 April 2027, not 28 Feb; no confirmed date for this call
 'taipei-medical-university-master-s-scholarship-2027-28-full-tuition-waiver-and-monthly-stipend', // official page lists only 2025/26 amounts and no 2027-28 application deadline, so 2027-01-27 cannot be confirmed (oge.tmu.edu.tw)
 'istanbul-photo-awards-2027-us-6-000-photo-of-the-year', // official pages give no 2027 closing date or prize amounts (istanbulphotoawards.com)
 'alastair-mcbain-international-human-rights-law-scholarship-oxford-msc-2027-entry', // law.ox.ac.uk scholarship page gives no closing date (only “considered automatically”, selection by end of March); the 27 Jan 2027 date is from the MSc course deadline, not this page

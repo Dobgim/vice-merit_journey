@@ -23777,3 +23777,93 @@ const backfill2026Dec12g = {
 for (const [slug, extra] of Object.entries(backfill2026Dec12g)) {
   autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
 }
+
+// Backfill 2026-12-12 (17:00 UTC run, about/steps)
+const backfill2026Dec12w = {
+"kleinhans-fellowship-for-community-forestry-research": {
+    about: [
+      "The Kleinhans Fellowship for Community Forestry Research is run by the Rainforest Alliance. It funds research that tackles the challenges community forest enterprises face, such as weak organisational capacity, limited access to finance, limited business skills, competition from illegal forest products and a lack of markets for lesser-known species. Its aim is to make sound scientific inquiry guide technical assistance for local development.",
+      "The fellowship pays a two-year stipend of US$20,000 per year (US$40,000 in total). It does not cover academic tuition or fees, or vehicles and equipment that are unnecessary or unreasonable. Applicants must be working toward a graduate degree in forestry, ecology, botany, environmental science or a closely related field. Doctoral candidates and postdoctoral researchers are preferred, and relevant experience can substitute for a higher degree. Researchers of any nationality or residence may apply.",
+      "The research must take place in Mexico, Guatemala, Peru, Ecuador, Colombia or Brazil and address one of four topics: markets for lesser-known species and non-timber forest products, biodiversity management practices, social organisation and governance, or multi-community enterprises and access to finance. The next deadline is 28 February 2027.",
+    ],
+    howToApply: [
+      "Choose one of the four research topics set out in the call and make sure your fieldwork will be in Mexico, Guatemala, Peru, Ecuador, Colombia or Brazil.",
+      "Write a proposal of no more than seven typed pages, including an abstract, literature review, detailed methodology and a discussion of practical applications. You may write in English, Spanish or Portuguese.",
+      "Prepare a budget, a CV or resume, two letters of recommendation, and a list of past, current and potential funding sources for you and the project.",
+      "Email the full package to Elena Degli Innocenti (the address is obscured on the page, so use the site’s contact link to retrieve it), or mail it to Rainforest Alliance, Kleinhans Fellowship, 298 Fifth Avenue, 7th Floor, New York, NY 10001, United States.",
+      "Send it before the 28 February 2027 deadline.",
+    ],
+    aboutOrg: [
+      "The Rainforest Alliance is a US 501(c)(3) nonprofit. It has long supported forest communities that run their own locally managed enterprises, offering training and technical help in sustainable forestry, value-added processing, business administration and market access.",
+    ],
+    process: [
+      "The research must address problems defined by the community forest enterprises themselves and be planned, carried out and shared in a participatory way. At the end of the fellowship, the fellow attends a workshop with community members and regional Rainforest Alliance staff to share results.",
+      "Fellows must also submit a final report summarising results and lessons for a general audience, and publish their findings in a peer-reviewed journal.",
+    ],
+    tips: [
+      "Pick one of the four listed research topics and frame your proposal around it; the call is not open to other themes.",
+      "Keep the proposal within the seven-page limit and include all four parts: abstract, literature review, detailed methodology and practical applications.",
+      "Show that your question comes from a problem community forest enterprises have defined, and that the work will be done with them in a participatory way.",
+      "Plan for the budget carefully: tuition, academic fees and unnecessary vehicles or equipment are not covered.",
+      "Budget time for the publication duty: the fellow must publish in a peer-reviewed journal and give a workshop and a final report.",
+    ],
+  },
+"heinrich-boll-foundation-scholarships": {
+    about: [
+      "The Heinrich Böll Foundation’s Scholarship Department (Studienwerk) runs the “Tailwind for Talents” programme for international students who want to study in Germany. It states its aim as fostering equal opportunities and equitable access to education, and it is funded by the Federal Ministry of Education and Research (BMBF) and the Federal Foreign Office (AA).",
+      "Master’s applicants must be international students who completed their first degree abroad and are applying before starting a master’s programme in Germany. PhD applicants must have completed their graduate degree abroad and be applying for a PhD programme in Germany. Priority goes to applicants from DAC countries who have not yet moved to Germany when they apply.",
+      "The spring 2027 round runs from 15 January 2027 until 1 March 2027. The autumn round opens on 15 July 2027 and closes on 1 September 2027.",
+    ],
+    howToApply: [
+      "Read the information sheet and checklist for your level (one for master’s students, one for PhD candidates), both available as PDFs on the scholarships page.",
+      "Check the foundation’s FAQ page on the application process before you start.",
+      "Apply through the foundation’s online application portal, which opens on 15 January 2027 and closes on 1 March 2027 for the spring round.",
+      "If you have questions, contact the Scholarship Department at studienwerk@boell.de or +49 (0) 30 285 34-400 (telephone hours Monday, Tuesday, Thursday and Friday, 10:00 a.m. to 1:00 p.m.).",
+    ],
+    aboutOrg: [
+      "The Heinrich Böll Foundation is part of a network of state-level foundations and international offices. Its Scholarship Department, based at Schumannstraße 8, 10117 Berlin, runs the scholarship programme for students and doctoral candidates.",
+    ],
+    process: [
+      "Applications go through the online portal during the open window, and the foundation publishes checklists for master’s and PhD applicants that list what must be submitted. The application-process FAQ and the checklists give the remaining stages and dates.",
+    ],
+    tips: [
+      "Use the right checklist: there are separate information sheets for master’s students and for PhD candidates.",
+      "Note the round windows: spring is 15 January to 1 March 2027, and autumn is 15 July to 1 September 2027.",
+      "Applicants from DAC countries who have not yet moved to Germany get priority, so state your situation clearly.",
+      "Your first degree (master’s route) or graduate degree (PhD route) must have been completed abroad.",
+    ],
+  },
+"university-of-guelph-vaccarino-president-s-scholarship": {
+    about: [
+      "The Dr. Franco J. Vaccarino President’s Scholarship is the University of Guelph’s most prestigious undergraduate entrance award for international students. It honours the University’s eighth president, Dr. Franco Vaccarino, for his impact on the University.",
+      "Two scholarships of $42,500 each will be awarded to top international students entering in Fall 2027. Benefits also include a summer research assistantship, mentorship from one of the University’s leading professors and guaranteed first-choice residence preference for first year.",
+      "The student application is due on 8 March 2027 at 4:00 p.m. (EST), and reference letters are due on 15 March 2027 at 4:00 p.m. (EDT).",
+    ],
+    howToApply: [
+      "Submit your application for admission to the University of Guelph first, so that you have a valid U of G student ID number.",
+      "Complete the Vaccarino scholarship online form linked from the official page by 8 March 2027, 4:00 p.m. (EST).",
+      "Make sure your referees submit their reference letters by 15 March 2027, 4:00 p.m. (EDT).",
+      "If you receive the award, make your residence deposit by the residence deposit deadline to keep the first-choice residence preference.",
+      "If you are not eligible, the page points you to the President’s Scholarship or the Lincoln Alexander Chancellor’s Scholarship.",
+    ],
+    aboutOrg: [
+      "The scholarship is administered through the University of Guelph’s Office of Registrarial Services, with student support from the Lincoln Alexander Student Service Centre.",
+    ],
+    process: [
+      "Applicants complete the online form by the student deadline, and their references are submitted separately by the later reference deadline. Two scholarships are awarded for Fall 2027 entry. The official page does not describe further stages.",
+    ],
+    selection: [
+      "Applicants are judged on an outstanding academic record, significant contributions to their school and community, innovative approaches to implementing change or improvements, and the greatest potential to be future leaders. An admission average equivalent to at least 90.0% on the Canadian curriculum is required.",
+    ],
+    tips: [
+      "You must be an international (visa) student; Canadian citizens and permanent residents are not eligible, wherever they live.",
+      "You must be entering the first semester of an undergraduate degree and must not have previously attended a post-secondary institution.",
+      "Show leadership with concrete examples of change you have driven at school or in your community, since innovative approaches to change are a named criterion.",
+      "The two deadlines differ by a week: your form is due 8 March and your references 15 March 2027, so brief your referees early.",
+    ],
+  },
+}
+
+for (const [slug, extra] of Object.entries(backfill2026Dec12w)) {
+  autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
+}
