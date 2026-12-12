@@ -21692,3 +21692,1286 @@ const backfill2026Dec12e = {
 for (const [slug, extra] of Object.entries(backfill2026Dec12e)) {
   autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
 }
+
+// Checked 2026-12-12 against each call’s official page.
+const backfill2026Dec12f = {
+"if-design-student-award-2027": {
+  documents: [
+    "A presentation poster for your design concept (no prototype is needed)",
+    "All entry text written in English (Chinese characters are not accepted)",
+    "Optional link to a video that explains your concept",
+    "Proof that you are currently enrolled, or finished your studies no more than two years ago",
+  ],
+  about: [
+    "The iF Design Student Award is run by iF Design, the organisation behind the well-known iF DESIGN AWARD. It is the student version of that competition, open to design students and recent graduates from anywhere in the world. Student concepts cannot enter the professional iF DESIGN AWARD, so this is the place to show yours.",
+    "You can enter if you are studying now or finished no more than two years ago. Registration is free, and you do not need to build a prototype. A clear presentation poster, with an optional video link, is enough. You may submit several different concepts, but the same concept cannot go into more than one category.",
+    "Entries close on 3 February 2027 at 23:59 CET, and you can edit your entry until then. The online jury meets from 10 to 19 March 2027, the final jury meets in Berlin on 23 April 2027, and the awards ceremony takes place in New York City in June 2027.",
+  ],
+  howToApply: [
+    "Check that you qualify: you must be enrolled at a university now, or have finished your studies no more than two years ago.",
+    "Prepare your concept as a presentation poster. You do not need a prototype. Write all text in English.",
+    "Choose the one category that fits each concept. The same concept cannot be entered in more than one category.",
+    "Register and upload your poster, and add a video link if you want to, through the iF Design online entry system. Registration is free of charge.",
+    "Submit before 3 February 2027, 23:59 CET. You can edit your entry data until then.",
+    "Wait for the jury. The online jury runs 10 to 19 March 2027, the final jury meets in Berlin on 23 April 2027, and winners are celebrated in New York City in June 2027.",
+  ],
+  aboutOrg: [
+    "iF Design is an international design organisation that runs the iF DESIGN AWARD, one of the best-known design competitions in the world. The iF DESIGN STUDENT AWARD is its competition for students and recent graduates.",
+  ],
+  process: [
+    "Entries close on 3 February 2027 at 23:59 CET. The online jury takes place from 10 to 19 March 2027, the final jury meets in Berlin on 23 April 2027, and the awards ceremony is in New York City in June 2027.",
+  ],
+  tips: [
+    "Make your poster explain the idea on its own, because a poster is all you have to submit.",
+    "Write every word in English, including titles and labels. Chinese characters are not accepted.",
+    "Pick your category carefully, since one concept cannot be entered in two categories.",
+    "You can enter several different concepts, so send your strongest separate ideas.",
+    "Use the editing option until the deadline to fix mistakes before the jury sees your entry.",
+  ],
+},
+
+"american-university-human-rights-essay-award-2027": {
+  documents: [
+    "Your essay as a Word file, anonymous, with no name or identifying information, and no more than 35 pages including footnotes",
+    "Your CV as a separate file, no more than three pages",
+    "Proof of a law degree (J.D., LL.B. or equivalent) and your interest or experience in international human rights law",
+  ],
+  about: [
+    "The Human Rights Essay Award is run by the Academy of Human Rights and International Law at American University’s Washington College of Law in Washington, DC. It rewards strong legal writing on human rights and brings the best authors into the Academy’s advanced studies programme.",
+    "It is for people who hold a law degree (J.D., LL.B. or equivalent) and have experience or interest in international human rights law. The 2027 topic is “Democracy, Human Rights and Participation”. Your essay must stay directly on this theme or it will be disqualified. You may write in English or Spanish.",
+    "Two awards are given, one for the best English article and one for the best Spanish article. Each is a full tuition scholarship to the Program of Advanced Studies on Human Rights and Humanitarian Law. Travel, housing and daily allowances are not included. The deadline is 3 February 2027 and winners are announced on 1 April 2027.",
+  ],
+  howToApply: [
+    "Confirm you qualify: you need a law degree and experience or interest in international human rights law. Past winners cannot apply.",
+    "Write one unpublished essay, on your own, on the 2027 topic “Democracy, Human Rights and Participation”, in English or Spanish. Joint essays are not accepted.",
+    "Format it in Times New Roman 12 point, double-spaced, with 10 point single-spaced footnotes, 1-inch margins, letter-size paper, and Bluebook or Indigo Book citations. Keep it to 35 pages including footnotes, and remove your name and any identifying details.",
+    "Save the essay as a Word file and your CV (three pages at most) as a separate file. Do not add a bibliography or other extra materials, because they are discarded.",
+    "Upload both files through the online submission form before 3 February 2027. Emailed entries are not accepted.",
+    "After submitting, send a short email with no attachment to humanrightsessay@wcl.american.edu to tell the Academy. If you get no confirmation within five business days, contact them.",
+    "Wait for results. A pre-selection committee picks three essays per language, a Honor Jury chooses the winners, and winners are announced on 1 April 2027.",
+  ],
+  aboutOrg: [
+    "The Academy of Human Rights and International Law is part of American University’s Washington College of Law in Washington, DC. It treats international human rights law as including international humanitarian law and international criminal law.",
+    "Essay award participants may also serve as judges in the 32nd Inter-American Human Rights Moot Court Competition, held from 16 to 21 May 2027.",
+  ],
+  process: [
+    "Essays are due on 3 February 2027. A pre-selection committee chooses three essays per language, and these go through a plagiarism review. The Honor Jury then picks the winners, and its decision is final. Winners are announced on 1 April 2027.",
+  ],
+  selection: [
+    "The essay must be an academic legal article with extensive research, legal analysis, substantial footnotes and proper citations. Missing footnotes or citations lead to disqualification.",
+    "The essay must fall within the 2027 topic, or it is disqualified. Essays over 35 pages are also disqualified.",
+    "A pre-selection committee picks three essays per language, and the Honor Jury selects the winners.",
+  ],
+  tips: [
+    "Keep your argument tied to “Democracy, Human Rights and Participation”. Essays that drift from the theme are disqualified.",
+    "Count your pages, footnotes included. More than 35 pages means automatic disqualification.",
+    "Remove your name and any identifying details from the essay file. Your CV goes in a separate file.",
+    "Follow the formatting rules exactly. Essays that do not are reformatted and lose 5 points.",
+    "Do not forget the follow-up email after you submit, and chase the Academy if you hear nothing in five business days.",
+  ],
+},
+
+"dalian-university-of-technology-phd-scholarships-2027-chinese-government-liaoning-presidential": {
+  documents: [
+    "DUT online application form, completed at iso.dlut.edu.cn",
+    "Notarized master’s diploma and academic transcripts",
+    "Study plan of at least 1,000 words, signed by your DUT supervisor",
+    "Two recommendation letters from professors or associate professors",
+    "Foreigner Physical Examination Form and a blood test report (HIV, syphilis, HBsAg, HCV)",
+    "Passport photo page and blank pages, valid beyond September 2027",
+    "No-criminal-record certificate valid for six months, or the signed undertaking if you cannot get it yet",
+    "Language certificate: new HSK Level 4 (at least 180) for science, engineering, economics and management, or HSK Level 5 (at least 180) for humanities and foreign languages, valid for two years",
+    "Notarized Chinese or English translations of any documents in other languages",
+    "Application fee: CNY 400 for Chinese Government or Liaoning applicants, CNY 800 for Presidential Scholarship applicants",
+  ],
+  about: [
+    "Dalian University of Technology (DUT) in northeast China accepts international PhD students for 2027 with three scholarship routes: the Chinese Government Scholarship, the Liaoning Provincial Government Scholarship and the DUT International Students Presidential Scholarship. Applications are handled by the School of International Education.",
+    "The programme is for non-Chinese citizens under 40 who are in good health and hold a master’s degree. You also need to meet the language requirement for your major. The Chinese-taught PhD requires an HSK certificate, and tuition for self-funded students is CNY 31,000 per year, so a scholarship matters.",
+    "The scholarship application window runs from 1 November 2026 to 15 February 2027 at 20:00 Beijing time. Applying early gives you time to collect notarized documents and a supervisor-signed study plan. Enrolment is in early September 2027, subject to your admission letter.",
+  ],
+  howToApply: [
+    "Check you qualify: non-Chinese citizen, under 40, in good health, with a master’s degree and the HSK level your major needs.",
+    "Get your study plan (at least 1,000 words) signed by your DUT supervisor. Ask two professors or associate professors for recommendation letters.",
+    "Gather your notarized diploma and transcripts, medical forms, passport pages, criminal-record certificate (or the signed undertaking) and language certificate.",
+    "Apply online at iso.dlut.edu.cn, choose the scholarship project, and upload scanned copies of all documents. Check that you receive an application number.",
+    "Pay the application fee: CNY 400 for Chinese Government or Liaoning scholarship applicants, or CNY 800 for the Presidential Scholarship.",
+    "Submit before 15 February 2027, 20:00 Beijing time. DUT reviews your application, and admitted students receive an Admission Notice and the JW202 entry form.",
+  ],
+  aboutOrg: [
+    "Dalian University of Technology is a university in Dalian, in Liaoning province, China. International applications are handled by its School of International Education and its International Student Service platform.",
+  ],
+  process: [
+    "The scholarship application window is 1 November 2026 to 15 February 2027, 20:00 Beijing time. After review, admitted students receive an Admission Notice and the Application for Entry Form (JW202). Enrolment and registration take place in early September 2027.",
+  ],
+  tips: [
+    "Start the notarization and supervisor contact early, since the study plan must be signed by a DUT supervisor.",
+    "Check your HSK level and score against your major. You need at least 180 at the right level, and the certificate must be under two years old.",
+    "Make sure your passport is valid beyond September 2027.",
+    "If you cannot get a criminal-record certificate in time, use the signed undertaking from the application pack.",
+    "Confirm you got an application number after submitting, so you know the upload worked.",
+  ],
+},
+
+"chinese-government-scholarship-csc-type-b-at-shanghai-jiao-tong-university-2027": {
+  about: [
+    "Shanghai Jiao Tong University (SJTU) offers Chinese Government Scholarship Type B places for international master’s and doctoral students starting in September 2027. Type B is handled directly through the university, not through a Chinese embassy or consulate, which is the Type A route.",
+    "It is for international graduate applicants who meet SJTU’s admission rules and do not already hold other scholarship funding. Doctoral applicants must be 40 or younger and master’s applicants 35 or younger. Applicants who are not nominated for the CSC are automatically considered for the Shanghai Government Scholarship and SJTU scholarships.",
+    "Applications open on 5 November 2026. The first-round deadline is 15 December 2026 and the final deadline is 15 February 2027, Beijing time. You apply in the SJTU online system and also enter SJTU’s agency number in the Chinese Government Scholarship information system.",
+  ],
+  howToApply: [
+    "Check you qualify: you must meet SJTU’s graduate admission rules, hold no other scholarship funding, and be 40 or younger for a PhD or 35 or younger for a master’s.",
+    "Prepare scanned colour copies of your documents, in Chinese or English with notarized translations for other languages: degree certificates and verification reports, transcripts, language proof, passport page, photo and two recommendation letters.",
+    "PhD applicants also prepare a personal statement and research plan. Some schools require a Letter of Intent for Supervision.",
+    "Apply at apply.sjtu.edu.cn from 5 November 2026 and choose the option to apply for scholarships through the University.",
+    "Also enter SJTU’s Agency Number, 10248, in the Chinese Government Scholarship Information System.",
+    "Submit by 15 December 2026 for the first round or 15 February 2027 for the final deadline (Beijing time). Results appear in the application system, and no separate notice is sent.",
+  ],
+  aboutOrg: [
+    "Shanghai Jiao Tong University is a university in Shanghai, China. Its Graduate School’s International Affairs Office handles international graduate admissions (gs.admission@sjtu.edu.cn).",
+  ],
+  process: [
+    "Applications open on 5 November 2026, with a first-round deadline of 15 December 2026 and a final deadline of 15 February 2027 (Beijing time). After the deadline the university reviews applications and sets award levels. Results appear in the application system. Enrolment is in September 2027.",
+  ],
+  selection: [
+    "The university reviews applications after the deadline and sets award levels under the applicable regulations.",
+    "Applicants not nominated for the CSC are automatically considered for the Shanghai Government Scholarship and SJTU Scholarships.",
+  ],
+  tips: [
+    "Use the first-round deadline of 15 December 2026 if you can, rather than waiting for the final one.",
+    "Do not forget the second step: enter Agency Number 10248 in the Chinese Government Scholarship Information System.",
+    "Colour-scan original documents, and notarize translations for anything not in Chinese or English.",
+    "PhD applicants should check whether their school needs a Letter of Intent for Supervision.",
+    "Check the application system for your result, because no separate written notice is sent.",
+  ],
+},
+
+"chinese-government-scholarship-high-level-postgraduate-program-csc-type-b-at-dalian-university-of-technology-2027": {
+  about: [
+    "Dalian University of Technology (DUT) offers the Chinese Government Scholarship High Level Postgraduate Program, along with a Silk-Road Program, for 2027. It is a fully funded route for international students who want to study a master’s or PhD at DUT in China, with enrolment in September 2027.",
+    "It is for non-Chinese citizens in good health who meet the language requirement for their programme. Master’s applicants need a bachelor’s degree and be under 35. PhD applicants need a master’s degree and be under 40. Master’s funding lasts 3 years and PhD funding 4 years.",
+    "Benefits include a tuition exemption, free on-campus accommodation, comprehensive medical insurance and a monthly allowance of CNY 3,000 for master’s or CNY 3,500 for PhD students. Applications run from 1 November 2026 to 15 February 2027, and admission notices arrive around July and August 2027.",
+  ],
+  howToApply: [
+    "Complete the online CSC application at campuschina.org, using DUT’s agency number, 10141.",
+    "Apply to DUT at iso.dlut.edu.cn and select the “Scholarship” project. Upload signed CSC and DUT forms, notarized diplomas, sealed transcripts, a study plan of at least 1,000 words signed by DUT supervisors, and two professor recommendation letters.",
+    "Add the medical documents (Foreigner Physical Examination Form and blood test report), passport pages, photo, language certificates and a no-criminal-record certificate valid for six months. You may sign the No Criminal Record Commitment if you cannot get it yet.",
+    "Check that you received a DUT application number. If you apply for several scholarships, upload all forms in the Scholarship Application Form section.",
+    "Make sure DUT can verify your information in both systems, or your application will be cancelled. Submit by 15 February 2027.",
+    "Wait for your admission notice around July to August 2027, then prepare to enrol in September 2027.",
+  ],
+  aboutOrg: [
+    "Dalian University of Technology is a university in Dalian, China. Its School of International Education handles international scholarship applications (dutsice@dlut.edu.cn, +86-411-84706048).",
+  ],
+  process: [
+    "The application window is 1 November 2026 to 15 February 2027. Admission notices are issued around July to August 2027, and enrolment is in September 2027.",
+  ],
+  selection: [
+    "Where you lack a language certificate, your supervisor or department may assess your level through an interview or a written test.",
+  ],
+  tips: [
+    "Complete both applications, CSC at campuschina.org and DUT at iso.dlut.edu.cn. DUT cancels applications it cannot verify in either system.",
+    "Get your study plan signed by DUT supervisors early, since it must be at least 1,000 words.",
+    "The medical form and criminal-record certificate are valid for only 6 months, so time them to your submission.",
+    "Check your language level: Chinese-taught programmes need HSK 4 or 5 with at least 180, and English-taught ones need TOEFL 80, IELTS 5.5 or Duolingo 100.",
+    "You cannot change institutions after you arrive, so choose your major and university carefully.",
+  ],
+},
+
+// SKIPPED:
+// NEEDS_CHECKING: dalian-university-of-technology-phd-scholarships-2027-chinese-government-liaoning-presidential - iso.dlut.edu.cn returned 503; details taken from sie.dlut.edu.cn 2027 PhD page (scholarship window 1 Nov 2026 - 15 Feb 2027 matches). No 2027 Liaoning/Presidential-specific benefit notice found, so benefits not described.
+// NEEDS_CHECKING: if-design-student-award-2027 - ifdesign.com pages returned 403 to fetch; facts come from official-domain search summaries (deadline 3 Feb 2027 23:59 CET matches). Verify category list and entry steps.
+
+"emsse-erasmus-mundus-joint-master-2027-29-european-master-in-sustainable-systems-engineering": {
+  about: [
+    "EMSSE is a two-year Erasmus Mundus Joint Master’s degree in sustainable systems engineering. It is run by a consortium of five partners: the University of Technology of Compiègne (France), the University of Genoa (Italy), the Polytechnic University of Catalonia in Barcelona (Spain), the Polytechnic University of Tirana (Albania) and the Italian Systems Engineering Association, which is linked to INCOSE.",
+    "The scholarship is the main prize. An Erasmus Mundus scholarship pays €1,400 a month in both academic years and covers tuition, full health insurance and other mandatory course costs. A limited number of EMSSE mobility scholarships pay €850 a month during semesters 1 to 3. You can hold only one of these awards, and former Erasmus Mundus Joint Master scholarship holders cannot apply.",
+    "You apply online at application.emsse.eu from 15 November 2026 until 15 February 2027, 23:59 Paris time. You need a bachelor’s-level degree worth at least 180 ECTS in a related field, plus proof of English. Top-ranked applicants are interviewed by video on 18 to 20 March 2027, and results come at the end of March.",
+  ],
+  howToApply: [
+    "Check that your degree is at least 180 ECTS in a related field, such as computer, electronic, control, management or biomedical engineering or computer science. Industrial, mechanical, electrical, chemical and civil engineering and applied mathematics are considered after a preliminary evaluation.",
+    "Create your application at application.emsse.eu between 15 November 2026 and 15 February 2027 (23:59 Paris time) and fill in the online form.",
+    "Upload your CV, diploma, official transcripts, English translations of any non-English documents and a copy of your passport (or ID for EU citizens).",
+    "Upload a motivation letter of up to 500 words or a self-presentation video of up to 60 seconds. State your specialty and your mobility path in order of preference.",
+    "Add proof of English (TOEFL, IELTS Academic 6.5 or higher, or Cambridge B2 First at 173 or higher) by 10 June, or a sworn statement if you are a native speaker or studied entirely in English. If you are still finishing your degree, send a sworn statement that you will graduate by 31 July, with certificates due by 31 August.",
+    "If shortlisted, attend a video interview on 18 to 20 March 2027. Results are emailed at the end of March, and an appeal on process errors goes to appeal@emsse.eu within one week of notification.",
+  ],
+  aboutOrg: [
+    "EMSSE (European Master in Sustainable Systems Engineering) is delivered jointly by the University of Technology of Compiègne, the University of Genoa, the Polytechnic University of Catalonia, the Polytechnic University of Tirana and the Italian Systems Engineering Association (AISE), which is linked to INCOSE.",
+    "The programme is coordinated from Compiègne, and students move between the partner universities during the two years. Questions go to contact@emsse.eu.",
+  ],
+  process: [
+    "The application platform opens on 15 November 2026 and closes on 15 February 2027 at 23:59 Paris time. Interviews for shortlisted applicants take place on 18 to 20 March 2027, and selection results follow at the end of March 2027, with decisions expected by April.",
+  ],
+  selection: [
+    "Three evaluators each score your application out of 100 and the average is your mark. Bachelor academic performance counts for 35 points, relevance of your degree 15, English level 10, motivation letter 10, quality of the awarding institution 10, recommendation letters 10, other CV aspects 9 and gender 1.",
+    "Top-ranked applicants are invited to a video interview scored from 0 to 10, which is added to the earlier mark for a maximum of 110.",
+  ],
+  tips: [
+    "Choose your specialty and mobility path carefully in the motivation letter. You must list them in order of preference.",
+    "Academic results carry the most weight, so make sure your transcripts are complete and include courses finished in the current year.",
+    "Send a recommendation letter even though it is optional, because letters count for 10 points.",
+    "The GRE score thresholds are listed inconsistently on the admission page, so confirm them with contact@emsse.eu before relying on a GRE.",
+    "Look at the Campus France list of other scholarships early, since many of those deadlines come before or with the EMSSE deadline.",
+  ],
+},
+
+"gacd-12th-call-and-horizon-europe-ncds-in-children-and-young-people-2027": {
+  about: [
+    "The Global Alliance for Chronic Diseases (GACD) brings together major health research funders. Its 12th call funds implementation research on non-communicable diseases (NCDs) in children and young people aged 1 to 24, covering prevention, screening and management. It runs alongside a Horizon Europe call from the European Commission (HORIZON-HLTH-2027-01-DISEASE-10).",
+    "The call targets low- and middle-income countries, using World Bank definitions, and children and young people facing inequity in high-income countries. It does not fund standalone feasibility studies, clinical trials, efficacy or validation studies, or etiological, mechanistic or epidemiological work unless it is essential to an implementation study. Projects must fit the typical 3 to 5 year grant term.",
+    "Funds are not pooled, so you must meet the rules of at least one participating funder, and several have extra conditions for joint funding. The Horizon Europe route is a single-stage application that closes on 17 February 2027. The GACD joint route has two stages, with Stage 1 closing on 14 April 2027 and Stage 2 on 24 August 2027.",
+  ],
+  howToApply: [
+    "Decide your route. For the Horizon Europe call, apply directly through the European Commission portal; it opened on 29 October 2026 and closes on 17 February 2027.",
+    "For the GACD joint process, check that you meet the eligibility rules of at least one participating funder, and email funding@gacd.org early if you plan to seek co-funding from several agencies.",
+    "Submit a Stage 1 application through the GACD Airtable portal between 11 January and 14 April 2027. Eligible applications get expert peer review and feedback.",
+    "If invited in July 2027, submit a full Stage 2 application by 24 August 2027. It includes a project description (up to 4 A4 pages), a workplan diagram, annexes on study design and on statistics and data management, references, a budget justification with the GACD budget form, investigator CVs and letters of support.",
+    "Digital health projects must add a mERA checklist, and some funders need their own forms. Stage 2 decisions come between December 2027 and March 2028.",
+  ],
+  aboutOrg: [
+    "The Global Alliance for Chronic Diseases (GACD) is a group of research funding agencies that run joint calls on chronic diseases. The 12th call involves agencies such as NHMRC in Australia, CIHR in Canada, ICMR in India, SAMRC in South Africa and HSRI in Thailand, with the US NIH preparing a parallel call.",
+    "The European Commission runs the matching Horizon Europe call under Horizon Europe’s health cluster.",
+  ],
+  process: [
+    "The Horizon Europe call opened on 29 October 2026 and closes on 17 February 2027. On the GACD route, Stage 1 opens on 11 January 2027 and closes on 14 April 2027, invitations to Stage 2 go out in July 2027, Stage 2 closes on 24 August 2027, and decisions follow between December 2027 and March 2028.",
+  ],
+  selection: [
+    "Stage 1 applications are assessed by expert peer review. Stage 2 applications are re-assessed by the GACD Joint Peer Review Panel against the GACD evaluation and scoring criteria.",
+  ],
+  tips: [
+    "Contact funding@gacd.org early to confirm co-funding eligibility, because each agency has its own conditions.",
+    "Keep the project to implementation research that can finish within the 3 to 5 year grant term.",
+    "Note that India-based work must be funded only through ICMR, and CIHR will not fund just the Canadian part of a co-funded project.",
+    "Several guidance documents and forms were still marked as to be confirmed, so recheck the GACD page before you submit.",
+  ],
+},
+
+"chinese-government-scholarship-university-program-csc-type-b-at-xiamen-university-2027": {
+  eligibility: [
+    "Non-Chinese citizen with a valid regular passport, generally under 45 on 1 September 2027",
+    "In good mental and physical health",
+    "A graduating undergraduate or holder of a bachelor’s degree or higher",
+    "Chinese-taught programmes: HSK 5 (210 or higher) for humanities, economics, management, law and arts, or HSK 4 (210 or higher) for sciences, engineering, medicine and PE",
+    "English-taught programmes: TOEFL iBT 80 or higher, or IELTS Academic 6.0 or higher",
+    "A certificate that your previous university taught in Chinese or English can replace a language test",
+    "Foreign citizens of Chinese origin go through a citizenship review",
+  ],
+  documents: [
+    "Scan of the passport photo page (regular passport, valid until 31 October 2027)",
+    "Birth certificate and parents’ identity documents",
+    "Degree certificate and full transcripts, or a certificate of expected graduation (foreign degrees need notarisation)",
+    "Language proficiency certificate",
+    "Two recommendation letters from associate professors or professors, signed or stamped",
+    "Personal statement of at least 1,000 words, in Chinese or English to match your programme",
+    "CV",
+    "Physical examination record (valid for 6 months)",
+    "Financial guarantee statement",
+    "No-criminal-record report issued within 6 months",
+    "Portfolio, for art applicants",
+    "Optional stamped pre-acceptance letter from a supervisor, which gives admission priority",
+    "Optional supporting materials such as publications or awards",
+    "Notarised translations of any documents not in Chinese or English",
+  ],
+  benefits: [
+    "Chinese Government Scholarship awards for selected students (stipend amounts are set by the scholarship and are not listed in XMU’s guide)",
+    "An accommodation subsidy may be offered if you give up free on-campus housing",
+  ],
+  about: [
+    "Xiamen University (XMU) accepts international master’s and doctoral applicants for the Chinese Government Scholarship through the University Program, known as CSC Type B. The scholarship is awarded through the China Scholarship Council, and Xiamen University’s agency code in the CSC system is 10384.",
+    "It is open to non-Chinese citizens who are graduating undergraduates or hold a bachelor’s degree or higher. You apply to a Chinese-taught programme (usually 3 years) or an English-taught programme (usually 2 years) and must show the matching language level. Art applicants add a portfolio, and a supervisor’s pre-acceptance letter gives admission priority.",
+    "Applications open on 1 December 2026, and the deadline for Chinese Government Scholarships is 20 February 2027, Beijing time. Late applications are not considered. Other XMU scholarships have later deadlines. Colleges review files and interview or test applicants, and results appear on the application system in June or July 2027.",
+  ],
+  howToApply: [
+    "Register and apply on the XMU Online Application System at application.xmu.edu.cn from 1 December 2026, choosing your programme and checking the language route.",
+    "Upload all documents in Chinese or English, with notarised translations where needed, and pay the non-refundable RMB 400 application fee. Information cannot be changed after you submit.",
+    "Also register on the Chinese Government Scholarship Information System (studyinchina.csc.edu.cn), using XMU’s agency code 10384.",
+    "Submit by 20 February 2027, Beijing time, for the Chinese Government Scholarship. Late applications are not considered.",
+    "Your college may hold a remote interview or written exam. Check the application system, your phone and email for updates, as results are posted in June or July 2027.",
+  ],
+  aboutOrg: [
+    "Xiamen University is a public university in Xiamen, Fujian Province, China. Its international admissions office handles the Chinese Government Scholarship, Fujian Provincial Government Scholarship and XMU scholarships for new students.",
+  ],
+  process: [
+    "The application system opens on 1 December 2026 and the Chinese Government Scholarship deadline is 20 February 2027, Beijing time. Selection runs through spring, and outcomes are posted on the application system in June or July 2027.",
+  ],
+  selection: [
+    "First the university checks your qualifications, including citizenship, degree, academic record, language level, research plan, recommendations and health. Then the relevant college reviews your documents and may hold a remote interview or written exam on academic ability and communication skills.",
+    "The final decision is based on these checks, the assessment results and your programme choice. Programmes generally need at least 5 students to run.",
+  ],
+  tips: [
+    "Check everything before you submit, because information cannot be changed afterwards.",
+    "Apply early: the Chinese Government Scholarship deadline of 20 February 2027 is earlier than for other XMU scholarships.",
+    "Get a supervisor’s stamped pre-acceptance letter if you can, since it gives admission priority.",
+    "Book your medical exam and police report with dates in mind. Both must be issued within 6 months.",
+    "Your passport must stay valid until 31 October 2027.",
+  ],
+},
+
+"chinese-government-scholarship-csc-type-b-at-harbin-institute-of-technology-2027": {
+  about: [
+    "Harbin Institute of Technology (HIT) offers the Chinese Government Scholarship Type B for international master’s and doctoral students. It is awarded through the China Scholarship Council, and HIT’s university code is 10213. The scholarship covers tuition, on-campus dormitory fees, medical insurance and a monthly living allowance.",
+    "You must be a non-Chinese citizen in good health. Master’s applicants need a bachelor’s diploma and must be under 35. Doctoral applicants need a master’s diploma and must be under 40. You cannot hold another scholarship, and you may submit only one application, since duplicates are cancelled. Programmes are taught in Chinese or English with the matching language requirement.",
+    "Applications open on 1 November 2026 and close on 20 February 2027. You apply in the CSC system and through the HIT portal, pay an online fee and upload your documents. Shortlisted applicants are invited to an interview by email. After arrival, HIT does not accept requests to change school, major, supervisor or study duration.",
+  ],
+  howToApply: [
+    "Complete the online application in the CSC system (studyinchina.csc.edu.cn), using HIT’s code 10213, and download your CSC Application Form.",
+    "Apply through the HIT portal at apply.hit.edu.cn between 1 November 2026 and 20 February 2027.",
+    "Upload your documents in Chinese or English (or with notarised translations). Hard copies are not accepted.",
+    "Pay the application fee online. Applications without a paid fee are not processed.",
+    "Submit only one scholarship application, because duplicates are cancelled.",
+    "If shortlisted, attend the interview. The schedule is sent by email to the address you registered with, and results are sent there too.",
+  ],
+  aboutOrg: [
+    "Harbin Institute of Technology is a university in Harbin, China, and its international admissions office runs the Chinese Government Scholarship Type B for master’s and doctoral students.",
+    "Questions go to StudyatHIT@hit.edu.cn or +86-451-86418461.",
+  ],
+  process: [
+    "The application opens on 1 November 2026 and closes on 20 February 2027. Shortlisted applicants are invited to an interview and notified by email. The standard duration is 3 years for a master’s, with some schools shorter, and about 4 years for a doctorate.",
+  ],
+  selection: [
+    "HIT shortlists applicants from the submitted files and assesses shortlisted applicants in an interview.",
+  ],
+  tips: [
+    "Check that your passport stays valid beyond September 2027.",
+    "Graduating students can submit an expected degree certificate and partial transcripts, but full documents are due when you are admitted.",
+    "Your study plan must be at least 1,500 words.",
+    "Make sure the application fee is paid, because applications without it are not processed.",
+    "Remember that no stipend is paid before you arrive at the university.",
+  ],
+},
+
+// SKIPPED:
+// NEEDS_CHECKING: rothblatt-space-settlement-in-our-lifetime-business-plan-competition-2027 - the official site (spacebizplan.nss.org and its details page) shows no deadline, eligibility or entry process. It says the NSS will soon announce the competition and invites visitors to request guidelines by form. Three winning teams present at ISDC 2027 (May 2027, Los Angeles) and travel and hotel costs for one representative per team are covered. The 15 Feb 2027 deadline could not be confirmed.
+
+"huazhong-university-of-science-and-technology-chinese-government-scholarship-2027-type-b": {
+  documents: [
+    "Highest degree certificate (current students: expected graduation or enrolment certificate)",
+    "Academic transcripts",
+    "Personal statement",
+    "Self-introduction video of 60 seconds or less, in Chinese or English",
+    "CV, including publications if any",
+    "Research proposal of more than 1,000 words, in Chinese or English",
+    "Writing sample, preferably related to your field",
+    "Language proficiency certificate (HSK for Chinese-taught programmes; TOEFL, IELTS or Duolingo for English-taught programmes, unless exempt)",
+    "Two recommendation letters from professors or associate professors",
+    "Acceptance letter from a prospective HUST supervisor (optional, but some schools require it)",
+    "After you pass academic review: passport, physical examination form, certificate of non-criminal record and the Application Form for Chinese Government Scholarship",
+  ],
+  about: [
+    "Huazhong University of Science and Technology (HUST) in Wuhan offers Chinese Government Scholarship Type B places through its International Student Office. Type B is the route where the university itself selects and enrols candidates, so you apply to HUST directly through its online system, not through the China Scholarship Council. The HUST agency number is 10487.",
+    "The Chinese University Program is for postgraduate applicants with an excellent academic record and strong academic potential. You need a bachelor’s degree and must be under 35 for a master’s, or hold a master’s and be under 40 for a doctorate. The scholarship is a full award covering tuition, accommodation, a stipend and medical insurance. HUST also runs a Silk Road Program for ten partner countries.",
+    "Master’s and doctoral applications open on 15 October 2026 and close on 25 February 2027, and the non-refundable application fee of 800 CNY must be paid by that date. Applications without payment are treated as incomplete. Schools review your file and send results by email, so use an address you check every day.",
+  ],
+  howToApply: [
+    "Log in to the HUST Online Application System (admission.hust.edu.cn) and click “Apply for Admission”.",
+    "Choose your programme, upload your academic documents (degree certificate, transcripts, personal statement, video, CV, research proposal, writing sample, language certificate and two recommendation letters) and submit.",
+    "Complete the online language test, then pay the 800 CNY application fee by 25 February 2027. Unpaid applications are not processed.",
+    "Wait for the school or department’s academic review. The result arrives by email.",
+    "If you pass, upload your non-academic documents: passport, physical examination form, certificate of non-criminal record and the Application Form for Chinese Government Scholarship.",
+    "Admitted students receive an Admission Notice and the JW Form (Confirmation Form for Study in China) for the visa.",
+  ],
+  aboutOrg: [
+    "Huazhong University of Science and Technology is a university in Wuhan, China. Its International Student Office, part of the School of International Education, handles international admissions and scholarship applications.",
+    "The office is at 1037 Luoyu Road, Hongshan District, Wuhan 430074. Admissions enquiries go to admission@hust.edu.cn.",
+  ],
+  process: [
+    "Master’s and doctoral applications run from 15 October 2026 to 25 February 2027, the same date by which the 800 CNY fee must be paid.",
+    "Your school or department reviews your academic file and emails the result. Applicants who pass upload their remaining documents and wait for the admission decision, then receive an Admission Notice and JW Form.",
+  ],
+  selection: [
+    "Your school or department carries out an academic review, and HUST then nominates scholarship candidates and decides on admission. The minimum requirements listed (age, degree, language and grade level) are entry thresholds, not the admission criteria.",
+  ],
+  tips: [
+    "Pay the 800 CNY fee before 25 February 2027, or your application will be treated as incomplete.",
+    "Do not submit to the China Scholarship Council for this route; apply directly through the HUST system.",
+    "Prepare the research proposal (over 1,000 words) and the 60-second video early. They take the longest.",
+    "Check your registered email often, because review results and admission documents are sent only by email.",
+    "Contact a possible supervisor in advance. Some schools require a supervisor acceptance letter.",
+  ],
+},
+
+"simons-dissertation-fellowship-in-mathematics-2027-us-38-400-over-two-years": {
+  about: [
+    "The Simons Dissertation Fellowship in Mathematics is run by the Simons Foundation’s Mathematics and Physical Sciences division. It supports excellent graduate students in the final years of their PhD and honours the late founder Jim Simons and his commitment to mathematics.",
+    "It is for full-time PhD students in a PhD-granting mathematics department at a US institution who are in the third year of a five-year programme and apply during that year. There are no citizenship requirements. Up to 40 applications are expected to be funded, and funding is judged on the applicant, the significance of earlier research and the promise of the research planned.",
+    "The award is US$38,400 over two years (US$19,200 a year, including 20% indirect costs), running from 1 September 2027 to 31 August 2029. Applications open on 1 November 2026 and close at noon Eastern time on 25 February 2027, with decisions by 10 July 2027.",
+  ],
+  aboutOrg: [
+    "The Simons Foundation supports basic research in mathematics and the physical sciences. Its Mathematics and Physical Sciences division runs this fellowship and reviews applications with its scientific staff.",
+  ],
+  process: [
+    "Applications open on 1 November 2026 and close at 12 p.m. (noon) Eastern time on 25 February 2027, submitted through the Simons Award Manager. Decisions are announced on 10 July 2027, and the award starts on 1 September 2027.",
+  ],
+  selection: [
+    "Simons Foundation scientific staff and an expert review committee assess the quality of the applicant, the significance of the applicant’s previous research and the promise of the research programme.",
+  ],
+  tips: [
+    "Invite your thesis advisor to upload their confidential reference letter in the Simons Award Manager well before the deadline. You cannot submit until it is uploaded.",
+    "Apply in your third year of a five-year programme; that is the only year the fellowship allows.",
+    "Submit before noon Eastern time on 25 February 2027, not at the end of the day.",
+    "Foundation employees, including Flatiron Institute employees, cannot apply as principal investigator.",
+    "Funding can be carried forward each year, and only a countersigned award letter is needed for reporting.",
+  ],
+},
+
+"chinese-government-scholarship-at-tsinghua-university-2027-type-a-and-type-b": {
+  about: [
+    "Tsinghua University’s Graduate Admissions Office handles the Chinese Government Scholarship (CGS) for international students. Type A covers programmes run by authorities other than Chinese universities, such as CGS-Bilateral, CGS-EU and CGS-AUN. Tsinghua does not handle those. Type B covers programmes run by Chinese universities, such as the High-Level Postgraduate Program, and goes through Tsinghua.",
+    "For Type B you must first be pre-admitted by Tsinghua and recommended by your school or department. You must be a non-Chinese citizen in good health, under 35 for a master’s or under 40 for a doctorate. Chinese-taught programmes need HSK Level 4. Tsinghua picks candidates of remarkable merit from the pre-admitted pool, so competition is high.",
+    "Full awards cover tuition, a dormitory or accommodation subsidy, a stipend and comprehensive medical insurance. Partial awards cover some of these. Type A applications usually open between late November and February, depending on the country. For Type B, Tsinghua strongly recommends applying for pre-admission by mid-December 2026.",
+  ],
+  howToApply: [
+    "Apply for pre-admission on the Tsinghua online portal (yzbm.tsinghua.edu.cn/intlLogin). Aim for mid-December 2026, and check your school’s own deadline because some Type B programmes close earlier.",
+    "When your school notifies you, complete, submit and download the CGS online application in the CSC system. Missing this step in time counts as withdrawing.",
+    "Submit the Chinese Government Scholarship Application online. No hard copies are needed, so prepare supporting documents early because some expire.",
+    "Wait for your school or department to recommend you. Without its recommendation your application is not processed.",
+    "Tsinghua nominates candidates to the China Scholarship Council, whose experts review eligibility and academic performance and draw up a short list.",
+    "For Type A, apply instead through the CSC website (campuschina.org) or your home-country Chinese embassy, and wait for the responsible authority to announce results.",
+  ],
+  aboutOrg: [
+    "Tsinghua University is in Beijing. Its Graduate Admissions Office for international students handles pre-admission and Chinese Government Scholarship nominations for Type B.",
+    "The office can be reached at grad@tsinghua.edu.cn or +86-10-62781380. School and department scholarship contacts are listed on the admissions site.",
+  ],
+  process: [
+    "Type B starts with pre-admission, with mid-December 2026 strongly recommended and individual school deadlines possibly earlier. Tsinghua then nominates recommended candidates to the China Scholarship Council, which reviews them and returns a short list.",
+    "Type A applications usually open between late November and February, depending on your country, and are decided by the responsible authorities, not Tsinghua.",
+  ],
+  selection: [
+    "Tsinghua usually selects candidates of remarkable merit from the pre-admitted applicants, and the CSC then reviews eligibility and academic performance. Holders are reviewed each year on academic performance, learning attitude, attendance, conduct, and rewards or penalties.",
+  ],
+  tips: [
+    "Choose one application channel. The number of Type B candidates Tsinghua can nominate is very limited.",
+    "Without pre-admission and a school recommendation, Tsinghua will not process your scholarship application.",
+    "Aim to finish your application by mid-December 2026, since some Type B programmes close earlier.",
+    "Chinese-taught programmes need HSK Level 4, so book the test early.",
+    "Check the programme’s specific requirements, such as majors and nationalities, with the school’s scholarship contact.",
+  ],
+},
+
+"emerald-erasmus-mundus-joint-master-in-georesources-engineering-2027-29": {
+  about: [
+    "EMerald is an Erasmus Mundus Joint Master in Georesources Engineering, coordinated by the University of Liège and supported by the European Union. It is an EIT-labelled programme taught fully in English, with four partner universities: Liège, Lorraine, Luleå University of Technology and TU Bergakademie Freiberg.",
+    "It is for students with a background in geology and applied sciences who want a two-year, 120 ECTS master’s with study, research, placement and thesis work. Students spend a semester at each partner, with the fourth semester at one of the four depending on thesis choice.",
+    "Round 1 is for Erasmus Mundus full scholarships. The scholarship totals EUR 33,600, paid as 24 monthly allowances of EUR 1,400 plus participation costs. Applications open on 3 November 2026 and close on 28 February 2027. All candidates are told the result on 16 April 2027.",
+  ],
+  howToApply: [
+    "Create an account on the EMerald admissions portal with an email address you check regularly, and use a PC to avoid errors.",
+    "Complete the application form and upload your ID or passport copy, an ID-format photo, a one-page English résumé, an English motivation letter written without AI tools, and diplomas with sworn English translations and transcripts.",
+    "Add an English proficiency certificate (TOEFL, IELTS, Duolingo or equivalent, B2 to C1), an English recommendation letter and a new motivation video. If you are not a student, add records of your achievements from the last five years.",
+    "Submit before 28 February 2027. Incomplete forms are no longer considered.",
+    "If you rank among the 40 highest-rated applicants, you are invited to an interview about your motivation and background, where you discuss a scientific paper sent a few days before.",
+    "The consortium notifies all candidates of its final decision on 16 April 2027.",
+  ],
+  aboutOrg: [
+    "The EMerald consortium is led by the University of Liège in Belgium, with the University of Lorraine, Luleå University of Technology and TU Bergakademie Freiberg. The programme is supported by the European Union and carries the EIT label.",
+    "Contact the coordinator at emerald@uliege.be.",
+  ],
+  process: [
+    "Round 1 (Erasmus Mundus full scholarships) opens on 3 November 2026 and closes on 28 February 2027. The 40 highest-rated applicants are interviewed, and all candidates hear the final decision on 16 April 2027.",
+    "Round 2 is for self-funded students. The best-rated applicants are contacted for an interview on Teams, in May for non-EU students and in July for EU students.",
+  ],
+  selection: [
+    "Applications are rated and compared to rank candidates for scholarship places. The 40 highest-rated applicants are invited to an interview that covers motivation and background and a discussion of a scientific paper.",
+  ],
+  tips: [
+    "Write the motivation letter yourself. The call requires it to be written without AI tools.",
+    "Have diplomas translated by a sworn translator early, since sworn English translations are required.",
+    "Plan for the motivation video, which must be new and recorded for this application.",
+    "If you reach the interview, read the scientific paper closely when it arrives a few days before.",
+    "Check the fees and scholarships page for tuition if you are applying as self-funded in Round 2.",
+  ],
+},
+
+// SKIPPED: tianjin-foreign-studies-university-chinese-government-scholarship-2027-28-type-b - official link is only a portal login page; no call details found on tfsu domains
+// NEEDS_CHECKING: (none)
+
+"ucd-global-excellence-scholarships-2027-28-africa-middle-east-and-pakistan-round": {
+  documents: [
+    "An offer, or conditional offer, for an eligible UCD undergraduate or taught graduate programme",
+    "The scholarship application form, completed online through your UCD application account",
+    "The general application questions, answered before the deadline",
+    "The documents your chosen programme asks for in its own application (for example a personal statement), as listed in the Applicant Information section of your application",
+  ],
+  about: [
+    "University College Dublin (UCD) runs the Global Excellence Scholarships to attract strong international students. They are open to self-funding students who pay non-EU tuition fees, and they come as 100% and 50% tuition fee scholarships. This round is for applicants from Africa, the Middle East and Pakistan.",
+    "You must already hold an offer, or a conditional offer, for an eligible UCD programme before you can apply for the scholarship. If you have no offer yet, submit your programme application by 5 February 2027 so there is time to receive one. If you hold offers for more than one programme, you must name the single programme you want considered.",
+    "The deadline for this round is 28 February 2027, and results are shared about seven weeks after the regional deadline through SISWeb. Awards are based on academic merit, equality, diversity and inclusivity, your potential to be a UCD Ambassador, and your motivation for studying at UCD.",
+  ],
+  howToApply: [
+    "Apply for your UCD programme first and make sure you hold an offer or conditional offer. If you have none yet, submit the programme application by 5 February 2027.",
+    "Log in to your UCD application account with your UCD Connect details and go to Applications, then Scholarship Applications.",
+    "Select the Global Excellence Scholarship. The link only appears if the call is open, you meet the regional criteria and your offer status qualifies.",
+    "Answer the general questions. If you have offers for several programmes, say which one you want considered, as only one can be.",
+    "Submit before 11:59pm Irish time on 28 February 2027.",
+    "Watch SISWeb for your result, which is shared about seven weeks after the regional deadline.",
+  ],
+  aboutOrg: [
+    "University College Dublin (UCD) is a university in Ireland. Its UCD Global office handles international recruitment and the Global Excellence Scholarships for students from outside the EU.",
+  ],
+  process: [
+    "Applicants from Africa, the Middle East and Pakistan apply by 28 February 2027, and programme applicants without an offer should apply to their programme by 5 February 2027. Results are shared about seven weeks after the regional deadline through SISWeb.",
+  ],
+  selection: [
+    "Awards are based on academic merit.",
+    "Equality, diversity and inclusivity factors are considered.",
+    "Your potential to be a UCD Ambassador counts.",
+    "Your motivation for studying at UCD is assessed.",
+  ],
+  tips: [
+    "Get your programme application in by 5 February 2027 if you have no offer yet, because the scholarship form only opens once you hold one.",
+    "Choose carefully if you hold several offers: only one programme can be considered.",
+    "The scholarship is only for self-funding students who pay non-EU fees, so check your fee status first.",
+    "Check the current terms and conditions and application instructions on the UCD page before you start.",
+    "Explain clearly why you want to study at UCD, as motivation is one of the assessed factors.",
+  ],
+},
+
+"chinese-government-scholarship-youth-of-excellence-scheme-of-china-at-zhejiang-university-2027": {
+  about: [
+    "Zhejiang University runs the Youth of Excellence Scheme of China (YES China) scholarship for professionals who want a master’s degree taught in English. The scholarship is full: tuition waiver, free on-campus accommodation, a stipend and comprehensive medical insurance. Final awards are decided by the China Scholarship Council.",
+    "It is not an ordinary student scholarship. You must be under 45 with a bachelor’s degree or higher and at least three years of work experience. You must also belong to a target group, such as senior government officials, senior managers, university administrative staff, or people with experience at international organisations.",
+    "Three programmes are on offer for 2027: Energy and Power Engineering (two years), China Studies (one year) and Chinese Economy (two years). The two-year courses use a “1+1” mode, with the first year at Zhejiang University and the second year of thesis work in your home country. The application deadline is 28 February 2027.",
+  ],
+  howToApply: [
+    "Submit your application in Zhejiang University’s online application system by 28 February 2027 (Beijing time). CSC Type A applicants do not pay the application fee.",
+    "Download the ZJU Application Form and email it to admissionmaster@zju.edu.cn, using the subject line given in the application guide.",
+    "Send the supplementary documents: a physical examination form completed by a physician (valid for six months), a non-criminal record certificate (usually issued within six months before applying) and an employment or work experience certificate.",
+    "Watch your email for the pre-admission notice if you are successful.",
+    "Complete the CSC online application (Type A, agency number 1563) by 29 March 2027.",
+    "Check the online system for the result, expected in early July 2027.",
+  ],
+  aboutOrg: [
+    "Zhejiang University is a Chinese university whose international admissions office handles this programme. Questions go to admissionmaster@zju.edu.cn or +86 571 87951537.",
+    "The scholarship is a Chinese Government Scholarship, and the China Scholarship Council (CSC) reviews applications and makes the final award decision.",
+  ],
+  process: [
+    "Apply to Zhejiang University by 28 February 2027, then complete the CSC online application by 29 March 2027. Successful applicants get a pre-admission notice by email, and results are expected in early July 2027 through the online system.",
+  ],
+  selection: [
+    "Selection is competitive and considers research ability, academic performance, language proficiency and video interview performance.",
+    "The China Scholarship Council reviews applications and makes the final award decision.",
+  ],
+  tips: [
+    "Check that you belong to one of the target groups, such as senior officials, senior managers, university administrative staff or international organisation staff, before you apply.",
+    "Two deadlines matter: 28 February 2027 for the university application and 29 March 2027 for the CSC application.",
+    "Use CSC Type A and agency number 1563 so you do not pay the application fee.",
+    "Get the medical form and non-criminal record certificate done early, as both must be recent (within six months).",
+    "Materials must be in Chinese or English, and other languages need notarized translations.",
+  ],
+},
+
+"chinese-government-scholarship-high-level-postgraduate-program-csc-type-b-at-china-university-of-geosciences-wuhan-2027": {
+  about: [
+    "China University of Geosciences (Wuhan), known as CUG, offers full Chinese Government Scholarships for master’s and PhD study under the High-Level Postgraduate Program. The scholarship comes from China’s Ministry of Education and is applied for as CSC Type B.",
+    "It is open to non-Chinese citizens with a strong record: a GPA above 3.5 out of 4.0 (about 85% or higher). Master’s applicants must be under 35 with a bachelor’s degree, and PhD applicants under 40 with a master’s degree. All PhD programmes can be taught in English, and there is a choice of English-taught master’s programmes.",
+    "The package covers full tuition, on-campus accommodation, a monthly stipend of 3,000 RMB for master’s or 3,500 RMB for PhD students, and an insurance subsidy of 800 RMB a year. There is no separate CUG application and no application fee. The application window runs to 28 February 2027.",
+  ],
+  howToApply: [
+    "Register and log in at the CSC portal (campuschina.org).",
+    "Select “Type B” and enter CUG’s agency code, 10491.",
+    "Complete the online form and upload all documents, including the CUG Supervisor’s Recommendation Form signed by your intended supervisor.",
+    "Submit before 28 February 2027. There is no separate CUG application and no application fee.",
+  ],
+  aboutOrg: [
+    "China University of Geosciences (Wuhan) is a Chinese university whose international office runs this programme. Its English-taught master’s options include Geology, Environmental Science and Engineering, Computer Science and Technology and Business Administration, and all PhD programmes can be taught in English.",
+  ],
+  process: [
+    "The application window runs from 16 October 2026 to 28 February 2027, through the CSC portal only.",
+  ],
+  tips: [
+    "Line up your supervisor early: the CUG Supervisor’s Recommendation Form must be signed by your intended supervisor, and PhD study plans also need a supervisor’s signature.",
+    "The physical examination form and non-criminal record report must be issued within the last 6 months.",
+    "Your study plan must be at least 1,000 words, in Chinese or English.",
+    "Documents not in Chinese or English need notarized translations.",
+    "Use agency code 10491 and Type B, and note there is no fee and no separate CUG form.",
+  ],
+},
+
+"chinese-government-scholarship-high-level-postgraduate-program-csc-type-b-at-china-agricultural-university-2027": {
+  about: [
+    "China Agricultural University (CAU) in Beijing offers Chinese Government Scholarships for master’s and doctoral study under the High Level Postgraduate Program, applied for as CSC Type B. The scholarship covers tuition, on-campus double-room accommodation, a living allowance and insurance. International travel costs are not covered.",
+    "You must be a non-Chinese citizen in good health with no criminal record. Master’s applicants need a bachelor’s degree and must be under 35, and doctoral applicants need a master’s degree and must be under 40. Transcripts must show no failed courses and a GPA above 3.0. English-taught programmes need TOEFL iBT 90 or IELTS 6.5, and Chinese-taught programmes need HSK Level 5.",
+    "Master’s study lasts 2 or 3 years and doctoral study 3 or 4 years. The application period runs from 1 November 2026 to 28 February 2027. You apply twice: once in CAU’s own system and once on the CSC portal.",
+  ],
+  howToApply: [
+    "Register on the CAU application system (apply.cau.edu.cn), submit your materials and pay the non-refundable RMB 400 fee.",
+    "Apply on the CSC system (campuschina.org), choosing Type B and agency number 10019.",
+    "Upload a signed scan of the Application Form for Chinese Government Scholarship to the CAU system.",
+    "Complete both applications by 28 February 2027.",
+    "Take the college’s online interview or exam after document review.",
+    "If successful, you receive a pre-admission notice by email. Upload it to the CSC system on time.",
+    "After CSC review, CAU issues your admission notice and JW201 form. Check your status on apply.cau.edu.cn.",
+  ],
+  aboutOrg: [
+    "China Agricultural University (CAU) is a Chinese university in Haidian District, Beijing, and its International Office runs this programme. Contact: cauie@cau.edu.cn, tel 0086-010-6273 7815.",
+  ],
+  process: [
+    "Applications run from 1 November 2026 to 28 February 2027. Stages are document review, a college online interview or exam, a pre-admission notice by email, CSC review, and then the admission notice and JW201 form from CAU.",
+  ],
+  selection: [
+    "Your documents are reviewed first.",
+    "The college holds an online interview or exam.",
+    "Successful applicants get a pre-admission notice, then pass CSC review.",
+  ],
+  tips: [
+    "Your passport must be valid until after December 2027.",
+    "Transcripts must be sealed by the issuing university and show no failed courses and a GPA above 3.0.",
+    "Both referees must be associate professors or higher and must sign their letters.",
+    "The medical form and non-criminal record certificate are valid for about 6 months, so time them close to your application.",
+    "Register on time and keep your original final degree certificate: late registration or missing documents can cancel the award.",
+  ],
+},
+
+"vlir-uos-icp-connect-scholarships-2027-28-belgium-full-scholarships-for-bachelor-s-and-master-s-programmes": {
+  about: [
+    "VLIR-UOS is the Flemish funding body for scholarships and partnerships with institutions in Africa, Latin America and Asia. Its ICP Connect scholarships fund full study in 12 programmes in Belgium that start in September 2027, each organised by a higher education institution. Programmes last 12, 24 or 36 months.",
+    "The scholarships are for nationals of 25 eligible countries in Africa, Asia and Latin America who live there now. Bachelor and initial master applicants must be 35 or younger on 1 January of the intake year, and advanced master applicants 45 or younger. Preference goes to people who have not studied at bachelor or master level in a higher-income country, and to people working or aiming to work in higher education, government or civil society.",
+    "All programmes are taught in English and no Dutch is needed. No application fee is charged. The call deadline is 28 February 2027, but application windows differ by programme, so check each programme’s dates and apply through the organising institution.",
+  ],
+  howToApply: [
+    "Read the list of ICP Connect programmes on the VLIR-UOS call page and pick one that fits your background.",
+    "Check that you meet the nationality, residence and age rules for the programme and check its own application window.",
+    "Contact the organising institution for its specific instructions, then apply through its admission process. Reference letters go through that process, not separately.",
+    "Confirm the exact document and English-language requirements with the institution. Temporary certificates or transcripts may be accepted until your final diploma is issued.",
+    "Submit before the programme’s deadline, no later than 28 February 2027. There is no application fee.",
+    "The institution ranks applications and VLIR-UOS screens its list. VLIR-UOS emails selected and waiting-list candidates, and the programme notifies the rest.",
+  ],
+  aboutOrg: [
+    "VLIR-UOS is the Flemish funding body for scholarships and partnerships with higher education institutions in Africa, Latin America and Asia. Each ICP Connect programme is organised by a higher education institution.",
+  ],
+  process: [
+    "The call deadline is 28 February 2027, and programmes start on 1 September 2027. Application windows vary by programme. A recording of the November 2026 information session is available on the call page.",
+  ],
+  selection: [
+    "The organising institution reviews and ranks eligible applications.",
+    "VLIR-UOS screens the institution’s selection list.",
+    "VLIR-UOS emails selected candidates and those on the waiting list, and the programme notifies other applicants.",
+  ],
+  tips: [
+    "Check your programme’s own application window, because it may close before 28 February 2027.",
+    "If you are admitted but start unfunded, you cannot receive a VLIR-UOS scholarship from the second year onwards.",
+    "Some specialised programmes prefer related bachelor’s backgrounds, so ask the programme before applying.",
+    "Applicants from some countries may need documents legalised through Belgian embassies or consulates, so start early.",
+    "Part-time work is generally allowed for a few hours a week but should not be relied on to fund your studies.",
+  ],
+},
+
+// SKIPPED: none
+// NEEDS_CHECKING: ucd-global-excellence-scholarships-2027-28-africa-middle-east-and-pakistan-round - UCD pages returned 403 to fetch; content built from official ucd.ie search results (deadline 28 Feb 2027 for Middle East, Africa and Pakistan confirmed, 5 Feb 2027 programme deadline, 100%/50% tuition awards); the 2027/28 terms PDF could not be read
+
+"lingnan-university-entrance-scholarships-for-non-local-undergraduates-2027-28-hong-kong": {
+  about: [
+    "Lingnan University in Hong Kong offers a set of scholarships to non-local students starting a UGC-funded undergraduate programme in 2027–28. The main awards are a Full Scholarship, a Full-tuition Scholarship and a Half-tuition Scholarship. The Full Scholarship covers tuition and hostel fees, plus part of your academic and living costs.",
+    "These awards are for non-local applicants to first-year UGC-funded programmes. You do not fill in a separate scholarship form: applicants are considered automatically. Awards can be renewed for up to the normal length of your degree, as long as you pass the yearly academic review and meet the other stated criteria.",
+    "There are extra awards too. Several Faculty of Business scholarships, programme-specific scholarships (for example in Data Science and in Innovative Design and AI) and the Belt and Road Scholarship each have their own terms in PDFs on the Lingnan page. Non-local tuition for UGC-funded programmes in 2027–28 is HK$205,000, so these awards matter.",
+  ],
+  howToApply: [
+    "Apply for admission to a UGC-funded first-year undergraduate programme at Lingnan University through its admissions page.",
+    "You do not need a separate form for the main Full, Full-tuition and Half-tuition scholarships. Lingnan considers every eligible non-local applicant automatically.",
+    "If you want a programme-specific or Faculty of Business scholarship, open its PDF on the Lingnan fees and scholarships page and follow the terms there. Use the enquiry email listed beside it for questions.",
+    "If you receive an offer, pay the HK$700 student visa fee when you accept a firm or conditional offer.",
+    "Apply for hostel accommodation separately. Hostel fees for 2027–28 are still under review, and hostel results are expected around July or August 2027.",
+  ],
+  aboutOrg: [
+    "Lingnan University is a public liberal arts university in Hong Kong. Its undergraduate programmes funded by the University Grants Committee (UGC) are the ones covered by these non-local scholarships.",
+  ],
+  process: [
+    "Scholarships are decided together with your admission to a first-year programme. Awards are renewable up to the normal length of your studies, subject to an annual academic review.",
+  ],
+  tips: [
+    "Check the PDF for your own programme: Business, Data Science and Design and AI scholarships each have their own terms.",
+    "Do not look for a separate application for the main scholarships. They are awarded automatically, so a strong admission application is what counts.",
+    "Remember the scholarship is renewable only if you pass the yearly academic review, so plan your study load carefully.",
+    "Budget for the HK$700 student visa fee and your hostel costs, which are paid separately.",
+  ],
+},
+
+"egei-erasmus-mundus-joint-master-in-economics-of-globalisation-and-european-integration-2027-28-scholarship": {
+  about: [
+    "EGEI is a two-year, 120-credit Erasmus Mundus Joint Master in Economics of Globalisation and European Integration, taught fully in English by a consortium that includes Bari, Ghent, CEPS, Santander, Xiamen, Lille, Tartu and Valparaiso. The programme director is Prof. Nicola Daniele Coniglio, and teaching starts in Lille in early September 2027.",
+    "The programme offers 10 full Erasmus Mundus scholarships for 2027–28. Each covers a tuition fee waiver, travel, installation and subsistence, at EUR 1,400 a month up to a maximum of EUR 33,600 per student. It suits students with a bachelor’s degree in economics or a related field who want to study in several countries.",
+    "Only applications submitted by 28 February 2027 are considered for a scholarship. Later applicants may still be considered as self-funded students. You apply online through Jotform, starting with a short eligibility survey that opens the main application. The first scholarship results come from the second half of March 2027.",
+  ],
+  aboutOrg: [
+    "EGEI is run by a consortium of universities and institutes across Europe, Asia and South America, coordinated from the University of Bari. Students move between partner universities and are awarded a joint degree.",
+  ],
+  process: [
+    "The application opened on 15 November 2026 and scholarship applications close on 28 February 2027. Shortlisted candidates have an online interview, most likely in the last week of March 2027, and notification begins in the second half of March 2027. Scholarship holders must confirm their place by 3 May 2027, other admitted students by 16 July 2027, and conditionally admitted students must send final documents by 6 August 2027.",
+    "Applicants who are not admitted receive an email with an appeal form, which must be returned within 7 days.",
+  ],
+  selection: [
+    "Scholarship applications are scored out of 100: academic excellence 0–60 points, professional experience and other qualifications including languages 0–20 points, and the motivation letter 0–20 points.",
+    "If scores tie, the higher academic score ranks first. If still tied, women are favoured to support gender balance. The selection committee may also check English by interview or test.",
+  ],
+  tips: [
+    "Submit by 28 February 2027. Applying later means you are considered only as a self-funded student.",
+    "Academic excellence carries the most weight (60 of 100 points), so make sure your transcripts are complete and up to date.",
+    "If you graduate this academic year, include an official letter from your university confirming your expected completion date.",
+    "Students from political science or international relations need at least one full semester of economics plus quantitative credits such as econometrics or statistics.",
+    "Prove your English with TOEFL iBT 90, IELTS 6.5 or enough credits from an English-language programme.",
+  ],
+},
+
+"gijc27-global-shining-light-award": {
+  documents: [
+    "Online link to the published or broadcast investigative work (for work that is not public, a Google Drive or Dropbox link)",
+    "English summary or transcript of the work if it is not in English",
+    "Details of the threats, arrest or violence faced while doing the reporting",
+    "Whether you are a small or medium outlet (20 staff or fewer, including freelancers) or a large outlet (more than 20 staff)",
+  ],
+  about: [
+    "The Global Shining Light Award is run by the Global Investigative Journalism Network (GIJN) and honours investigative journalism from the Global South. It recognises reporting that exposes wrongdoing or corruption that has seriously harmed the common good, often done in the face of arrest, imprisonment, violence or threats.",
+    "Entries must have been published or broadcast between 1 January 2025 and 31 December 2026, originate in and affect a Global South country, and be investigative in nature. Journalists and outlets compete in two categories: small and medium outlets (20 staff or fewer, including freelancers) and large outlets (more than 20 staff).",
+    "Top winners receive an honorary plaque, US$2,500 and a trip to the 2027 Global Investigative Journalism Conference (GIJC27) in Rotterdam. Submissions close on 28 February 2027, so prepare your links and English summaries early.",
+  ],
+  howToApply: [
+    "Check that your story was published or broadcast between 1 January 2025 and 31 December 2026 and that it is investigative, from a Global South country.",
+    "Decide your category: small and medium outlets (20 staff or fewer, including freelancers) or large outlets (more than 20 staff).",
+    "Put your work online as a public link. If it is not public, upload it to Google Drive or Dropbox and share the link.",
+    "If the work is not in English, prepare an English summary or transcript.",
+    "Send your entry using the GIJN submission instructions by 28 February 2027. Questions can go to shininglightaward@gijn.org.",
+  ],
+  aboutOrg: [
+    "The Global Investigative Journalism Network (GIJN) is an association of nonprofit organisations that support investigative journalism around the world. It organises the Global Investigative Journalism Conference, held every two years; GIJC27 takes place in Rotterdam.",
+  ],
+  process: [
+    "Submissions for the 2027 award close on 28 February 2027. Winners are honoured at the GIJC27 conference in Rotterdam.",
+  ],
+  tips: [
+    "Check the dates carefully: only work published or broadcast from 1 January 2025 to 31 December 2026 counts.",
+    "Choose the right category by counting all staff, including freelancers. 20 or fewer is small or medium.",
+    "Send links, not large files, and keep the links working until judging ends.",
+    "Explain the risks you faced, since the award honours reporting done despite arrest, violence or threats.",
+  ],
+},
+
+"microsoft-imagine-cup-2027": {
+  documents: [
+    "Startup information entered on the Award Force platform",
+    "Description of your solution",
+    "Evidence of traction",
+    "Your vision for the startup",
+    "Proof that the startup is student-founded (for the Student Startup category)",
+  ],
+  about: [
+    "Imagine Cup 2027 is Microsoft for Startups’ global competition for early-stage startups. You apply by sharing your startup, your solution, your traction and your vision through Award Force, the official platform. Applications close on 28 February 2027.",
+    "There are seven categories: developer tools, retail, healthcare and life sciences, cybersecurity, financial services, deep tech plus physical AI, and student startup. The Student Startup category and the Top Student Startup prize are for student-founded ventures.",
+    "The prizes are large. The Imagine Cup Champion wins US$250,000 cash and US$1,000,000 in startup credits. Second place wins US$50,000 and US$350,000 in credits, and third place US$25,000 and US$350,000 in credits. The Top Student Startup wins US$25,000 and US$250,000 in credits, and the Top 20 receive recognition and enterprise access.",
+  ],
+  howToApply: [
+    "Pick the category that fits your startup: developer tools, retail, healthcare and life sciences, cybersecurity, financial services, deep tech plus physical AI, or student startup.",
+    "Create your entry on Award Force, the official Imagine Cup 2027 platform.",
+    "Describe your startup, your solution, your traction so far and your vision.",
+    "Submit before applications close on 28 February 2027.",
+    "If you advance, your startup goes through expert review and judging. The three finalists and the Top Student Startup present at the Imagine Cup World Championship.",
+  ],
+  aboutOrg: [
+    "Imagine Cup is Microsoft’s long-running global technology competition, now run through Microsoft for Startups. It offers cash, cloud credits, mentorship and access to Microsoft’s enterprise network.",
+  ],
+  process: [
+    "There are three rounds: apply on Award Force by 28 February 2027, stand out through expert review and judging, then take the stage at the Imagine Cup World Championship.",
+  ],
+  tips: [
+    "Show real traction. The application asks directly for your startup, solution, traction and vision.",
+    "Only student-founded startups can enter the Student Startup category and win the Top Student Startup prize.",
+    "Even if you do not win the top prize, category winners and the Top 20 receive recognition and enterprise access.",
+    "Submit before the 28 February 2027 deadline so the platform does not catch you out.",
+  ],
+},
+
+// SKIPPED:
+// NEEDS_CHECKING: cuhk-master-of-public-health-admission-scholarships-2027-28 - official page gives the application deadline as 30 April 2027 (listing says 2027-02-28); applications go by email to mph_cuhk@cuhk.edu.hk with application form and one-page personal statement; one full tuition waiver for students from developing countries, two half tuition waivers for others; selection on academic excellence with financial need considered
+
+"sadc-media-awards-2027": {
+  documents: [
+    "Completed official SADC Media Awards 2027 entry form, with all required information typed in",
+    "Your entry in one of the four categories: photo, print, television or radio journalism",
+    "Read the 2027 competition brochure and the competition rules before you enter",
+  ],
+  about: [
+    "The SADC Media Awards are run by the SADC Secretariat to recognise media work that informs the public about the Southern African Development Community and builds understanding of regional integration. The 2027 edition rewards journalists who show excellence, originality, accuracy, depth of research and real impact in reporting on regional cooperation.",
+    "The awards are open to journalists from all SADC Member States. You can enter in four categories: photo, print, television and radio journalism. In each category the first-place winner receives US$2,500 and the runner-up receives US$1,000, so it is worth entering your strongest regional story.",
+    "Entries close on 28 February 2027. You get the entry form from your SADC National Media Coordinator or from sadc.int and hand it back to your coordinator in your own country. Winners will be announced at the Opening Ceremony of the 47th SADC Summit of Heads of State and Government in Zambia.",
+  ],
+  howToApply: [
+    "Download the 2027 competition brochure and the competition rules from the SADC website, and check which category fits your work: photo, print, television or radio journalism.",
+    "Get the official entry form from your SADC National Media Coordinator (SNMC) or from sadc.int.",
+    "Find your coordinator in your Member State using the list at sadc.int/media-coordinators.",
+    "Type in all the required information on the entry form.",
+    "Submit the completed form and your entry to your SNMC before the 28 February 2027 deadline.",
+    "Questions can go to the SADC Secretariat Communication and Public Relations Unit, for example blopi@sadc.int or +267 395 1863.",
+  ],
+  aboutOrg: [
+    "The SADC Secretariat is the executive body of the Southern African Development Community, which promotes regional cooperation and integration among its Member States. Its Communication and Public Relations Unit runs the Media Awards.",
+  ],
+  process: [
+    "Entries are handed to your SADC National Media Coordinator by 28 February 2027. Winners are announced at the Opening Ceremony of the 47th SADC Summit of Heads of State and Government in the Republic of Zambia.",
+  ],
+  selection: [
+    "Entries are judged on excellence, originality, accuracy, depth of research and impact in reporting on regional cooperation and integration.",
+  ],
+  tips: [
+    "Give your form to your National Media Coordinator, not to the Secretariat, unless the rules say otherwise.",
+    "Type in every field on the entry form so it is complete.",
+    "Read the competition rules and brochure first; they set the exact entry conditions.",
+    "Choose a story that clearly informs the public about SADC and regional integration.",
+    "Prizes are per category (US$2,500 first, US$1,000 runner-up), so pick the category that best suits your work.",
+  ],
+},
+
+"ef-hult-prize-2026-27": {
+  documents: [
+    "Online registration form (Step 1 of 3) completed for your whole team",
+    "Team name and contact details for every team member (2 to 4 members)",
+    "Proof that every member is currently enrolled in a degree-seeking programme at a university or college",
+    "Startup name (used as the team name), your country and one of the 17 Sustainable Development Goals your startup addresses",
+    "Acceptance of the Hult Prize Terms and Conditions",
+  ],
+  about: [
+    "The EF Hult Prize is a year-long programme run by the Hult Prize, in partnership with EF Education First and Hult Business School. It calls itself the world’s largest student startup competition and challenges students to build for-profit startups that tackle global issues.",
+    "It is for teams of 2 to 4 students. Every member must be currently enrolled in a degree-seeking programme at a university or college and be at least 18 years old by 28 February 2027. You choose one of the 17 Sustainable Development Goals as the focus of your startup.",
+    "Teams enter through on-campus pitches or the Open Application and move through five stages: qualifiers, nationals, a digital incubator, a global accelerator at Ashridge House in London, and the Global Finals. The winning startup receives US$1 million in seed funding.",
+  ],
+  howToApply: [
+    "Form a team of 2 to 4 students, all currently enrolled in a degree-seeking programme and aged 18 or over by 28 February 2027.",
+    "Choose a team name and collect contact details for every team member.",
+    "Open the registration form at hultprize.org/apply-now and complete Step 1 of 3.",
+    "Enter your startup name (it is used as your team name), your country and the one Sustainable Development Goal your startup addresses.",
+    "Read and accept the Terms and Conditions linked on the page, then finish the remaining steps of the form.",
+    "Prepare to pitch at a campus qualifier or through the Open Application during the September to February qualifier window.",
+  ],
+  aboutOrg: [
+    "The Hult Prize is based in Cambridge, Massachusetts, and runs the EF Hult Prize with partners EF Education First and Hult Business School. It describes itself as running the world’s largest student startup competition.",
+  ],
+  process: [
+    "The programme runs in five stages: qualifiers (September to February), nationals (April to May), the Digital Incubator (June to July), the Global Accelerator in London (August) and the Global Finals (September). The winning startup receives US$1 million in seed funding.",
+  ],
+  tips: [
+    "Check that all team members meet the age rule: 18 or older by 28 February 2027.",
+    "Keep your team to 2 to 4 people.",
+    "Pick one Sustainable Development Goal early; the registration form asks for it.",
+    "Your startup name becomes your team name, so choose one you are happy to pitch under.",
+    "Everyone must be a current degree-seeking student, so confirm your enrolment before you register.",
+  ],
+},
+
+"bi-presidential-scholarship-2027-master-of-science": {
+  documents: [
+    "Complete master’s admission application on the BI online portal",
+    "CV/resume",
+    "Scholarship application letter of up to one page explaining why you should be considered",
+    "CV and letter combined into one PDF, uploaded to the “Scholarship” section of the online application",
+  ],
+  about: [
+    "The BI Presidential Scholarship is awarded by BI Norwegian Business School to top students entering a full-time master’s programme at its Oslo, Bergen or Trondheim campus. It rewards academic merit, not financial need, and applications far outnumber the scholarships available.",
+    "You need a minimum overall GPA of A on the ECTS scale, or the equivalent top grade on international scales. It is open to Norwegian and international citizens applying as first-year, full-time students for a first master’s degree. It is not open to the BI-Luiss Joint Master in Marketing.",
+    "Norwegian residents receive full tuition per semester for up to two years. International applicants receive full tuition for up to two years plus a NOK 50,000 living-expense stipend per semester. The deadline is 1 March 2027, and all applicants are told the outcome by the end of April.",
+  ],
+  howToApply: [
+    "Submit your master’s application on BI’s online portal and apply for the scholarship at the same time. Late applications are not considered.",
+    "Write a scholarship letter of up to one page explaining why you should be considered, and prepare your CV.",
+    "Combine the CV and letter into one PDF and upload it in the “Scholarship” section of your online application by 1 March 2027.",
+    "Do not email your application. Only third-year Siviløkonom students send their letters by email, to info@bi.no.",
+    "Wait for your admission decision. Scholarship offers are sent separately and can arrive throughout the admission cycle.",
+    "Accept your offer of admission, because scholarships are considered only after that, then accept the scholarship offer by the date on it or it is withdrawn.",
+  ],
+  aboutOrg: [
+    "BI Norwegian Business School is a business school with campuses in Oslo, Bergen and Trondheim. The Presidential Scholarship covers its full-time master’s programmes.",
+  ],
+  process: [
+    "Apply by 1 March 2027. All applicants, including those not selected, are informed by the end of April, and most scholarships are awarded by then. Offers must be accepted by the date stated on them.",
+  ],
+  selection: [
+    "Selection is based on academic merit, not financial need. BI may also consider other academic achievements, GMAT/GRE scores, extracurricular activities and special personal achievements.",
+    "BI may also weigh priorities such as programme distribution, diversity and gender balance, and partner schools. International grades are converted to the ECTS scale. Decisions are final and cannot be appealed.",
+  ],
+  tips: [
+    "Keep the letter to one page and put it in the same PDF as your CV.",
+    "Upload the PDF in the “Scholarship” section; email applications are not accepted.",
+    "You can be considered for other scholarships too, but only one scholarship is awarded per applicant.",
+    "To keep the award, you need to pass 30 ECTS each semester and keep a cumulative GPA of at least B.",
+    "The scholarship is tied to your specific programme and campus and cannot be transferred.",
+  ],
+},
+
+"rotary-scholarships-for-water-and-sanitation-professionals-at-ihe-delft-2027": {
+  documents: [
+    "Rotary/IHE Delft scholarship application form, completed with your sponsoring Rotary Club",
+    "Your résumé",
+    "Your IHE Delft admission letter for the MSc in Water and Sustainable Development",
+  ],
+  about: [
+    "These scholarships come from a partnership between The Rotary Foundation and IHE Delft Institute for Water Education. The aim is to tackle the world’s water and sanitation crisis by training more professionals who can plan and carry out solutions in developing and emerging countries.",
+    "They are awarded each year to graduate students at IHE Delft’s campus in the Netherlands. They target young and mid-career water professionals from around the world, and you must first be admitted to the MSc in Water and Sustainable Development.",
+    "You cannot apply alone: a local Rotary Club in your home community must nominate you and submit your application. Apply for admission to IHE Delft by 1 March 2027. The scholarship application goes to The Rotary Foundation by 15 March 2027.",
+  ],
+  howToApply: [
+    "Apply for admission to the MSc in Water and Sustainable Development at IHE Delft by 1 March 2027.",
+    "Find a Rotary Club in your home community and ask it to nominate you for the scholarship.",
+    "Complete the scholarship application form together with your Rotary Club.",
+    "Gather your résumé and your IHE Delft admission letter to go with the form.",
+    "Your Rotary Club submits the form, résumé and admission letter to the Rotary/IHE Delft selection committee in the Netherlands by 15 March 2027.",
+  ],
+  aboutOrg: [
+    "The Rotary Foundation and IHE Delft Institute for Water Education run this scholarship together as a strategic partnership. IHE Delft is a water education institute whose campus is in the Netherlands.",
+  ],
+  process: [
+    "Admission to IHE Delft must be applied for by 1 March 2027, and the Rotary Club’s scholarship submission is due on 15 March 2027. A Rotary/IHE Delft selection committee in the Netherlands considers the applications.",
+  ],
+  tips: [
+    "Start by finding a Rotary Club early; the club must nominate you and submit your form.",
+    "Only forms that the Rotary Club fully supports and submits are considered.",
+    "Apply for IHE Delft admission first, because your admission letter is part of the scholarship package.",
+    "Keep your résumé up to date and ready to hand to your club.",
+    "Note two different deadlines: 1 March 2027 for admission and 15 March 2027 for the Rotary submission.",
+  ],
+},
+
+"birmingham-business-school-masters-scholarship-september-2027-entry": {
+  documents: [
+    "Scholarship application submitted through the link sent after your offer letter",
+    "Personal statement",
+    "Essay answering a question on responsible business",
+    "Offer to study a full-time taught MSc at Birmingham Business School for September 2027",
+  ],
+  about: [
+    "The Birmingham Business School Masters Scholarship is a University of Birmingham award worth up to £25,000. It is designed to support the next generation of leaders who are passionate about advancing responsible business, and several scholarships are available for 2027.",
+    "You can be considered for the Dean’s Award for Academic Excellence, the Dean’s Responsible Business Award or the Dean’s Outstanding Talent Award. It is for offer-holders domiciled outside China and India, with an offer for a full-time taught MSc on the Birmingham campus for September 2027.",
+    "Applicants from China should apply for the Postgraduate Chancellor’s Scholarship for China, and those from India for the Postgraduate Chancellor’s Scholarship for India. The scholarship application deadline is 1 March 2027, and a committee assesses applications on a rolling basis.",
+  ],
+  howToApply: [
+    "Apply for an eligible full-time MSc at Birmingham Business School for September 2027 entry, on the Birmingham campus.",
+    "Wait for your offer. The scholarship application link is sent shortly after your offer letter.",
+    "Write your personal statement and your essay answering the question on responsible business.",
+    "Submit the scholarship application through the link by 1 March 2027.",
+    "A committee assesses applications on a rolling basis, and you are told the outcome by email.",
+  ],
+  aboutOrg: [
+    "Birmingham Business School is part of the University of Birmingham, on its Edgbaston campus. It offers the full-time taught MSc programmes that this scholarship supports.",
+  ],
+  process: [
+    "You can only apply once you hold an offer, and the scholarship application link follows your offer letter. Applications close on 1 March 2027 and are assessed on a rolling basis, with outcomes sent by email.",
+  ],
+  tips: [
+    "Check that your MSc is on the eligible list; programmes include Management, Marketing, Economics, Accounting and Finance, and Supply Chain Management.",
+    "The scholarship is for the Birmingham campus only and for full-time study.",
+    "Take your responsible business essay seriously; it is a required part of the application.",
+    "Students from China or India should apply for their Chancellor’s Scholarship instead.",
+    "Apply for your MSc early, since the scholarship link only arrives after your offer.",
+  ],
+},
+
+// SKIPPED: none
+// NEEDS_CHECKING: none
+
+"wellington-doctoral-scholarship-2027-victoria-university-of-wellington": {
+  documents: [
+    "Completed PhD admission application to Victoria University of Wellington (the scholarship is considered through this application, with no separate form)",
+    "Academic references, which must reach the university by the closing time (4.30 pm on 1 March 2027)",
+    "Evidence of your academic record in your prerequisite degree or degrees",
+    "Your research details and publication record, if you have any",
+  ],
+  about: [
+    "The Wellington Doctoral Scholarship is offered by Victoria University of Wellington in New Zealand through its Faculty of Graduate Research. It supports full-time PhD study and covers a living stipend plus domestic tuition fees for up to three years. The university also runs separate guaranteed, Māori and Pasifika doctoral scholarships.",
+    "It is open to graduates of any university, in New Zealand or abroad, who plan to study full time for a first doctorate, or who have already started one at the university. Applicants usually hold a bachelor’s or master’s degree at First Class Honours level. Academic staff are not eligible.",
+    "The main closing date for this round is 1 March 2027 at 4.30 pm. Late or incomplete applications, including missing references, are not accepted. Awards are based on academic merit, so a strong academic record and excellent references matter most.",
+  ],
+  howToApply: [
+    "Choose your PhD topic and check your degree meets the First Class Honours level the university expects.",
+    "Ask your referees early. Their references must arrive by 4.30 pm on 1 March 2027.",
+    "Apply for PhD admission to Victoria University of Wellington through the Faculty of Graduate Research. This same application is used for the scholarship, so there is no separate form.",
+    "Check that everything is complete before 1 March 2027. Late or incomplete applications are not accepted.",
+    "Email pg-research@vuw.ac.nz if you have questions about the round.",
+  ],
+  aboutOrg: [
+    "Victoria University of Wellington is a university in New Zealand’s capital city. Its Faculty of Graduate Research looks after PhD admission and doctoral scholarships.",
+  ],
+  process: [
+    "The scholarship has closing dates of 1 March, 1 July and 1 November. For this listing the closing date is 1 March 2027 at 4.30 pm. Your PhD application and the scholarship are assessed together.",
+  ],
+  selection: [
+    "Awards are based on academic merit. A strong academic record and excellent academic references are key, along with your research potential or publication record.",
+  ],
+  tips: [
+    "You do not fill in a separate scholarship form, so a strong PhD application is your scholarship application.",
+    "References count as part of your application and must arrive by the closing time, so chase your referees early.",
+    "Late or incomplete applications are not accepted, so submit well before 4.30 pm on 1 March 2027.",
+    "If your recent degree has a GPA of 8.5 or above, ask the faculty about the guaranteed doctoral scholarship, which is assessed all year.",
+  ],
+},
+
+"chinese-government-scholarship-high-level-postgraduate-program-csc-type-b-at-east-china-normal-university-2027": {
+  about: [
+    "East China Normal University (ECNU) in Shanghai runs this Chinese Government Scholarship through its Office of International Education. It is the High-level Postgraduate Program under CSC Type B, meaning you apply to the university directly rather than through a Chinese embassy.",
+    "It is for international students who want to do a master’s or doctoral degree at ECNU. Master’s programmes take 2 to 3 years and doctoral programmes take 4 years. You can choose Chinese-taught or English-taught programmes, and doctoral applicants are encouraged to contact a supervisor before applying.",
+    "The application deadline is 1 March 2027 and classes start in early September 2027. You apply to only one programme per application and pay an 800 RMB non-refundable fee. Applicants get a pre-admission decision first, then a separate notice about the scholarship result.",
+  ],
+  howToApply: [
+    "Prepare your documents: passport, degree certificates, official transcripts, language certificate, two recommendation letters issued after 1 September 2026, personal statement, research achievements, photo, health certificate and non-criminal record certificate. Doctoral applicants add a research proposal.",
+    "Register and fill in the online application at lxsapply.ecnu.edu.cn. Choose only one programme per application.",
+    "Upload all documents and pay the 800 RMB application fee. An application without the fee is invalid.",
+    "Submit before 1 March 2027. Keep your email address correct and check it often, because ECNU contacts you by email and in your application account.",
+    "The school or department reviews your application and may arrange an interview. You receive a pre-admission decision first and a separate notice about the scholarship.",
+    "If admitted, print your electronic Admission Notice and JW201/JW202 form from the designated website, because paper copies are no longer issued. Register on the date in your letter in early September 2027.",
+  ],
+  aboutOrg: [
+    "East China Normal University is a university in Shanghai. Its Office of International Education handles admissions and scholarships for international graduate students and can be reached at lxs@ecnu.edu.cn.",
+  ],
+  process: [
+    "Applications for the High-level Postgraduate Program close on 1 March 2027. The university runs a preliminary eligibility review, the school or department evaluates you and may interview you, and a final decision follows. You must supply your original graduation certificates by 1 September 2027 or enrolment is cancelled. Study starts in early September 2027.",
+  ],
+  selection: [
+    "ECNU first checks eligibility, then the relevant school or department evaluates applicants and may arrange interviews. Final decisions come from a comprehensive evaluation, with a pre-admission decision first and scholarship results in a separate notice.",
+  ],
+  tips: [
+    "Recommendation letters must be issued after 1 September 2026, come from an associate professor or higher (or a senior professional), and include the writer’s title, workplace, phone, email and signature.",
+    "Transcripts must be official and list all course titles and grades. Copies and unofficial transcripts are not accepted.",
+    "The health certificate and police certificate must be dated within 6 months, and the health form needs a blood test report, sealed photo, hospital stamp and doctor’s signature.",
+    "Your personal statement must be at least 1,000 words for a master’s or 1,500 words for a doctorate, in the language of your programme.",
+    "If you are not admitted you may reapply within the period, but you pay the fee again.",
+  ],
+},
+
+"bi-bachelor-international-scholarship-2027-50-tuition-bi-norwegian-business-school": {
+  about: [
+    "BI Norwegian Business School offers the Bachelor International Scholarship to strong international students starting their first bachelor’s degree. It covers 50% of tuition fees for up to three years, as long as you meet the academic progression requirements. It is awarded for academic excellence, not financial need.",
+    "It is for international applicants with an international education background who do not live in Norway. You must apply for, and receive an offer of admission to, the first year of the Bachelor of Business Administration, Bachelor of Data Science for Business or Bachelor of Digital Business.",
+    "The deadline is 1 March 2027, and the scholarship is considered only together with a complete admission application. You add a CV and a one-page scholarship letter, combined in one PDF, to the online application. The first round of decisions comes at the end of April and a second round in July.",
+  ],
+  howToApply: [
+    "Start your online admission application to BI’s Bachelor of Business Administration, Data Science for Business or Digital Business programme.",
+    "Write a scholarship application letter of no more than one page and prepare your CV. Combine both in one PDF.",
+    "Upload the PDF in the “Scholarship” section of the online admission application. Applications are not accepted by email.",
+    "Submit your complete admission application by 1 March 2027. Late applications are not considered and nothing can be added afterwards.",
+    "If you are in your final year of high school, send your final transcripts as soon as they are available in June and no later than the end of the first week of July.",
+    "Accept your admission offer while you wait. Scholarship decisions come in two rounds, end of April and July, and only successful applicants are told. Accept the scholarship offer by the date it states.",
+  ],
+  aboutOrg: [
+    "BI Norwegian Business School is a business school in Norway. It offers the Bachelor International Scholarship alongside its international bachelor programmes, and international applicants are also automatically considered for the Women in Finance and Tech Scholarship if eligible.",
+  ],
+  process: [
+    "Applications close on 1 March 2027. The first round of scholarship decisions is at the end of April for international applicants. Anyone not awarded in round one is considered in a second round in July. Scholarship offers are not sent with admission offers, and only applicants who receive an offer are notified.",
+  ],
+  selection: [
+    "BI assesses transcripts and application letters. Other factors may include academic, extracurricular and special personal achievements. It may also weigh priorities such as programme distribution, diversity, gender balance or country. The number of scholarships is limited and competition is strong.",
+  ],
+  tips: [
+    "Only documents submitted with the application are considered, so upload your CV and letter before you submit.",
+    "Keep the letter to one page and explain clearly why you should be considered.",
+    "To keep the scholarship you need full progression of 30 ECTS each semester and at least a B average after each semester.",
+    "Decisions are final and cannot be appealed, and the scholarship is tied to your programme and cannot be transferred.",
+    "You may apply for more than one scholarship, but BI awards only one per applicant.",
+  ],
+},
+
+"padua-international-excellence-scholarship-2027-28-university-of-padua-english-taught-bachelor-s-and-master-s": {
+  about: [
+    "The Padua International Excellence Scholarship is offered by the University of Padua in Italy to international students starting an English-taught bachelor’s, single-cycle or master’s degree. Up to 73 scholarships are available. Each is worth €8,000 gross per academic year, plus an exemption from tuition fees.",
+    "It is for students who are not Italian citizens, hold a non-Italian secondary diploma (bachelor’s or single-cycle) or a foreign degree (master’s), and do not live in Italy when they apply. You do not fill in a separate scholarship form. Applying to an eligible English-taught course makes you automatically eligible.",
+    "Each course’s Teaching Committee picks recipients based on academic excellence and the quality of your previous studies. The money is paid in two instalments of €4,000 per year, for up to 3 years for bachelor’s or single-cycle and 2 years for master’s. Exact deadlines are in the Admission Notice.",
+  ],
+  howToApply: [
+    "Read the Admission Notice (Avviso di selezione) for your course, available in Italian and English, to find the deadline and required documents.",
+    "Check you meet the conditions: not an Italian citizen, a non-Italian diploma or degree, and not living in Italy at the time of application.",
+    "Apply to an eligible English-taught degree at the University of Padua before the deadline, with only the documents your degree programme asks for. There is no separate scholarship application.",
+    "Watch the University’s assessment results website for results, published according to the schedule in the Admission Notice.",
+    "If selected, follow the separate notice that explains how and by when to accept the award.",
+    "Enrol at Padua and earn at least 20 CFU (ECTS) by 30 November of the following academic year to keep the scholarship.",
+  ],
+  aboutOrg: [
+    "The University of Padua is a public university in Italy. Its Global Engagement Office, Admissions and Welcome Unit, handles questions about the programme through the university’s online contact form.",
+  ],
+  process: [
+    "There is no separate scholarship deadline: the dates follow the Admission Notice for your degree. Results are posted on the University’s assessment results website, and selected candidates then receive a notice explaining how and by when to accept. Payment is in two instalments of €4,000 gross per academic year once academic requirements are met.",
+  ],
+  selection: [
+    "The Teaching Committee of each course selects recipients. The criteria are academic excellence in your field of study and the quality and results of your previous academic career. Scholarships are mainly reserved for first-call candidates, though committees may exceptionally award them to second-call candidates.",
+  ],
+  tips: [
+    "You are considered automatically through your degree application, so a strong application to your course is what counts.",
+    "You cannot hold another scholarship at the same time.",
+    "You still pay the regional fee and revenue stamp each year, even with the tuition exemption.",
+    "If you transfer to another university or withdraw, the scholarship is revoked and any instalments received must be returned.",
+    "After the 2 or 3 funded years, you pay tuition fees until you graduate.",
+  ],
+},
+
+"stanford-next-asia-policy-visiting-fellowship-2027-28": {
+  documents: [
+    "Online application form",
+    "Formal letter of request with a detailed proposal, including how you would work with the lab on research and publications",
+    "Formal, complete academic CV with a publication list",
+    "Two letters of reference, emailed to SNAPLcontact@stanford.edu by 1 March 2027",
+    "All documents in English, with your legal name and email address at the top of each",
+  ],
+  about: [
+    "The Stanford Next Asia Policy Lab (SNAPL) is based at the Walter H. Shorenstein Asia-Pacific Research Center (APARC) at Stanford and directed by Professor Gi-Wook Shin. It studies social, cultural, economic and political challenges in Asia, with themes including talent flows, nationalism and racism, U.S.-Asia relations, and democratic crisis and reform.",
+    "The Visiting Fellowship is for researchers and professionals from the Asia-Pacific region who hold a PhD or have a substantial record of professional achievement. It is open to all ranks with an ongoing external affiliation, with a preference for mid-career professionals with strong research and publication records. Good English is required.",
+    "Two fellows are chosen for 2027–28, one of them dedicated to research on the Philippines. The fellowship lasts one academic year from Fall quarter 2027 and includes a $30,000 supplementary stipend. Applications close on 1 March 2027.",
+  ],
+  howToApply: [
+    "Prepare your letter of request with a detailed proposal, explaining how you would work with the lab on research and publications. Write everything in English.",
+    "Prepare a formal, complete academic CV with your publication list. Put your legal name and email address at the top of every document.",
+    "Fill in the online application form and upload your documents before 1 March 2027.",
+    "Ask two referees to email their letters to Ms. Natalia Slavney at SNAPLcontact@stanford.edu by 1 March 2027.",
+    "If selected, plan to be in residence at APARC for the full academic year starting Fall quarter 2027 and take part in APARC and lab activities.",
+  ],
+  aboutOrg: [
+    "The Stanford Next Asia Policy Lab is housed at the Walter H. Shorenstein Asia-Pacific Research Center (APARC) at Stanford University. It does interdisciplinary, policy-relevant and comparative work on Asia and particularly welcomes work on economic security.",
+  ],
+  process: [
+    "Applications and reference letters are due on 1 March 2027. The fellowship starts in Fall quarter 2027 and lasts one academic year, with fellows in residence at APARC throughout.",
+  ],
+  selection: [
+    "Selection is based on your prior professional achievements, the quality of your research, and your publication proposals.",
+  ],
+  tips: [
+    "Put your legal name and email address at the top of every document, as the lab requires.",
+    "Your referees must email their letters themselves, so brief them well before 1 March 2027.",
+    "Your proposal should say how you will collaborate with the lab, so link it to one of its four research themes.",
+    "Fellows must be in residence at APARC for the full year, so check you can be away from your home institution.",
+    "Fellows get access to Stanford research facilities and may audit relevant lecture courses with the instructor’s permission.",
+  ],
+},
+
+// SKIPPED: none
+// NEEDS_CHECKING: none
+
+"cri-immuno-informatics-postdoctoral-fellowship-march-2027-round": {
+  about: [
+    "The Cancer Research Institute (CRI) is a New York charity that funds cancer immunology. This fellowship is for early-career scientists anywhere in the world who want skills in both immunology and data science, so they can push cancer immunotherapy forward. Computational biologists, cancer immunologists and researchers from varied PhD backgrounds are all welcome.",
+    "The award lasts three years. The stipend is $74,000 in year 1, $76,000 in year 2 and $78,000 in year 3, plus a $5,000 yearly institutional allowance for things like supplies, conference travel, health insurance or childcare. Fellows can also attend the CRI Bioinformatics Bootcamp. There are no citizenship limits, and you can work at a non-profit institution in the US or abroad.",
+    "Your project must be hypothesis-driven, in basic or translational cancer immunology, and use innovative technologies or computational methods such as high-throughput omic approaches. The deadline is 1 March 2027 at 11:59 p.m. Eastern Time. Incomplete applications are not considered, so line up your sponsor, co-sponsor and referees early.",
+  ],
+  howToApply: [
+    "Open CRI’s Application Portal through the “Apply Now” link on the fellowship page and start your application.",
+    "Write and save every document as a PDF: background and accomplishments, training plan, other funding applications, CV and bibliography, project summary, lay abstract, specific aims and research proposal (max 4 pages). Stay inside every word and page limit, as exceeding them leads to disqualification.",
+    "Ask your sponsor and co-sponsor for their letters, CVs/biosketches and research support lists. The sponsor letter must confirm direct supervision, say whether you wrote the application and say who generated any preliminary data.",
+    "Arrange two recommendation letters. One must come from your thesis advisor (or another qualified person if you have an M.D. or no advisor), and the other from someone who knows your work. Your sponsor cannot write either. Referees can submit through the online form, which CRI prefers.",
+    "Upload each file separately on the attachments page, then make sure every signatory signs through DocuSign. The application is not complete until they do.",
+    "Submit before 11:59 p.m. Eastern Time on 1 March 2027 and keep your application number. Decisions follow about 10 to 12 weeks after the deadline.",
+  ],
+  aboutOrg: [
+    "The Cancer Research Institute (CRI) is a 501(c)(3) charity based in New York. It supports early-career scientists worldwide to advance cancer immunotherapy.",
+  ],
+  process: [
+    "CRI takes applications twice a year, on 1 March and 1 September. For the 1 March 2027 round, submit by 11:59 p.m. Eastern Time. Decisions come about 10 to 12 weeks after the deadline, and awards start on the first of a month between 4 months and 1 year after the deadline.",
+  ],
+  selection: [
+    "A fellowship committee reviews applications. Projects should have the potential to advance understanding of the immune system’s role in cancer, use innovative technologies or computational methods, and address clear gaps in cancer immunology. Your training plan must explain what you don’t yet know and how the fellowship will fill those gaps.",
+  ],
+  tips: [
+    "Keep to the word and page limits exactly: going over means disqualification.",
+    "Use 12-point or larger font, single spacing, and scan letters in grayscale at 300 dpi or less.",
+    "Your sponsor cannot write either recommendation letter, so choose your referees now.",
+    "Remember DocuSign: the application is not complete until every signatory has signed.",
+    "Only PDFs are accepted, and each file is uploaded separately, so give yourself time to submit.",
+  ],
+},
+
+"international-schools-essay-competition-and-debate-2027-navigating-el-nino": {
+  documents: [
+    "Your competition entry on the 2027 theme “Navigating El Niño”, following the competition brief",
+    "Registration of a Teacher Champion on the TSL Competition Platform (Submittable)",
+  ],
+  about: [
+    "The Trust for Sustainable Living (TSL) is a UK charity that runs this international competition for school students. The 2027 theme is “Navigating El Niño”, and young people are asked: how should world leaders respond to worsening extreme weather events like El Niño? There are Primary and Secondary school age groups for the debates.",
+    "Prizes are real. The Grand Prize Winner receives £1,000 and a trophy, and the Runner Up £500 and a trophy. If a school-based Teacher Champion submits a winning entry directly, the school earns £500 or £250. Winners, finalists, honourable mentions, debaters and Teacher Champions also receive personalised e-certificates.",
+    "Entries go through a Teacher Champion on the TSL Competition Platform, which opens on 10 September 2026. The deadline is 1 March 2027 at midnight UTC, and email entries are not accepted. The top two students per country in each age group are invited to the International Student Debates on 1 July (Primary) and 2 July 2027 (Secondary).",
+  ],
+  howToApply: [
+    "Ask a teacher at your school to register as a Teacher Champion on the TSL Competition Platform (Submittable). Registration opened on 10 September 2026.",
+    "Read the competition brief and the 2027 entry resources on the TSL website, and check the judging criteria page.",
+    "Prepare your entry on how world leaders should respond to extreme weather events like El Niño.",
+    "Submit through the TSL Competition Platform before midnight UTC on 1 March 2027. Entries sent by email are not accepted.",
+    "Watch your Teacher Champion’s email: finalists and honourable mentions are announced on 1 May 2027, top award winners are told on 22 May, and debate invitations arrive at the end of May.",
+    "If you are invited to debate, take part on 1 July 2027 (Primary) or 2 July 2027 (Secondary).",
+  ],
+  aboutOrg: [
+    "The Trust for Sustainable Living (TSL) is a charity (registered number 1085057) that runs an international schools competition and student debates on environmental themes.",
+  ],
+  process: [
+    "The competition opened on 10 September 2026 and entries close on 1 March 2027 at midnight UTC. Finalists and honourable mentions are announced on 1 May 2027, top award winners are notified on 22 May, and the International Student Debates and awards take place on 1 and 2 July 2027.",
+  ],
+  tips: [
+    "Get your teacher to register as Teacher Champion early: they receive the updates, notifications and debate invitations for you.",
+    "Do not email your entry. Only the TSL Competition Platform is accepted.",
+    "Read the brief and the judging criteria page before you write.",
+    "Check the Teacher Champion’s inbox and spam folder for newsletters and invitations.",
+  ],
+},
+
+"malek-sghiri-scholarship-2027-arabic-in-tunis": {
+  about: [
+    "Taa Marbouta, a language centre in La Marsa, Tunis, offers the Malek Sghiri Scholarship for people aged 18 to 35 from any country or territory. It covers full tuition for a six-week Arabic course plus support for a short internship or research project on human rights, anti-corruption or civil society.",
+    "No Arabic is needed: beginners are welcome. You must show a real interest in human rights, anti-corruption or civil society, be able to get a Tunisian visa or enter visa-free, and be free for all six weeks. Flights, accommodation and living costs are not covered, though the team can help you find options.",
+    "The deadline is 15 March 2027. Competition is strong, with typically 150 to 200 applications for one scholarship. The selection process takes about four to six weeks after the deadline, so start your statement early and make it personal.",
+  ],
+  howToApply: [
+    "Prepare your CV.",
+    "Write a 250-word statement explaining how your work, studies or career goals connect to Malek Sghiri’s vision and activism.",
+    "Email both documents to info@taamarbouta.com with the subject “Malek Sghiri Scholarship” before 15 March 2027.",
+    "If shortlisted, answer written questions on your commitment to the scholarship’s themes and confirm your availability, travel ability and eligibility.",
+    "Record a video of up to 3 minutes on your phone in English, Arabic or French, responding to the prompt you are given. You have 72 hours to send it.",
+    "Attend a panel interview of up to 30 minutes. If you have studied Arabic before, you also take a written and spoken test. Beginners do not.",
+  ],
+  aboutOrg: [
+    "Taa Marbouta is a language centre in La Marsa, Tunis, that teaches Arabic and runs this scholarship in honour of Malek Sghiri.",
+  ],
+  process: [
+    "Applications close on 15 March 2027. The process has four stages: CV and statement shortlisting, screening with written responses, a 72-hour video challenge, and a panel interview. It takes about four to six weeks after the deadline, and the announcement date is not yet set.",
+  ],
+  selection: [
+    "Applications are first shortlisted on the CV and motivation statement. Shortlisted candidates are checked for availability, travel ability and eligibility and answer written questions, then complete a video challenge and a panel interview. Previous Arabic learners also sit an Arabic test; beginners do not and it is not held against them.",
+  ],
+  tips: [
+    "Keep your statement to 250 words and link it clearly to Malek Sghiri’s vision and activism.",
+    "Use the exact email subject: “Malek Sghiri Scholarship”.",
+    "Make sure you can be away for all six weeks and can get a Tunisian visa before you apply.",
+    "Plan your own flights, housing and living costs, as the scholarship does not cover them.",
+    "Keep time free for the 72-hour video task if you are shortlisted.",
+  ],
+},
+
+"horizon-europe-2027-international-cooperation-in-ai-africa-focus": {
+  documents: [
+    "Proposal submitted through the EU Funding & Tenders Portal for topic HORIZON-CL4-2027-04-DIGITAL-EMERGING-06",
+    "Proposal describing how you will build, test and demonstrate the AI prototype in a real setting, including your Living Lab and local data plans",
+    "Consortium details and the administrative forms required by the portal for an Innovation Action",
+  ],
+  about: [
+    "This Horizon Europe topic, “International cooperation in AI”, is run by the European Commission and managed by HaDEA. It funds Innovation Actions that build, test, validate and demonstrate AI systems in real settings, and it supports African AI ecosystems and north-south digital cooperation under the EU’s International Digital Strategy and AI Continent Action Plan.",
+    "Proposals should collect and use local data to train AI, set up Living Labs in local innovation hubs in low-income countries, and build tailored AI solutions for challenges in climate and agriculture, biodiversity, health and humanitarian needs, and education. They should also build talent pipelines and technology transfer to local hubs, and build on GenAI for Africa, Global Gateway and Smart Africa.",
+    "The indicative budget is EUR 3 million, with about two grants expected. The call runs in a single stage and closes on 18 March 2027 at 17:00 Brussels time. This is a consortium-style call for organisations, not individuals, so start partner building now.",
+  ],
+  howToApply: [
+    "Find topic HORIZON-CL4-2027-04-DIGITAL-EMERGING-06 on the EU Funding & Tenders Portal and read the topic text and call documents.",
+    "Build a consortium that includes partners able to work with local innovation hubs in African countries.",
+    "Plan your proposal around the scope: local data, Living Labs, tailored AI solutions, testing in real-life settings and technology transfer to local hubs.",
+    "Prepare and submit the proposal through the portal. This is a single-stage Innovation Action, so there is only one submission.",
+    "Submit before 17:00 Brussels time on 18 March 2027.",
+    "If you plan to transfer ownership or grant an exclusive licence of results, notify DG CNECT and HaDEA beforehand, as they may object.",
+  ],
+  aboutOrg: [
+    "Horizon Europe is the EU’s research and innovation funding programme. This topic comes from its Cluster 4 (Digital, Industry and Space) 2026-2027 work programme and is managed by the European Health and Digital Executive Agency (HaDEA).",
+  ],
+  process: [
+    "The submission window opened on 17 November 2026 and closes on 18 March 2027 at 17:00 Brussels time. It is a single-stage call, and budget amounts depend on EU budget appropriations.",
+  ],
+  tips: [
+    "This is an Innovation Action: focus on prototypes, testing, validation and demonstration, not only research.",
+    "Show how local data and Living Labs in local innovation hubs will shape the AI solutions.",
+    "Link your plan to GenAI for Africa, Global Gateway, Smart Africa and the Digital for Development Hub.",
+    "Plan for ownership transfers early: you must notify DG CNECT and HaDEA before transferring ownership or granting exclusive licences.",
+    "With only about two grants on offer, make your impact on local talent and technology transfer concrete.",
+  ],
+},
+
+// SKIPPED: none
+// NEEDS_CHECKING: science-without-borders-challenge-2027-international-student-ocean-art-contest - official page (livingoceansfoundation.org/science-without-borders-challenge/) lists the deadline as Monday, March 1, 2027, 11:59 pm Eastern, but also says "The 2027 contest is now closed" / "This year's contest is now over"; the other page says it is open (posted 9 Sept 2026). Prizes: $500/$350/$200, People's Choice $50; ages 11-14 and 15-19.
+
+}
+
+for (const [slug, extra] of Object.entries(backfill2026Dec12f)) {
+  autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
+}
