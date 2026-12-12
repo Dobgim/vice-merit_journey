@@ -22975,3 +22975,468 @@ const backfill2026Dec12f = {
 for (const [slug, extra] of Object.entries(backfill2026Dec12f)) {
   autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
 }
+
+// Backfill 2026-12-12 (17:00 UTC run)
+const backfill2026Dec12z = {
+"york-university-president-s-international-scholarship-of-excellence-2027": {
+  aboutOrg: [
+    "York University is a Canadian university whose undergraduate programmes are taught on its Keele, Glendon and Markham campuses. Its Future Students office runs the President’s International Scholarship of Excellence (PISE) for international applicants.",
+  ],
+  process: [
+    "You apply for admission to York first. About 4 to 5 business days later you receive a York Reference Number, which you need to open the PISE form. On the form you enter your 9-digit York Student ID (starting with 2) and your date of birth, and you must submit it by 11:59 PM EST on 27 January 2027. The page does not state when results are released, so ask York Admissions.",
+  ],
+  selection: [
+    "The scholarship recognises outstanding academic achievement and leadership. York looks for an A average (or equivalent) in your high school curriculum, plus leadership shown through extracurricular activities or community involvement.",
+  ],
+  tips: [
+    "You cannot open the scholarship form until your York Reference Number arrives, which takes 4 to 5 business days after you apply for admission, so apply for admission well before 27 January.",
+    "Have your 9-digit York Student ID (it starts with 2) and your date of birth ready, as the form asks for both.",
+    "The award renews each year only if you keep at least a B average and complete at least 24 credits (an 80% course load).",
+    "Show leadership, not only grades: the call names extracurricular and community involvement as a requirement.",
+  ],
+},
+"nine-dots-prize-2026-27-who-gains-from-saving-nature": {
+  aboutOrg: [
+    "The Nine Dots Prize was established in 2016 and rewards creative thinking on a contemporary societal question. It is run by the Kadas Prize Foundation, sponsored by the KDS Foundation, and supported by Cambridge University Press and the University of Cambridge’s CRASSH.",
+    "Past cycles have asked about digital technology and politics, home, relations between young and old, the rule of law and data. Winners include James Williams (2017), Annie Zaidi (2019), Trish Lorenz (2021), Joanna Kusiak (2023) and Grace Huckins (2025).",
+  ],
+  process: [
+    "You submit three documents (a summary, an outline and a justification) through the online form before 12 noon GMT on 27 January 2027, and you can save and return to the form by emailed link. The Prize’s Board chooses the winner. The winner receives US$100,000 and develops the summary into a book of 25,000 to 40,000 words within seven months. The page does not give a date for announcing the Cycle Six winner.",
+  ],
+  tips: [
+    "Going over the word limit on any of the three documents leads to disqualification: 3,000 words for the summary, 1,000 for the outline and 1,000 for the justification.",
+    "The deadline is midday GMT, not midnight, and late submissions are not accepted. The Prize is not responsible for missed deadlines caused by upload problems.",
+    "The justification must show your experience communicating evidence and ideas and commit you to finishing the book in seven months.",
+    "The outline needs provisional chapter headings that show how your summary becomes a full book.",
+    "If no confirmation email arrives within five days, write to questions@ninedotsprize.org.",
+  ],
+},
+"gist-international-undergraduate-admission-with-full-government-scholarship-fall-2027-gwangju": {
+  aboutOrg: [
+    "GIST (Gwangju Institute of Science and Technology) is a research-oriented institute of higher education established by the Korean government to advance the nation’s science and technology. It is based in Buk-gu, Gwangju, South Korea.",
+    "It aims to nurture scientists with creative thinking, effective communication and collaborative teamwork. First-year students enter without a declared major and choose their field at the end of the freshman year.",
+  ],
+  process: [
+    "Apply online and upload your documents in the GIST system between 1 December 2026 and 29 January 2027. Your recommender must submit the letter through the online system, and you can only submit once all mandatory documents and the letter are in. Documents are evaluated from 1 February to 31 March 2027, and interviews are requested only from selected applicants after document screening. Results are expected on 30 April 2027 by email and in the online system, and registration runs from 4 May to 25 June 2027. Admitted students must send an apostilled or consular-verified high school diploma.",
+  ],
+  selection: [
+    "GIST looks for students who match its 3C1P profile: Creativity, Cooperation, Communication and Problem Solving. It seeks candidates who communicate with originality, collaborate well and solve problems through innovative thinking. About 15 students are selected.",
+  ],
+  tips: [
+    "The recommendation letter must be submitted by your recommender through the online system, using exactly the email address you entered in your application. Post, fax or email letters are invalid, and you cannot submit until it is in.",
+    "If you apply more than once, only the most recent application is reviewed and earlier ones are discarded.",
+    "English test scores must be from within 2 years before the application deadline; applicants from the USA, Canada, UK, Ireland, Australia and New Zealand are exempt.",
+    "Check your email daily after submitting, as GIST will request interviews or extra documents by email and is not liable for missed messages.",
+    "Applicants whose high school graduation falls after early July cannot apply, because the apostilled diploma is due by registration.",
+  ],
+},
+"novo-nordisk-foundation-postdoctoral-fellowships-at-the-university-of-oxford-2027": {
+  aboutOrg: [
+    "The Novo Nordisk Foundation is an independent Danish enterprise foundation that supports scientific, humanitarian and social causes. Its three focus areas are health, sustainability and the life science ecosystem, and it is headquartered in Hellerup, Denmark, with branch offices in Kenya and India.",
+  ],
+  process: [
+    "The call opened on 30 September 2026 and closes at 2:00pm Copenhagen time on 29 January 2027. You apply through the Foundation’s NORMA portal. The Committee on Interdisciplinary Research reviews the applications, and results are announced in June 2027. Each fellowship is worth up to DKK 3.6 million over three years: the first two years are spent at Oxford and the final year is a return phase at the Danish host institution. A new call is planned for September 2027.",
+  ],
+  tips: [
+    "The 5-year window since your PhD is strict, and leave periods do not extend it.",
+    "You may submit only one NNF postdoctoral application at a time and must receive the outcome before reapplying.",
+    "You need both a confirmed Oxford host PI and a Danish host institution that will employ you and administer the grant, so secure both before the deadline.",
+    "State any co-funding from other sources in the application.",
+    "The project must be interdisciplinary and explain its potential impact on human health or sustainability.",
+  ],
+},
+"rice-business-plan-competition-2027": {
+  aboutOrg: [
+    "The Rice Business Plan Competition (RBPC) is run by the Jesse H. Jones Graduate School of Business at Rice University in Houston, Texas. It is a showcase for student startups from around the world.",
+    "It offers mentoring, investor pitches and feedback from sector specialists. The organisers say its alumni network includes more than 700 members who have collectively raised $6.9 billion.",
+  ],
+  process: [
+    "Applications opened on 9 November 2026 and close at 11:59 PM CST on 29 January 2027, with information webinars on 18 November and 10 December. Applications are screened in early to mid February, and the startups invited to RBPC 2027 are announced on 16 February at 12:00 PM CST. Invited startups must confirm by 5:00 PM CST on 22 February, which is also the last day to withdraw without penalty. The competition takes place on 8 to 10 April 2027 at Rice University.",
+  ],
+  selection: [
+    "The FAQ says startups are judged on their investability.",
+  ],
+  tips: [
+    "The application has 30+ questions plus a 2 to 5 page PDF executive summary; use the application preview and the executive summary template linked on the FAQ page.",
+    "Click Save Draft before leaving the application, because nothing can be changed after you click Submit.",
+    "Check the funding limits first: no more than $500,000 equity raised (unless through an accelerator or incubator) and no more than $300,000 revenue in any 12-month period before 1 July 2026.",
+    "At least two current students must compete at the RBPC, and up to four may take part.",
+  ],
+},
+"radboud-scholarship-programme-2027-28": {
+  aboutOrg: [
+    "Radboud University is in Nijmegen, the Netherlands. The Radboud Scholarship Programme is funded by the university’s Profiling Fund and offers up to 32 scholarships for non-EU/EEA Master’s students across its faculties.",
+  ],
+  process: [
+    "Tick the scholarship option in your Master’s application in OSIRIS and submit it by 23:59 CET on 31 January 2027, uploading two reference letters and a CV. Student Admissions then returns your application so you can pay the handling fee and fix any flagged documents. Your application must be complete by 23:59 CET on 14 February 2027, or it is not considered. Scholarship selection is separate from admission, and decisions are expected before mid-April 2027, subject to change. The award renews for the second year of a two-year Master’s if you pass all first-year courses.",
+  ],
+  selection: [
+    "Selection is based on academic excellence (grades, test scores, publications, relevance of your degree and the ranking of your previous university), ambition (motivation letter, promise shown through past work, life experience and extracurricular activities) and the quality of your two references, preferably academic. Faculties may add criteria, such as interviews.",
+  ],
+  tips: [
+    "Check your OSIRIS account daily after submitting: you must act on the handling fee and any returned documents before 14 February.",
+    "Ask referees early, since the two letters are part of the scoring and academic referees are preferred.",
+    "Send your English proficiency proof before 14 February, as the call recommends.",
+    "Scholarships are split by faculty (Science 10, Social Sciences 8, Management 6, Arts 3, Law 3, Philosophy, Theology and Religious Studies 2), so competition depends on your programme.",
+    "Erasmus Mundus and joint-degree Master’s programmes are excluded.",
+  ],
+},
+"hague-academy-of-international-law-doctoral-scholarships-2027": {
+  aboutOrg: [
+    "The Hague Academy of International Law is based at the Peace Palace in The Hague, Netherlands. It describes its aim as providing an international public service.",
+    "Its programmes include the Summer and Winter Courses, the Centre for Studies and Research, the External Programme and a Moot Court Competition, and it publishes lectures and collected courses through Brill.",
+  ],
+  process: [
+    "Submit the Summer Courses application form online, select the “doctoral scholarship” option and upload your documents before 23:59 The Hague time on 31 January 2027. Your thesis supervisor’s recommendation letter must be sent directly by the referee. Results are sent by email in April. The scholarship covers 8 weeks, from 1 July to 1 September 2027, and the Academy checks for an uninterrupted two-month stay in The Hague and regular use of the Peace Palace Library Reading Room.",
+  ],
+  tips: [
+    "The recommendation letter must come from your referee, not you: signed, in English or French, in PDF, sent to scholarships-bourses@hagueacademy.nl, and stating the referee’s full title, name, affiliation and email.",
+    "Your motivation letter is limited to 1.5 pages and must include a sworn statement that your thesis is nearing completion, barring unforeseen circumstances.",
+    "Documents not in English or French need translations; self-translations require a sworn statement with date, location, translator’s name and signature.",
+    "Only a completed diploma counts as your highest obtained diploma, not one still in progress.",
+    "You may not apply if you have already received a Doctoral Scholarship from the Academy.",
+  ],
+},
+"mopga-visiting-fellowship-program": {
+  about: [
+    "MOPGA (Make Our Planet Great Again) is a French government programme, run by Campus France and funded by the French Ministry for Europe and Foreign Affairs, that brings international early-career researchers to France for climate-related research tied to the COP process. This is its tenth call.",
+    "It is for researchers who defended a doctorate between December 2021 and December 2026, are not French nationals and live and work outside France. Projects must fall under Earth system science, climate and sustainability, energy transition, environmental societal challenges or One Health; purely medical projects do not qualify.",
+    "The fellowship pays €2,500 a month for 12 months (not renewable) plus a €500 settling-in allowance and includes health coverage, but not travel. Applications close on 15 December 2026 at 23:59 CET, results come in May–June 2027 and fellows arrive in France between September and December 2027.",
+  ],
+  howToApply: [
+    "Read the official call at campusfrance.org/en/mopga-2027 and check your project against the research themes at campusfrance.org/en/mopga-research-themes.",
+    "Secure a host laboratory in France before you apply; the lab must sign a research stay agreement, and it receives no programme funding.",
+    "Review the FAQ on the application page, then register or log in on the Campus France SMApply portal and click “Apply”. Emailed applications are not accepted.",
+    "Upload your CV with publication list, doctoral certificate, the host supervisor’s CV and support letter, 1 to 3 recommendation letters and a copy of your passport or ID.",
+    "Submit before the deadline of 15 December 2026, 23:59 CET. Questions go to mopga@campusfrance.org.",
+    "Results are announced in May–June 2027; fellows start in France between September and December 2027.",
+  ],
+},
+"margaret-mcnamara-educational-grants-usa-canada": {
+  howToApply: [
+    "Read the application checklist and FAQs on mmeg.org/apply before you start, and confirm you qualify for the US-Canada Program (woman aged 25 or over by the deadline, citizen of a country on the MMEG eligibility list, not a US or Canadian citizen or permanent resident).",
+    "Open the application at mmeg.embark.com/apply/2028 and choose “US-Canada Program” in the first question. If the programme does not appear, it may be closed.",
+    "Complete the form and attach every document on the checklist, including proof of enrolment and your valid student visa in your national passport (a Form I-20 may be submitted). Incomplete applications are excluded.",
+    "Write all essays yourself: MMEG disqualifies applications with AI-generated essays, and you must certify that you used no generative AI tool.",
+    "Submit by 15 January 2027, 11:59 pm Eastern Standard Time.",
+    "If you are a finalist you will be interviewed in English. Winners are notified personally and posted online in April 2027.",
+  ],
+},
+"university-of-st-andrews-international-excellence-scholarship-2027-undergraduate": {
+  aboutOrg: [
+    "The University of St Andrews in Scotland was formed between 1410 and 1413 and has about 600 years of history. Its 2022–2027 strategy is summarised as world-leading, diverse, digital, sustainable and entrepreneurial.",
+    "Its undergraduate scholarships catalogue includes this International Excellence Scholarship, which the university offers to overseas-fee students with outstanding academic records. Contact for the scholarship is ugscholarships@st-andrews.ac.uk.",
+  ],
+  process: [
+    "You first apply for a 2027 undergraduate course at St Andrews, then wait at least two working days for My Application login details. You do not need an offer to apply for the scholarship. In My Application you complete the University of St Andrews International Undergraduate Scholarships form by 27 January 2027.",
+    "Outcomes are expected in the week commencing 17 March 2027 and appear under “View my applications” in My Application. The award is a single one for full tuition fees, paid each year for the length of the programme.",
+  ],
+  selection: [
+    "The committee selects on academic merit and looks for gifted students with academic excellence. It judges your statement of motivation and the academic and personal references, and accepts no additional documents.",
+  ],
+  tips: [
+    "The statement of motivation is limited to 2,000 characters and is typed into the form, not uploaded.",
+    "You need two different referees: an academic one (teacher, Head of Year, Principal, or a university advisor of studies or tutor) on headed paper, signed and dated, and a personal one who knows you well. Family members and close friends are not accepted. Each reference is one A4 page at most.",
+    "If the portal will not let you upload references, give your referees’ names and emails and have them email ugscholarships@st-andrews.ac.uk by the deadline. You are responsible for chasing them.",
+    "Check your School is eligible: the award is limited to specific Schools, and Medicine and BA International Honours joint courses with William and Mary are excluded. Transfers from other institutions do not qualify.",
+    "Recipients must take part in the Student Ambassadors Scheme, which typically involves outreach and helping at admissions events.",
+  ],
+},
+"re-anima-erasmus-mundus-joint-master-in-animation-2027-29-scholarship": {
+  aboutOrg: [
+    "RE:ANIMA is a joint Erasmus Mundus master’s degree in animation and the creative arts, covering all fields of animation from narrative and non-narrative storytelling to experimental uses of animation in expanded fields.",
+    "It is jointly promoted by Universidade Lusófona (Film and Media Arts Department), IADT (Dún Laoghaire, Institute of Art, Design and Technology) and LUCA School of Arts (Campus C-mine).",
+  ],
+  process: [
+    "Apply through the online portal linked on the application requirements page; applications sent by regular mail are not accepted. Submission closes on 27 January 2027 at 23:59 (WET).",
+    "Eligible applicants are scored by the consortium members on their application package. Those with the highest combined scores are invited to an online interview, with the date set by the selection committee. Erasmus Mundus scholarships (15 to 18 depending on the intake) are awarded on the basis of excellence.",
+    "A scholarship covers the total tuition fee plus a monthly allowance of €1,400 for the duration of academic activities, up to a maximum of 24 months, to cover installation, travel and subsistence.",
+  ],
+  selection: [
+    "Applicants are assessed on academic quality (mainly prior university results), on motivation and fit (judged from the CV, motivation letter, expectations, project proposal and portfolio or showreel in relation to prior studies, work experience and career plans), and on English language skills (judged from the certificate and later the interview).",
+  ],
+  tips: [
+    "The motivation and expectations letter is limited to 1,500 characters, and the project concept to 400 words plus up to two images covering subject, techniques, visual style, intended emotions and artistic references.",
+    "Your portfolio must be a PDF of up to 12 pages, and your showreel at most 2 minutes with English subtitles identifying credited work, shared as an unlisted link with no password.",
+    "Provide two recommendation letters and a diploma at NFQ level 8 or EQF level 6; non-English diplomas need a certified English translation with the university stamp.",
+    "Prove English at B2 or higher with a listed test (for example IELTS 6.0, TOEFL iBT 79 or Duolingo 110) or an English-medium degree from a listed country.",
+    "Your passport or ID must stay valid for the whole master’s programme.",
+  ],
+},
+"exeter-excellence-scholarships-2027-28-15-000-for-taught-master-s-round-1": {
+  aboutOrg: [
+    "The University of Exeter is a Russell Group university with about 29,700 students, 7,360 staff and 195,000 alumni, with students from 150 countries. Its campuses are Streatham and St Luke’s in Exeter and Penryn in Cornwall.",
+    "It traces its origins to 1855, received its University Charter in 1955, and says that knowledge should empower, inspire and be open to all, and that it aims to help build a world that is greener, healthier and fairer.",
+  ],
+  process: [
+    "You must hold a conditional or unconditional offer for an eligible campus-based UK master’s starting September 2027, then submit the scholarship webform linked from the award page. Round 1 closes on 28 January 2027 (the page prints “II:59 GMT”, apparently 23:59 GMT).",
+    "Applicants are notified by the end of 25 February 2027. The award is a £15,000 tuition fee discount applied to first-year international fees only; 150 awards are available.",
+  ],
+  selection: [
+    "Selection is on academic merit, judged on your master’s application: you must have achieved or be able to achieve the equivalent of a UK 2:1. The panel also looks for evidence of academic and career ambitions, a clear plan for making the most of your study, social responsibility and willingness to engage with the Exeter community.",
+  ],
+  tips: [
+    "Get your programme offer first; the scholarship webform requires it.",
+    "The personal statement is 300 words in total, split into two questions of up to 150 words each: your aspirations and how Exeter will help, and how you will contribute to the university community and represent Exeter.",
+    "Check your programme is eligible: One Planet MBA, several MRes and MA programmes, some Law and Clinical Psychology courses, PG Certificates and Diplomas, and fully online or distance programmes are excluded.",
+    "The discount applies to first-year fees only, does not recur, and cannot be combined with other University of Exeter scholarships.",
+    "The award is intended for self-funded students. Questions go to admissions-scholarships@exeter.ac.uk.",
+  ],
+},
+"global-excellence-scholarship-postgraduate-january-2027-university-of-dundee": {
+  aboutOrg: [
+    "The University of Dundee came into formal existence on 1 August 1967 by Royal Charter and is based at Nethergate, Dundee, Scotland. It is a Scottish registered charity (SC015096).",
+    "Its stated core purpose is “to transform lives, working locally and globally through the creation, sharing, and application of knowledge.”",
+  ],
+  process: [
+    "There is no separate scholarship application. Once you hold an offer for a full-time, on-campus taught master’s starting 11 January 2027, you provide your final academic qualifications as evidence and the University Admissions Team reviews them before confirming the £8,000 award. The deadline is 29 January 2027 at 23:59 UK time.",
+    "Awards cannot be based on predicted grades or made without the necessary documentation. The page does not state when results are announced.",
+  ],
+  tips: [
+    "Do not look for a scholarship form: the award is confirmed by Admissions from your final degree results, so send those as soon as you have them.",
+    "Your programme fee must be £22,250 or more, and your offer letter must confirm international fee status.",
+    "Check that your country is on the eligible countries list on the scholarship page, and read the Key Facts and the 2026–27 scholarship and bursary terms and conditions for exclusions.",
+    "You need a UK First Class degree or equivalent; the University decides equivalencies.",
+  ],
+},
+"novo-nordisk-foundation-postdoctoral-fellowships-at-mit-2027": {
+  aboutOrg: [
+    "The Novo Nordisk Foundation is an independent Danish enterprise foundation, based in Hellerup, Denmark, that supports scientific, humanitarian and social causes.",
+    "This fellowship is handled through the foundation’s Committee on Interdisciplinary Research, with grant management and scientific contacts named on the call page.",
+  ],
+  process: [
+    "Applications are submitted through the foundation’s online portal (the “Send application” link on the call page), which opened on 30 September 2026 and closes on 29 January 2027 at 2:00 pm Copenhagen time. The Committee on Interdisciplinary Research reviews them, and results are announced in June 2027.",
+    "The grant is up to DKK 3.6 million, about DKK 1.2 million a year over three years: two years at MIT followed by a return phase of up to one year at a Danish university or public or non-profit research institution. A recurring call is planned for September 2027.",
+  ],
+  tips: [
+    "You need a host PI at MIT and a confirmed Danish host institution that employs you and administers the grant for the whole period.",
+    "You must show a link to the Danish system, such as a Danish degree, Danish citizenship or several years of research in Denmark.",
+    "The project must be interdisciplinary and clearly explain its potential impact on human health or sustainability.",
+    "You may submit only one application at a time for Novo Nordisk Foundation postdoctoral grants, and any co-funding must be stated.",
+    "Read the application guidelines PDF and FAQ before applying; no more than one year as a postdoc at MIT is allowed at application.",
+  ],
+},
+"rotary-global-grant-scholarships-districts-5180-5190-sacramento-nevada": {
+  aboutOrg: [
+    "Rotary District 5180 covers the greater Sacramento area, and District 5190 covers Nevada. The district’s Global Scholarship Subcommittee runs the Global Grant Scholarship programme for graduate study abroad.",
+    "The district has three endowments for this programme: two for outbound scholars and one for inbound scholars. Study must fit one of seven focus areas, including peace and conflict prevention, disease prevention and treatment, water and sanitation, maternal and child health, basic education and literacy, community and economic development, and environment.",
+  ],
+  process: [
+    "Applicants submit the form and essay to a local Rotary club by 30 January 2027. Clubs send sponsored applications to the district chair by 12 March 2027.",
+    "Selected candidates are interviewed in April 2027 after receiving their university acceptance letters (location to be confirmed). Final decisions are announced on 15 July 2027, followed by a required scholar orientation in August 2027, an interim report due 31 January 2028 and a final report due 31 August 2028.",
+  ],
+  tips: [
+    "The page does not state an award amount, so ask the subcommittee chair what your endowment covers before you commit.",
+    "Outbound applicants must have a tie to District 5180 or 5190, such as having worked, studied or lived there. Inbound applicants must already be accepted at a college or university in or near the district, such as Sac State or UC Davis.",
+    "Your professional goals should align with Rotary Foundation humanitarian efforts and show future impact in one of the seven focus areas.",
+    "Contact a local Rotary club early: the 30 January 2027 date is the deadline to reach your club, not the district.",
+  ],
+},
+"nanyang-business-school-phd-programme-august-2027-intake": {
+  aboutOrg: [
+    "Nanyang Business School is part of Nanyang Technological University in Singapore and holds EQUIS and AACSB accreditation. Its full-time PhD programme combines theoretical analysis with interdisciplinary research rooted in real-world applications.",
+    "Students work with supervisors to define research questions and develop their thesis, across seven areas: Accounting, Finance, Information Systems, Operations Management, Marketing, Leadership, Management & Organisation, and Strategy, International Business & Entrepreneurship. About 90% of PhD graduates in the past ten years became faculty at universities worldwide.",
+  ],
+  process: [
+    "Submit one online application through the NTU graduate admissions portal between 1 October 2026 and 31 January 2027; for scholarship applicants the same application counts as the scholarship application. Admission is once a year, with enrolment usually in July.",
+    "Review usually starts in January and only shortlisted candidates are contacted for an interview (NPGS applicants are reviewed and interviewed in December to January). Admission letters arrive between February and May, and international students then receive Student Pass information.",
+  ],
+  selection: [
+    "The school looks for a good bachelor’s or master’s degree and a genuine passion for research and learning, plus curiosity and ideas. It treats PhD students as junior research colleagues.",
+  ],
+  tips: [
+    "One application covers every funding route: NTU Research Scholarship, Provost Graduate Award, Nanyang President’s Graduate Scholarship, or self-funding. Provost Graduate Awards are made on the school’s recommendation.",
+    "The NTU-MOET Project 89 scholarship is only for Vietnamese university lecturers and administrators.",
+    "No business background is required, and there is no age or nationality restriction.",
+    "Bring original documents (transcripts, certificates, proficiency score reports) for verification at matriculation.",
+    "Contact the PhD Coordinator of your research division (listed on the Specialisations pages) with questions about a research area. The admission page does not state stipend amounts.",
+  ],
+},
+"prosperous-future-grant-programme-2027-round-5": {
+  documents: [
+    "Application completed step by step in the online application system, in English, before the deadline",
+    "A Letter of Commitment in English from every partner organisation, uploaded as an attachment (a template is provided on the programme site)",
+    "On request only: CVs of partners and participants, or further information about the partners",
+    "After approval: signed contract and bank details, submitted through the programme portal",
+  ],
+  aboutOrg: [
+    "Prosperous Future is a grant programme of the Nordic Council of Ministers (NCM) for civil society cooperation in the Nordic-Baltic region. It aims to strengthen people-to-people cooperation and democratic development towards sustainable, resilient societies in line with the Nordic Vision 2030, and contributes to Goal 3 and Sub-goal 3.1 of the Nordic Ministers of Cooperation’s 2025–2030 framework.",
+    "The programme is administered by the NCM Office in Lithuania, which runs the application portal and answers questions at prosperousfuture@norden.lt.",
+  ],
+  process: [
+    "You build a partnership, register on the programme portal and fill in the online application step by step, then send it to the programme administrator before the deadline. The portal shows the closing time as 16:00 Vilnius time on 27 January 2027.",
+    "The NCM Office in Lithuania checks eligibility and gives an initial rating and ranking. A shortlist goes to an Advisory Group of Nordic foreign ministry advisers, who make the final rating, and the Head of Department at the NCM Secretariat takes the final grant decision. Results are expected about 12 weeks after the deadline, and decisions cannot be appealed. After approval the contract is signed in the portal, 85% of the funding is paid first and the remaining 15% follows approval of the final report and the auditor’s report.",
+  ],
+  selection: [
+    "Applications are assessed on implementation (fit with the programme objectives, a clear theory of change, measurable results, risk analysis and innovation), strategic focus (Vision 2030, Goal 3 and the three cross-cutting perspectives of environment and climate, gender equality, and child rights and youth), the strength and balance of the partnership across the country groups, a realistic and cost-efficient budget, and an effective communication plan. Co-funding or self-funding is seen as an advantage, and the selection also looks for thematic and geographic balance across the projects it funds.",
+  ],
+  tips: [
+    "Every partner needs its own Letter of Commitment in English, using the template on the site; a missing letter is an easy way to fall out.",
+    "Individuals cannot apply. The applicant must be a non-profit civil society organisation registered in a Nordic country, a Baltic country or Poland, and the lead partner must come from the Nordic group or from Estonia, Latvia, Lithuania or Poland.",
+    "Show how the project handles all three cross-cutting perspectives (environment and climate, gender equality, child rights and youth); the guidelines require them.",
+    "Keep the budget in EUR, include the cost of the independent audit, and keep overhead for NGOs within 7%. Equipment purchases, commercial activities and regular running costs are not eligible.",
+    "Do not submit more than one proposal as lead partner in the same call, and avoid overcommitting as a partner across projects that run at the same time.",
+  ],
+},
+"esc-basic-research-fellowship-2027": {
+  aboutOrg: [
+    "The fellowship is run through the ESC Council on Basic Cardiovascular Science, which is made up of representatives from ESC Working Groups and Sister Societies. Applicants must be members of the Council. The fellowship page lists past awardees from 2014 to 2022 and the host laboratories they moved to, including Karolinska Institutet, Heidelberg, Cambridge, Utrecht and Hamburg.",
+  ],
+  process: [
+    "You apply through My ESC: log in, choose Grant Applications and select the 2027 Basic Research Fellowship form. ESC checks eligibility formally first, and the form only appears if you qualify. Applications run from 3 November 2026 to 28 January 2027, and everything goes in as a single PDF.",
+    "One fellowship is awarded per calendar year. The page does not state the review steps or the decision date, so ask the ESC Help Centre (help.escardio.org) if you need them.",
+  ],
+  selection: [
+    "The call says preference goes to projects that let the fellow learn novel techniques that are valuable for their career. The fellowship favours preclinical and translational cardiovascular work, and the host laboratory must be in Europe and different from your current one.",
+  ],
+  tips: [
+    "The host lab must differ from your current lab. Returning to a former lab is unlikely to succeed except in exceptional cases.",
+    "You must be no older than 40 at the application deadline and a member of the ESC Council on Basic Cardiovascular Science.",
+    "Your two-page motivation letter has to carry specific items: your birth date, your cardiovascular research activity, aims, methods and expected results, a budget forecast, and a statement that you will return unused funds to the ESC within nine months.",
+    "Get the host institution’s acceptance letter and your current institution’s support letter before you build the PDF, and include the written commitment to present your work at the Frontiers in CardioVascular Biomedicine meeting.",
+    "The page gives no grant amount, so check the current figure with the ESC before you plan your budget.",
+  ],
+},
+"ljmu-vice-chancellor-s-phd-scholarships-2027": {
+  aboutOrg: [
+    "Liverpool John Moores University (LJMU) describes its research as spanning areas from neuroscience and engineering to public health and criminology, and it encourages multidisciplinary work and international collaboration. Its faculties are Health, Innovation, Technology and Science, and Society and Culture.",
+    "The Vice-Chancellor’s PhD Scholarships are in their 12th year and support the LJMU Strategy 2030 goal of recruiting high-quality PhD students.",
+  ],
+  process: [
+    "Your lead supervisor emails the application to VCScholarships@ljmu.ac.uk by 5pm on 29 January 2027, and you send the Equal Opportunities form yourself by the same time. A faculty panel first assesses applications against the criteria of excellence, then a university panel reviews the highest-ranked application from each faculty. Outcomes are sent by 15 April 2027.",
+    "Successful students must then complete the online PGR application form. The whole process has to be finished by the fixed Doctoral Academy enrolment point or the offer is withdrawn. The call page still shows an August/September 2026 enrolment date, so confirm the correct date with the university.",
+  ],
+  selection: [
+    "The faculty panel scores three things: candidate quality (academic qualifications, research achievements and outputs, experience and skills), which is double weighted; the supervisory team’s relevant experience and ability to lead the project; and project quality, covering the clarity of the lay summary, the research studies, the PhD training plan and the link to LJMU strategy.",
+  ],
+  tips: [
+    "Applications without a named lead supervisor are not accepted. The lead must be permanent staff at Lecturer or Senior Lecturer level or above, and a supervisor can lead only one application.",
+    "Write the lay summary (up to 250 words) for a non-specialist reader; its clarity is part of the project score.",
+    "State plainly how your project connects to LJMU Strategy 2030 or a relevant Faculty plan.",
+    "Send only the required material. Extra material will not be assessed.",
+    "International applicants should email International Admissions at the same time to check eligibility, English language rules, visa requirements and any pre-CAS interview. UK citizens who have lived or studied abroad in the last three years may be assessed as international students.",
+  ],
+},
+"fund-for-investigative-journalism-grants-january-2027-round": {
+  aboutOrg: [
+    "The Fund for Investigative Journalism (FIJ) provides grants and support for reporters producing high-quality, unbiased, nonpartisan investigative stories with impact. It has offices in Washington, DC and New York City.",
+    "It supports freelancers, staff reporters and media outlets working in print, online or broadcast, and also books, documentaries and podcasts. Besides Regular and Seed grants it offers Follow-up grants and the Alicia Patterson Fellowships.",
+  ],
+  process: [
+    "Staff screen the proposals, then the Board of Directors reviews and votes on all eligible ones. For the Winter round the deadline is 29 January 2027, 11:59pm ET, and Regular grant decisions come about six weeks later. Regular, Follow-up, Seed and prior-Seed proposals each use a separate form on Submittable. Applications are kept strictly confidential and used only for the grant decision.",
+  ],
+  selection: [
+    "The Board looks for stories that break new ground and expose wrongdoing such as corruption, malfeasance or misuse of power, in the public or private sector. FIJ encourages proposals for ethnic media and from journalists of color. International stories need a strong US angle involving American citizens, government or business, and must be published in English by a US outlet.",
+  ],
+  tips: [
+    "A Regular proposal needs a Letter of Commitment on the outlet’s letterhead, with contact details for the outlet and the signer. Letters without letterhead or contact details may be rejected.",
+    "Use FIJ’s budget format and justify every item: reporting time as hours times rate, and each trip with its purpose and costs. Vague budgets lack the required rationale.",
+    "Seed grants ($1,000 to $2,500) fund preliminary reporting such as records requests and first trips, and need no Letter of Commitment. An optional recommendation from an editor, mentor or professor can help.",
+    "Submit one proposal per cycle. Declined proposals cannot be resubmitted unless FIJ invites you to, and multiple proposals are accepted only in rare cases after emailing the Fund.",
+    "FIJ makes grants only and does not help place stories, and it assumes no liability for the legal or safety risks you take. Ask questions before the deadline and read the FAQ and past proposal-writing webinars.",
+  ],
+},
+"novo-nordisk-foundation-postdoctoral-fellowships-at-eth-zurich-2027": {
+  aboutOrg: [
+    "The Novo Nordisk Foundation is an independent Danish enterprise foundation that supports scientific, humanitarian and social causes. Its focus areas are Health, Sustainability and the life science ecosystem.",
+    "This fellowship is handled by its Committee on Interdisciplinary Research. Grant enquiries go to Pål Fernvall, Senior Grant Lead, and scientific enquiries to Cecilia Lövkvist, Scientific Manager, Technical Sciences.",
+  ],
+  process: [
+    "The call opened on 30 September 2026 and closes on 29 January 2027 at 2:00pm Copenhagen time. You apply through the foundation’s NORMA online portal, with the host letters, support letters and recommendation as PDFs. The Committee on Interdisciplinary Research reviews the applications and results are announced in June 2027.",
+    "The grant covers two years at ETH Zurich followed by a return phase of up to one year at a Danish university or other Danish public or non-profit research institution. You may submit only one application at a time for any Novo Nordisk Foundation postdoctoral fellowship and must have the outcome before you reapply.",
+  ],
+  tips: [
+    "Line up your ETH Zurich host PI early; the application needs a confirmed mentor who commits to the stay abroad.",
+    "Secure the Danish host institution first. It must employ you, administer the whole grant, host you in the return phase and sign the host letter.",
+    "Explain clearly how the interdisciplinary project could affect human health or sustainability.",
+    "Any co-funding from other sources is allowed but must be stated in the application.",
+    "Check the eligibility dates carefully: the PhD must be within 5 years of the fellowship start (leave of absence does not count), and you can have spent no more than one year as a postdoc at ETH Zurich. Read the application guidelines PDF and FAQ before you start.",
+  ],
+},
+"eu-core-erasmus-mundus-joint-master-in-control-of-renewable-energy-systems-2027-29": {
+  aboutOrg: [
+    "EU-CORE (European Master on Control of Renewable Energy Systems) is a joint master’s programme funded through Erasmus Mundus and run by a consortium of three universities: Centrale Nantes in France, the Brandenburg University of Technology Cottbus-Senftenberg in Germany and the University of Zagreb in Croatia. Centrale Nantes hosts the EU-CORE Management Office.",
+    "Questions go to the Management Office at eucore@ec-nantes.fr.",
+  ],
+  process: [
+    "Applications open on 1 November 2026. Applicants for Erasmus+ EMJM and Consortium scholarships must apply by 31 January 2027, 11:59 PM (GMT+1); self-funded applicants have until 15 May 2027. No documents are accepted after the deadline.",
+    "The selection committee sorts applicants into a main list and a reserve list, with no more than 10% of main-list candidates from any one nationality. The first 60 pre-selected main-list candidates eligible for an Erasmus Mundus scholarship are invited to a video interview with the jury, which is only a pre-selection stage. If a selected candidate withdraws, the highest-ranked reserve moves up. Selected students are contacted by the Management Office and must confirm their arrival by signing documents including the Student Agreement. Rejected applicants have a right of appeal, explained in the non-selection email. The site does not state a results date, so ask the Management Office.",
+  ],
+  selection: [
+    "The committee looks at scholastic achievement, how closely your bachelor’s discipline matches the EU-CORE curriculum, the reputation of your current university and other résumé elements. You must also provide your English level and the motivation template.",
+  ],
+  tips: [
+    "Use the mandatory EU-CORE motivation template; the selection page says it must be provided.",
+    "The scholarship deadline (31 January 2027) is earlier than the 15 May 2027 deadline for applicants not seeking funding, so apply by 31 January if you want funding.",
+    "The Erasmus+ EMJM scholarship pays €1,400 a month for 24 months plus a tuition waiver, with 20 scholarships per intake. You cannot hold it if you have already held an EMJM scholarship in 2021-2027.",
+    "Applicants who do not win an EMJM scholarship but stand out can get a Consortium scholarship: the top 3 get 100% off tuition, ranks 4 to 6 get 75% and ranks 7 to 9 get 50%.",
+    "Your fee category depends on your country. Partner-country students pay €18,000 for two years and programme-country students €9,000; partner-country nationals who lived, studied or worked in a programme country for over 12 months in the last five years may qualify for the programme-country fee with official documents.",
+  ],
+},
+"rem-plus-2-erasmus-mundus-joint-master-2027-29-renewable-energy-in-the-marine-environment": {
+  aboutOrg: [
+    "REM PLUS 2 is run by four organising universities: the University of the Basque Country (EHU, Spain), University College Cork (Ireland), Politecnico di Torino (Italy) and École Centrale de Nantes (France). The programme is also supported by more than 40 associate centres and partners.",
+  ],
+  process: [
+    "Applying has three steps. In step 1 you upload your eligibility documents (passport or ID, English proof, bachelor’s transcript, Spanish GPA equivalence certificate, Europass CV and the online eligibility form) between 23 November 2026 and 29 January 2027; the joint programme board decides on 15 February. If you are eligible, Erasmus Mundus scholarship applicants complete step 2 between 16 February and 15 March 2027 and the board decides on 15 April. Selected students are then notified individually to enrol.",
+    "Step 2 asks for your bachelor’s diploma, a motivation letter of up to 3,500 characters, two online reference forms, an online study plan, a passport-type photo and a signed Erasmus+ scholarship declaration. Self-funded students have a later deadline of 15 May.",
+  ],
+  tips: [
+    "The 29 January 2027 date is only the eligibility step; the full scholarship application is a separate window from 16 February to 15 March 2027, so do not wait for a decision before preparing step 2.",
+    "Get the Spanish GPA equivalence certificate early, as it is one of the six documents needed in step 1.",
+    "The motivation letter is limited to 3,500 characters, so write to that limit from the start.",
+    "Ask your two referees early: references are submitted through online forms in step 2.",
+    "The EM grant pays €1,400 a month for subsistence (maximum €33,600), plus participation costs of €10,000 for Programme Country or €18,000 for Partner Country students.",
+  ],
+},
+"mims-clinical-research-fellowships-2027-umea-university-infection-medicine": {
+  aboutOrg: [
+    "The Laboratory for Molecular Infection Medicine Sweden (MIMS) is the Swedish node of EMBL and part of Nordic EMBL Partnership for Molecular Medicine. It is based at Umeå University, funded by the Knut and Alice Wallenberg Foundation and Kempestiftelserna, and supported by the Swedish Research Council and Umeå University.",
+  ],
+  process: [
+    "Applicants email one combined PDF in English to crfmims@umu.se by Friday 29 January 2027. An independent panel of experts evaluates the proposals and may invite shortlisted applicants to an interview. The call page does not give a results date; questions go to the MIMS office.",
+  ],
+  selection: [
+    "The panel considers the research excellence of the applicant and the project, the impact of the fellowship on building a career at the interface between research and clinical practice, and how much the work will benefit from collaboration and networking within the Nordic EMBL Partnership.",
+  ],
+  tips: [
+    "Send a brief research synopsis to the MIMS office well before the deadline; they can suggest potential collaborators.",
+    "Contact MIMS group leaders directly to discuss collaboration before you write the proposal.",
+    "Make the clinical relevance and the case for Nordic EMBL collaboration explicit in the research description.",
+    "Respect the page limits: 2-page CV, 1-page motivation letter and a research description of up to 5 pages.",
+    "In the publication list, highlight up to five peer-reviewed papers with no more than three sentences each on relevance and your contribution.",
+  ],
+},
+"beijing-foreign-studies-university-chinese-government-scholarship-2027-type-b": {
+  aboutOrg: [
+    "Beijing Foreign Studies University (BFSU) is a university under China’s Ministry of Education, known for foreign affairs, languages and international studies. Its motto is “Learn with an open mind; Serve a great cause.”",
+  ],
+  process: [
+    "Step 1 is the BFSU International Student Service System, open until 31 January 2027: register, choose the Chinese Government Scholarship (B) and your doctoral or master’s category, submit, then email the downloaded Application Form for Foreign Students to wsclxb@bfsu.edu.cn. BFSU reviews qualifications, may hold an exam, and sends notices by email. Successful applicants receive a Pre-admission Notice.",
+    "Step 2 is the Chinese Government Scholarship system at campuschina.org, open from 5 January to 28 February 2027 and only after you hold the Pre-admission Notice. Use agency number 10030 and category B. BFSU forwards materials to the CSC, whose subject experts evaluate candidates; successful applicants download the JW201 form and Admission Notice. The recommended list is not final: admission depends on BFSU’s official admission letter, and unsuccessful candidates are not notified individually.",
+  ],
+  tips: [
+    "Keep your email address correct: all notices, including exam invitations, come by email.",
+    "Doctoral applicants must email their research proposal to the prospective supervisor for confirmation before submitting.",
+    "If you graduate in 2026, submit your pre-graduation certificate first and the official certificate once issued.",
+    "You cannot start the CSC system step without the Pre-admission Notice, and that system closes on 28 February 2027, so do not leave step 1 to the last day.",
+    "Research proposals must be at least 1,500 words for master’s and 3,000 words for doctoral applicants, and the CV over 800 words.",
+  ],
+},
+"itc-faculty-early-bird-programme-2027-university-of-twente": {
+  process: [
+    "You first apply for one of the two participating MSc programmes and receive unconditional admission. You then submit the Early Bird application form before 31 January 2027, and the selection committee reviews applications after the deadline. Selected candidates are notified by 5 February 2027, must confirm they can pay the remaining tuition fee, and ITC then issues an adjusted invoice.",
+  ],
+  tips: [
+    "Apply for your master’s first: you need unconditional admission before you can apply to Early Bird.",
+    "The remaining tuition fee must reach the ITC bank account by 1 March 2027, and the page states that no exceptions are made for late payments.",
+    "The waiver covers tuition only; plan for insurance (€1,400), the residence permit (€270) and living costs (€28,750 estimated).",
+    "The second-year waiver depends on meeting the academic requirements to continue.",
+    "Questions go to the scholarship officer at esp-itc@utwente.nl.",
+  ],
+},
+}
+
+for (const [slug, extra] of Object.entries(backfill2026Dec12z)) {
+  autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
+}

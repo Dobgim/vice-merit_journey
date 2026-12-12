@@ -152,6 +152,14 @@ export const directLinks = {
  * discontinued, or no official page at all) — taken off the site.
  */
 export const retiredSlugs = new Set([
+'taipei-medical-university-master-s-scholarship-2027-28-full-tuition-waiver-and-monthly-stipend', // official page lists only 2025/26 amounts and no 2027-28 application deadline, so 2027-01-27 cannot be confirmed (oge.tmu.edu.tw)
+'istanbul-photo-awards-2027-us-6-000-photo-of-the-year', // official pages give no 2027 closing date or prize amounts (istanbulphotoawards.com)
+'alastair-mcbain-international-human-rights-law-scholarship-oxford-msc-2027-entry', // law.ox.ac.uk scholarship page gives no closing date (only “considered automatically”, selection by end of March); the 27 Jan 2027 date is from the MSc course deadline, not this page
+'ntu-singapore-research-scholarship', // ntu.edu.sg RSS page gives no closing date (only semester start months); listing deadline 2027-01-31 unconfirmed
+'planet-forward-storyfest-awards', // official deadline is 31 Jan 2027 11:59 pm ET, listing says 2027-01-15 (planetforward.org)
+'conquer-cancer-long-term-international-fellowship-2027', // official page blocked (403) and search shows no 2027 deadline, only 2025 (asco.org)
+'global-youth-impact-summit-2027-funded-seats-paris', // fee-based: USD 22.99 non-refundable application fee (thecgad.org)
+'mcm-icm-2027-mathematical-and-interdisciplinary-contest-in-modeling', // fee-based: USD 100 per team entry fee; official page gives no more detail (comap.com)
   'university-of-the-people-tuition-free-online-degrees-january-2027-term', // fee-based: uopeople.edu charges a $60 application fee and per-course assessment fees
   'replay-european-game-design-masters-erasmus-mundus-joint-master-2027-29-scholarship', // duplicate of RE_PLAY Erasmus Mundus Joint Master in Games 2027–29 (same call, URL and deadline)
   'fulbright-teaching-excellence-and-achievement-tea-program-2027-28-romania-six-weeks-in-the-usa', // Romanian citizens living in Romania only (fulbright.ro)
