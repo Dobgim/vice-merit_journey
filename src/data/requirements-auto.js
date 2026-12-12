@@ -20123,3 +20123,770 @@ const backfill2026Dec12b = {
 for (const [slug, extra] of Object.entries(backfill2026Dec12b)) {
   autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
 }
+
+// Checked 2026-12-12 against each call’s official page.
+const backfill2026Dec12c = {
+"margaret-mcnamara-educational-grants-usa-canada": {
+  howToApply: [
+    "Read the Application Checklist and FAQs on the MMEG website first. An application that is missing anything at the deadline is excluded automatically.",
+    "Ask two referees for permission before you apply: one must be a faculty member at your current university, and at least one must have known you for a year.",
+    "Open the online portal (mmeg.embark.com/apply/2028) and choose the US-Canada programme in the first question. If it is not listed, it may be closed to new applicants.",
+    "Enter your referees’ email addresses in the form. They receive a link to upload their letters, and you are notified when each one is done.",
+    "Upload your photo ID, proof of registration, transcripts and visa page, and write your personal story and cost estimate. Certify that you wrote the essays yourself without generative AI.",
+    "Submit by 11:59pm Eastern on 15 January. If you are a finalist, prepare for an interview in English.",
+    "Successful candidates are notified personally in April.",
+  ],
+},
+
+"milena-jesenska-fellowship-for-journalists-2027-28-iwm-vienna-eur-3-400-a-month": {
+  aboutOrg: [
+    "The Institute for Human Sciences (IWM) in Vienna runs this fellowship as part of its Milena Jesenská Program, in cooperation with ERSTE Stiftung.",
+    "The IWM gives fellows free office space, internet, research facilities, administrative services and weekday lunches.",
+  ],
+  process: [
+    "Applications close at 23:59 CET on 20 January 2027. A jury of experts selects the finalists, and you are told by email by 30 April 2027. The fellowship lasts three consecutive months at the IWM between September 2027 and June 2028.",
+  ],
+  selection: [
+    "A jury of experts selects the finalists. The jury does not have to justify its decisions or give individual feedback.",
+  ],
+  tips: [
+    "Apply only once this academic year. Only one fellowship application per year is accepted.",
+    "Write everything in English and keep to the limits: 550 characters for the project description and 7,500 for the proposal, including spaces.",
+    "Use Latin characters in file names and merge all attachments into one PDF.",
+    "Ask your recommenders early. They submit their letters directly before the deadline, and at least one should be an editor, fellow journalist or publisher.",
+    "Plan your budget carefully: the EUR 3,400 a month must cover travel, housing, health insurance and research costs.",
+  ],
+},
+
+"lesia-ukrainka-junior-visiting-fellowship-2027-28-iwm-vienna": {
+  aboutOrg: [
+    "The Institute for Human Sciences (IWM) in Vienna runs this fellowship as part of its Ukraine and the World Program. It is named after Lesia Ukraïnka (1872–1913), a modernist writer, feminist, social-democratic and anticolonial activist.",
+    "The IWM gives fellows free office space, internet, research facilities, administrative services and lunch on workdays.",
+  ],
+  process: [
+    "Applications close at 23:59 CET on 20 January 2027. A jury of experts selects the finalists, and you are told by email by 30 April 2027. The fellowship lasts four consecutive months in Vienna between September 2027 and June 2028.",
+  ],
+  selection: [
+    "A jury of experts selects the finalists. The jury does not publicly justify its decisions or give individual feedback.",
+    "Candidates based in Ukraine are preferred. Projects on feminism, literary history, anti-imperialism, and illness and disability are especially welcome, and one fellowship prefers work on transformation, recovery and reconstruction.",
+  ],
+  tips: [
+    "Check your PhD date: it must be no earlier than 20 January 2023, or you must be currently enrolled in a doctoral programme.",
+    "Apply only once this academic year, and only through the online form. Email applications are not considered.",
+    "Write everything in English and keep to the limits: 550 characters for the project description and 7,500 for the proposal, including spaces.",
+    "Use Latin characters in file names and merge all attachments into one PDF.",
+    "Remember the stipend depends on your status: EUR 3,400 a month for postdocs and EUR 2,750 for doctoral candidates, and it must cover all your costs.",
+  ],
+},
+
+// SKIPPED: padi-foundation-grants-2027 - official guides-and-deadlines page returned HTTP 503 and the required-documents list could not be found on padifoundation.org
+// NEEDS_CHECKING: planet-forward-storyfest-awards - official page says the deadline to enter is January 31, 2027 at 11:59 pm ET (rules updated 2 Dec 2026 for the extended deadline), not 2027-01-15; finalists 23 Feb 2027, winners 16 Mar 2027
+
+"cern-summer-student-programme-2027-member-and-non-member-states": {
+  aboutOrg: [
+    "CERN, the European Organization for Nuclear Research, is based in Geneva, Switzerland. Its Summer Student Programme places students in experimental, engineering, IT and research teams for hands-on technical or scientific projects.",
+  ],
+  process: [
+    "Applications close on 21 January 2027 at 23:59 Geneva time and are made through the online form. The two-month placement ideally starts on 14 June 2027, with an induction that begins with a welcome session at the start of each month. The programme includes physics lectures, workshops and visits to CERN facilities.",
+  ],
+  tips: [
+    "Check you will have at least 6 semesters (3 years) of full-time university study by the start of the summer.",
+    "You cannot apply if you have already done the CERN Summer Student Programme or worked at CERN for more than 3 months.",
+    "Have your CV, reference letter, enrolment certificate and official transcripts ready in English or French before you open the form.",
+    "Allow about 15 minutes for the online form and submit well before 23:59 Geneva time on 21 January 2027.",
+    "You must stay enrolled full-time for the whole summer, so confirm your university calendar fits the June start.",
+  ],
+},
+
+"cern-openlab-summer-student-programme-2027-computing-internship-94-chf-a-day": {
+  aboutOrg: [
+    "CERN openlab is a public-private partnership between CERN and technology companies and research institutes. Its summer programme gives computing-focused students a place at CERN in Geneva.",
+  ],
+  process: [
+    "Applications close on 21 January 2027 at 23:59 Geneva time and are submitted through the CERN careers portal with the required supporting documents. The programme runs for nine weeks between June and August 2027. You work on a dedicated computing project with a CERN supervisor and finish with a short public talk and a final report.",
+  ],
+  tips: [
+    "You need at least three years of full-time university study completed by June 2027, in computer science, mathematics, engineering or physics.",
+    "Show a strong computing profile, since the project is a computing one.",
+    "Plan for the final report and short public talk at the end of the nine weeks.",
+    "Submit before 23:59 Geneva time on 21 January 2027, as late applications will not be possible.",
+  ],
+},
+
+"villa-albertine-craft-design-residencies-2028-two-months-in-the-united-states": {
+  aboutOrg: [
+    "Villa Albertine is an institution of the Embassy of France in the United States, supported by the Fondation Bettencourt Schueller as founding sponsor and in partnership with Albertine Foundation. It runs residencies in the United States, with ten offices across the country.",
+    "For New York, residents are based at Industry City in Brooklyn through the Industry City + WantedDesign International Residency, with support from WantedDesign.",
+  ],
+  process: [
+    "The call opened on 19 November 2026 and closes on 21 January 2027 at 11:59 p.m. Paris time, with no extensions. An information session in French is held on 10 December 2026 at 6:00 p.m. Paris time via Zoom. Selected residents are announced in early June 2027, and residencies last two months between January and December 2028.",
+  ],
+  selection: [
+    "A jury looks at your background and professional standing, the quality and clarity of your project, how relevant it is to your chosen U.S. location, and whether it is feasible. Villa Albertine may decline projects it cannot properly support. Jury decisions are final and no feedback is given.",
+  ],
+  tips: [
+    "Line up your French partner early: it must be a public or private entity in France that you did not found or lead, and a concrete commitment is preferred to a simple letter of support.",
+    "The partner letter must be a PDF addressed to Mohamed Bouabdallah, Director of Villa Albertine.",
+    "Record your video of up to 3 minutes facing the camera, without a script, to show working English.",
+    "Keep your dossier under 10 pages and write all materials in English.",
+    "Tie your itinerary of site visits and meetings to a specific U.S. territory. You can save and edit your application until you submit, but not afterwards.",
+  ],
+},
+
+"museum-of-emotions-2027-buildner-edition-nine-architecture-competition-8-000-prize-fund": {
+  aboutOrg: [
+    "Buildner runs architecture competitions, and Museum of Emotions is its ninth edition in a series of “silent” competitions. This edition is run in partnership with ArchDaily for the “The Contemporary Home” theme.",
+  ],
+  process: [
+    "Registration closes on 21 January 2027 and questions are answered until 26 January 2027. Projects are due by 22 February 2027 at 23:59 London time, and winners are announced on 13 April 2027. Results are published on buildner.com and social channels.",
+  ],
+  selection: [
+    "A 14-member international jury judges entries anonymously, and registration type (for example architect or student) is revealed only after results. The brief focuses on how well architecture evokes emotional responses.",
+  ],
+  tips: [
+    "Do not put any text on your boards, including titles, room tags or scales. Use images, sketches, 3D views and diagrams.",
+    "Design two separate halls, one for negative and one for positive emotions, using scale, circulation, colour, light and materials.",
+    "You can choose any site, real or imaginary, and teams can have up to 4 members.",
+    "Never contact jury members directly, as this leads to disqualification. Send questions through your upload panel before 26 January 2027.",
+    "Register by 21 January 2027. A registration fee applies, plus 4.5% VAT.",
+  ],
+},
+
+"ens-de-lyon-graduate-excellence-scholarships-2027-28-international-master-s-students-including-earth-and-environmental-sciences": {
+  aboutOrg: [
+    "ENS de Lyon offers these scholarships with its Graduate+ partners: Université Claude Bernard Lyon 1, Université Jean Moulin and Université Jean Monnet. The Graduate+ programmes are CORE, DynLifeSys, MathInfi and PACE.",
+  ],
+  process: [
+    "Applications open on 30 November 2026 and close on 22 January 2027 at 11:59 p.m. CET. For ENS de Lyon programmes, one online file on the cadens.ens-lyon.fr platform covers both your Master’s application and the scholarship. Results are expected in mid-March 2027, and are not given by phone.",
+  ],
+  selection: [
+    "The ENS de Lyon Admissions Committee reviews all applications. You may be admitted with or without a merit scholarship.",
+  ],
+  tips: [
+    "Late, emailed or incomplete applications are not considered, so confirm every document is uploaded.",
+    "Submit documents in French or English only. Other languages need an officially certified translation.",
+    "If a required document is missing, upload a PDF explaining why. If your diploma is not ready, it must be provided before the academic year starts.",
+    "Check the extras your programme asks for, such as a research proposal, language certificate or recommendation letters.",
+    "For Graduate+ programmes not run by ENS de Lyon, contact the relevant university directly.",
+  ],
+},
+
+// SKIPPED: none
+// NEEDS_CHECKING: none
+
+"lee-kong-chian-nus-stanford-fellowship-on-contemporary-southeast-asia-2027-28": {
+  aboutOrg: [
+    "The Lee Kong Chian NUS-Stanford Initiative on Southeast Asia was set up in 2007 by the National University of Singapore (NUS) and Stanford University. The fellowship is its flagship part.",
+    "It is supported by NUS’s Faculty of Arts and Social Sciences and the Southeast Asia Program at Stanford’s Shorenstein Asia-Pacific Research Center (APARC).",
+  ],
+  process: [
+    "Applications close on Monday, 25 January 2027 (Pacific Time) and results are announced by spring 2027. Appointments must start and end between 1 September 2027 and 30 June 2028. Fellows spend two to three quarters at Stanford, and the exact length is agreed with the selected fellow.",
+    "The fellowship is no longer a joint residency. Stanford-appointed fellows are hosted at APARC, and NUS-appointed fellows are hosted at NUS. If you want to be based at NUS, use the NUS application portal instead.",
+  ],
+  tips: [
+    "Name clear, specific outcomes in your three-page project statement, because the call asks for them.",
+    "Keep your planned Stanford residence dates inside 1 September 2027 to 30 June 2028.",
+    "Choose a published English-language sample that connects to your proposed project.",
+    "Check early that your three academic referees are ready to evaluate you and your proposal.",
+    "Send your application before 25 January 2027, Pacific Time.",
+  ],
+},
+
+"bayer-foundation-women-entrepreneurs-award-2027-25-000-prize": {
+  aboutOrg: [
+    "The Bayer Foundation supports social innovation and science. Its Women Entrepreneurs Award backs women founders in low- and middle-income countries, working with Impact Hub, which delivers the coaching and network.",
+    "The award is a six-month accelerator for women-led, women-managed or women-owned ventures building solutions in health, nutrition and agriculture, linked to UN Sustainable Development Goals 2 (Zero Hunger) and 3 (Good Health and Wellbeing).",
+  ],
+  process: [
+    "Applications for the 2027 award are open until 25 January 2027. The award runs as a six-month accelerator with a €25,000 cash prize, tailored coaching through Impact Hub, access to Bayer’s expert network and an alumni network.",
+    "In the last round, finalists from Africa and the Middle East, Asia Pacific and Latin America pitched online to a jury, which chose five awardees per region. Questions go to bfwea@impacthub.net.",
+  ],
+  tips: [
+    "Apply only if your venture is women-led, managed or owned and based in a low- or middle-income country.",
+    "Show how your work supports health, nutrition or agriculture, and link it to Zero Hunger or Good Health and Wellbeing.",
+    "Present a venture that is past the idea stage and ready to scale.",
+    "Prepare for a short online pitch in case you are a finalist.",
+    "Do not confuse this with the Bayer Foundation Scientific Fellowships, which have a different deadline.",
+  ],
+},
+
+"i-mesc-erasmus-mundus-joint-master-2027-29-materials-for-energy-storage-and-conversion": {
+  aboutOrg: [
+    "i-MESC is an Erasmus Mundus Joint Master in Materials for Energy Storage and Conversion. It is coordinated by Université de Picardie Jules Verne in France.",
+    "The consortium also includes the University of Warsaw, Université Toulouse 3, Universidad del País Vasco, the University of Ljubljana, Deakin University in Australia and Drexel University in the USA, with industrial partners such as ALISTORE-ERI, CIC energiGUNE, RS2E and Umicore.",
+  ],
+  process: [
+    "Applications for the 2027–2029 intake (Class #23) open on 9 November 2026 at 15:00 Paris time and close on 26 January 2027 at 12:00 Paris time. Dates are indicative and may change.",
+    "Stage 1 is an eligibility check. Stage 2 is an academic assessment, a selection meeting and a ranking, which gives a main list, a reserve list and a non-selected list. Informal oral interviews, an admission letter, a letter of commitment and visa documents follow. You can appeal each stage within 7 working days.",
+  ],
+  selection: [
+    "Applications are checked for eligibility first, then assessed academically and ranked. The top-ranked applicants receive an Erasmus Mundus or industrial scholarship, and funding is not guaranteed. Selected students without funding must pay their own costs.",
+  ],
+  tips: [
+    "Apply on a computer, not a phone, and use a permanent email address for all contact.",
+    "Your two recommendation letters must be on the official template and written by academics or past employers. You cannot write your own.",
+    "Prepare a video of up to 2 minutes (AVI, MOV or MP4, max 200 MB) on your background, motivation and preferred course content.",
+    "Translate your certified transcripts into English and keep your Europass CV to 2 pages.",
+    "Check whether you need proof of English or qualify for an exemption.",
+  ],
+},
+
+"bocconi-graduate-merit-awards-2027-28-master-s-of-science": {
+  aboutOrg: [
+    "Bocconi University in Milan funds these awards from its own resources and from donations by donors, alumni, individuals and foundations.",
+    "The award is a full waiver of Bocconi’s ordinary tuition and fees for first-year Graduate (MSc) students in 2027–28.",
+  ],
+  process: [
+    "There is no separate scholarship application. Top applicants are considered from their admission application, and the award is communicated with your admission result. Accept it online within the enrolment deadline.",
+    "Lift your enrolment reserve by 30 September 2027. The award renews automatically for the normal length of the course if you meet the enrolment and credit rules, including at least 50 credits by 10 September 2028 for the second year.",
+  ],
+  selection: [
+    "Academic achievement is the main criterion, but the whole admission file is reviewed. Candidates are grouped as International, Italian or Bocconi. Most awards go in the earlier admission rounds. A committee named by the Rector, including the Dean of the Graduate School and the Dean for International Affairs, makes the final decisions.",
+  ],
+  tips: [
+    "Accept the award within the stated deadline, or you forfeit it.",
+    "Do not change admission round or programme after you are awarded, since this usually means losing the award.",
+    "Upload your updated CV when you accept, as the call requires.",
+    "Check your credits are recorded and enrol on time. Bonus credits do not count, and the award cannot cover extra years.",
+    "Do not take a Bocconi benefit of equal or larger value, which can lead to revocation.",
+  ],
+},
+
+"bocconi-artificial-intelligence-scholarship-2027-28-msc-in-artificial-intelligence": {
+  aboutOrg: [
+    "The scholarship is funded by Fondazione Compagnia di San Paolo and is open to students of the MSc in Artificial Intelligence at Università Bocconi in Milan.",
+    "Recipients may be contacted by Bocconi’s Fundraising Department or the donor about academic or non-academic activities.",
+  ],
+  process: [
+    "Results are announced together with other funding decisions, and the timing depends on the admission session you applied in. Accept the benefit within the deadline given in your instructions.",
+    "After classes start (around the end of September 2027), check your updated financial status at Punto Blu in the you@B diary. Benefits can be renewed yearly for the legal length of the programme if you meet the merit requirements.",
+  ],
+  selection: [
+    "Up to 50% of MSc in AI students can receive the scholarship, with waivers of 100%, 60% or 20%. Students with proven financial need get priority, but need is not required. The Scholarship Committee can also award it on academic merit alone.",
+  ],
+  tips: [
+    "Submit the Bocconi4Access to Education 2027–2028 application, which Bocconi strongly encourages, especially if you have financial need.",
+    "Accept the award within your deadline.",
+    "Pay the first instalment each year. It is refunded by the end of December if you meet the requirements.",
+    "Keep up your merit results, since renewal depends on them.",
+  ],
+},
+
+// SKIPPED: none
+// NEEDS_CHECKING: none (Bocconi pages list no deadline; Bayer official pages were partly blocked, details taken from funder-domain search results)
+
+"reach-oxford-scholarship-2027-entry-university-of-oxford": {
+  aboutOrg: [
+    "Reach Oxford is a scholarship scheme of the University of Oxford for undergraduates from low-income countries. Not every college is able to offer a Reach Oxford Scholarship each year.",
+  ],
+  process: [
+    "You must first apply to Oxford and hold an offer, because the University cannot consider scholarship applications from students without a place. For 2027 entry the scholarship deadline is 26 January 2027. Selection takes place in April 2027 and outcomes come by the end of May 2027. Details of how to apply for 2027 entry are published on the Reach Oxford page in January 2027.",
+  ],
+  selection: [
+    "Candidates must be of the highest academic ability. Financial need, social commitment and being unable to study for a degree in your own country are also major criteria, and you should plan to return home after your studies.",
+  ],
+  tips: [
+    "Apply for your Oxford place first. No offer means no scholarship consideration.",
+    "If you hold a deferred offer, apply for the scholarship in January of the year you start, for example January 2027 for an October 2027 start.",
+    "You only get one chance: undergraduate scholarship applications can be considered once.",
+    "Show your social commitment and your plan to return home, as both are named selection criteria.",
+    "Medicine is not covered, so check your course before you invest time in the application.",
+  ],
+},
+
+"wharton-high-school-data-science-competition-2027-football-player-performance-predictions": {
+  aboutOrg: [
+    "The competition is run by the Wharton Sports Analytics and Business Initiative (WSABI) at the Wharton School, University of Pennsylvania, together with Wharton Global Youth. It is free to enter.",
+    "Teams work with simulated American football data to create rankings, predict player outcomes and explore performance statistics, building data science, teamwork and problem-solving skills.",
+  ],
+  process: [
+    "Registration opened on 1 December 2026 and closes on 26 January 2027. An information webinar is held on 13 January 2027. Data is released on 1 February 2027, with videos and learning resources provided as you work, and the virtual finals take place on 14 April 2027. Top teams are recognised on the WSABI website.",
+  ],
+  tips: [
+    "Your teacher must register the team. Students cannot register themselves, and teams that do are ineligible.",
+    "Build a team of 3 to 5 students from the same school, with one school-employed adviser and a student team leader aged 16 or older.",
+    "Join the webinar on 13 January 2027 and read the Competition Playbook and educational videos early.",
+    "Give each team member a role that fits their strengths.",
+    "Read the Rules and FAQs pages before you register, and do not wait for the 26 January 2027 deadline.",
+  ],
+},
+
+"clarendon-scholarships-2027-28-university-of-oxford": {
+  aboutOrg: [
+    "The Clarendon Fund is the University of Oxford’s graduate scholarship scheme. It offers over 200 new, fully funded scholarships each year to outstanding graduate scholars, and awarded over 230 in 2025/26.",
+  ],
+  process: [
+    "There is no separate Clarendon application. You are considered automatically if you apply for a full-time or part-time Master’s or DPhil by the December or January funding deadline that applies to your course. Departments assess applications first, then the divisions review nominations, and the top-ranked nominees are put forward for a Clarendon award. Timing varies by division, with decisions in spring and some selection expected by mid to late May 2027.",
+  ],
+  selection: [
+    "Academic merit and potential are the main factors, and an excellent academic record is essential. Your department nominates candidates after its admissions assessment, and a divisional selection panel makes the final choice.",
+  ],
+  tips: [
+    "Do not look for a Clarendon form. Meet the deadline for your course and you are considered automatically.",
+    "Check the exact December or January deadline for your course, as dates differ between departments.",
+    "Check your college’s page too, since some college-linked Clarendon awards are not running for 2027 entry.",
+    "Put your effort into a strong main application, because departments nominate from those.",
+  ],
+},
+
+"densys-2-0-erasmus-mundus-joint-master-2027-29-decentralised-smart-energy-systems": {
+  aboutOrg: [
+    "DENSYS is an Erasmus Mundus Joint Master run by a consortium coordinated by the Université de Lorraine, which checks documents and eligibility. The first cohort enrolled in 2020 and DENSYS 2.0 started in September 2024. Two reviewers from the four academic partners assess each application.",
+    "Admission is competitive: recent years saw 450 to 750 applications for about 21 to 24 places.",
+  ],
+  process: [
+    "Applications close on 27 January 2027 at 18:00 Paris time. After the deadline there is a period of evaluation and selection, and in the previous intake notifications of admission and funding came in mid-March. The Admission Board gives each applicant one outcome: admitted with a conditional EMJM scholarship, admitted with a conditional participation fee reduction, admitted as self-funded, or not admitted.",
+  ],
+  selection: [
+    "Applications are graded out of 100 points: degree, field of study and marks (45 points); recommendation letters and self-presentation video (20); motivation, work experience, professional or academic potential and awards (25); and English proficiency (10). The programme aims for 40% women on the main list, and reserve-list candidates may replace selected ones to meet this.",
+  ],
+  tips: [
+    "Chase your referees early. They must upload their letters through an emailed link before you can submit, and the link can land in spam. This is the most common last-minute problem.",
+    "Submit early. You can edit fields and documents after submission, except your referees’ contact details.",
+    "Keep the motivation letter to one page in 11pt, and make the 3 to 5 minute video accessible without a login until the end of March.",
+    "Degrees and transcripts must be notarised and in English. Duolingo and medium-of-instruction certificates are not accepted for English.",
+    "Convert your grades to a 4.0 scale with two decimals, and mention relevant energy-sector or skills-based experience.",
+  ],
+},
+
+"epog-erasmus-mundus-joint-master-scholarship-2027-29-economic-policies-for-the-global-bifurcation": {
+  aboutOrg: [
+    "EPOG is run by a consortium of 11 degree-awarding institutions in Europe, Africa and South America, including UTC (France), Sorbonne Université, CNAM, Università di Torino, HWR Berlin, Roma Tre, Université de Genève, the University of the Witwatersrand, WU Wien, UFRJ and UNICAMP.",
+    "It is a two-year programme engaging with heterodox approaches to economics. Students choose a Major (innovation and digital economy; macroeconomics, finance and socioeconomic bifurcation; or sustainable development and socioecological bifurcation) and a Minor. Mobility between partner institutions is compulsory for every student.",
+  ],
+  process: [
+    "The application platform opens in October 2026 and closes on 27 January 2027 at 13:00 Paris time. A coordinator checks minimum requirements, then the consortium committee pre-selects candidates, interviews them by video in March 2027 and ranks them. Results come at the end of March 2027. Admitted students send certified documents and start visa applications between March and June 2027, and the programme begins in September 2027.",
+  ],
+  selection: [
+    "Applications are weighted as follows: academic records 35% (a bachelor’s GPA of at least 70% of the maximum), languages 30%, motivation and recommendation letters 20%, and educational background 15%. The committee produces a main list and a reserve list, and decisions need unanimity among the awarding institutions. Regional, gender and social circumstances count only between equally strong candidates and never override merit.",
+  ],
+  tips: [
+    "Start early, because recommendation letters take time. Each letter needs a date, the referee’s name, institution, position, signature and contact details.",
+    "Read the requirements for your chosen Major and Minor carefully, as degrees, courses and host institutions differ.",
+    "Upload everything on the platform. Do not email your details or documents.",
+    "Documents not in English need an English translation, and selected students must provide a certified one by 10 June.",
+    "Graduating students can apply with a sworn statement but must provide their certificates by 31 August.",
+  ],
+},
+
+// SKIPPED: none
+// NEEDS_CHECKING: none
+
+}
+
+for (const [slug, extra] of Object.entries(backfill2026Dec12c)) {
+  autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
+}
+
+// Checked 2026-12-12 against each call’s official page.
+const backfill2026Dec12d = {
+"mopga-visiting-fellowship-program": {
+  about: [
+    "MOPGA (Make Our Planet Great Again) is a French visiting fellowship that pays early-career researchers from abroad to spend 12 months in a French laboratory. It is funded by the French Ministry for Europe and Foreign Affairs with the Ministry of Higher Education, Research and Space, and Campus France runs the call. The 2027 edition is the tenth, and it aims to strengthen the science behind the UN climate COP talks.",
+    "It is for researchers of foreign nationality who defended a PhD between December 2021 and December 2026 and who do not already live and work in France. Your project must fit one of the themes: Earth system sciences, climate change and sustainability, energy transition, societal challenges linked to environmental issues, or One Health that joins human health, animal health and ecosystems. Innovative projects using advanced technologies get extra consideration.",
+    "Applications opened on 15 September 2026 and close on 15 December 2026 at 23:59 CET. Results come in May to June 2027, and fellows arrive in France between September and December 2027. You get €2,500 a month plus a €500 settling-in allowance, but travel to France is not covered.",
+  ],
+  howToApply: [
+    "Read the official call at campusfrance.org/en/mopga-2027 and the research themes page, then check that your project fits.",
+    "Agree your project with a supervisor at a host laboratory in France, and ask them for a support letter co-signed by the lab director (or with the director’s commitment letter).",
+    "Log in or register on the Campus France SMApply portal and click “Apply”. Email applications are not accepted.",
+    "Write your project description in English or French, keeping to the character limit set for each section.",
+    "Upload your CV with publications (4 pages maximum), PhD certificate, host supervisor’s CV (2 pages maximum), the supervisor’s support letter, 1 to 3 recommendation letters, and a copy of your passport or ID.",
+    "Submit before 15 December 2026, 23:59 CET. Questions go to mopga@campusfrance.org.",
+  ],
+},
+
+"unfccc-secretariat-internships-bonn-adaptation-division-and-mitigation-data-service-postings-992-a-month-on-site-apply-by-20-december-2026": {
+  aboutOrg: [
+    "The UNFCCC secretariat is the UN climate change secretariat, based in Bonn, Germany. It runs an internship programme with postings in different divisions, and these two are in the Adaptation Division (Response sub-division, WIM) and the Mitigation Division (Mitigation Data Service Unit).",
+    "Each posting has its own announcement number and is advertised on the secretariat’s employment pages, with applications taken through its online system.",
+  ],
+  process: [
+    "Both on-site postings close on 20 December 2026. Each internship lasts four to six months and is based in Bonn. The Adaptation posting (26/Intern34) starts in January 2027 and must fall between January 2027 and June 2028, and the Mitigation Data Service posting (26/Intern35) starts as soon as possible.",
+    "You apply online with a cover letter and proof of eligibility. Only shortlisted candidates are contacted.",
+  ],
+  tips: [
+    "You must be enrolled in a graduate programme or in the final year of a first degree when you apply and for the whole internship.",
+    "Fluent English is required, and your studies should match the posting: for example environmental policy, international development, political science or economics for Adaptation, and computer science, data science or AI for the Mitigation Data Service role.",
+    "The €992 monthly stipend is paid only for time on site in Bonn. Remote internships are not paid.",
+    "If you are not an EU/EEA or Swiss national, you usually need a German permit, which often limits time on site to three months. A longer internship would then continue remotely.",
+    "Include a cover letter. Apply before 20 December 2026, since only shortlisted candidates hear back.",
+  ],
+},
+
+"us-embassy-self-help-funding-in-kenya": {
+  aboutOrg: [
+    "The Ambassador’s Special Self-Help Fund is run by the U.S. Embassy in Nairobi. It gives small grants to registered self-help groups, youth groups, community-based organisations, and certain schools and medical facilities.",
+    "It does not fund individuals or individual profit, and it receives many more applications each year than it can fund.",
+  ],
+  process: [
+    "A complete application must reach the Ambassador’s Self-Help Fund office at the U.S. Embassy in Nairobi by 31 December. Request the official application form by emailing selfhelp@state.gov, because only proposals on that form are considered.",
+    "The Fund Coordinator reviews complete applications, and applicants are told the result in writing. Grants are usually awarded in the year after you apply, and requests are normally between $1,000 and $10,000, with the average grant at $3,000 to $7,000.",
+  ],
+  selection: [
+    "Projects need strong community involvement, a real benefit to the community, and results that keep going on their own. The fund will not pay to start a project but may fund the expansion of an existing one. The group and community must cover at least 25% of the total cost, including at least unskilled labour and transport.",
+    "Groups should be registered through the District Gender and Social Development Office and should have worked together successfully for at least two years. NGOs are not eligible.",
+  ],
+  tips: [
+    "Use the official form only, and request it early by email from selfhelp@state.gov.",
+    "Pick an eligible project type: community water projects, income-generating activities such as horticulture, farming or solar energy, or medical equipment for clinics already running with professional staff.",
+    "Water projects need a professionally prepared design report and blueprints.",
+    "Do not ask for land, buildings, running costs, salaries, training fees, electronics, vehicles, consumables or revolving loans, as these are not funded.",
+    "Attach the supporting papers: a site plan, a pro-forma invoice for each item, a map, your registration certificate and the district officer’s endorsement.",
+  ],
+},
+
+"neville-shulman-challenge-award": {
+  about: [
+    "The Neville Shulman Challenge Award is run by the Royal Geographical Society (with IBG) and was set up in 2001 by Neville Shulman CBE. Each year two awards of up to £10,000 are given to a challenging research project or expedition. The grant is expected to cover most of the project’s funding.",
+    "It is open to individuals and groups. Your project must be challenging both physically and in the issue it studies, and it should be of local and global interest, aim to advance geographical knowledge, use well-defined ways of collecting data, and have plans to share what you find widely. Projects directly related to PhD or MSc research are not accepted.",
+    "Applications close on 8 January 2027. Shortlisted applicants are interviewed on 22 February 2027.",
+  ],
+  howToApply: [
+    "Read the RGS “Guidance for Society grant applicants”, which sets out the programme, conditions and application process.",
+    "Check that your project is a challenging research project or expedition, is not directly part of PhD or MSc research, and shows how it will advance geographical knowledge.",
+    "Prepare your application, including your data collection methods and your plans to share your findings.",
+    "Email your application, or any questions, to grants@rgs.org before 8 January 2027.",
+    "If you are shortlisted, attend the interview on 22 February 2027.",
+  ],
+},
+
+// SKIPPED: iwmf-alicia-c-shepard-legacy-fellowship-2027-up-to-3-500-for-women-and-nonbinary-journalists - the official page lists only eligibility, award size, deadline and the Submittable link; the required application documents are not published on iwmf.org outside the live form.
+// NEEDS_CHECKING: none
+
+"paul-celan-fellowship-for-translators-2027-28-iwm-vienna": {
+  aboutOrg: [
+    "The Institute for Human Sciences (IWM, Institut für die Wissenschaften vom Menschen) in Vienna runs the fellowship as part of its Paul Celan Program. The S. Fischer Stiftung is its cooperation partner.",
+    "The fellowship aims to address gaps in the exchange of ideas and in scholarly reception that came from the division of Europe in the 20th century. Fellows join the IWM scholarly community and may take part in its activities.",
+  ],
+  process: [
+    "Applications are submitted through the online form by 23:59 CET on 20 January 2027. The IWM checks them against the formal and thematic criteria, and a jury of experts then selects the finalists. Applicants are notified by email by 30 April 2027. The fellowship is a three-month stay at the IWM, starting on the first day of a month, between September 2027 and June 2028.",
+  ],
+  selection: [
+    "Only applications that meet the formal and thematic criteria are evaluated. A jury of experts picks the finalists.",
+    "The call gives special emphasis to works by Eastern European authors and female scholars, and welcomes a link to the IWM’s research fields. The jury does not give public reasons or individual feedback.",
+  ],
+  tips: [
+    "Merge all attachments into one PDF, because the form accepts only one file, and use only Latin characters in file names.",
+    "In your motivation letter, explain how the project would benefit from time at the IWM and set concrete goals for the three months.",
+    "Do not email your application. Emailed applications are not considered.",
+    "Fellows pay travel, accommodation and insurance from the stipend, so budget for them.",
+    "Check the language direction: East to West, West to East, or between two Eastern European languages. Fiction and poetry are not accepted.",
+  ],
+},
+
+"trinity-leadership-fellows-2027-fully-funded-two-year-programme-new-york": {
+  aboutOrg: [
+    "Trinity Church Wall Street was established in 1697 and is based at 89 Broadway in New York. It runs worship, faith education, music and community programmes focused on Lower Manhattan, and it funds Trinity Leadership Fellows through its Leadership Development work.",
+    "Trinity Leadership Fellows is a two-year, non-residential, non-degree fellowship for emerging faith leaders, both clergy and lay. Fellows study with experts, complete action projects, and build peer and mentoring relationships. Those who finish join the Trinity Society of Fellows, a global alumni network.",
+  ],
+  process: [
+    "Applications close at 5pm ET on 20 January 2027. Interview invitations most likely go out in mid-February 2027, and virtual interviews are most likely in early March, so keep the first two weeks of March free. Successful applicants are notified in April 2027.",
+    "The cohort starts with a weeklong in-person intensive at Trinity Church on 16 to 21 September 2027, followed by weekly live online sessions to August 2028. A second intensive is most likely on 15 to 19 September 2028, and year two is spent running a community or congregation project.",
+  ],
+  selection: [
+    "Applications are reviewed by Trinity’s Leadership Development team, Trinity clergy, staff and leaders, and a select number of fellowship alumni. Each application is read on its own, not by institutional affiliation, and nominations are not accepted.",
+    "Reviewers look for the ability to complete a rigorous curriculum and a wish to join a community of learning, spirituality and service. Strong applicants are relatively new to leadership but show a record of early success.",
+  ],
+  tips: [
+    "References are contacted only if you are invited to interview, so you can line up referees later, but let them know early.",
+    "Block the dates: both September in-person intensives must be attended in full, and there is no virtual option.",
+    "You must be active in a house of worship and able to obtain a U.S. travel visa. Trinity does not sponsor visas.",
+    "Advanced English is required, and there is no application fee.",
+    "Plan for a steady time commitment: about 3 to 4 hours a week in year one, including Monday classes from 12 to 2pm ET.",
+  ],
+},
+
+"volvo-environment-prize-2027-nominations": {
+  aboutOrg: [
+    "The Volvo Environment Prize Foundation governs the prize through its Board. The secretariat is based at the Beijer Institute of Ecological Economics, The Royal Swedish Academy of Sciences, in Stockholm.",
+    "The prize honours scientific work with environmental relevance from any discipline. The research must be scientifically grounded and show impact beyond its own field.",
+  ],
+  process: [
+    "Nominations for the 2027 prize close on 20 January 2027, and a nomination stays valid for three years. A Scientific Committee reviews nominations and reports to the international Prize Jury. The decision is announced publicly in October, and the prize is awarded at a ceremony in Stockholm in November.",
+  ],
+  selection: [
+    "The Scientific Committee reviews the nominations and reports to the international Prize Jury. The Jury recommends one or more winners to the Foundation’s Board, which makes the formal decision.",
+    "The criteria are scientific merit and contribution to environmental knowledge, and impact beyond the nominee’s own discipline, such as influence on policy, sustainability or behaviour change.",
+  ],
+  tips: [
+    "You cannot nominate yourself. Self-nominations are discarded.",
+    "The online form has three steps: the nominee’s details, file uploads, and your own contact details. Have all documents ready before you start.",
+    "Write your case around both criteria: scientific merit and impact beyond the nominee’s field.",
+    "For a shared prize of up to three people, send one nomination for each person and say the prize is shared.",
+    "If you have a problem with the form, email info@environment-prize.com.",
+  ],
+},
+
+"mcgill-university-entrance-scholarships-2027-international-undergraduate-applicants": {
+  aboutOrg: [
+    "McGill University’s Scholarships Office manages entrance scholarships for first-time students entering a full-time undergraduate programme. There are two types: one-year entrance scholarships and major entrance scholarships.",
+    "One-year awards need no separate application and are based only on academic achievement. Major awards need a separate application, and one application covers all the major awards in the Undergraduate Scholarships & Awards Calendar.",
+  ],
+  process: [
+    "For applicants outside Canada, the admission application is due on 15 January 2027 and the major scholarship application on 21 January 2027, both by midnight Montreal time. You submit the scholarship application online soon after the admission application, through the Undergraduate Admissions Applicant Portal.",
+    "Selection committees choose finalists, who may be interviewed. Only applicants who receive an offer are told, by email, and the offer letter is posted in the applicant portal. No paper letters are mailed.",
+  ],
+  selection: [
+    "Selection committees review the major scholarship applications and choose finalists. Finalists may be interviewed.",
+    "If you apply for a major scholarship but do not receive one, you are automatically considered for a one-year scholarship with no extra application. Meeting the minimum academic standard does not guarantee an award.",
+  ],
+  tips: [
+    "Your scholarship application is due six days after the admission deadline, so prepare it in advance. The scholarship deadline does not move even if you get permission to apply late for admission.",
+    "Have your referees upload their letters to the portal directly. Letters sent by post, email or courier are not accepted.",
+    "You need one academic and one activity-related reference letter, on letterhead, signed and saved as PDF.",
+    "If your school ranks students and the rank is not on your transcript, submit a school statement with class size and rank through the portal.",
+    "Check your email regularly and add the @mcgill.ca domain to your safe senders list. Only successful applicants are notified.",
+  ],
+},
+
+"spacemed-erasmus-mundus-joint-master-2027-29-physiology-and-medicine-of-humans-in-space-and-extreme-environments": {
+  aboutOrg: [
+    "SPACEMED is run by three European universities: Université de Caen Normandie (France), Charité – Universitätsmedizin Berlin (Germany) and the Jožef Stefan International Postgraduate School (Slovenia). It is co-funded by the European Union.",
+    "It is a two-year, full-time master’s of 120 credits. Students study in at least three European regions (France, Germany and Slovenia) and write their thesis at a partner institution or with one of the associated partners, which include industry, space agencies and research institutions.",
+  ],
+  process: [
+    "The 2027 application platform opens on 21 October 2026 and closes at 11:59 pm CET on 21 January 2027. Files are examined in February and March 2027, and final selection and admission letters go out in early April 2027. The academic year starts in early October.",
+  ],
+  selection: [
+    "Applications are scored out of 100 points: academic excellence 40, relevance of your background to the master’s field 15, quality of your degree-awarding institution 15, motivation as judged by your video 10, relevant work experience 9, letters of recommendation 8, and language skills above the entry requirement 3.",
+  ],
+  tips: [
+    "Post and email are not accepted, and incomplete applications are rejected, so upload every document before the deadline.",
+    "Your one-minute motivation video is worth 10 points, so plan it carefully and keep it under one minute, in English, as an MP4.",
+    "Proof of residency must be dated within 12 months before the deadline and show your name, full home address and issue date. Student cards, IDs, driving licences and work certificates are not accepted.",
+    "Translations must be certified, and each one needs a copy of the original document.",
+    "Academic excellence carries the most weight, so make sure your transcripts and degree certificates are complete and clear.",
+  ],
+},
+
+// SKIPPED: none
+// NEEDS_CHECKING: none
+
+"clmce-erasmus-mundus-international-master-in-children-s-literature-media-and-cultural-entrepreneurship-2027-29": {
+  aboutOrg: [
+    "The Children’s Literature, Media and Cultural Entrepreneurship (CLMCE) Erasmus Mundus International Master is run by the CLMCE Consortium, and applications are handled through the University of Glasgow’s online system.",
+    "The programme looks at how children’s and young adult texts and media relate to each other, and how they are understood in educational, social and cultural settings. It links this to cognitive development, social inclusion and industry growth.",
+  ],
+  process: [
+    "Applications opened on 1 October 2026. Erasmus Mundus scholarship applications close on 22 January 2027 at 13:00 UK time, and scholarship outcomes are announced in April 2027. Successful scholarship applicants then receive an offer of admission. You have 42 days from starting an application to submit it, and you can save and return as often as you like.",
+    "Self-funded applications follow a separate timeline: 8 July 2027 (23:59 UK time) for EU and international applicants and 24 August 2027 for UK applicants. These are decided on a rolling basis.",
+  ],
+  selection: [
+    "Scholarship applications are assessed only on the documents you submit with your initial application. There is no later chance to resubmit.",
+    "Where required, preference goes to applicants who have not already completed a Master’s degree.",
+    "You rank three Semester 3 options in order of preference. Your first choice is not guaranteed, and changing it later may place you on a waitlist.",
+  ],
+  tips: [
+    "Apply early and check every document is uploaded correctly before you submit, because nothing can be added afterwards.",
+    "Enter your name and date of birth exactly as they appear on your passport.",
+    "Do not type referee names or contact details into the online form. Your two references (one must be academic) are handled separately, and each must be dated within 24 months of your submission.",
+    "A professional reference must come from employment within the last 12 months.",
+    "Contact Admissions well before the deadline, as they get many enquiries, and choose “Erasmus” as the Level of Study when you write.",
+  ],
+},
+
+"copernicus-master-in-digital-earth-cde-erasmus-mundus-scholarships-2027-29": {
+  aboutOrg: [
+    "The Copernicus Master in Digital Earth (CDE) is a two-year, full-time Erasmus Mundus Joint Master run by three core universities: Paris-Lodron University of Salzburg (Austria, coordinating), the University of South Brittany (France) and Palacký University Olomouc (Czech Republic).",
+    "Year one covers Earth Observation and Geoinformatics. In year two you choose between two tracks: GeoData Science and AI4EO, or GeoVisualisation and Geocommunication. The programme is accredited by AQ Austria until 19 May 2028.",
+  ],
+  process: [
+    "The call for the 2027–29 intake (Edition 4, October 2027 to September 2029) opened on 2 November 2026 and closes on 22 January 2027. Applicants are considered either for an Erasmus Mundus Joint Master scholarship or as self-funded candidates who receive a fee waiver.",
+  ],
+  tips: [
+    "Submit well before 22 January 2027 so you are not caught by last-minute problems.",
+    "Decide early whether you are applying for a scholarship or as a self-funded candidate, since the two routes are treated differently.",
+    "Send any questions about the call to msc-cde@plus.ac.at.",
+  ],
+},
+
+"unist-international-undergraduate-admission-with-global-uni-star-scholarship-fall-2027-ulsan": {
+  aboutOrg: [
+    "UNIST is in Ulsan, Republic of Korea. It aims to cultivate creative global leaders who will bring new scientific paradigms through the convergence of science and technology.",
+    "All academic courses are taught in English. UNIST highlights research in next-generation energy and advanced materials, and says most undergraduates receive full tuition support.",
+  ],
+  process: [
+    "The online application and document upload run from 2 December 2026 (9:00) to 22 January 2027 (16:00 Korea time). Evaluation takes place from 8 March to 9 April 2027, and any interview is scheduled between 29 March and 9 April 2027. Results are expected on 7 May 2027, and the enrolment deposit is due between 7 and 18 May 2027 for Fall 2027 entry. About 50 places are offered, and UNIST may change the schedule without notice.",
+  ],
+  selection: [
+    "Document screening is a combined assessment of your academic ability, study plan, potential for growth and personal qualities, based on everything you submit. Two or more evaluators review each applicant.",
+    "Only applicants who pass document screening are interviewed. The interview is usually online and asks questions based on your documents; it may be skipped if UNIST decides it is not needed.",
+    "The final decision (Accepted, Candidate or Rejected) is made by the Admissions Committee in order of total score, 50% documents and 50% interview.",
+    "The Global Uni-Star living scholarship tier (Gold at 630,000 KRW a month or Silver at 330,000 KRW a month, both with meals) is set by UNIST from the evaluation results at acceptance.",
+  ],
+  tips: [
+    "Interview dates cannot be changed for personal reasons, so keep 29 March to 9 April 2027 free.",
+    "Your application is only final after you click “Submit” and pay the 50,000 KRW fee, which is non-refundable. Pay before the deadline, as payment can take about a day to confirm.",
+    "Upload two separate PDFs, one for required documents and one for supplementary documents, in the checklist order.",
+    "Submit only one application: if you submit several, only the latest is counted.",
+    "English test scores must be from within two years of the deadline, unless you are from the U.S., Canada, the U.K., Australia, New Zealand or Ireland.",
+  ],
+},
+
+"embo-postdoctoral-fellowships-january-2027-round": {
+  aboutOrg: [
+    "EMBO supports internationally mobile postdoctoral researchers in Europe and around the world. Its community includes more than 2,200 life scientists in Europe and beyond.",
+    "Applications are reviewed by the EMBO Fellowship Committee, and interviewers are chosen from EMBO Members and Young Investigators.",
+  ],
+  process: [
+    "Applications are accepted all year, with two rounds. The next hard deadline is Friday 22 January 2027 at 14:00 CET for the spring round. Applications finished after that move to the next round, with no exceptions. The autumn round closes on the second Friday of July.",
+    "Shortlisted candidates have a remote 90-minute interview, normally 6 to 12 weeks after the deadline. You are told the decision by email, typically 16 to 18 weeks after the deadline.",
+  ],
+  selection: [
+    "The EMBO Fellowships Office first checks that your application is complete and eligible. The Fellowship Committee then pre-screens a condensed version, and about 25% of applicants (roughly twice the number of available fellowships) are invited to interview.",
+    "The committee scores applications on three criteria: your previous scientific achievements; the novelty and biological significance of your proposed research; and how suitable the host lab is for the research and your training.",
+    "Projects that simply continue your PhD topic usually receive lower priority.",
+    "If an interview cannot take place, your application goes to written evaluation instead.",
+  ],
+  tips: [
+    "Register and finish early. Creating an account does not enter you in a round; you must complete and confirm the application before 14:00 CET.",
+    "Choose a new research topic rather than extending your PhD project.",
+    "Three key publications, your project summary and the host lab justification are what the committee sees at pre-screening, so make them strong.",
+    "If you are invited to interview, contact your interviewer yourself to arrange it, because this is your responsibility.",
+    "Read the FAQs and the June 2026 Postdoctoral Fellowships guidelines before you start.",
+  ],
+},
+
+"eo-excellence-award-2027-for-early-career-earth-observation-researchers-esa-grant-up-to-15-000": {
+  aboutOrg: [
+    "The EO Excellence Award was launched by the European Space Agency (ESA). It recognises early-career researchers who make innovative use of Earth observation (EO) data to tackle climate change, environmental challenges and societal needs.",
+    "This is the sixth edition. The 2027 award has two individual winners: one from an ESA Member State and one from a country outside Europe.",
+  ],
+  process: [
+    "Self-nominations open on 20 October 2026 at 12:00 UTC and close on 22 January 2027 at 23:59 UTC. Eligible applications go to the Evaluation Committee, which reviews them from January to March 2027. Winners are announced in April 2027.",
+  ],
+  selection: [
+    "After an eligibility check, the Evaluation Committee reviews the applications. The award recognises scientific excellence, innovative work and potential impact. Scoring criteria and weights are not published on the award pages.",
+    "You can apply under one of four profiles: Early-Career Researcher, EO Scientist, Innovator or Impact Maker. Your project should fit one or more of ESA’s six EO Science Strategy themes: the water cycle, the carbon cycle and chemistry, energy fluxes, ecosystem health, extremes and hazards, and interfaces and coupling in the Earth system.",
+  ],
+  tips: [
+    "Ask your peer scientist for the signed one-page recommendation letter early, and use the template provided.",
+    "Use the project description template and show clearly which ESA theme your work supports.",
+    "Check the exclusions before you spend time on the form. Current ESA staff and contractors, past winners and people whose work is mainly EO technology or engineering rather than science or applications are not eligible.",
+    "Note the deadline is in UTC, 23:59 on 22 January 2027, so check your local time.",
+    "Questions go to team@eoxcellence.com.",
+  ],
+},
+
+// SKIPPED: none
+// NEEDS_CHECKING: none
+
+"perimeter-scholars-international-psi-master-s-in-theoretical-physics-2027-28": {
+  aboutOrg: [
+    "Perimeter Institute is a theoretical physics research centre in Waterloo, Canada. It runs Perimeter Scholars International (PSI), a one-year master’s programme, in collaboration with the University of Waterloo.",
+    "Graduates receive a University of Waterloo MSc in physics plus a PSI certificate from Perimeter.",
+  ],
+  process: [
+    "The programme starts in September and runs for 10 months, to June of the following year. Core courses cover topics such as quantum theory, relativity and statistical physics, with electives. Each student also completes a short research project and presents and defends an essay.",
+    "Applications are submitted online and close on Sunday 24 January 2027 at 11:59 pm ET. There is no application fee. Some applicants may be contacted for a short oral interview.",
+  ],
+  selection: [
+    "PSI welcomes students with an undergraduate degree in physics and/or maths. In exceptional cases, students with other degrees may be considered if they can show they understand undergraduate classical mechanics, electromagnetism, special relativity, quantum mechanics and statistical physics.",
+    "Students being considered may be contacted for a short oral interview.",
+  ],
+  tips: [
+    "Apply before 24 January 2027, 11:59 pm ET. There is no application fee.",
+    "If you cannot upload a transcript, you may upload a short summary (about 300 words) of how you gained the background knowledge needed.",
+    "English test results are optional for the first application but highly recommended if tests are offered in your country.",
+    "Canadian applicants should also apply to NSERC’s Canada Graduate Research Scholarship – Master’s before 1 December, listing the University of Waterloo as one of three host institutions.",
+    "Applying to the undergraduate summer school or PSI Start internship as well? An offer from either removes you from the PSI master’s round for that year.",
+  ],
+},
+
+"hzdr-summer-student-program-2027-paid-eight-week-research-stay-in-dresden": {
+  aboutOrg: [
+    "The Helmholtz-Zentrum Dresden-Rossendorf (HZDR) is a research centre in Dresden, Germany, and a member of the Helmholtz Association.",
+    "Its institutes include the Dresden High Magnetic Field Laboratory, Fluid Dynamics, Ion Beam Physics and Materials Research, Radiation Physics, OncoRay, Radiopharmaceutical Cancer Research, Resource Ecology, CASUS and the Institute of Theoretical Physics.",
+  ],
+  process: [
+    "Applications opened on 2 November 2026 and close on 24 January 2027. Selection is finished by the end of March 2027 and successful applicants are told by email.",
+    "Stays are at least eight weeks between 1 July and 30 September 2027, and you must be present in calendar weeks 30 to 34.",
+  ],
+  selection: [
+    "HZDR checks grades (converted to a 0–4 scale), your recommendation letter and your English. It states that longer availability improves your chances, while excluding research fields lowers them.",
+  ],
+  tips: [
+    "Give the longest availability you can, and make sure it covers calendar weeks 30 to 34.",
+    "Do not exclude research fields unless you must, since this lowers your chances.",
+    "Fill in the optional statement on your interests. It helps the selection committee.",
+    "Ask your recommending professor early. They upload the letter through a separate link sent after you finish the form.",
+    "Keep your modification link until you click “Finish registration”. No confirmation email follows, and HZDR asks applicants not to ask about their status.",
+  ],
+},
+
+"astron-jive-summer-student-programme-2027-paid-dwingeloo-netherlands": {
+  aboutOrg: [
+    "ASTRON is the Netherlands Institute for Radio Astronomy, based in Dwingeloo. It operates the Westerbork Synthesis Radio Telescope and the LOFAR telescope, which has a core near Exloo and stations across the Netherlands and Europe.",
+    "JIVE, the Joint Institute for VLBI ERIC, is the main data processing centre of the European VLBI Network and leads the development of real-time e-VLBI in Europe.",
+  ],
+  process: [
+    "Applications close on 24 January 2027 at 23:59:59 CET. Up to seven places are offered: six in astronomy and one in engineering or instrumentation.",
+    "The programme lasts 10 to 12 weeks and is expected to start in the third week of June 2027, so all participants overlap for lectures and social activities. Research topics come from ongoing research, and final plans are agreed with successful candidates.",
+  ],
+  tips: [
+    "Ask your university contact to be your referee before you apply. They may be contacted later in the process.",
+    "Choose three research topics you really want to work on.",
+    "Plan to start in the third week of June so you can join the group lectures and social events.",
+    "Submit before 23:59:59 CET on 24 January 2027. Questions go to summerprogramme@astron.nl.",
+  ],
+},
+
+"nthu-international-student-scholarship-for-fall-2027-degree-admission-national-tsing-hua-university-bachelor-s-and-master-s": {
+  howToApply: [
+    "Check that you are eligible and read the department page and application guidelines for your programme.",
+    "Log in to the NTHU Online Application System, create an account and complete the five steps of the international degree application.",
+    "In the application, choose the option to apply for the NTHU international student scholarship. There is no separate scholarship form.",
+    "Upload all documents before the deadline. Undergraduate applications close on 25 January 2027 and graduate applications on 25 February 2027, both at 3:00 p.m. Taiwan time. Late or incomplete submissions are not accepted.",
+    "Check your results in the system: admission results come on 26 April 2027 (undergraduate) or 21 May 2027 (graduate), and scholarship results in early May or late May 2027.",
+    "If admitted, confirm you will enrol in the system by 15 May 2027 (undergraduate) or 15 June 2027 (graduate).",
+  ],
+  aboutOrg: [
+    "National Tsing Hua University (NTHU) is in Hsinchu, Taiwan. The scholarship is handled by its Office of Global Affairs and Division of International Talent Cultivation.",
+    "Questions go to itc@my.nthu.edu.tw.",
+  ],
+  process: [
+    "Undergraduate applications open on 12 November 2026 and close on 25 January 2027. Graduate applications open on 15 December 2026 and close on 25 February 2027 (3:00 p.m. Taiwan time).",
+    "Registration and classes begin in early September 2027.",
+  ],
+  tips: [
+    "The scholarship is not open to applicants who studied in Taiwan as Overseas Chinese students, and you and both parents must have never held Taiwan nationality.",
+    "Medicine, Dentistry and Traditional Chinese Medicine are excluded for undergraduates.",
+    "Read the scholarship regulation PDF on the scholarship page for the full rules before you apply.",
+    "Undergraduate applicants through Joint Admission need both Chinese and English language certificates, or the application will not be processed.",
+  ],
+},
+
+"fipdes-erasmus-mundus-joint-master-in-food-innovation-and-product-design-2027-29-1-400-a-month-tuition-covered": {
+  eligibility: [
+    "You can apply only to the first year (M1). Direct entry to the second year is not possible",
+    "Bachelor’s degree (BSc) or equivalent",
+    "English at B2 level, proved by a test, an English-taught degree or other accepted evidence",
+    "You will study in at least two of the five partner countries (France, Italy, Sweden, Ireland, Ghana), each period worth at least 30 ECTS",
+    "Both study countries must differ from your country of residence when you enrol",
+  ],
+  documents: [
+    "Completed online application form",
+    "Passport scan showing photo, expiry date and personal details (an ID card is accepted for European students only)",
+    "CV, preferably in Europass format",
+    "Letter of motivation addressed to the FIPDes Consortium, usually 1 to 2 pages",
+    "Scan of your BSc degree or equivalent, or temporary certificates",
+    "Official translation of the diploma into English, French, Italian or Swedish, if needed",
+    "Official, signed and stamped transcripts for each year of your BSc, explaining the grading system, with official translation if needed",
+    "Two recommendation letters in English, signed and stamped, uploaded directly by your referees",
+    "Proof of English at B2: TOEFL ITP 575, TOEFL iBT 90, IELTS Academic 6.5, Cambridge FCE, CAE or CPE, native-speaker passport, an English-taught degree certificate, or over a year living in an English-speaking country",
+    "Proof of residence dated within the last 12 months, in English or officially translated",
+  ],
+  benefits: [
+    "Erasmus Mundus scholarships are available to first-round applicants only, applied for through the same application",
+  ],
+},
+
+// SKIPPED: none
+// NEEDS_CHECKING: none
+
+}
+
+for (const [slug, extra] of Object.entries(backfill2026Dec12d)) {
+  autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
+}
