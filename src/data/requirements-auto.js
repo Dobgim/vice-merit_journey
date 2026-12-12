@@ -17886,3 +17886,1940 @@ for (const [slug, extra] of Object.entries(backfill2026Dec11)) {
 for (const [slug, extra] of Object.entries(backfill2026Dec11b)) {
   autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
 }
+
+// Checked 2026-12-12 against each call’s official page.
+const backfill2026Dec12 = {
+"mopga-visiting-fellowship-program": {
+  eligibility: [
+    "You must have defended your doctorate between December 2021 and December 2026",
+    "You must hold foreign nationality; French nationals cannot apply",
+    "You must not be living or working professionally in France when you apply",
+    "You must never have held a MOPGA fellowship before",
+    "Your project must fit the MOPGA themes: Earth system sciences, climate change and sustainability, energy transition, environmental societal challenges, or One Health",
+    "Humanities and social science projects can apply if they fit those themes; medicine-only projects are excluded",
+    "Maternity leave can extend the doctorate window (18 months per child, or the actual leave), with proof",
+  ],
+  documents: [
+    "CV with publication list (maximum 4 pages)",
+    "Doctoral degree certificate or official proof of defence",
+    "Host supervisor’s CV (maximum 2 pages)",
+    "Supervisor’s support letter, co-signed by the lab director or with the director’s commitment letter",
+    "1 to 3 recommendation letters",
+    "Copy of your passport or national ID",
+    "Project description in English or French: title, 6 keywords, summary, background and objectives (each up to 2,000 characters), methodology and timeline (up to 4,500 characters), relevance to MOPGA (up to 2,000 characters), and international collaboration or impact for your home country (up to 2,000 characters)",
+  ],
+  // Checked 2026-12-12 against campusfrance.smapply.io and campusfrance.org (MOPGA 2027 call).
+  about: [
+    "MOPGA (Make Our Planet Great Again) is a French visiting fellowship for early-career researchers who want to work on climate and environmental questions in a French laboratory. It is funded by the French Ministry for Europe and Foreign Affairs with the Ministry of Higher Education, Research and Space, and Campus France runs the application portal. The 2027 call is the tenth since the programme began in 2018.",
+    "It is for researchers of foreign nationality who defended a doctorate between December 2021 and December 2026 and who plan to move to France for the project. You need a host laboratory and supervisor before you apply.",
+    "Applications opened on 15 September 2026 and close on 15 December 2026 at 23:59 CET. Results are sent in May to June 2027, and fellows start their stays in France between September and December 2027.",
+  ],
+  benefits: [
+    "Monthly allowance of €2,500 for 12 months (not renewable)",
+    "One-time settling-in allowance of €500",
+    "Health insurance, civil liability insurance and repatriation assistance, plus supplementary health insurance once registered with French social security",
+  ],
+  howToApply: [
+    "Read the official call at campusfrance.org/en/mopga-2027 and the research themes page, and check your project fits.",
+    "Find a host laboratory and supervisor in France before you start.",
+    "Register or log in on the Campus France SMApply portal (campusfrance.smapply.io/prog/mopga_2027/) and click Apply.",
+    "Complete the project description and upload your CV, degree proof, host documents, recommendation letters and ID.",
+    "Submit before 15 December 2026, 23:59 CET. Email applications are not accepted.",
+    "Wait for the result in May to June 2027. Questions go to mopga@campusfrance.org.",
+  ],
+  aboutOrg: [
+    "Campus France is the French agency that promotes higher education and runs international mobility programmes. It operates the MOPGA portal and manages the fellows’ scholarships.",
+    "MOPGA supports research linked to the climate and environmental issues raised at the UN climate conferences (COPs).",
+  ],
+  process: [
+    "Applications are accepted from 15 September to 15 December 2026. In stage one, scientific experts appointed by the Ministry of Higher Education, Research and Space assess each application. In stage two, a scientific committee makes the final selection. Results are notified in May to June 2027, and fellows begin their research stays in France between September and December 2027.",
+  ],
+  tips: [
+    "Secure your host lab and the supervisor’s signed support letter early, as the director’s co-signature can take time.",
+    "Match your project to one of the MOPGA themes in plain words; projects using innovative advanced technologies get extra consideration.",
+    "Keep each section within its character limit.",
+    "International travel is not covered, so plan how you will pay for it.",
+    "Fellowship cannot be combined with a French employment or postdoctoral contract.",
+  ],
+  selection: [
+    "Fit with the MOPGA research themes",
+    "Scientific quality of the project, assessed by appointed experts and then a scientific committee",
+    "Innovative approaches using advanced technologies receive extra consideration",
+  ],
+},
+
+"us-embassy-self-help-funding-in-kenya": {
+  eligibility: [
+    "You must be a registered self-help group, youth group or community-based organisation",
+    "NGOs cannot apply",
+    "Self-help groups should be registered through the District Gender and Social Development Office",
+    "Your group should have been registered and working together successfully for at least two years",
+    "The fund supports the expansion of an existing project, not the start of a new one",
+    "Your group and community must contribute at least 25% of the total project cost",
+  ],
+  documents: [
+    "Official application form (request it by email from selfhelp@state.gov; only the official form is considered)",
+    "Project budget",
+    "Pro-forma invoices",
+    "Map to the project site",
+    "Certificate of Registration from the Ministry of Gender and Children Affairs",
+    "Endorsement signatures from the District Gender and Social Development Officer and a relevant technical officer",
+    "Water projects only: a professionally prepared design report and a certified bill of quantities",
+  ],
+  // Checked 2026-12-12 against ke.usembassy.gov (Ambassador’s Special Self-Help Fund pages and application template).
+  about: [
+    "The Ambassador’s Special Self-Help Fund is run by the U.S. Embassy in Nairobi. It gives small grants to community groups in Kenya that want to expand a project that is already working, such as a water, school or health activity.",
+    "Grants usually range from $1,000 to $10,000, with average awards of $3,000 to $7,000. Your group and community must cover at least 25% of the project cost.",
+    "Completed applications must reach the embassy by 31 December 2026. You request the application form by email, and the embassy’s pages give differing award timings, so confirm with the fund office.",
+  ],
+  benefits: [
+    "Grants of $1,000 to $10,000 for expanding an existing community project (average awards $3,000 to $7,000)",
+  ],
+  howToApply: [
+    "Email selfhelp@state.gov to request the application materials.",
+    "Complete the official form with your group’s project details and budget.",
+    "Gather the attachments: pro-forma invoices, site map, registration certificate and, for water projects, the design report and bill of quantities.",
+    "Get the endorsement signatures from the District Gender and Social Development Officer and a relevant technical officer.",
+    "Make sure the group and community contribution is at least 25% of the total cost.",
+    "Send the completed application to the Office of the Ambassador’s Special Self-Help Fund, P.O. Box 606 Village Market, 00621 Nairobi, to arrive by 31 December 2026.",
+  ],
+  aboutOrg: [
+    "The U.S. Embassy in Nairobi administers the fund through the Office of the Ambassador’s Special Self-Help Fund. The office can be reached on (20) 363-6284 or at selfhelp@state.gov.",
+  ],
+  process: [
+    "Completed applications must arrive by 31 December. The embassy reviews them against its funding rules, and grants are awarded later; the embassy’s own pages give different award windows, so ask the fund office when you can expect an answer.",
+  ],
+  tips: [
+    "Only the official form is considered, so request it by email rather than writing your own.",
+    "Start the endorsement signatures early, as they need officers outside your group.",
+    "Show clearly that the project already exists and is being expanded.",
+    "Confirm that your registration is current and your group has worked together for two years.",
+  ],
+},
+
+"neville-shulman-challenge-award": {
+  eligibility: [
+    "Open to individuals and groups",
+    "Your project must be a challenging research project or expedition, challenging both physically and in the issue it studies",
+    "The project should have both local and global interest",
+    "It should have a clear purpose to advance geographical knowledge",
+    "Proposals directly related to PhD or MSc research are not accepted",
+  ],
+  documents: [
+    "Completed application as set out in the Guidance for Society grant applicants, emailed to grants@rgs.org",
+    "Clear description of how the project is challenging",
+    "Outline of your data collection methods",
+    "Plan for sharing your findings widely",
+  ],
+  // Checked 2026-12-12 against rgs.org (Neville Shulman Challenge Award page).
+  about: [
+    "The Neville Shulman Challenge Award is given by the Royal Geographical Society (with IBG) to support understanding and exploration of the planet’s cultures, peoples and environments. It was established in 2001 by Neville Shulman CBE and promotes personal development through challenging research projects and expeditions.",
+    "Two awards are made each year, each worth up to £10,000. The grant is expected to cover most of your project’s funding. It is open to individuals and groups, but not to proposals tied directly to PhD or MSc research.",
+    "The deadline is 8 January 2027 and interviews are on 22 February 2027.",
+  ],
+  benefits: [
+    "Up to £10,000 for each of two awards, expected to cover most of the project’s funding",
+  ],
+  howToApply: [
+    "Read the Guidance for Society grant applicants on the RGS website.",
+    "Prepare your proposal to show how the project is challenging, how you will collect data and how you will share results.",
+    "Email your application to grants@rgs.org by 8 January 2027.",
+    "If shortlisted, attend an interview on 22 February 2027.",
+  ],
+  aboutOrg: [
+    "The Royal Geographical Society (with IBG) is a registered charity (number 208791) based at 1 Kensington Gore, London, that supports geography and exploration. The Neville Shulman Challenge Award is one of its expedition grants; past awards have gone to projects in Montenegro, Central Asia, Guyana, Nepal and Mozambique.",
+  ],
+  process: [
+    "Applications are emailed to grants@rgs.org by 8 January 2027. Interviews take place on 22 February 2027. Two awards are made each year, and the official page does not state a notification date.",
+  ],
+  tips: [
+    "Spend most of your proposal showing why the project is challenging, physically and intellectually.",
+    "Keep it separate from any PhD or MSc work, which is not accepted.",
+    "Explain your data collection methods clearly.",
+    "Plan how you will share your findings widely, as this is a stated criterion.",
+  ],
+  selection: [
+    "The project is challenging, both physically and in the issue studied and the new insights it will generate",
+    "A clear purpose to advance geographical knowledge",
+    "Well-outlined data collection methods",
+    "Opportunities to share findings widely",
+  ],
+},
+
+"kamaran-awards-2026-10-000-story-of-the-year-for-photojournalists-worldwide": {
+  eligibility: [
+    "Story of the Year: photo stories completed in 2026, on any subject or country, from photojournalists of any nationality",
+    "Young Photojournalist of the Year: photojournalists aged 24 or under",
+    "Kurdistan Region and Iraq Grant: photojournalists or journalists from Iraq or the Kurdistan Region",
+    "Entry is free",
+  ],
+  documents: [
+    "Completed Story of the Year and Young Photojournalist entry form, or the separate Kurdistan and Iraq Grant form",
+    "For the Story of the Year: your photo story completed in 2026",
+    "For the grant: your plan for the future work you want funded, such as a course, workshop, masterclass or a project you have not been able to begin",
+  ],
+  // Checked 2026-12-12 against metrography.org (Kamaran Awards 2026 call).
+  about: [
+    "The Kamaran Awards are presented by Metrography and named after co-founder Kamaran Najm, a photojournalist captured near Kirkuk on 12 June 2014 while photographing fighting between Islamic State militants and Kurdish Peshmerga forces. He has been missing since.",
+    "There are three awards. Story of the Year pays $10,000, Young Photojournalist of the Year pays $5,000, and the Kurdistan Region and Iraq Grant pays $5,000 for future work. The two open categories accept photojournalists of any nationality, working anywhere.",
+    "Entries opened on 6 December 2026 and close on 14 January 2027 at 23:59 UTC. There is no entry fee.",
+  ],
+  benefits: [
+    "Story of the Year: $10,000",
+    "Young Photojournalist of the Year: $5,000",
+    "Kurdistan Region and Iraq Grant: $5,000 to fund future work such as a course, workshop, masterclass or a project not yet started",
+  ],
+  howToApply: [
+    "Choose your category: Story of the Year, Young Photojournalist of the Year, or the Kurdistan Region and Iraq Grant.",
+    "Fill in the Story of the Year and Young Photojournalist form, or the separate Kurdistan and Iraq Grant form, on the Metrography page.",
+    "Submit your entry before 14 January 2027 at 23:59 UTC. Entry is free.",
+  ],
+  aboutOrg: [
+    "Metrography is a photojournalism platform that presents the Kamaran Awards in memory of its co-founder Kamaran Najm. Media enquiries go to Communications Director Shuaib Barzinji.",
+  ],
+  process: [
+    "Entries opened on 6 December 2026 and close on 14 January 2027 at 23:59 UTC. Story of the Year entries are judged on the effect the work had after publication. The official page does not state a results date.",
+  ],
+  tips: [
+    "For Story of the Year, show what changed after your story was published, as impact is the judging test.",
+    "Your story must be completed in 2026.",
+    "Young photojournalists must be 24 or under.",
+    "Entry is free, so you can submit without cost; the deadline is in UTC.",
+  ],
+  selection: [
+    "Story of the Year: judged on the effect the work had after publication",
+    "Young Photojournalist of the Year: judged against the same standard as all other entries",
+  ],
+},
+
+"margaret-mcnamara-educational-grants-usa-canada": {
+  eligibility: [
+    "You must identify as a woman and be at least 25 years old at the application deadline",
+    "You must be a national of a country on the MMEG eligible country list",
+    "You must not be a US or Canadian citizen, US permanent resident or Canadian landed immigrant",
+    "You must already be enrolled full-time, with a valid student visa, at an accredited in-person institution (exclusively online programmes are ineligible)",
+    "You must continue full-time study for at least one semester after the April award and graduate within three years",
+    "You must not be related to World Bank Group, IMF or Inter-American Development Bank staff or MMEG Board members",
+    "Finalists must be ready to interview in English",
+  ],
+  documents: [
+    "Photo ID: passport page with photo and date of birth if studying outside your home country, or a government or university photo ID",
+    "Proof of current university registration (an acceptance letter does not count)",
+    "Most recent official transcripts or academic records",
+    "Visa or study permit page from your passport, if studying outside your home country (Form I-20 may be submitted)",
+    "Second passport page if you hold dual citizenship",
+    "Personal story linking your studies and plans to your commitment to women and children in developing countries",
+    "Estimate of your finances for the coming academic year, with your plan to cover funding needs",
+    "Thesis summary, if applicable",
+    "Two reference letters: one from a faculty member at your current university and one from a non-family member, with at least one referee who has known you for a year",
+    "Certification that your essays were written independently without generative AI",
+  ],
+  // Checked 2026-12-12 against mmeg.org (apply, application checklist and selection process pages).
+  about: [
+    "Margaret McNamara Education Grants (MMEG) give grants to women from developing and middle-income countries who plan to work in or with a developing country after graduating, to improve the lives of women and children. The US-Canada programme is for international women already studying full-time in the United States or Canada.",
+    "The application window runs from 15 September to 15 January at 11:59 pm EST, and results are posted online in April. Incomplete applications, or those missing any required document at the deadline, are excluded automatically.",
+    "Applications that use generative AI for the essays are disqualified, so write your own story.",
+  ],
+  benefits: [
+    "Education grant for women studying in the US or Canada (the call pages do not state the amount)",
+  ],
+  howToApply: [
+    "Read the Application Checklist and FAQs on mmeg.org and confirm you meet the US-Canada eligibility rules.",
+    "Open the online application (mmeg.org/apply) and select the US-Canada programme in the first question.",
+    "Upload your ID, registration proof, transcripts and visa or study permit page, and write your personal story and financial estimate.",
+    "Enter your two referees’ email addresses; they receive a link from the Embark platform to submit their letters.",
+    "Certify your essays were written without generative AI and submit by 15 January 2027, 11:59 pm EST.",
+    "If you are a finalist, attend an interview in English. Results are posted online in April 2027.",
+  ],
+  aboutOrg: [
+    "MMEG is a volunteer-led 501(c)(3) charity based c/o The World Bank Group in Washington, DC. It has supported higher education for women from developing countries since 1981, and has five programmes, including US-Canada, South Africa, Latin America and the Caribbean, France and Trinity Washington University.",
+  ],
+  process: [
+    "Applications close on 15 January at 11:59 pm EST. Each programme’s volunteer committee first checks minimum requirements, then two rounds of scoring by at least three members each choose semi-finalists. Semi-finalists are interviewed virtually, the committee sets its recommendations and the Board votes on the final grantees. Results are posted online in April.",
+  ],
+  tips: [
+    "Submit proof of registration, not an acceptance letter, as it is a common reason for rejection.",
+    "Transcripts do not replace registration proof, and registration proof does not replace transcripts.",
+    "Ask referees early; at least one must know you for a year.",
+    "Write your essays yourself; generative AI use means disqualification.",
+    "Be ready for an English interview if you reach the final stage.",
+  ],
+  selection: [
+    "Academic excellence",
+    "Financial need",
+    "Compelling personal narrative",
+    "Clear career trajectory",
+    "Concrete plans for positive change in your community",
+  ],
+},
+
+"branco-weiss-fellowship-society-in-science-2027": {
+  eligibility: [
+    "You must hold a PhD on 15 January 2027, meaning your defence is passed",
+    "Your PhD must have been obtained no more than five years before 15 January 2027 (only parental leave, illness or accident extend this, up to one year)",
+    "You must not hold or have held a faculty-equivalent or permanent academic position",
+    "Your project must depart from the mainstream of research in your discipline",
+    "You need an outstanding record of scientific achievement",
+    "You must be willing to engage in dialogue on social, cultural, political or economic issues beyond your discipline",
+    "You must be able to travel to the Greater Zurich Area and attend the annual symposium in person",
+  ],
+  documents: [
+    "Letter of motivation (maximum 1 page), including why your research differs from the mainstream",
+    "Research project proposal (maximum 5 pages) with timelines, milestones and references",
+    "CV (maximum 4 pages)",
+    "Invitation letter from your prospective host explaining why you are invited and why your project is supported",
+    "Your three best publications: peer-reviewed journal articles or book chapters only (no theses or books)",
+    "Five reviewer suggestions, entered in the online form",
+    "Scan of your PhD certificate or confirmation of successful examination",
+    "All files as PDF, up to 5 MB each and 15 MB in total",
+  ],
+  // Checked 2026-12-12 against brancoweissfellowship.org (application, eligibility and timelines pages).
+  about: [
+    "The Branco Weiss Fellowship, Society in Science, is run with ETH Zurich and backs junior researchers with an outstanding record who want to venture into new territory. It supports unconventional research projects that other funders would typically not fund.",
+    "Fellows receive up to CHF 600,000 over up to five years. The first two and a half years are a pioneer phase with a site visit and review, and a satisfactory evaluation unlocks the second two and a half years.",
+    "Applications close on 15 January 2027 at 5 p.m. CET. Final interviews are on 7 to 9 June 2027, and fellows start between 1 October and 31 December 2027.",
+  ],
+  benefits: [
+    "Up to CHF 600,000 over up to five years",
+    "Funds can cover research costs such as salary, equipment, travel, consumables and personnel",
+    "You may take up a faculty position after the first year without ending the fellowship",
+  ],
+  howToApply: [
+    "Check you meet the PhD timing and non-permanent-position rules. If you need a leave extension, email official confirmation before applying.",
+    "Agree a mentor and host, who can support only you in this round, and get the invitation letter.",
+    "Prepare the motivation letter, proposal, CV, three publications and PhD proof as PDFs within the size limits.",
+    "Register and submit through the ETH Zurich eResearch system, following the PDF guide linked on the page, and enter five reviewer suggestions.",
+    "Submit by 15 January 2027, 5 p.m. CET, and ideally one to two days earlier to avoid server overload.",
+    "If shortlisted, expect notice in May 2027 and interviews in Zurich or on Zoom on 7 to 9 June 2027.",
+  ],
+  aboutOrg: [
+    "The Branco Weiss Fellowship, Society in Science, is a fellowship programme whose proposals are reviewed by its directorate, selected ETH Zurich faculty and external reviewers. Fellows join an annual symposium in the Greater Zurich Area.",
+  ],
+  process: [
+    "Applications close on 15 January 2027 at 5 p.m. CET. Proposals are evaluated by the directorate, ETH Zurich faculty and external reviewers. In May 2027, shortlisted candidates are invited to interview and rejected candidates are notified; some may have a preliminary screening interview in early May. A panel holds final interviews on 7 to 9 June 2027, and fellows start between 1 October and 31 December 2027.",
+  ],
+  tips: [
+    "Show clearly why your project is not mainstream; mainstream work that other funders could pay for is typically not funded.",
+    "Reference letters and budgets are not needed at application, so spend the time on the proposal.",
+    "Use only peer-reviewed articles or book chapters as your three publications.",
+    "Compress PDFs early; the limit is 5 MB per file and 15 MB total.",
+    "Submit a day or two early.",
+  ],
+  selection: [
+    "Outstanding record of scientific achievement",
+    "A surprisingly novel and scientifically rigorous research project that departs from the mainstream",
+    "Willingness to engage with society beyond your discipline",
+  ],
+},
+
+"nyu-school-of-law-global-fellows-program-2027-28": {
+  eligibility: [
+    "Global and Senior Global Research Fellows: tenured or tenure-track academics with a strong record of legal scholarship",
+    "Fellows from Practice and Government: officials, judges, international organisation officials and private practice lawyers who take a semester or year away from their posts",
+    "Postdoctoral Global Fellows: PhD earned within the past four years at the deadline, with no tenure-track appointment",
+    "Postdoctoral fellows must complete their defence and dissertation approval before the fellowship starts",
+    "You must show English proficiency good enough to write publishable work and join discussions",
+    "You must affiliate with an NYU centre or institute that fits your research, with an NYU faculty sponsor",
+  ],
+  documents: [
+    "Online application form (register as a New User, then select Global Fellows Program)",
+    "Detailed CV with institutions, honours, publications and dated professional experience",
+    "Personal statement of up to 500 words answering “What are your intellectual and professional aspirations?”",
+    "Two signed recommendation letters, emailed by the recommenders to law.global@nyu.edu",
+    "Research proposal with title, research questions, methodology, expected results and contribution to the field (optional one-page abstract)",
+    "Statement of funding from your sponsor or employer, or a self-funding attestation",
+    "Proof of English proficiency: a native-language statement, a diploma from an English-speaking institution, or TOEFL or IELTS Academic scores",
+    "One recent English-language publication of up to 20 pages, originally published in English",
+  ],
+  // Checked 2026-12-12 against law.nyu.edu (Global Fellows Program 2027-28 additional information).
+  about: [
+    "The Global Fellows Program is part of NYU School of Law’s Hauser Global Law School Program. It hosts scholars and practitioners who research at the Law School, affiliated with an NYU centre or institute and an NYU faculty sponsor. Fellows are expected to complete publishable scholarship and take part in the Global and Emile Noël Fellows Forums.",
+    "Visits run for the full academic year (1 September 2027 to 31 May 2028), the fall semester (1 September to 31 December 2027) or the spring semester (18 January to 31 May 2028). Only some Postdoctoral Global Fellows can be considered for a stipend.",
+    "Applications are due on 15 January 2027 and decisions are expected in April 2027.",
+  ],
+  benefits: [
+    "Merit-based stipend for certain Postdoctoral Global Fellows only: US$70,000 for the academic year or US$35,000 per semester, subject to applicable taxes",
+    "Affiliation with an NYU centre or institute and an NYU faculty sponsor",
+    "A letter about your fellowship from law.global@nyu.edu for external funding applications such as Fulbright",
+  ],
+  howToApply: [
+    "Register as a New User on the application site and select Global Fellows Program.",
+    "Complete the form and upload your CV, personal statement, research proposal, funding statement, English proof and publication as PDF or Word files.",
+    "If you want to be considered for the postdoctoral stipend, say so in both the online form and your funding statement.",
+    "Ask two recommenders to email signed letters directly to law.global@nyu.edu; the programme will not request them.",
+    "Submit by 15 January 2027. You cannot return to upload files after submitting, and paper copies are not needed.",
+    "Wait for decisions in April 2027. Questions go to law.global@nyu.edu or 212-998-6100.",
+  ],
+  aboutOrg: [
+    "NYU School of Law’s Hauser Global Law School Program hosts visiting scholars and practitioners at the Law School at 40 Washington Square South, New York. Fellows join the Global and Emile Noël Fellows Forums.",
+  ],
+  process: [
+    "Applications for 2027-28 are due on 15 January 2027. If space remains in mid-April, the programme may consider later applications at its discretion, but on-time applications are strongly preferred. Decisions are expected in April 2027, and visits begin from 1 September 2027 or January 2028 for spring-only visits.",
+  ],
+  tips: [
+    "Tell the programme about stipend interest in both the form and the funding statement.",
+    "Remind recommenders to email letters directly, as the programme does not chase them.",
+    "Check all files before submitting, because you cannot add files later.",
+    "Choose the NYU centre that closely matches your research, and name possible faculty sponsors.",
+    "Use English proof that is ideally no more than two years old.",
+  ],
+  selection: [
+    "Outstanding academic records at all levels",
+    "Demonstrated commitment to your scholarly project and professional future",
+    "Fit with an NYU centre or institute aligned with your research",
+  ],
+},
+
+"max-planck-first-research-article-fellowship-2027-28-mpiwg-berlin": {
+  eligibility: [
+    "You must be a graduate student enrolled in a doctoral programme at an institution in Asia, Africa or Latin America",
+    "Your research topic must be in the history of science, technology and medicine, or in science and technology studies",
+    "Your thesis research must be complete, and you want to prepare and publish a first single-authored article in English",
+    "You must stay enrolled in your home doctoral programme until the end of the fellowship",
+    "You must pick one hosting department: Artefacts, Action, Knowledge (AAK) or Knowledge Systems and Collective Life (KSCL)",
+  ],
+  documents: [
+    "Cover letter explaining how you fit the research themes of one department",
+    "Official enrolment certificate, with confirmation that you stay enrolled through the fellowship period",
+    "Dissertation description of 500 words",
+    "CV, preferably without a photo, including publications if you have any",
+    "Title, abstract and outline of your planned article (maximum 750 words)",
+    "Writing sample in English (maximum 8,000 words, including notes and bibliography)",
+    "One letter of recommendation from your supervisor",
+  ],
+  benefits: [
+    "Six-month fellowship at the Max Planck Institute for the History of Science in Berlin, from 1 September 2027 to 28 February 2028",
+    "Monthly stipend under Max Planck Society guidelines (amount not stated in the call)",
+    "Place in the institute’s international research community to prepare and publish your first single-authored article",
+  ],
+  howToApply: [
+    "Choose one hosting department (AAK or KSCL) and write your cover letter for that department’s research themes.",
+    "Prepare all documents in English and ask your supervisor for the recommendation letter.",
+    "Upload everything through the online portal at recruitment.mpiwg-berlin.mpg.de/position/36470793. Only electronic applications are accepted.",
+    "Submit on or before 15 January 2027, 23:59 CET.",
+    "Finalists can expect a decision by 1 April 2027.",
+    "Send questions to Lindy Divarci at divarci@mpiwg-berlin.mpg.de.",
+  ],
+  about: [
+    "The “First Research Article” Fellowship is run by the Max Planck Institute for the History of Science (MPIWG) in Berlin. It gives doctoral students from Asian, African and Latin American universities six months in Berlin to turn finished thesis research into a first single-authored article in English.",
+    "This call is for the 2027–28 round. The fellowship runs from 1 September 2027 to 28 February 2028. You must be a doctoral student in the history of science, technology and medicine, or in science and technology studies, and you must stay enrolled at your home university throughout.",
+    "The deadline is 15 January 2027 at 23:59 CET. Applications are online only. You write to one of two hosting departments, so choose the one whose themes match your work. The institute asks you to write your application without AI.",
+  ],
+  aboutOrg: [
+    "The Max Planck Institute for the History of Science (MPIWG) is a research institute of the Max Planck Society in Berlin. It studies the history of science, technology and medicine, and hosts an international community of researchers.",
+    "The fellowship is hosted by two of its departments: Artefacts, Action, Knowledge, and Knowledge Systems and Collective Life.",
+  ],
+  process: [
+    "Applications close on 15 January 2027 at 23:59 CET, submitted through the online portal. Finalists can expect a decision by 1 April 2027. The six-month fellowship runs from 1 September 2027 to 28 February 2028.",
+  ],
+  tips: [
+    "Write your cover letter for one department only and name its research themes.",
+    "Your planned article outline is limited to 750 words, so keep it focused on one clear paper.",
+    "Ask your supervisor early for the recommendation letter and your university for the enrolment certificate.",
+    "The institute asks applicants to write their applications without AI, so use your own words.",
+  ],
+},
+
+"svri-early-career-research-fellowships-2027": {
+  eligibility: [
+    "You must be a national of a low- or middle-income country (LMIC)",
+    "You must be enrolled full-time at an in-person, accredited academic institution in an LMIC",
+    "Your PhD or postdoctoral research must focus on the intersection of violence against women and violence against children",
+    "PhD applicants must have a defended or institutionally approved dissertation proposal",
+    "Preference goes to candidates from underrepresented regions or groups and those with a long-term commitment to the rights and wellbeing of women and girls",
+  ],
+  documents: [
+    "Online application form with a career objectives statement (6,000 characters)",
+    "Community impact statement (3,000 characters)",
+    "Research proposal in the SVRI format: abstract, background, innovation and contribution, aim and objectives (maximum 4), methods, data management plan, research plan, ethical considerations, timeline and budget with justification",
+    "Letter from your academic institution verifying your status and nationality",
+    "Academic transcripts for the past 2 years",
+    "Two reference letters, one from your academic advisor",
+  ],
+  benefits: [
+    "Doctoral fellowship: USD 17,000, up to 2 years (2 awards)",
+    "Postdoctoral fellowship: USD 20,500, up to 2 years (2 awards)",
+    "Mentorship, networks and global visibility",
+    "Budget must include a 4-day academic site visit to Canada and one international conference",
+  ],
+  howToApply: [
+    "Register on Proposal Central (proposalcentral.altum.com) if you are a first-time user.",
+    "Fill in the online form: career objectives, community impact statement and the research proposal in SVRI format. You can write in English, French or Spanish.",
+    "Prepare a line-item budget. Overhead can be at most 15%, and the total must stay within USD 17,000 per year (doctoral) or USD 20,500 per year (postdoctoral). South African applicants must budget in South African Rand.",
+    "Upload the institution letter, 2 years of transcripts and two reference letters.",
+    "Submit by 15 January 2027, 11:59pm South African time. Late applications and those not sent through Proposal Central are not considered.",
+    "Short-listed candidates are invited to a panel interview.",
+    "Send questions to svri@svri.org with the subject “Fellowships”.",
+  ],
+  about: [
+    "The SVRI Early Career Research Fellowships are run by the Sexual Violence Research Initiative (SVRI) with support from the Kering Foundation and in partnership with McGill University. They fund researchers in low- and middle-income countries who study how violence against women and violence against children connect.",
+    "Four fellowships are on offer: two for doctoral students at USD 17,000 and two for postdoctoral researchers at USD 20,500, each for up to 2 years. You must be a national of, and enrolled full-time in, a low- or middle-income country.",
+    "The deadline is 15 January 2027 at 11:59pm South African time. You apply through Proposal Central in English, French or Spanish, and short-listed applicants are interviewed by a panel.",
+  ],
+  aboutOrg: [
+    "The Sexual Violence Research Initiative (SVRI) is a South African non-profit based in Pretoria. It works to build evidence, promote partnerships, strengthen capacity and influence change on violence against women and children.",
+  ],
+  process: [
+    "Applications close on 15 January 2027 at 11:59pm South African time. Short-listed candidates are invited to a panel interview. The call says four fellowships will be awarded in 2027 and does not give an announcement date, so email svri@svri.org to ask.",
+  ],
+  tips: [
+    "Check your budget against the ceiling, including 15% maximum overhead. Over-budget applications are not considered.",
+    "Include the costs of a 4-day site visit to Canada and one international conference, and explain why the conference matters to you.",
+    "Ask your advisor and a second referee early, and request the institution letter and transcripts well before the deadline.",
+    "Submit early. Proposal Central can be slow near the deadline, and SVRI is not responsible for submission failures.",
+  ],
+  selection: [
+    "Preference for candidates from underrepresented regions or groups",
+    "Long-term commitment to the rights and wellbeing of women and girls",
+    "Quality of the research proposal on the intersection of violence against women and violence against children",
+  ],
+},
+
+"turku-collegium-for-science-medicine-and-technology-tcsmt-call-2027": {
+  eligibility: [
+    "You can apply for either a Postdoctoral Researcher post or a Junior Group Leader (Collegium Researcher) post, but only one type per round",
+    "Postdoctoral: your doctorate must be completed no more than five years before the deadline, and by the end of the application period",
+    "Collegium Researcher: the ideal candidate received the doctorate three to nine years before the deadline, with strong international research experience",
+    "Longer gaps can be considered for reasons such as parental leave or long-term illness that caused a career break",
+    "Former TCSMT postdoctoral researchers and former Collegium Researchers cannot reapply to the same post type",
+  ],
+  documents: [
+    "Motivation letter (Collegium applicants must also describe plans for building their own research group)",
+    "Research plan summary, maximum 2 pages",
+    "CV, maximum 2 pages",
+    "Publication list with your five most important publications marked",
+    "Doctoral certificate, translated into English if it is not in English, Finnish or Swedish",
+    "All documents as PDFs. No academic portfolio is needed",
+    "A host letter of support is not needed at first. Postdoctoral candidates provide it if invited to interview",
+  ],
+  benefits: [
+    "Postdoctoral Researcher: three-year post at a University of Turku department (4 posts)",
+    "Junior Group Leader (Collegium Researcher): three-year post to start independent research, with an optional two-year extension that needs a separate application and Board approval (4 posts)",
+    "Posts start between 1 September and 1 December 2027",
+  ],
+  howToApply: [
+    "Decide which post you are applying for. You can only apply for one type in this round.",
+    "Prepare your PDFs: motivation letter, 2-page research plan summary, 2-page CV, publication list and doctoral certificate.",
+    "Open the University’s electronic form on Talentti using the link for your post type.",
+    "Fill in your ORCID iD link, preferred host faculty or department, research field and international connections, and upload your documents.",
+    "Submit by 15 January 2027 at 16:00 Finnish time (UTC+2). You can edit a submitted application until the deadline, but late submissions or changes are not considered.",
+    "If invited, attend an interview in April 2027.",
+    "Send questions to tcsmt-info@utu.fi.",
+  ],
+  about: [
+    "The Turku Collegium for Science, Medicine and Technology (TCSMT) at the University of Turku in Finland runs an international competition for researchers in science, medicine and technology. The 2027 call offers four Postdoctoral Researcher posts and four Junior Group Leader (Collegium Researcher) posts.",
+    "Postdoctoral posts last three years. Collegium Researcher posts also last three years and can be extended by two more with a separate application. Start dates fall between 1 September and 1 December 2027.",
+    "The call is open from 1 November 2026 to 15 January 2027 at 16:00 Finnish time. Applications go through the University’s electronic form on Talentti, and you may only apply for one post type.",
+  ],
+  aboutOrg: [
+    "The Turku Collegium for Science, Medicine and Technology (TCSMT) is a research collegium at the University of Turku, Finland. It recruits researchers through an international competition open to scientists in science, medicine and technology.",
+  ],
+  process: [
+    "Applications are open from 1 November 2026 to 15 January 2027 (16:00 Finnish time). Eligibility is checked in January 2027, the TCSMT Board evaluates applications in February and March 2027, and interviews and final selection take place in April 2027. Postdoctoral applications are judged mainly on the research plan and scientific merit. Collegium applications go through three stages: Board shortlisting, external expert review, then interviews with the finalists.",
+  ],
+  tips: [
+    "Keep the research plan summary and CV to 2 pages each. Those limits are strict.",
+    "Collegium applicants should show clearly how they will build their own research group in the motivation letter.",
+    "Mark your five most important publications in the list.",
+    "Do not wait for the last day. Late submissions and changes after the deadline are not considered.",
+  ],
+  selection: [
+    "Postdoctoral: research plan and scientific merit, followed by interviews with top candidates",
+    "Collegium: suitability, competence, international experience, research plan and overall quality, reviewed by external experts",
+  ],
+},
+
+"science-history-institute-beckman-center-postdoctoral-fellowship-2027-2028": {
+  eligibility: [
+    "Your research must benefit from the Science History Institute’s collections",
+    "You should be on track to have defended your dissertation by the end of July 2027",
+    "Your work should fit the Institute’s fields: the history and social studies of chemistry, chemical engineering and the life sciences",
+    "You will take part in the fellows’ community, including informal writing groups, and give at least one lecture",
+  ],
+  documents: [
+    "Abstract (up to 150 words)",
+    "Cover letter (up to two pages)",
+    "Research proposal (up to four pages)",
+    "CV (up to four pages)",
+    "One sample of work, preferably no more than 10,000 words, such as a published paper, dissertation chapter or master’s thesis",
+    "Contact details for two referees who are not affiliated with the Science History Institute",
+  ],
+  benefits: [
+    "Residential fellowship at the Science History Institute in Philadelphia, beginning Fall 2027",
+    "Place in a community of about 20 scholars in residence each year",
+    "Stipend and length of stay are set out in the Institute’s application guide and are not stated on the call page",
+  ],
+  howToApply: [
+    "Read the Application Guide and check that the Institute’s collections are relevant to your project.",
+    "Fill in the online postdoctoral application form and upload your abstract, cover letter, proposal, CV and work sample.",
+    "Enter the contact details of two referees outside the Institute.",
+    "Submit by 15 January 2027. You will receive a confirmation email.",
+    "Your referees are emailed automatically and must upload their letters within two weeks of the deadline.",
+    "All candidates are notified of the outcome by the end of April 2027.",
+    "Send questions to fellowships@sciencehistory.org.",
+  ],
+  about: [
+    "The Beckman Center for the History of Chemistry at the Science History Institute in Philadelphia offers residential fellowships each year to scholars whose research benefits from the Institute’s collections. This call is for the postdoctoral fellowship beginning in Fall 2027.",
+    "Fellows work in the history and social studies of chemistry, chemical engineering and the life sciences. You should be on track to defend your dissertation by the end of July 2027, and your project should draw on the Institute’s collections.",
+    "The deadline is 15 January 2027. An independent panel of international scholars reviews applications, and all candidates hear the outcome by the end of April 2027.",
+  ],
+  aboutOrg: [
+    "The Science History Institute, at 315 Chestnut Street in Philadelphia, preserves historical materials on scientific achievements worldwide. It hosts around 20 scholars in residence each year.",
+    "Fellows join informal writing groups, give at least one lecture and contribute to the fellowship community.",
+  ],
+  process: [
+    "Applications close on 15 January 2027. Referees are emailed after you submit and have two weeks from the deadline to upload their letters. An independent review committee of international scholars assesses all applications, and every candidate is notified by the end of April 2027. The fellowship begins in Fall 2027.",
+  ],
+  tips: [
+    "Show in your proposal exactly which of the Institute’s collections you will use. This is a main selection criterion.",
+    "Choose referees who are not affiliated with the Science History Institute, and warn them to expect an email.",
+    "Keep to the page limits: 2 pages for the cover letter, 4 for the proposal and 4 for the CV.",
+    "Check the Application Guide for stipend and residency length before you plan your year.",
+  ],
+  selection: [
+    "Scholarly achievement and potential: clarity, insight and originality of your project, shown in your cover letter, proposal, reference letters and publications",
+    "How far your project draws on the Institute’s collections",
+    "Feasibility: whether your goals can realistically be met in the fellowship period (long-term fellows)",
+  ],
+},
+
+"harry-frank-guggenheim-african-fellow-awards-2027-2028": {
+  eligibility: [
+    "You may be a citizen of any country on the African continent",
+    "You must be currently enrolled in an accredited PhD programme at an African higher education institution and live on the continent",
+    "Non-PhD candidates are not eligible",
+    "Your research must study violence on, or directly related to, the African continent",
+    "Natural and social sciences and allied disciplines are welcome. Priority goes to research with policy relevance for reducing violence",
+    "You must be able to attend all in-person workshops and meetings of the programme",
+  ],
+  documents: [
+    "Online application with project title, abstract and short survey",
+    "Budget worksheet and a budget justification explaining each item",
+    "CV, maximum two pages",
+    "Copy of your passport or state-issued ID showing your age and nationality",
+    "Research plan of 10 to 15 double-spaced pages (references and footnotes not counted)",
+    "Statement of other support, listing any funding obtained or sought for the project",
+    "Protection of subjects statement (or a note that it does not apply)",
+    "Academic advisor reference letter, uploaded by your advisor through the online system by 15 January",
+    "Electronic signature",
+  ],
+  benefits: [
+    "Two-year fellowship for a cohort of about a dozen scholars",
+    "Fieldwork research grant of USD 10,000 over two years",
+    "In-person research methods, writing and publishing workshops",
+    "Long-term mentorship from a senior African or Africanist scholar",
+    "Sponsorship to present at an international conference",
+    "Editorial and publication support",
+  ],
+  howToApply: [
+    "Create a login account on the online application portal (grantinterface.com, linked from hfg.org).",
+    "Enter your project title, abstract and the survey questions.",
+    "Download the HFG budget worksheet, complete it, upload it, and add a budget justification.",
+    "Upload your 2-page CV, your passport or ID copy and your 10 to 15 page research plan, then complete the other-support and protection-of-subjects sections.",
+    "In the Advisor Letter section, enter your advisor’s email and click Compose Email. The system sends them a link to upload their letter by 15 January.",
+    "Sign electronically and submit by 15 January 2027, 11:59 p.m. ET. Applications open on 15 November 2026 and late applications are not considered.",
+    "HFG’s Board of Directors decides and applicants are told by email.",
+  ],
+  about: [
+    "The Harry Frank Guggenheim African Fellow Awards are run by the Harry Frank Guggenheim Foundation in New York. They support PhD students at African universities who study violence on, or directly related to, the African continent. The programme was formerly called the Young African Scholars.",
+    "A new cohort is chosen every two years. Fellows receive a two-year fellowship with a USD 10,000 fieldwork grant, workshops, mentoring, conference sponsorship and publication support. The programme starts with a research proposal workshop in Africa.",
+    "Applications for the 2027–2028 round open on 15 November 2026 and close on 15 January 2027 at 11:59 p.m. ET.",
+  ],
+  aboutOrg: [
+    "The Harry Frank Guggenheim Foundation is based in New York and funds research on violence and aggression. It supports work that explains what produces violence, how it operates and what prevents or reduces it.",
+  ],
+  process: [
+    "Applications are accepted from 15 November 2026 to 15 January 2027 (11:59 p.m. ET). Advisor letters must also be uploaded by 15 January. The guidelines give a decision in March, made by the Foundation’s Board of Directors, and applicants are told promptly by email. The programme begins with a research proposal workshop on the African continent.",
+  ],
+  tips: [
+    "Tell your advisor early. The letter must be uploaded by them through the portal by 15 January.",
+    "Make the case for policy relevance. The Foundation gives priority to research that can help reduce violence.",
+    "Budget carefully. HFG does not fund institutional overhead, travel to professional meetings, costly equipment or dissemination of findings.",
+    "If you use AI tools, explain how. HFG will not consider applications that appear to be written wholly or largely by AI.",
+  ],
+  selection: [
+    "Quality of the PhD project and its close relevance to violence",
+    "Policy relevance of the potential findings for reducing violence",
+    "Merit of the proposal and your ability to complete it, as judged in the advisor’s letter",
+  ],
+},
+
+"dlg-frontier-food-systems-award-2027": {
+  eligibility: [
+    "The award is for start-ups and scale-ups building future agrifood systems with new technologies and business models",
+    "Early Stage category: start-ups on the market for less than five years that are still in early development or funding",
+    "Scale-up category: companies active for five to ten years with market-ready or commercially deployed solutions",
+    "Scale-ups must show clear potential for international scaling",
+    "Focus areas include FoodTech, biotech, ingredients, food processing, packaging, controlled environment agriculture, alternative proteins and novel food",
+  ],
+  documents: [
+    "Online application with key company information",
+    "Short elevator pitch",
+    "Description of your unique selling proposition",
+    "One specific sustainability metric",
+  ],
+  benefits: [
+    "Prize money of EUR 10,000 in the Early Stage category",
+    "Prize money of EUR 10,000 in the Scale-up category",
+    "Live pitch and final at the Inhouse Farming, Feed & Food Convention in Hamburg, 21 to 22 April 2027",
+    "International visibility, expert jury feedback, and access to DLG’s international network, partners and investors",
+  ],
+  howToApply: [
+    "Choose your category: Early Stage (under five years on the market) or Scale-up (five to ten years).",
+    "Prepare your company information, a short elevator pitch, your unique selling proposition and one specific sustainability metric.",
+    "Submit the online application between 1 October 2026 and 15 January 2027.",
+    "Your entry is reviewed by DLG and the jury in January and February 2027.",
+    "Nominees are announced in March 2027.",
+    "Nominees pitch live and compete in the final at CCH Hamburg on 21 to 22 April 2027.",
+  ],
+  about: [
+    "The DLG Frontier Food Systems Award is an international award from the DLG (German Agricultural Society) for agrifood start-ups and scale-ups. It recognises new technologies and business models that make the food supply more sustainable, resilient and resource-efficient.",
+    "There are two categories, each with EUR 10,000 in prize money: Early Stage for companies under five years old, and Scale-up for companies five to ten years old with market-ready solutions.",
+    "Applications run from 1 October 2026 to 15 January 2027. Nominees are announced in March 2027 and the final is held on 21 to 22 April 2027 in Hamburg.",
+  ],
+  aboutOrg: [
+    "The DLG (German Agricultural Society) was founded in 1885 by Max Eyth. It is a non-profit, politically independent organisation with more than 30,000 members worldwide.",
+    "It promotes progress in agriculture and the food industry through knowledge transfer, trade fairs and events, and the testing of food and agricultural technology.",
+  ],
+  process: [
+    "Applications are open from 1 October 2026 to 15 January 2027. DLG and an independent expert jury review entries in January and February 2027, and nominees are announced in March 2027. Nominees present live pitches and the final takes place on 21 to 22 April 2027 at the Inhouse Farming, Feed & Food Convention in CCH Hamburg, Germany.",
+  ],
+  tips: [
+    "Pick your category honestly by company age. Early Stage is under five years and Scale-up is five to ten.",
+    "Make your sustainability metric specific and measurable. It is a required part of the entry.",
+    "Address all four jury areas in your pitch: innovation, competitive advantage, market and scaling potential, and sustainability impact.",
+    "Plan to be in Hamburg on 21 to 22 April 2027 in case you are nominated.",
+  ],
+  selection: [
+    "Innovation: novelty, technological quality, technical feasibility and scientific foundation",
+    "Competitive advantage: unique selling points, specialised know-how, intellectual property and barriers to entry",
+    "Market and scaling potential: business model, commercial viability, market opportunities and international growth",
+    "Sustainability and impact: potential to reduce energy, water, land use and emissions and to advance sustainable agrifood systems",
+  ],
+},
+
+"global-scaling-challenge-2027-university-of-new-mexico-business-case-competition": {
+  eligibility: [
+    "Teams register through a university or institution, with a maximum of two teams per school",
+    "Each team needs a designated mentor or faculty lead, and one mentor can support up to two teams",
+    "Each regional qualifier is capped at 20 teams (New Mexico: 10), filled first-come, first-served",
+    "Extra teams from a school go on a waitlist and may be invited if space opens",
+    "Students without a full team or mentor can register as a Team Leader, and organisers will help with team formation and mentor matching",
+  ],
+  documents: [
+    "Team registration through the Teams registration page",
+    "Individual student registration for every team member, using the instructions in your confirmation email",
+    "Required participation forms, sent to you after registration",
+  ],
+  benefits: [
+    "Eligibility for more than USD 40,000 in awards and recognition (no breakdown given)",
+    "A live, real-world company scaling case",
+    "Exposure to a global competition environment",
+    "Access to judges, mentors and industry leaders",
+  ],
+  howToApply: [
+    "Find a mentor or faculty lead for your team. If you have no team or mentor, register as a Team Leader.",
+    "Register your team on the Teams registration page of the Global Scaling Challenge site. The team reservation deadline is 15 January 2027.",
+    "Check your email for the confirmation, the student registration instructions and the participation forms.",
+    "Have every student fully register and return all forms by 10 February 2027.",
+    "The regional challenge case is released on 17 February 2027.",
+    "Compete in a regional qualifier between 3 and 12 March 2027, then in the finals on 2 April 2027 if you advance.",
+  ],
+  about: [
+    "The Global Scaling Challenge is a business case competition hosted by the James & Gail Ellis School of Business Leadership at the University of New Mexico in Albuquerque. Student teams work on a live, real-world company scaling case and compete in regional qualifiers before a global final.",
+    "Each qualifier takes at most 20 teams (10 in New Mexico), and each school can enter two teams. Every team needs a mentor or faculty lead. Places are first-come, first-served, so register early.",
+    "Institutions are encouraged to reserve places by 15 January 2027, and all student forms are due by 10 February 2027. Regional qualifiers run from 3 to 12 March 2027 and the finals are on 2 April 2027.",
+  ],
+  aboutOrg: [
+    "The James & Gail Ellis School of Business Leadership at the University of New Mexico, in Albuquerque, hosts the Global Scaling Challenge. Contact them on 505.277.6471.",
+  ],
+  process: [
+    "Team reservation is encouraged by 15 January 2027, and students must fully register with all forms by 10 February 2027. The regional case is released on 17 February. Regional qualifiers are held on 3 March (New Mexico), 5 March (Americas), 11 March (Asia & Oceania) and 12 March 2027 (Europe & Africa). The finals case is released on 19 March and the finals take place on 2 April 2027. Dates may change, so check the Challenge Event Information page.",
+  ],
+  tips: [
+    "Places are first-come, first-served, so reserve your team spot before 15 January 2027.",
+    "Line up a mentor early. One mentor can support at most two teams.",
+    "Make sure every team member completes individual registration and forms by 10 February 2027.",
+    "Check the Event Case and Competition Guide for start times and any date changes.",
+  ],
+},
+
+"codesria-research-grants-on-university-ecosystems-2027": {
+  eligibility: [
+    "You must be affiliated with a recognised African higher education or research institution",
+    "African diaspora scholars are encouraged to apply together with a colleague from an African institution",
+    "Individual and collaborative proposals are both eligible. Teams have 3 to 5 members",
+    "Interdisciplinary, inter-institutional or multi-country teams are strongly encouraged",
+    "Women scholars, early-career academics and scholars at less well-resourced universities are encouraged to apply",
+    "Applicants with outstanding or pending deliverables from earlier CODESRIA-funded projects are discouraged from applying",
+  ],
+  documents: [
+    "CV of the principal investigator, or of all team members",
+    "Proposal synopsis of up to 4,000 words: research question, literature, conceptual framework, methodology, work plan with timelines, and planned outputs",
+    "Draft budget between USD 5,000 and USD 15,000",
+    "Formal letter of affiliation or endorsement from a recognised institution",
+  ],
+  benefits: [
+    "Research grant with a draft budget of USD 5,000 to USD 15,000",
+    "Support for selected fellows for 15 months",
+    "Funded by the Andrew Carnegie Foundation",
+  ],
+  howToApply: [
+    "Choose your research question on academic freedom and associational life in African universities, linked to the call’s sub-themes.",
+    "Write a synopsis of up to 4,000 words with your question, literature, framework, methods, work plan and planned outputs.",
+    "Prepare your CV (or all team CVs), a draft budget of USD 5,000 to 15,000 and a letter of affiliation or endorsement.",
+    "Submit everything electronically through the CODESRIA grants portal at apply.codesria.org/grants-subventions/.",
+    "Apply by 16 January 2027. Late applications are not considered.",
+    "Send questions to tgf@codesria.org.",
+  ],
+  about: [
+    "The CODESRIA Research Grants on University Ecosystems are run by the Council for the Development of Social Science Research in Africa, with funding from the Andrew Carnegie Foundation. They support research on academic freedom and associational life in African universities.",
+    "Grants are for individuals or teams of 3 to 5 researchers affiliated with a recognised African higher education or research institution. Draft budgets range from USD 5,000 to USD 15,000, and selected fellows are supported for 15 months.",
+    "The call was posted on 23 October 2026 and closes on 16 January 2027. Proposals go through the CODESRIA grants portal. Late applications are not considered.",
+  ],
+  aboutOrg: [
+    "The Council for the Development of Social Science Research in Africa (CODESRIA) is a pan-African social science and humanities organisation based in Dakar, Senegal. It was founded in 1973.",
+  ],
+  process: [
+    "The call opened on 23 October 2026 and applications close on 16 January 2027. The call page does not give dates for the review or announcement of results, so email tgf@codesria.org if you need them. Selected fellows receive support for 15 months.",
+  ],
+  tips: [
+    "Proposals that examine academic freedom and associational life in African universities, and their links to the call’s sub-themes, are prioritised.",
+    "Draw on theory, methods, case studies or policy analysis to show how your work fits the call.",
+    "Make sure all earlier CODESRIA deliverables are complete before you apply.",
+    "Get your letter of affiliation or endorsement early, since it comes from your institution.",
+  ],
+},
+
+"mentora-scholars-transformative-leadership-academy": {
+  eligibility: [
+    "You must be a U.S. or Canadian undergraduate, or have completed your degree within the past year",
+    "You must complete the virtual Core Curriculum (February to April 2027) to be invited to the Residential Immersion",
+    "You must be able to attend the 12-day residential immersion in Nashville from 17 to 28 May 2027",
+    "Graduating seniors whose commencement date clashes with the immersion should contact the programme to discuss options",
+    "The programme looks for people invested in their own growth, pursuing excellence in a chosen field, and committed to positive inner and outer change",
+  ],
+  documents: [
+    "Online application form (Apply Now). The call does not list other documents",
+  ],
+  benefits: [
+    "Full scholarship from the Mentora Foundation covering programme cost, room and board",
+    "Virtual Core Curriculum of about 10 to 11 hours, February to April 2027",
+    "12-day in-person Residential Immersion at the Scarritt Bennett Center in Nashville, Tennessee, 17 to 28 May 2027",
+    "Travel and incidental expenses are not covered",
+  ],
+  howToApply: [
+    "Optionally attend an information session or email lauren.decker@mentora.institute with questions.",
+    "Complete the Apply Now online form. There is no application fee.",
+    "Apply by the early priority deadline of 8 November 2026 for priority consideration, or by the final deadline of 17 January 2027.",
+    "Applications are reviewed on a rolling basis, with decisions made between the early and final deadlines.",
+    "If accepted, complete the virtual Core Curriculum from February to April 2027.",
+    "Attend the Residential Immersion in Nashville from 17 to 28 May 2027 and arrange your own travel.",
+  ],
+  about: [
+    "Mentora Scholars is a leadership programme run by the Mentora Institute, built on the work of Dr. Hitendra Wadhwa, a longtime Columbia Business School professor. It is for U.S. and Canadian undergraduates, and recent graduates, who want a practice-based path of personal growth and positive change.",
+    "The programme teaches five core energies: Purpose, Wisdom, Growth, Love and Self-Realisation. It centres on Inner Mastery, Outer Impact and Changemaking. Scholars receive a full scholarship covering programme cost, room and board.",
+    "Applications opened on 14 September 2026. The final deadline is 17 January 2027, and applying early gives priority. The programme has a virtual curriculum in spring and a 12-day immersion in Nashville in May 2027.",
+  ],
+  aboutOrg: [
+    "The Mentora Institute runs Mentora Scholars and is founded on the work of Dr. Hitendra Wadhwa. It says it has served more than 10,000 people over nearly two decades, and describes Mentora Scholars as a selective cohort drawn from 17+ universities.",
+  ],
+  process: [
+    "Applications opened on 14 September 2026. The early priority deadline is 8 November 2026 and the final deadline is 17 January 2027. Applications are reviewed on a rolling basis, with decisions made between the two deadlines. Scholars then complete the virtual Core Curriculum from February to April 2027 and attend the Residential Immersion in Nashville from 17 to 28 May 2027.",
+  ],
+  tips: [
+    "Apply early. Review is rolling and early applicants get priority consideration.",
+    "Check your commencement and summer plans against 17 to 28 May 2027 before applying.",
+    "Budget for your own travel and incidental costs, which the scholarship does not cover.",
+    "Show how you are committed to personal growth and positive change, since those are the traits the programme looks for.",
+  ],
+  selection: [
+    "Highly invested in your own personal growth",
+    "Pursuing excellence in a field of your choice",
+    "Committed to creating positive inner and outer change",
+    "Ready to commit to a practice-based, whole-person development journey",
+  ],
+},
+
+"henan-university-chinese-government-scholarship-2027-28-type-b": {
+  eligibility: [
+    "You must be a non-Chinese citizen in good health",
+    "Master’s applicants need a bachelor’s degree, excellent grades and must be no older than 35",
+    "Doctoral applicants need a master’s degree or higher and must be no older than 40",
+    "You should be applying from overseas; outstanding final-year undergraduate and master’s students may also be recommended",
+    "For Chinese-taught programmes you need HSK Level 5 with at least 180 points, unless you earned a Chinese-taught degree at a Chinese university",
+    "For English-taught programmes you need English as a native or official language, or IELTS 6.5 or new TOEFL 86 and above",
+    "Do not apply here if you have already applied to another university through the CSC system",
+  ],
+  documents: [
+    "Online application completed in both the CSC Studying in China system (programme type B, institution code 10475) and the Henan University International Student Online Service System",
+    "The application materials listed in the 2027-2028 application annex on the call page (download the zip file); online copies must match the originals",
+  ],
+  benefits: [
+    "Full tuition waiver",
+    "Free on-campus accommodation",
+    "Monthly living allowance",
+    "Comprehensive medical insurance for international students in China",
+    "Funding for the admitted study period: generally 1 year of Chinese preparation, 3 years for a master’s and 4 years for a doctorate",
+  ],
+  howToApply: [
+    "Register on the CSC Studying in China system (studyinchina.csc.edu.cn), choose programme type B and enter institution code 10475.",
+    "Register and apply on the Henan University International Student Online Service System (henu.17gz.org).",
+    "Upload the required documents from the application annex and check that online copies match your originals. Complete applications get priority in the next review round.",
+    "Submit everything by 17 January 2027.",
+    "Wait for the review: the School of International Education checks your file, the teaching unit reviews it academically (possibly with a remote interview or written test), and the CSC makes the final decision.",
+    "If you are admitted, admission letters and the JW201 visa form are issued before the end of July 2027, according to the English call text.",
+  ],
+  about: [
+    "Henan University, in Kaifeng, offers Chinese Government Scholarship places for international master’s and doctoral students through the Chinese Scholarship Council (CSC). This call is for programme Type B, which means you apply directly to the university rather than through an embassy.",
+    "It suits graduates from outside China who want a fully funded master’s (up to 35 years old) or doctorate (up to 40) in a Chinese-taught or English-taught programme. Scholarships cover tuition, housing, a living allowance and insurance.",
+    "Applications close on 17 January 2027. You must register in two systems, so start early and keep your documents consistent between them.",
+  ],
+  aboutOrg: [
+    "Henan University is based in Kaifeng, Henan, China. Its School of International Education handles applications from international students, with the postal address No. 85 Minglun Street, Shunhe District, Kaifeng, Henan 475001.",
+    "International applicants can contact the admissions office at admissions@henu.edu.cn or on 0086-371-22868169.",
+  ],
+  process: [
+    "Applications close on 17 January 2027. The School of International Education checks eligibility, background, language, identity and health. The teaching unit then reviews your academic record and may hold a remote interview or written test. The university recommends candidates to the China Scholarship Council, whose expert panels make the final decision, and the school then informs you of the result. Unsuccessful scholarship applicants who want a self-funded place get priority for admission.",
+  ],
+  tips: [
+    "Register in both online systems; an application in only one will not be complete.",
+    "Check the programme lists in the annexes to confirm whether your programme is Chinese-taught or English-taught, because the language requirement differs.",
+    "Do not hold another Chinese government or institutional scholarship: concealing funding can bar you for three years.",
+    "Once admitted you cannot change your major, study duration or teaching language, so choose carefully.",
+    "Complete registration on time; late registration means losing the scholarship.",
+  ],
+  selection: [
+    "Eligibility, background, language ability, identity and health (School of International Education)",
+    "Academic review by the teaching unit, possibly with a remote interview or written test",
+    "Final review by China Scholarship Council expert panels",
+  ],
+},
+
+"innoenergy-masters-energy-impact-scholarships-2027-round-2": {
+  eligibility: [
+    "You must apply to a participating InnoEnergy Masters+ programme for the 2027 intake in Round 2",
+    "Three full Energy Impact Scholarships are available per programme: Renewable Energy, Sustainable Energy Systems, Smart Electrical Networks and Systems, and European Master’s in Nuclear Energy",
+    "For Advanced Energy Systems and AI, full waivers are limited to nationals of countries eligible under the Digital Europe agreement",
+    "An offer of admission does not guarantee a scholarship",
+    "Proof of English must be ready by the round deadline",
+  ],
+  documents: [
+    "No separate scholarship documents: you are considered automatically through your Masters+ programme application",
+    "Standard programme application documents, including proof of English by 17 January 2027",
+  ],
+  benefits: [
+    "Full fee waiver for non-EU applicants: €19,000 per year, with no annual participation fee",
+    "Full fee waiver for EU/EEA, UK and Swiss citizens: €9,000 per year",
+    "Partial fee waiver for non-EU applicants: €4,000 per year, so you pay €15,000 instead of €19,000",
+    "Waivers do not cover living costs, accommodation, health insurance or other personal costs",
+  ],
+  howToApply: [
+    "Choose your Masters+ programme and apply online at apply.innoenergy.com in Round 2, which runs from 5 November 2026 to 17 January 2027 (23:59 Amsterdam time).",
+    "Complete the application and upload your documents, including proof of English. Applications for the 2027 intake are free.",
+    "You do not fill in a separate scholarship form; you are assessed for scholarships automatically.",
+    "Wait for results, which are announced on 2 March 2027.",
+    "If you accept an offer, pay the registration fee by 31 March 2027.",
+  ],
+  about: [
+    "The Energy Impact Scholarships are fee waivers from InnoEnergy for its Masters+ programmes in the energy field. They go to the strongest applicants and are awarded across all five application rounds, so Round 2 is one chance among several.",
+    "They suit graduates who want a European master’s in renewable energy, sustainable energy systems, smart electrical networks or nuclear energy. Waivers range from €4,000 to a full €19,000 a year, depending on your nationality and the award.",
+    "Round 2 for the 2027 intake runs from 5 November 2026 to 17 January 2027. Results follow on 2 March 2027.",
+  ],
+  aboutOrg: [
+    "InnoEnergy runs the Masters+ programmes, a set of master’s degrees in sustainable energy delivered with partner universities across Europe.",
+    "Each programme has its own scholarship places, and the scholarships sit alongside other routes such as the Diversity, Entrepreneurship and Digital Champions scholarships.",
+  ],
+  process: [
+    "Round 2 applications open on 5 November 2026 and close on 17 January 2027. Scholarships are assessed automatically with your application, looking at degree relevance, academic performance, university quality, motivation, innovation and entrepreneurship, and professional or extracurricular experience. Results are announced on 2 March 2027 and the final registration fee deadline is 31 March 2027. Decisions are generally final and cannot normally be appealed.",
+  ],
+  tips: [
+    "Get your English proof ready before the deadline; if it is not, you can switch programmes or clone your application into a later round.",
+    "You can apply to up to two Masters+ programmes in Rounds 1 to 4.",
+    "Scholarship places are limited and spread over five rounds, so apply with a strong profile and do not rely on a later round.",
+    "Check the footnote on UK eligibility for fee waivers with InnoEnergy before you apply.",
+  ],
+  selection: [
+    "Relevance and content of your degree",
+    "Academic performance and GPA",
+    "University quality and recognition",
+    "Motivation, innovation and entrepreneurship",
+    "Professional and extracurricular experience",
+  ],
+},
+
+"geneva-academy-llm-and-mas-scholarships-2027-28": {
+  eligibility: [
+    "Scholarships are only for citizens of non-western countries (based on the OECD DAC list)",
+    "You must apply to the LLM or MAS programme for the September 2027 intake",
+    "You must meet the programme’s admission requirements in the application guidelines",
+    "A limited number of full scholarships are available",
+  ],
+  documents: [
+    "Completed scholarship document from the application guidelines",
+    "Two signed recommendation letters",
+    "Career-plan form and awards form",
+    "Application submitted through the admission portal with a SWITCH edu-ID",
+    "CHF 100 admission fee, paid within a week of submitting",
+  ],
+  benefits: [
+    "Tuition fees of CHF 18,000 covered",
+    "Living expenses in Geneva covered for 10 months (no amount stated)",
+  ],
+  howToApply: [
+    "Create or log in to your SWITCH edu-ID.",
+    "Read the application guidelines for your programme and download the scholarship document.",
+    "Apply through the admission portal; applications opened on 17 November 2026 and scholarship applications close on 17 January 2027.",
+    "Complete the scholarship document, the career-plan and awards forms, and arrange two signed recommendation letters.",
+    "Pay the CHF 100 admission fee within a week of submitting.",
+  ],
+  about: [
+    "The Geneva Academy offers a limited number of full scholarships to students on its Master of Laws (LLM) and Master of Advanced Studies (MAS) programmes in international law. They are open only to citizens of non-western countries.",
+    "A scholarship covers CHF 18,000 in tuition and living expenses in Geneva for 10 months. It suits strong candidates from the Global South who want to study international humanitarian law and human rights.",
+    "Scholarship applications close on 17 January 2027, a month before the regular deadline of 17 February 2027, for the September 2027 start.",
+  ],
+  aboutOrg: [
+    "The Geneva Academy of International Humanitarian Law and Human Rights runs the LLM and MAS programmes in Geneva, Switzerland.",
+    "Scholarships are funded by donors, who set the selection criteria.",
+  ],
+  process: [
+    "Applications opened on 17 November 2026. Scholarship applicants must submit by 17 January 2027, while regular applicants have until 17 February 2027. Selection is highly competitive and follows criteria set by scholarship donors. Results dates are not stated on the page.",
+  ],
+  tips: [
+    "Apply by the earlier scholarship deadline of 17 January 2027, not the regular one.",
+    "Download and complete the scholarship document from the application guidelines; it is separate from the main form.",
+    "Ask your referees early because two signed letters are needed.",
+    "Pay the CHF 100 fee within a week or your application may not be processed.",
+  ],
+  selection: [
+    "Academic merit",
+    "Extracurricular achievements",
+    "Country of study and residence",
+    "Financial need",
+  ],
+},
+
+"mitra-erasmus-mundus-joint-master-in-transnational-migrations-2027-29-scholarship": {
+  eligibility: [
+    "You need a bachelor’s degree in the social sciences and/or humanities, such as sociology, psychology, communication, political science, history or law",
+    "Candidates from other fields may be considered with professional experience",
+    "You must be proficient in both French and English, from B2 to C2 in each language",
+    "A bachelor’s taught entirely in French or English can serve as proof for that language",
+    "Erasmus Mundus scholarship eligibility depends on the Erasmus+ eligible-countries guide",
+  ],
+  documents: [
+    "Academic transcripts and bachelor’s degree",
+    "English and French proficiency certificates dated within the last 5 years",
+    "Draft project for MITRA",
+    "Motivation letter",
+    "European-format CV",
+    "Video introducing yourself",
+    "Passport or ID card, and a photo",
+    "Certificate from your workplace, study or training",
+    "Proof of accommodation or residence permit",
+  ],
+  benefits: [
+    "Erasmus Mundus scholarship of €1,400 per month for 24 months",
+    "Intended to cover travel, visa, relocation and living expenses for the two years",
+  ],
+  howToApply: [
+    "Apply online on the MITRA application platform (application.master-mitra.eu) between 16 October 2026 and 17 January 2027, midnight Paris time.",
+    "Fill in the form and upload all required documents, including your project draft, motivation letter and video. Incomplete applications are not considered.",
+    "Apply for the scholarship as part of the same application; there is no separate form.",
+    "If pre-selected, attend an oral interview on Zoom in February 2027.",
+    "Watch for results after the admission jury in March 2027; results are published in April 2027, though one page says end of March.",
+  ],
+  about: [
+    "MITRA is a two-year joint master’s in transnational migrations led by the University of Lille, with partners in Europe, Brazil and Senegal. Graduates receive two or three master’s degrees depending on their major.",
+    "It is for graduates in the social sciences and humanities who speak both French and English. A limited number of Erasmus Mundus scholarships pay €1,400 a month for 24 months.",
+    "The 2027–2029 campaign ends on 17 January 2027, midnight Paris time, and the course starts in September 2027.",
+  ],
+  aboutOrg: [
+    "The University of Lille leads the MITRA consortium. Partners are in Cork, Rio de Janeiro, Brussels, Budapest, Lesbos, Cluj-Napoca, Granada, Istanbul, Wrocław and Dakar.",
+    "The programme lasts 24 months and is co-funded by the European Union.",
+  ],
+  process: [
+    "Applications run from 16 October 2026 to 17 January 2027. In Phase 1 your file is checked and pre-selected. In Phase 2, pre-selected candidates have oral interviews on Zoom in February 2027. The admission jury meets in March 2027 and results are published for selected and non-selected candidates in April 2027. The course starts in September 2027.",
+  ],
+  tips: [
+    "Prepare both French and English certificates early; they must be under 5 years old.",
+    "Do not leave the video and the project draft to the last day.",
+    "Make sure every document is uploaded, because incomplete files are not considered.",
+    "Check the Erasmus+ eligible-countries guide to confirm you are eligible for the scholarship.",
+    "Book a quiet slot in February 2027 for the Zoom interview.",
+  ],
+  selection: [
+    "Coherence and quality of your academic background",
+    "Overall motivation for the MITRA programme",
+    "Relevance and rigour of your research project or professional internship",
+    "Proficiency in French and English (B2 to C2)",
+  ],
+},
+
+"ughe-mbbs-mghd-scholarship-2027-fully-funded-medicine-degree-in-rwanda": {
+  eligibility: [
+    "You must be from Burundi, DRC, Rwanda, Tanzania, Sierra Leone, Liberia, Malawi, Lesotho, Eritrea, South Sudan or Sudan; non-Rwandan refugees in Rwanda or any African country are also considered",
+    "Rwandan and international candidates must finish A-Level or Senior 6 in 2026; refugee candidates in 2025 or 2026",
+    "You need an aggregate score of at least 50, with Biology and Chemistry as core subjects (PCB or MCB combinations)",
+    "Standard applicants need A or B in Biology, Chemistry and a third subject (Mathematics or Physics); refugee applicants may have A, B or C",
+    "You need strong written and spoken English",
+    "Foreign qualifications need a NESA equivalency certificate",
+    "Current medical students at other universities are not eligible, as UGHE does not accept transfers",
+  ],
+  documents: [
+    "Notarised A-Level or high school leaving certificate (a results slip is not accepted)",
+    "National ID, passport or refugee ID (plus a sworn affidavit if your name has changed)",
+    "Personal statement",
+    "Demographic, educational and contact information in the online application",
+    "Visa, Mastercard or MTN MoMo to pay the application fee",
+  ],
+  benefits: [
+    "Tuition covered by UGHE",
+    "Dormitory housing and meals",
+    "Local health insurance",
+    "Academic costs, including projects and field trips, and a laptop for the programme",
+  ],
+  howToApply: [
+    "Open the online application on the UGHE admission page (applications opened on 28 October 2026).",
+    "Enter your demographic, educational and contact details and write your personal statement.",
+    "Upload your notarised certificate and ID, and pay the application fee by card or MTN MoMo.",
+    "Submit by 11:59 PM CAT on 17 January 2027.",
+    "If shortlisted, sit the UGHE entrance exam in February 2027 and attend an interview in March 2027.",
+    "Wait for the final decision in April 2027.",
+  ],
+  about: [
+    "The University of Global Health Equity (UGHE) in Rwanda offers a fully funded MBBS-MGHD, a medicine degree combined with a master’s in global health delivery. It is aimed at strong science students from Rwanda and ten other African countries, and at refugees across Africa.",
+    "UGHE covers tuition, housing, meals, health insurance and a laptop. In return, students sign a Public Service Agreement and serve a set number of years with the Ministry of Health, which pays a full salary during that service.",
+    "Applications close on 17 January 2027 at 11:59 PM CAT. Female applicants are prioritised.",
+  ],
+  aboutOrg: [
+    "The University of Global Health Equity is a health sciences university in Rwanda that trains doctors and global health leaders.",
+    "Questions can go to admissions@ughe.org or +250 795 580 390.",
+  ],
+  process: [
+    "Applications opened on 28 October 2026 and close on 17 January 2027 at 11:59 PM CAT. Shortlisted candidates sit the UGHE entrance exam in February 2027 and are interviewed in March 2027. Final decisions are announced in April 2027.",
+  ],
+  tips: [
+    "Get your certificate notarised early; a results slip will not be accepted.",
+    "Foreign qualifications need a NESA equivalency certificate, which can take time.",
+    "Read the service obligation carefully: leaving without completing it means repaying tuition and boarding.",
+    "Budget for what is not covered: travel to Rwanda, visa fees (the student permit costs 20,000 RWF) and personal items; there is no living stipend.",
+    "Unpaid, part-time work-study is required.",
+  ],
+  selection: [
+    "Academic results and subject grades",
+    "Personal statement",
+    "UGHE entrance exam and interview",
+    "Priority for female applicants, within Rwandan law",
+  ],
+},
+
+"emildai-erasmus-mundus-joint-master-in-law-data-and-artificial-intelligence-2027-29": {
+  eligibility: [
+    "Computing stream: a 2.2 Honours degree or equivalent in computing or a related field, with at least three computing modules (relevant work experience may be considered)",
+    "Law stream: normally a 2.1 Honours degree in law or a degree with significant law content; without a law degree you need at least 30 ECTS of law and 9 ECTS of economics",
+    "Non-native English speakers need at least C1 CEFR (IELTS 6.5 or equivalent)",
+    "Track A (Data Governance) needs C1 French; Track B (Cybersecurity) needs an appropriate level of Spanish",
+    "Tracks C and D need English only, but you must upload a statement that you wish to be considered for an English-speaking track",
+  ],
+  documents: [
+    "Personal details, including nationality, residence and any support needs",
+    "Diplomas and transcripts, with certified English translations if not in English",
+    "Evidence of language competence",
+    "Stream and track preference",
+    "Personal statement of 500 to 750 words",
+    "CV and relevant experience",
+    "Email addresses of two referees, who will be asked for reference letters",
+  ],
+  benefits: [
+    "Full and partial scholarships are offered (amounts are given on the programme’s scholarships page)",
+    "No application fee",
+  ],
+  howToApply: [
+    "Choose your stream (computing or law) and your track.",
+    "Apply through DCU’s online Student Application Portal in Round 1, which runs from 16 November 2026 to 17 January 2027.",
+    "Upload your diplomas, transcripts, language evidence, CV and 500 to 750 word personal statement, and enter your two referees’ emails.",
+    "Applying in Round 1 means you are considered for all scholarships.",
+    "Academic review is in February 2027 and results are communicated from March 2027; remote interviews may be arranged.",
+    "If you get a place without a scholarship, pay a €500 deposit to secure it.",
+  ],
+  about: [
+    "EMILDAI is an Erasmus Mundus joint master’s in law, data and artificial intelligence. Dublin City University coordinates it, and the programme starts there on 1 September 2027. It takes the best 25 students this year.",
+    "It suits graduates in computing or law who want to work at the point where AI, data and legal rules meet. Full and partial scholarships are offered, and the application itself is free.",
+    "Round 1, which is the only round considered for scholarships, runs from 16 November 2026 to 17 January 2027.",
+  ],
+  aboutOrg: [
+    "Dublin City University (DCU) coordinates EMILDAI, with the University of Pisa among the partners.",
+    "The partners aim for at least 40% representation of the minority gender, and no more than 10% of selected students may share the same nationality.",
+  ],
+  process: [
+    "Round 1 closes on 17 January 2027. DCU checks entry requirements and documents, then a committee ranks applicants: academic merit counts for 70%, professional experience 20% and the personal statement 10%. Scholarships are allocated by stream and track, then scholarship offers go out before non-scholarship offers. Round 2, for self-funded places only, runs from 21 March to 28 May 2027. Confirm exact results timing with the programme team.",
+  ],
+  tips: [
+    "Apply in Round 1; only Round 1 applicants are considered for scholarships.",
+    "If you apply for an English-only track, upload the document saying so, or your application is marked incomplete.",
+    "Keep your personal statement within 500 to 750 words.",
+    "Brief your two referees early, since they receive an email request.",
+    "Send queries to info-emildai@dcu.ie.",
+  ],
+  selection: [
+    "Academic merit (70%)",
+    "Professional experience (20%)",
+    "Personal statement (10%)",
+    "Diversity checks on nationality and gender at the end",
+  ],
+},
+
+"cega-fellowship-program-2027-2028-african-researchers-impact-evaluation": {
+  eligibility: [
+    "You must be a citizen of an East or West African country with at least secondary education from an African institution",
+    "You need at least a master’s degree, current PhD enrolment, or a PhD completed in the last 8 years, in economics, political science, statistics, epidemiology/public health or another social science",
+    "Practitioner Track: full-time staff at an NGO, think tank or government ministry in East or West Africa",
+    "Academic Track: doctoral students or staff at a university or research institution",
+    "You must be fluent in written and spoken English and plan to return to an East or West African institution",
+    "Resident fellows must be from a J-1 visa-eligible country (for example Ethiopia, Ghana, Kenya, Rwanda or Uganda)",
+    "Women are strongly encouraged to apply",
+  ],
+  documents: [
+    "Personal statement (maximum 1 page)",
+    "CV (maximum 2 pages), including relevant quantitative coursework",
+    "Policy statement (maximum 2 pages), Practitioner Track only",
+    "Research proposal (maximum 2 pages), Academic Track only",
+    "Contact details for two references",
+    "Leave approval or a letter of support from your supervisor or department chair",
+    "Optional: one working paper or publication",
+  ],
+  benefits: [
+    "Monetary stipend for miscellaneous expenses (amounts are shared only with selected fellows)",
+    "Mentorship from a faculty mentor and a PhD peer partner",
+    "Resident fellows: roundtrip flights, accommodation at International House at UC Berkeley, meals, J-1 visa fees and health insurance",
+    "16-week fellowship, in residence at UC Berkeley or virtual",
+  ],
+  howToApply: [
+    "Choose one track: Practitioner (7 fellows) or Academic (4 fellows).",
+    "Download the CEGA templates and examples for the policy statement or research proposal.",
+    "Prepare your documents as PDF, DOC or DOCX, and get a leave approval or support letter from your employer or department.",
+    "Disclose any AI use in your application and name the model.",
+    "Submit through the Submittable portal linked on the call page by 5 PM GMT on 17 January 2027.",
+    "Choose Fall 2027 (August to December) or Spring 2028 (January to May) for your fellowship.",
+  ],
+  about: [
+    "The CEGA Fellowship is a 16-week programme for African researchers and practitioners to build skills in impact evaluation. Fellows audit tailored coursework, get mentoring from a faculty mentor and a PhD peer, and join a research network.",
+    "It is for people based in East or West Africa, with 7 places for practitioners and 4 for academics. You can take part in residence at UC Berkeley or virtually.",
+    "The deadline is 5 PM GMT on 17 January 2027. The fellowship runs in Fall 2027 or Spring 2028.",
+  ],
+  aboutOrg: [
+    "CEGA, the Center for Effective Global Action at UC Berkeley, supports research on development in low- and middle-income countries.",
+    "Fellows join the Network of Impact Evaluation Researchers in Africa (NIERA) and may collaborate on CEGA projects.",
+  ],
+  process: [
+    "Applications close at 5 PM GMT on 17 January 2027. Reviewers look at how the fellowship would help your career, and check that your proposal follows the CEGA templates and was not written entirely by AI. The call page does not give result dates and warns of possible delays. Fellows attend either Fall 2027 or Spring 2028.",
+  ],
+  tips: [
+    "Do not use generative AI to write your personal statement or proposal; such drafts are not reviewed.",
+    "Follow the CEGA templates and page limits closely.",
+    "Get your leave approval early: 40 hours a week for resident fellows, 15 to 20 hours for non-resident fellows, for four months.",
+    "Use rigorous quantitative methods; causal designs such as RCTs, difference-in-differences and regression discontinuity are preferred.",
+  ],
+  selection: [
+    "Benefit of the fellowship to your career at this stage",
+    "Academic Track: structured thinking and a clear, relevant research question with suitable methods",
+    "Practitioner Track: policy insight and a link to a real policy or programme decision",
+    "Emphasis on rigorous quantitative methods",
+  ],
+},
+
+"library-company-of-philadelphia-fellowships-2027-28": {
+  eligibility: [
+    "Postdoctoral fellowships: you must hold a PhD by 1 September of the residency year",
+    "Dissertation fellowships: open to PhD students and candidates who are not in the final stages of writing",
+    "Short-term fellowships support dissertation, postdoctoral and independent research; the Barra Foundation fellowship is for citizens of other countries living outside the U.S.",
+    "Citizens of any country may apply, but the Library Company cannot sponsor visas",
+    "Fellows must live in the Philadelphia area for the full fellowship",
+  ],
+  documents: [
+    "One application is considered for every fellowship your project is eligible for",
+    "Application materials listed on the fellowship’s application page (postdoctoral, dissertation or short-term)",
+    "Letters of recommendation, submitted through the Library Company’s letters page",
+  ],
+  benefits: [
+    "Postdoctoral: $55,000 for the academic year (1 September to 31 May) or $27,500 for one semester",
+    "Dissertation: $32,000 for the academic year or $16,000 for one semester, depending on the fellowship; some are one semester only",
+    "Short-term: $3,000 for four weeks",
+    "The Cathy Matson Book Workshop Prize supports revising a dissertation into a book manuscript",
+  ],
+  howToApply: [
+    "Choose the category that fits you: long-term postdoctoral, long-term dissertation or short-term.",
+    "Open the matching application page on the Library Company website and read its instructions.",
+    "Prepare your materials and ask your referees to send letters of recommendation.",
+    "Apply between 1 September 2026 and 17 January 2027; one application covers all fellowships your project is eligible for.",
+    "Wait for decisions, which are announced no later than 2 April 2027.",
+  ],
+  about: [
+    "The Library Company of Philadelphia offers research fellowships for 2027–28 in long-term postdoctoral, long-term dissertation and short-term categories. Topics include African American history, early American economy and society, women’s history, medical history, visual culture, and book history.",
+    "They suit scholars at any career stage who want to use the library’s collections in Philadelphia. Stipends range from $3,000 for a short-term award to $55,000 for a postdoctoral year.",
+    "Applications opened on 1 September 2026 and close on 17 January 2027. Decisions come by 2 April 2027.",
+  ],
+  aboutOrg: [
+    "The Library Company of Philadelphia is a research library whose academic programmes include the Program in African American History (PAAH), the Program in Early American Economy and Society (PEAES) and the Visual Culture Program.",
+    "Questions go to the Fellowships Manager, and the Fellowships FAQ on the website covers common questions.",
+  ],
+  process: [
+    "Applications open on 1 September 2026 and close on 17 January 2027. A single application is considered for every long-term fellowship your project is eligible for. Dissertation applicants who are not selected can be considered for a one-month short-term award without a separate application. Decisions are announced no later than 2 April 2027.",
+  ],
+  tips: [
+    "Apply once; one application is considered for all fellowships you qualify for.",
+    "Read the page for your category carefully, as the requirements and stipends differ.",
+    "Short-term applications may mention the date 17 January 2026 on one page; the correct deadline is 17 January 2027.",
+    "Plan to live in the Philadelphia area for the whole fellowship.",
+  ],
+},
+
+"new-europe-college-fellowships-2027-2028": {
+  eligibility: [
+    "You must be a postdoctoral scholar, Romanian or international",
+    "Your field must be the humanities or social sciences, including law and economics",
+    "About 25 fellowships are available across eight programmes",
+    "Romanian citizens in the “Ștefan Odobleja” programme take a full 10-month year; foreign citizens and Romanians in other programmes can take a full year or one term of 5 months",
+  ],
+  documents: [
+    "Online application at applications.nec.ro, in English (preferred), French or German",
+    "A recent photo",
+    "A scan of your PhD diploma",
+    "Project description of up to 12,000 characters with spaces, including references",
+    "Optional: CV and one or two reference letters written for this application",
+  ],
+  benefits: [
+    "Monthly tax-free allowance of €1,000",
+    "Accommodation in Bucharest, with living quarters and working space",
+    "Reimbursement of travel between your home country and Bucharest",
+    "Free access to NEC’s library and electronic resources",
+    "Lump sum for a research trip or conference attendance",
+  ],
+  howToApply: [
+    "Register on the online application system at applications.nec.ro.",
+    "Write your project description (up to 12,000 characters) covering its status, objectives and why you chose NEC.",
+    "Upload your photo and PhD diploma scan, and optionally your CV and reference letters.",
+    "Submit by 17 January 2027. Referee letters are recommended by 24 January 2027.",
+    "Check your email in March 2027 for the preselection result.",
+    "If shortlisted, attend a Zoom interview with NEC’s Academic Board on 14 or 15 April 2027.",
+  ],
+  about: [
+    "The New Europe College (NEC) in Bucharest awards about 25 postdoctoral fellowships for 2027–2028 across eight programmes. They cover the humanities and social sciences, including law and economics.",
+    "The fellowships are open to Romanian and international scholars. Fellows get a €1,000 monthly allowance, housing in Bucharest and travel reimbursement, and take part in weekly seminars.",
+    "Applications close on 17 January 2027. Fellowships run from October 2027 to July 2028, as a full year or one term.",
+  ],
+  aboutOrg: [
+    "New Europe College is an institute for advanced study in Bucharest, Romania. It hosts scholars in the humanities and social sciences and runs weekly seminars and scholarly events.",
+    "Questions can be sent to applications@nec.ro.",
+  ],
+  process: [
+    "Applications close on 17 January 2027; incomplete or late ones are not considered. A panel of NEC staff and external experts preselects candidates and results are emailed in March 2027. Shortlisted candidates have Zoom interviews with NEC’s Academic Board on 14 and 15 April 2027, and the Academic Advisory Board makes the final selection. Assessment reports are not shared with candidates, and the final decision date is not stated.",
+  ],
+  tips: [
+    "Apply online only; paper or emailed applications are not accepted.",
+    "Keep your project description within 12,000 characters, spaces and references included.",
+    "Ask referees to write letters specifically for this application, by 24 January 2027.",
+    "Plan to be in Bucharest for the weekly seminars, which are compulsory.",
+    "Show how your work is innovative; interdisciplinary or comparative approaches are an advantage.",
+  ],
+  selection: [
+    "Quality of your academic record, publications and international research",
+    "An innovative proposal with significant scholarly contribution",
+    "Interdisciplinary or comparative approaches (an advantage)",
+  ],
+},
+
+"horizon-academic-essay-prize-2027-back-to-the-future-high-school-students": {
+  eligibility: [
+    "You must be enrolled in high school as of 1 February 2027, in any country",
+    "Current Horizon scholars and alumni may apply but cannot use their Horizon thesis work",
+    "One essay per participant; joint submissions are not allowed",
+    "Essays must be in English",
+    "You must name an academic referee: a non-related adult, such as a teacher, who knows your written work",
+  ],
+  documents: [
+    "One essay of up to 1,000 words (excluding footnotes and bibliography), answering one of five questions on AI, robotics, climate, health or geopolitics",
+    "MLA 8th edition citations",
+    "Email address of your academic referee, who will be contacted to verify authorship",
+    "A declaration of any AI use, stating its extent and purpose",
+    "Personal details submitted separately; no identifying details in the essay",
+  ],
+  benefits: [
+    "Grand Visionary Prize: $1,000 cash and a $6,950 scholarship",
+    "Grand Innovator Prize: $500 cash and a $4,000 scholarship",
+    "Grand Excellence Prize: $250 cash and a $3,000 scholarship",
+    "Gold (top 1% per prompt): $3,225 scholarship; Silver (top 2%): $2,580; Bronze (top 3.5%): $1,935; Honorable Mention (top 10%): $1,290",
+    "Scholarships are tuition reductions, valid until 11 April 2027, and do not guarantee admission",
+  ],
+  howToApply: [
+    "Pick one of the five “Back to the Future” questions on AI, robotics, climate, health or geopolitics.",
+    "Write your essay yourself in English, up to 1,000 words, with MLA 8th edition citations and no name or school in the text.",
+    "Register for free by 23:59 Eastern Time on 17 January 2027. Late registration and submission close 24 January 2027 and cost $5.",
+    "Enter your details and your academic referee’s email, and declare any AI use.",
+    "Submit your essay; the shortlist is notified on 8 February 2027.",
+    "Winners are notified by email on 14 February 2027 at a virtual award ceremony.",
+  ],
+  about: [
+    "The Horizon Academic Essay Prize invites high school students worldwide to write a 1,000-word essay on the theme “Back to the Future”. You choose one of five questions on AI, robotics, climate, health or geopolitics.",
+    "Entry is free until 17 January 2027 (23:59 Eastern Time). Prizes include cash awards of up to $1,000 and scholarship credit of up to $6,950 towards Horizon programmes.",
+    "A double-blind panel of professors and scholars judges the essays. Winners are announced on 14 February 2027.",
+  ],
+  aboutOrg: [
+    "Horizon Academic runs academic programmes for high school students, and the essay prize is judged by its Academic Advisory Board of professors and scholars.",
+    "Questions can be sent to essayprize@horizoninspires.com.",
+  ],
+  process: [
+    "Free registration closes at 23:59 Eastern Time on 17 January 2027, with late registration and submission possible until 24 January 2027 for $5. Essays are reviewed double-blind by the Academic Advisory Board. The shortlist is notified on 8 February 2027 and winners on 14 February 2027. Decisions are final and individual feedback is not given.",
+  ],
+  tips: [
+    "Register by 17 January 2027 to avoid the $5 late fee.",
+    "Leave your name and school out of the essay; judging is blind.",
+    "Write the essay yourself; AI use lowers your evaluation and heavy reliance can lead to disqualification.",
+    "Choose a referee who knows your writing, as they will be emailed to verify authorship.",
+    "Stay inside 1,000 words and use MLA 8th edition citations.",
+  ],
+  selection: [
+    "Originality",
+    "Analysis and critical thinking",
+    "Use of evidence and research",
+    "Clarity and structure",
+    "Presentation and language",
+  ],
+},
+
+"eesic-erasmus-mundus-joint-master-2027-29-engineering-for-environmental-sustainability-and-international-cooperation": {
+  eligibility: [
+    "You need a first-cycle degree (at least 180 ECTS or equivalent) in Civil and/or Environmental Engineering or a closely related field",
+    "A bachelor’s degree in another field can also qualify if you have enough credits in maths, physics and chemistry, civil-environmental engineering and structural engineering",
+    "You can apply before graduating if you will hold the bachelor’s degree by 30 June 2027 (non-EU) or 31 July 2027 (EU)",
+    "You need English at B2 level or higher, proved by an international certificate or a university declaration that English was the language of instruction",
+    "Students who already received an Erasmus Mundus Joint Master scholarship cannot apply for a scholarship",
+    "The Joint Selection Committee decides on degree eligibility and credit recognition",
+  ],
+  documents: [
+    "Valid passport or ID card (personal information pages only, if the form asks)",
+    "Detailed CV in English, preferably in Europass format",
+    "Copy of your bachelor’s degree, if already awarded (official translation if not in English)",
+    "Transcript of records showing courses, credits, grades, GPA and the minimum and maximum grade (official translation if not in English)",
+    "English language certificate, or a university declaration of English-medium instruction",
+    "Motivation statement, answered through the fixed questions in the online form",
+    "Optional: up to three referees, who are contacted automatically through the form (do not send letters yourself)",
+    "Optional: certificates of extra studies, work experience or other merit",
+    "Optional: a personal video of up to 2 minutes in English, shared as an open Google Drive link",
+  ],
+  benefits: [
+    "Scholarship of €1,400 a month for up to 24 months, paid in full to full-time students",
+    "The scholarship covers tuition and other mandatory costs, including study, research, annual meetings, placements, project work and thesis costs",
+    "Best-ranked candidates without a scholarship can get a 75% fee reduction, so €2,000 a year instead of €8,000",
+  ],
+  howToApply: [
+    "Open the online application form on eesic.eu/admission, which is run through the University of Trento.",
+    "Answer the motivation questions in the form and upload your passport or ID, CV, degree copy, transcript and English proof.",
+    "Add the optional items: up to three referees, extra certificates and the personal video link.",
+    "Submit before 18 January 2027, 23:59 Italian time.",
+    "Referees receive an automatic request from the form. Remind them to reply, but do not send letters yourself.",
+    "For questions, write to eesic@unitn.it.",
+  ],
+  about: [
+    "The EESIC Erasmus Mundus Joint Master is a two-year programme in Engineering for Environmental Sustainability and International Cooperation. It is run by a consortium led by the Università di Trento, with Instituto Superior Técnico in Lisbon and the Universitat Politècnica de València as partners.",
+    "It is for civil and environmental engineers, and for graduates of other fields with enough maths, physics, chemistry and engineering credits. Top-ranked candidates receive a scholarship of €1,400 a month for up to 24 months.",
+    "Applications for the 2027–29 cohort close on 18 January 2027 at 23:59 Italian time. You can apply before you finish your bachelor’s degree, as long as you will hold it by 30 June 2027 (non-EU) or 31 July 2027 (EU).",
+  ],
+  aboutOrg: [
+    "EESIC is an Erasmus Mundus Joint Master (EMJM) coordinated by the Università di Trento in Italy. Its consortium partners are Instituto Superior Técnico (Lisbon) and the Universitat Politècnica de València, with associated partners listed on the programme website.",
+  ],
+  process: [
+    "Applications for the 2027–29 cohort close on 18 January 2027 at 23:59 Italian time. Candidates are scored on academic merit, motivation, recommendation letters and previous experience and skills, and an interview is part of the process. Top-ranked candidates receive scholarships, and other eligible candidates above a minimum threshold may be offered a place, with partial fee waivers for the best-ranked of them. Interview and results dates are not stated on the call page.",
+  ],
+  tips: [
+    "Record the optional video: it is the only place to show your personality, and it must be under 2 minutes. Aim for 1 minute 45 seconds.",
+    "Set the Google Drive link so anyone with the link can view it, or reviewers cannot open it.",
+    "Choose referees early. The form contacts them automatically, so give them a heads-up.",
+    "If your degree is not in civil or environmental engineering, check your credits in maths, physics, chemistry and structural engineering before you apply.",
+  ],
+  selection: [
+    "Academic merit: grades or GPA, class ranking if available, and quality and ranking of your home university",
+    "Motivation: fit with the programme goals, future plans and career objectives",
+    "Recommendation letters: the referee’s evaluation and the referee’s standing",
+    "Previous experience and skills: work or research experience, publications or patents, international mobility, languages, technical and soft skills",
+    "Interview",
+  ],
+},
+
+"bocconi-university-phd-fellowships-2027-28-27-000-a-year-tuition-exempt": {
+  eligibility: [
+    "You can be of any citizenship",
+    "You must have completed, or be completing, a graduate degree (Italian second-level degree or a non-Italian equivalent, such as EQF level 7)",
+    "You need proven English at CEFR B2 or higher, shown by an international certificate or a valid self-declaration (for example, an English-taught degree)",
+    "If you have not yet graduated you can apply conditionally, but you must earn the degree by 31 October 2027 and submit certificates by 10 December 2027",
+  ],
+  documents: [
+    "CV",
+    "Evidence of English proficiency (not needed for native speakers)",
+    "Academic records (Italian transcripts are accepted)",
+    "Statement of purpose, maximum 1,200 words",
+    "Copy of your passport and a passport-format photo",
+    "Research proposal (Legal Studies only)",
+    "Optional but helpful for ranking: GMAT or GRE scores taken on or after 3 November 2021, and up to three reference letters",
+    "Legal Studies also accepts up to five other documents, such as a thesis abstract or publications",
+  ],
+  benefits: [
+    "Fellowship of €27,000 gross a year for the official length of the programme (4 years, or 3 years for Legal Studies)",
+    "Full exemption from tuition fees for fellowship holders",
+    "International mobility allowance of 50% of the ministerial fellowship amount (€16,243), prorated for stays abroad of at least one full month",
+    "Annual research budget of €1,650",
+    "Placement support for travel to events, plus health insurance",
+  ],
+  howToApply: [
+    "Choose your PhD programme and check its documents list in Annex 1 of the full call for applications.",
+    "Apply online at apply.unibocconi.it from 3 November 2026. The application is free.",
+    "Upload your CV, transcripts, English proof, statement of purpose, passport copy and photo. Add GMAT or GRE scores and reference letters if you have them.",
+    "Submit by 18 January 2027, 11:59 p.m. CET. Statistics and Machine Learning and Computing Sciences and AI close on 8 February 2027.",
+    "Late documents are not accepted. For portal problems, email phdadmission@unibocconi.it.",
+    "Social and Political Science and Legal Studies candidates may be invited to an online interview by 19 February 2027. Final results arrive by email by 15 March 2027.",
+  ],
+  about: [
+    "Bocconi University in Milan offers fully funded PhD fellowships across seven programmes: Business Administration and Management, Economics and Finance, Legal Studies, Social and Political Science, Computing Sciences and AI, Mathematics and Applications, and Statistics and Machine Learning.",
+    "The fellowship pays €27,000 gross a year for the full length of the programme and exempts you from tuition. It is open to graduates of any citizenship who have, or will have by 31 October 2027, a graduate degree.",
+    "Applications opened on 3 November 2026 and close on 18 January 2027 at 11:59 p.m. CET for most programmes. Two programmes, Statistics and Machine Learning and Computing Sciences and AI, close on 8 February 2027.",
+  ],
+  aboutOrg: [
+    "Bocconi University is a private university in Milan, Italy. Its PhD programmes cover business, economics, law, social and political science, computing, mathematics and statistics.",
+    "All PhD students, with or without a fellowship, receive a mobility allowance, a research budget, placement support and health insurance. Students without a fellowship pay tuition of €15,000 a year in years 1–2 and €5,000 a year after that.",
+  ],
+  process: [
+    "The call opens on 3 November 2026 and closes on 18 January 2027 (8 February 2027 for Statistics and Machine Learning and Computing Sciences and AI). Files are scored on CV and records, statement and letters, and, in some programmes, GMAT or GRE. Social and Political Science and Legal Studies add an online interview, with invitations by 19 February 2027. Results are emailed by 15 March 2027.",
+  ],
+  tips: [
+    "Apply early. Bocconi encourages early applications and does not accept late documents.",
+    "GMAT, GRE and reference letters are optional but count towards your ranking in most programmes, so send them if you can.",
+    "Each programme has its own documents list in Annex 1 of the call, so check yours before uploading.",
+    "Fellowship places differ by programme, so read the numbers for your programme in the call.",
+  ],
+  selection: [
+    "Business Administration and Management: CV and records up to 50 points, GMAT or GRE up to 15, statement and letters up to 35",
+    "Economics and Finance, and Statistics and Machine Learning: CV and records up to 50, GMAT or GRE up to 10, statement and letters up to 40",
+    "Mathematics and Applications, and Computing Sciences and AI: CV and records up to 60, statement and letters up to 40; a short interview may be requested but adds no points",
+    "Social and Political Science: three-part file score, then an online interview worth up to 50 points",
+    "Legal Studies: file score, then an online interview worth up to 30 points",
+  ],
+},
+
+"unu-ias-msc-in-sustainability-scholarships-2027-29-jfunu-unu-rector-s-mext-unu-ias-adb-jsp-and-more": {
+  eligibility: [
+    "You need a completed bachelor’s degree in a field related to UNU-IAS sustainability themes",
+    "You need a GPA of at least 2.8 on a 4.0 scale (about 70%)",
+    "English proof: TOEFL iBT 100, IELTS Academic 7.0, or two consecutive years in a degree taught fully in English with a university certificate",
+    "Most scholarships require citizenship of an OECD DAC ODA-recipient country and demonstrated financial need",
+    "Applicants must not live in Japan on a working visa, hold another postgraduate enrolment or master’s degree, or hold another scholarship at the same time (for jfUNU, MEXT/UNU-IAS, Rector’s and Resona)",
+    "MEXT/UNU-IAS awards are for citizens of an African country on the OECD DAC ODA list",
+    "ADB–JSP applicants must be nationals of an ADB borrowing member, have two years of full-time work after graduation, and be generally no older than 35",
+  ],
+  documents: [
+    "Online MSc in Sustainability application with the scholarship information included",
+    "Valid English test score, or a university certificate of English-medium instruction",
+    "ADB–JSP applicants: ADB-JSP Information Sheet, annual income certificate, family income certificate and an employment certificate showing two years of full-time work",
+    "ADB–JSP income certificates must show annual income in local currency and USD, be in English, carry a signature or stamp, and come from public agencies",
+    "Mizuho International Foundation: application form; UNU-IAS prepares the recommendation letter",
+    "Other scholarship documents are requested by the Admissions Office when needed",
+  ],
+  benefits: [
+    "jfUNU: JPY 120,000 a month for up to 24 months, and tuition may be waived",
+    "UNU Rector’s Scholarship: full tuition, JPY 130,000 a month for up to 24 months, travel up to USD 2,500 and a research allowance",
+    "MEXT/UNU-IAS: full tuition, JPY 130,000 a month for up to 24 months, and travel up to JPY 130,000 one way",
+    "Resona Bank: full tuition, JPY 130,000 a month for up to 24 months, and travel up to JPY 260,000",
+    "Mizuho International Foundation: JPY 200,000 a month for up to 23 months, and tuition may be waived",
+    "ADB–JSP: full tuition, living and housing allowance (JPY 147,000 a month in 2025–26), thesis research allowance, insurance, book allowance and economy airfare to Tokyo",
+  ],
+  howToApply: [
+    "Apply to the MSc in Sustainability through the UNU-IAS online application. There is no separate scholarship form and no application fee.",
+    "Include your scholarship information and documents with the main application, as the form instructs.",
+    "Submit by 18 January 2027, 10:00 JST.",
+    "Shortlisted applicants are invited to interview from late February to early March 2027. Interviews run from early March to early April 2027.",
+    "Successful applicants hear results from late March to early April 2027.",
+    "If you apply for ADB–JSP, you must first be accepted onto the programme, then provide the income and employment certificates.",
+  ],
+  about: [
+    "UNU-IAS, the Institute for the Advanced Study of Sustainability at United Nations University in Tokyo, offers several scholarships to students on its two-year MSc in Sustainability. You apply once, through the main admission form, and the scholarship information goes in the same application.",
+    "The awards come from different donors, including the Japan Foundation for UNU, the UNU Rector, MEXT, Resona Bank, the Mizuho International Foundation and the ADB–Japan Scholarship Program. Most are for citizens of developing countries with financial need.",
+    "The deadline is 18 January 2027 at 10:00 JST for a programme that starts on 1 September 2027. Tuition is USD 12,000 a year, so a scholarship matters. Confirm 2027 amounts in the application guidelines.",
+  ],
+  aboutOrg: [
+    "UNU-IAS is part of United Nations University and is based in Tokyo, Japan. Its MSc in Sustainability is a two-year, full-time, on-site programme taught in English. It requires 30 credits plus a master’s thesis, and students can also take courses at partner universities in Japan.",
+  ],
+  process: [
+    "Applications close on 18 January 2027 at 10:00 JST. Shortlisted applicants are invited to interview from late February to early March 2027, with interviews from early March to early April 2027. Results for successful applicants follow from late March to early April 2027. Scholarship consideration is part of the admission decision, and the programme starts on 1 September 2027. Dates are subject to change.",
+  ],
+  tips: [
+    "You do not need a separate scholarship form, but the scholarship documents must go in with your main application.",
+    "Ask for income certificates early if you apply for ADB–JSP, since they must come from public agencies and show amounts in local currency and USD.",
+    "Scholarship amounts shown are those on the scholarships page, and the ADB–JSP figure is for 2025–26, so confirm 2027 values.",
+    "Tuition is USD 12,000 a year and at least USD 6,000 is due and non-refundable once you accept, so plan your funding early.",
+  ],
+},
+
+"bayer-foundation-scientific-fellowships-2027-international-research-stays": {
+  eligibility: [
+    "You must be enrolled in an MSc, PhD or medical degree programme (or equivalent) during your fellowship",
+    "Bachelor students, postdoctoral researchers and anyone who already holds a PhD or MD cannot apply",
+    "If you are enrolled outside Germany, your placement must be in Germany; if you study at a German university, it must be abroad",
+    "Placements cannot be at commercial organisations such as industry",
+    "Your project must start on or after 1 August 2027 and end by 31 December 2028",
+    "Eligible fields depend on the specific fellowship, such as drug discovery, agricultural sciences, medical sciences, and climate and health",
+  ],
+  documents: [
+    "Official support letter from your self-chosen host institute",
+    "Two letters of recommendation",
+    "Short CV",
+    "Your most recent degree certificate, if applicable",
+    "Official transcript of your current programme (not required for PhD students)",
+    "Proof of enrolment",
+    "One-minute motivation video",
+    "Acceptance letter for a future study programme, if relevant",
+  ],
+  benefits: [
+    "Funding of up to €10,000 for a research stay of up to six months",
+    "Funds may cover items such as flights and visas, but not general living costs if you are already paid for the placement",
+  ],
+  howToApply: [
+    "Find a host institute and agree your placement dates. The project must start on or after 1 August 2027 and finish by 31 December 2028.",
+    "Collect your documents: host support letter, two recommendation letters, CV, certificates, transcript, proof of enrolment and a one-minute video.",
+    "Apply in English through the Bayer Foundation online portal. Email or letter applications are not accepted.",
+    "Submit between 10 November 2026 and 18 January 2027, 23:59 CET.",
+    "Expect a decision by 1 April 2027. Arrange visas, housing and travel with your host yourself, as Bayer gives no administrative support.",
+  ],
+  about: [
+    "The Bayer Foundation Scientific Fellowships fund early-career scientists to spend a research stay at another institution. The foundation supports MSc, PhD and medical students who go abroad from Germany, or come to Germany from abroad, for a placement of up to six months.",
+    "Funding is up to €10,000 per fellowship. Placements must be at academic or research institutions, not in industry, and must run between 1 August 2027 and 31 December 2028.",
+    "The 2027 round opened on 10 November 2026 and closes on 18 January 2027 at 23:59 CET. Applicants should hear back by 1 April 2027. Confirm your fellowship field and the final criteria in the 2027 guidelines.",
+  ],
+  aboutOrg: [
+    "The Bayer Foundation supports science, and its Scientific Fellowships programme funds early-career researchers. The foundation does not arrange visas, housing or travel, so applicants and hosts handle these.",
+  ],
+  process: [
+    "The 2027 application window runs from 10 November 2026 to 18 January 2027 at 23:59 CET, through the online portal and in English only. Applicants should hear back by 1 April 2027. Fellowships must start on or after 1 August 2027 and end by 31 December 2028.",
+  ],
+  tips: [
+    "Secure your host’s support letter early. It is the document that takes longest to get.",
+    "Check the rule on placement location: it depends on where you are enrolled, not your nationality.",
+    "Prepare the one-minute motivation video well before the deadline.",
+    "Read the 2027 guidelines PDF, as requirements have changed between years.",
+  ],
+},
+
+"international-short-film-festival-oberhausen-2027-73rd-edition-competitions": {
+  eligibility: [
+    "Your film must be dated after 1 January 2026",
+    "Each film can be entered in one competition only",
+    "International Competition: up to 35 minutes, produced outside Germany (co-productions allowed), and a German festival premiere",
+    "German Competition: up to 45 minutes, produced in Germany, no premiere required",
+    "NRW Competition: up to 45 minutes, produced or co-produced in North Rhine-Westphalia",
+    "Children’s and Youth Film Competition follows the International or German rules, depending on the film",
+    "MuVi Award for music videos: up to 15 minutes, director or production based in Germany, with the rights holder’s authorisation for the music",
+  ],
+  documents: [
+    "Completed online entry form for the correct competition",
+    "Preview link to your film",
+    "Valid email address for results",
+    "For the MuVi Award: authorisation from the rights holder of the music used",
+    "For NRW: note “produced or co-produced in NRW” under production details in the German Competition form",
+  ],
+  benefits: [
+    "About €45,000 in prize money across the five competitions (no per-competition breakdown given)",
+    "Filmmakers in the on-site competitions are invited to Oberhausen",
+    "Winners may be nominated for the European Film Award and ECFA Short Film Award, and may qualify for the short film Oscars and BAFTAs under each award’s rules",
+  ],
+  howToApply: [
+    "Pick the right competition for your film’s running time, production country and premiere status.",
+    "Fill in the online entry form on the festival’s submission page and add a preview link. This is the only way to submit.",
+    "Submit by 18 January 2027 for the International, German, NRW and Children’s and Youth Film competitions, or by 22 February 2027 for the MuVi Award. Deadlines refer to receipt and cannot be extended.",
+    "Independent committees preview all entries. Selection results are sent by email in mid-March 2027.",
+    "Selected filmmakers are invited to the festival, which runs from 27 April to 2 May 2027.",
+  ],
+  about: [
+    "The International Short Film Festival Oberhausen is one of the world’s oldest short film festivals. Its 73rd edition runs from 27 April to 2 May 2027 and has five competitions: International, German, NRW, Children’s and Youth Film, and the MuVi Award for music videos.",
+    "It is for filmmakers whose short films were completed after 1 January 2026. About €45,000 in prize money is shared across the competitions, and the festival can nominate films for the European Film Award and ECFA Short Film Award.",
+    "The deadline is 18 January 2027 for most competitions and 22 February 2027 for the MuVi Award. The first five films per submitter are free, and each film from the sixth costs €20.",
+  ],
+  aboutOrg: [
+    "The International Short Film Festival Oberhausen is an annual festival for short film in Oberhausen, Germany. It runs several competitions, including an international one, and selects films through independent preview committees.",
+  ],
+  process: [
+    "Entries are received online until 18 January 2027 (22 February 2027 for MuVi). Independent committees preview every submission. Results are emailed in mid-March 2027, and filmmakers in the on-site competitions are invited to Oberhausen for the festival from 27 April to 2 May 2027. The Early Bird round for the International Competition closed on 13 September 2026.",
+  ],
+  tips: [
+    "Check the premiere rule. The International Competition needs a German festival premiere.",
+    "Do not double-submit: a film can enter one competition at a time.",
+    "Deadlines are by receipt and there are no extensions, so submit a few days early.",
+    "You can submit five films free. The fee of €20 applies from the sixth film.",
+  ],
+},
+
+"national-oxford-uehiro-prize-in-practical-ethics-2027": {
+  eligibility: [
+    "You must be a student at any UK university, full-time or part-time",
+    "Graduate and undergraduate students can enter, in any subject",
+    "Your essay must be on a topic relevant to practical ethics",
+    "Finalists must be able to attend the prize event on 16 March 2027",
+  ],
+  documents: [
+    "Essay of up to 2,000 words on any topic relevant to practical ethics, sent as an email attachment",
+  ],
+  benefits: [
+    "£500 for each category winner (undergraduate and graduate)",
+    "£200 for each runner-up",
+    "Revised winning essays may be considered for the Journal of Practical Ethics",
+  ],
+  howToApply: [
+    "Write an essay of up to 2,000 words on a practical ethics topic of your choice.",
+    "Email the paper to admin@uehiro.ox.ac.uk by 23:00 on Monday 18 January 2027.",
+    "Finalists are told during the week of 22 February 2027.",
+    "Two undergraduate and two graduate finalists present and discuss their papers publicly on Tuesday 16 March 2027, from 17:30.",
+    "The winner of each category is chosen at that event.",
+  ],
+  about: [
+    "The National Oxford Uehiro Prize in Practical Ethics is a UK-wide essay prize run by the Oxford Uehiro Centre for Practical Ethics. It invites students to write on any topic relevant to practical ethics, in up to 2,000 words.",
+    "It is open to undergraduate and graduate students, full-time or part-time, at any UK university, in any subject. Winners of each category receive £500 and runners-up £200, and winning essays may be considered for the Journal of Practical Ethics.",
+    "The deadline is 23:00 on 18 January 2027. Two undergraduate and two graduate papers are shortlisted, and finalists present at a public event on 16 March 2027.",
+  ],
+  aboutOrg: [
+    "The prize is run from the Uehiro Oxford Institute at the University of Oxford, which works on practical ethics. Its published journal, the Journal of Practical Ethics, may consider revised winning essays.",
+  ],
+  process: [
+    "Essays are due by email at 23:00 on 18 January 2027. Two undergraduate and two graduate papers are shortlisted, and finalists are told during the week of 22 February 2027. They must attend a public event on 16 March 2027 from 17:30, where they present and discuss their work, and one winner per category is chosen.",
+  ],
+  tips: [
+    "Stay at or under 2,000 words, since that is the only stated limit.",
+    "Pick a clear, focused question. The page gives no detailed criteria, so clarity matters.",
+    "Keep 16 March 2027 free. Finalists must attend the event.",
+    "Send questions to admin@uehiro.ox.ac.uk before the deadline.",
+  ],
+},
+
+"mit-summer-research-program-msrp-2027": {
+  eligibility: [
+    "You need a GPA of at least 3.5 overall or in your major on a 4.0 scale",
+    "You must be enrolled full-time in a degree-granting programme at a US institution or territory (not MIT)",
+    "You must be a sophomore, junior or non-graduating senior with at least two academic years of college coursework",
+    "You must not graduate before December 2027",
+    "You must be interested in a graduate degree at MIT and in an academic research or teaching career",
+    "You can be a US citizen, permanent resident, DACA recipient, or an international student with the right visa and work authorisation",
+    "F-1 students need CPT or OPT approval through their home institution by 15 May 2027",
+    "Biology, biomedical sciences, neuroscience and brain and cognitive sciences applicants should use the separate MSRP Biology/BCS programme",
+  ],
+  documents: [
+    "Answers to all required essay questions (academic journey, barriers faced, research interests, and how MSRP supports your path to graduate school)",
+    "CV of 1 to 2 pages",
+    "Unofficial transcript, unlocked (locked or password-protected transcripts are not considered)",
+    "Two letters of recommendation from faculty, research mentors or supervisors, sent directly by your recommenders",
+    "Three ranked research preferences",
+  ],
+  benefits: [
+    "Nine-week summer research programme at MIT",
+    "Weekly stipend (amount not stated)",
+    "University housing for the full programme",
+    "Round-trip travel covered",
+    "Food subsidy and several meals provided weekly",
+    "No cost to participate",
+  ],
+  howToApply: [
+    "Check the programme page and attend an information session on 29 October 2026 or 2 December 2026 if you want (registration required).",
+    "Apply through the MSRP portal at program-connect.mit.edu. The application opened on 29 September 2026.",
+    "Complete all essay questions, upload your CV and unlocked unofficial transcript, and rank your research preferences.",
+    "Ask two recommenders to submit through the link the portal sends. Request only two letters, because only the first two received are reviewed.",
+    "Submit by 11:59 PM ET on Tuesday 19 January 2027. Both letters must arrive by the same deadline or the application is incomplete.",
+    "Decisions are sent by 31 March 2027. Accepted applicants must reply by the date in their letter.",
+  ],
+  about: [
+    "The MIT Summer Research Program (MSRP) is run by the MIT Office of Graduate Education. It brings undergraduates from other US institutions to MIT for a summer of research with faculty and graduate students, with the aim of preparing them for graduate school.",
+    "It is for sophomores, juniors and non-graduating seniors with a GPA of at least 3.5 and an interest in a research or teaching career. Students with demonstrated need and those from non-traditional pathways, first-generation students and others who have overcome barriers are especially encouraged to apply.",
+    "Applications open on 29 September 2026 and close at 11:59 PM ET on 19 January 2027. The programme ends on 7 August 2027, and housing, travel and a weekly stipend are provided.",
+  ],
+  aboutOrg: [
+    "MSRP is run by the Office of Graduate Education at the Massachusetts Institute of Technology in Cambridge, Massachusetts. The office can be reached at msrp@mit.edu.",
+  ],
+  process: [
+    "Applications open on 29 September 2026 and close at 11:59 PM ET on 19 January 2027. Admission decisions are sent by 31 March 2027, and accepted applicants must respond by the date in their acceptance letter. The programme runs for nine weeks, starting in early June 2027 and ending on 7 August 2027. International F-1 students need CPT or OPT approval by 15 May 2027.",
+  ],
+  tips: [
+    "Do not lock your transcript. A locked or password-protected file means your application will not be considered.",
+    "Brief your two recommenders early. MIT cannot extend the deadline for late letters.",
+    "Do not contact faculty about admission or placement.",
+    "International students should talk to their international office now, because CPT rules changed in August 2026.",
+    "The programme encourages applying to several summer programmes as a backup.",
+  ],
+},
+
+"iese-master-in-research-in-management-and-phd-fellowship-fall-2027": {
+  eligibility: [
+    "You need a bachelor’s degree or the equivalent",
+    "You need a strong quantitative background and advanced English",
+    "Study is full-time only and starts in the fall semester",
+    "Research experience, a business background, work experience and a master’s degree are not required",
+    "Any military or civil service obligations must be fulfilled before you enter the programme",
+  ],
+  documents: [
+    "Online application through IESE’s Embark system",
+    "Diplomas and transcripts from every post-secondary institution attended (originals plus certified translations if not in English or Spanish)",
+    "GMAT or GRE score, compulsory with no waivers (an unofficial report is accepted at application)",
+    "TOEFL or IELTS score if English is not your native language (TOEFL iBT 95 or IELTS Academic 7.0 minimum)",
+    "Two letters of recommendation, submitted online, with academic letters preferred",
+    "Motivation letter explaining your path towards a doctorate",
+    "Research interests essay",
+    "Professional photograph and a copy of the first page of your passport",
+    "Military or civil service documents, if applicable",
+    "Fellowship application form, downloadable from the programme website",
+  ],
+  benefits: [
+    "Full tuition waiver valued at €30,000",
+    "Tax-free stipend for five years, averaging about €1,500 net a month, conditional on satisfactory progress",
+    "Tuition includes medical insurance",
+  ],
+  howToApply: [
+    "Create your application in IESE’s online system, Embark. This is the only way to apply.",
+    "Upload your transcripts, test scores, recommendations, motivation letter, research interests essay, photo, passport page and fellowship form.",
+    "Pay the €40 non-refundable application fee through Flywire.",
+    "Submit by 11:59 PM CET on 20 January 2027 for the first round. A second round runs on a rolling basis until 20 February 2027.",
+    "The Admissions Committee reviews your file and may invite you to interview, preferably in Barcelona or by video.",
+    "Decisions come through Embark: February for round one, March for round two. If admitted, confirm by email within 15 days of the acceptance letter.",
+  ],
+  about: [
+    "The IESE Master in Research in Management (MRM) is the first stage of the IESE PhD in management. It is run by IESE Business School in Barcelona and is for graduates with a strong quantitative background who want an academic research career.",
+    "Admitted students receive a fellowship covering full tuition, valued at €30,000, plus a tax-free stipend for five years averaging about €1,500 net a month. From the second year, students work as research assistants for at least 10 hours a week to keep their funding.",
+    "The first-round deadline for the Fall 2027 intake is 20 January 2027 at 11:59 PM CET, with interviews in January and February. A second round reviews applications until 20 February 2027.",
+  ],
+  aboutOrg: [
+    "IESE Business School is based in Barcelona, Spain. Its MRM and PhD Office handles admissions and funding questions at doctoral@iese.edu. IESE has no on-campus housing, but current students can recommend accommodation.",
+  ],
+  process: [
+    "The first round closes on 20 January 2027, with interviews in January and February and decisions in February. A second round reviews applications on a rolling basis until 20 February 2027, with interviews in February and March and decisions in March. After a pre-review, the Admissions Committee invites chosen candidates to interview and then makes a final decision. Admitted students confirm by email within 15 days.",
+  ],
+  tips: [
+    "GMAT or GRE is compulsory and there are no waivers, so book your test early.",
+    "Send official scores directly from the testing agency using IESE’s code (S21-BK-53 for GMAT, 3607 for GRE) if you are admitted.",
+    "Apply in round one for a decision by February.",
+    "Request an English-test waiver in the application if you studied in English for two years or more.",
+    "Admitted students must send original official academic records within three months.",
+  ],
+},
+
+"st-leonard-s-college-world-leading-doctoral-scholarships-2027-28-student-led": {
+  eligibility: [
+    "You must have applied for a doctoral or PhD programme at St Andrews",
+    "You must not already hold a doctoral degree or be matriculated for one at St Andrews or elsewhere",
+    "Your programme must start in August, September or October 2027, or January or May 2028",
+    "You must not be applying for a joint degree with another institution",
+    "It is open to Scotland home, rest of UK and overseas fee status, full-time or part-time, in any listed School with no subject restrictions",
+    "You must decline the award if you receive a fully funded scholarship from an external organisation",
+  ],
+  documents: [
+    "University transcripts, including interim transcripts for degrees still in progress",
+    "Research proposal (or a personal statement if your course application did not need one; Mathematics and Statistics applicants should check School guidance)",
+    "CV or résumé",
+  ],
+  benefits: [
+    "Full tuition fee award",
+    "Annual stipend of £20,467 for 2026–27 (the 2027–28 rate is due to be confirmed by the end of December 2026)",
+    "Up to six scholarships are available",
+    "Duration of 3.5 years full-time or 7 years part-time",
+  ],
+  howToApply: [
+    "Submit a postgraduate research course application on the University of St Andrews website. You can apply for the scholarship without waiting for an offer.",
+    "Wait up to three working days for your My Application login details.",
+    "Log in to My Application, go to Scholarships and Funding, and search for “University of St Andrews Postgraduate Research Scholarships”.",
+    "Complete the scholarship application and upload your transcripts, research proposal and CV before 20 January 2027.",
+    "You are automatically considered for the World-Leading Doctoral Scholarships. Household income details are only needed if you also want need-based awards.",
+    "Notification is in the week commencing 29 March 2027, with the outcome and award letter on the My Application portal.",
+  ],
+  about: [
+    "The World-Leading Doctoral Scholarships are run by St Leonard’s College, the postgraduate college of the University of St Andrews in Scotland. Up to six awards are available to students who apply for their own PhD project, known as the student-led route.",
+    "The scholarships cover full tuition fees and an annual stipend, which is £20,467 for 2026–27. They are open to applicants of any fee status in any subject, studying full-time or part-time.",
+    "Applications opened on 19 August 2026 and close on 20 January 2027. Outcomes are sent in the week of 29 March 2027. Supervisor-led World Leading Scholarships need a separate form.",
+  ],
+  aboutOrg: [
+    "St Leonard’s College is the postgraduate college of the University of St Andrews in Scotland. The Scholarships team can be reached at pgscholarships@st-andrews.ac.uk or +44 (0)1334 46 2365.",
+  ],
+  process: [
+    "Applications opened on 19 August 2026 and close on 20 January 2027. Selection is based on academic merit, and details from your course application may be passed to the selection panel. Applicants are notified in the week commencing 29 March 2027, and the outcome is shown on the My Application portal by late March 2027 with an award letter if successful.",
+  ],
+  tips: [
+    "Apply for the course first. You need a course application to open My Application.",
+    "Allow up to three working days for your login details, so do not leave the course application to the last week.",
+    "Visa fees, the Immigration Health Surcharge, IELTS fees and travel are not covered, so budget for them.",
+    "Check the stipend rate for 2027–28, due by the end of December 2026.",
+  ],
+  selection: [
+    "Academic merit, with details from your course application passed to the selection panel",
+  ],
+},
+
+"nanjing-university-chinese-government-scholarship-2027-type-b-high-level-postgraduate-program": {
+  eligibility: [
+    "You must be a non-Chinese citizen in good physical and mental health",
+    "Master’s applicants need a bachelor’s degree and must be 35 or younger",
+    "Doctoral applicants need a master’s degree and must be 40 or younger",
+    "2027 graduates need a pre-graduation certificate showing they can finish by July 2027",
+    "English-taught programmes need IELTS 6.0, TOEFL 85, TOEFL Essentials 9 or Duolingo English Test 100; HSK 3 is needed to graduate",
+    "Chinese-taught programmes need HSK 4 (science, engineering, medicine) or HSK 5 (humanities, social sciences, business)",
+    "You cannot hold another Chinese scholarship or funding for 2027–2028",
+  ],
+  documents: [
+    "Academic transcripts (doctoral applicants need both bachelor’s and master’s)",
+    "Highest diploma certificate",
+    "Two recommendation letters from professors or associate professors at your last school",
+    "HSK certificate (Chinese-taught) or IELTS, TOEFL or Duolingo result (English-taught)",
+    "Personal statement using the provided template",
+    "Physical examination report on the NJU form, dated within 6 months",
+    "Passport information page",
+    "Non-criminal record, dated within 6 months",
+    "Doctoral applicants: abstract of the master’s thesis",
+    "Architecture and Urban Planning applicants: portfolio of work",
+    "Optional: list of publications and representative papers or abstracts",
+    "Documents not in Chinese or English need a notarised translation",
+  ],
+  benefits: [
+    "Full tuition waiver",
+    "Monthly stipend of RMB 3,000 (master’s) or RMB 3,500 (doctoral)",
+    "Free lodging in the university’s international dormitory for the scholarship period",
+    "You pay RMB 800 a year for compulsory health insurance",
+  ],
+  howToApply: [
+    "Apply online at nju.17gz.org between 1 November 2026 and 20 January 2027 and select “CSC Scholarship Type B”.",
+    "Upload all documents. Initial review feedback comes within 3 working days.",
+    "Your school or department assesses you in late February 2027, and results are sent in the first half of March 2027.",
+    "If you pass, NJU issues a pre-admission letter.",
+    "Apply on the CSC website (studyinchina.csc.edu.cn) before 17 March 2027, using Agency No. 10284 and Program Type B, and upload the pre-admission letter. Doctoral applicants also upload a signed personal statement.",
+    "The CSC makes the final decision, and NJU tells you by email and system message. Files must match across both systems.",
+  ],
+  about: [
+    "The Chinese Government Scholarship Type B for the High-Level Postgraduate Program is offered through Nanjing University, with final decisions made by the China Scholarship Council. It funds international master’s and doctoral students who study full-time on campus in Nanjing.",
+    "The award waives tuition, provides free dormitory housing and pays a monthly stipend of RMB 3,000 for master’s students or RMB 3,500 for doctoral students. Master’s degrees take 2 to 3 years and doctorates 4 years.",
+    "The NJU application runs from 1 November 2026 to 20 January 2027. Nominated applicants must then apply to the CSC before 17 March 2027. The academic year is expected to start in early September 2027.",
+  ],
+  aboutOrg: [
+    "Nanjing University is a university in Nanjing, China. Scholarship questions go to the Institute for International Students, whose scholarship coordinator can be reached at wangdongxu@nju.edu.cn or +86-25-83594535.",
+  ],
+  process: [
+    "Applications to NJU run from 1 November 2026 to 20 January 2027. Initial review feedback arrives within 3 working days, schools assess applicants in late February 2027, and results follow in the first half of March 2027. Nominated applicants must complete the CSC application before 17 March 2027. The CSC’s expert panel makes the final decision, and it is not guaranteed for every nominee. Last year’s final results came in early May.",
+  ],
+  tips: [
+    "You must complete two applications: NJU first, then the CSC website. Keep your files identical in both.",
+    "Book the physical exam on the NJU form and get your non-criminal record early. Both must be dated within 6 months.",
+    "Do not hold another Chinese scholarship at the same time. This leads to cancellation and repayment.",
+    "Scholars must study on campus full-time and pass an annual review each March to May.",
+    "Translate documents that are not in Chinese or English with notarisation.",
+  ],
+  selection: [
+    "Initial document review",
+    "School or department assessment",
+    "Pre-admission letter from NJU for those who pass",
+    "Final decision by CSC experts, who re-check the submitted documents",
+  ],
+},
+
+}
+
+for (const [slug, extra] of Object.entries(backfill2026Dec12)) {
+  autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
+}
