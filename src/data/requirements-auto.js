@@ -23440,3 +23440,64 @@ const backfill2026Dec12z = {
 for (const [slug, extra] of Object.entries(backfill2026Dec12z)) {
   autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
 }
+
+// Backfill 2026-12-12 (17:00 UTC run, extra)
+const backfill2026Dec12y = {
+"bes-wiley-research-equity-fund-2027-british-ecological-society": {
+  "aboutOrg": [
+    "The British Ecological Society (BES) is a learned society for ecologists. The Research Equity Fund is run in partnership with the publisher Wiley and is aimed at ecology researchers, practitioners and students from underrepresented regions and communities, with a focus on global research equity."
+  ],
+  "process": [
+    "Applications are open from 15 November 2026 to 31 January 2027. They must be written in English and submitted through the Flexigrant portal, which is only available while the call is open. Decisions are expected within 8 weeks of the deadline.",
+    "The annual pot is £25,000, with a maximum of £8,000 per project. Funded projects must start between 1 April and 1 December 2027 and finish within 12 months of their start."
+  ],
+  "tips": [
+    "Submit through the Flexigrant portal only; it opens on 15 November 2026 and closes on 31 January 2027.",
+    "Ask for no more than £8,000: that is the cap per project from a £25,000 annual pot.",
+    "Plan your project to start between 1 April and 1 December 2027 and to finish within 12 months of starting.",
+    "Frame the project as capacity building, for example closing skills gaps, expanding networks or increasing the visibility of researchers and their work.",
+    "Write the application in English and expect a decision within 8 weeks of the deadline."
+  ]
+},
+"eso-summer-research-programme-2027-six-weeks-in-garching-travel-and-living-allowance-covered": {
+  "aboutOrg": [
+    "ESO, the European Southern Observatory, has its headquarters in Garching, Germany. It designs and operates the VLT and ALMA and is building the ELT, which it describes as the world's biggest optical and near-infrared telescope.",
+    "The Summer Research Programme is for promising university students who have not started a PhD. Students work alongside ESO astronomers on projects covering planets, galaxies and cosmology."
+  ],
+  "process": [
+    "Applications open on 7 December 2026 and close on 31 January 2027 at 23:59 CET, for both the form and the reference letter. You apply through the ESO Recruitment portal by choosing the vacancy for your first-choice project, and you may name one alternative project. Applications sent by email are not considered.",
+    "You submit a one-page motivation letter, a CV and a half-page research plan, and invite one referee through the form. Results and interview requests come in late March 2027, offers must be accepted by mid-April 2027, and the programme runs from 28 June to 6 August 2027."
+  ],
+  "selection": [
+    "ESO assesses academic achievements, research potential and the likelihood that you will gain significant benefit from the programme. Motivation and fit with the specific project you apply for receive special consideration. Final selection prioritises nationals of ESO member states, Chile and Australia."
+  ],
+  "tips": [
+    "Apply for one project only: multiple applications from the same applicant are removed from evaluation.",
+    "Get your referee's agreement first, then enter their name and email on the form. ESO does not contact referees for you, and the letter is due by the same deadline.",
+    "The research plan is half a page. If you have no research experience, submit a PDF saying so; ESO states this will not count against you.",
+    "Keep the motivation letter to one page and explain both why you want the programme and why you chose that project.",
+    "If submission keeps failing and you see no success message, try a different browser. You must be able to attend all six weeks and arrange any German visa yourself."
+  ]
+},
+"asia-house-fellowship-2027-2028": {
+  "aboutOrg": [
+    "Asia House's Fellowship aims to develop the next generation of business and policy leaders and to support a strong, dynamic relationship between Asia, the Middle East and Europe.",
+    "Fellows' research is published and distributed to Asia House's network of senior business and policy figures, and it informs the organisation's engagement programme with global leaders. The 2027/2028 Fellowship is in its sixth year and offers two places."
+  ],
+  "process": [
+    "Everything is submitted through the online form on Workable by 31 January 2027, 23:59. Late applications are not accepted. You upload a CV, a personal statement and a research project outline, each limited to two pages.",
+    "Shortlisted candidates are interviewed, and feedback is only given to those who reach interview. The Fellowship can be completed remotely and is open to all nationalities and locations."
+  ],
+  "tips": [
+    "Keep the CV, personal statement and research outline to two pages each.",
+    "Your personal statement must say why you want to be an Asia House Fellow, give an example of driving a project independently, and list two professional or academic referees with contact details.",
+    "Pitch an original topic on Asia or the Middle East, ideally in geopolitics, trade and investment; technology (AI, data, digital infrastructure, quantum computing); or energy security, industrial policy and sustainability.",
+    "Write the research for senior business leaders and policymakers: it should be directly applicable to them and aim to solve real-world challenges.",
+    "You need a completed Master's and/or PhD by October 2027 and should be early in your career. The page also says applications open soon, so check the Workable form is live."
+  ]
+},
+}
+
+for (const [slug, extra] of Object.entries(backfill2026Dec12y)) {
+  autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
+}
