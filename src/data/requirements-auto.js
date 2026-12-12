@@ -19823,3 +19823,303 @@ const backfill2026Dec12 = {
 for (const [slug, extra] of Object.entries(backfill2026Dec12)) {
   autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
 }
+
+// Checked 2026-12-12 against each call’s official page.
+const backfill2026Dec12b = {
+  "york-wolfson-humanities-phd-scholarships-2027-28": {
+    eligibility: [
+      "You must apply for, and ideally hold an offer for, a PhD in an eligible York department starting in September 2027 (deferrals are not allowed)",
+      "Your PhD must sit in History, Literature or Languages (for example History, English, History of Art, Philosophy, Archaeology, Medieval Studies, Women’s Studies, Language and Linguistic Science, Arts and Creative Technologies or Architecture)",
+      "UK, EU and other international students can apply, full-time or part-time",
+      "You usually need a first-class undergraduate degree and a relevant Masters",
+      "You must show potential to make an impact in your field",
+      "You must live in the UK for the whole of your studies, apart from fieldwork and conferences",
+      "Linguistics and creative writing projects are excluded",
+    ],
+    documents: [
+      "Completed online application form (Formstack), which you can edit until the closing date",
+      "Philosophy applicants only: a draft application sent to Dr Louise Richardson by 5pm on 6 January 2027",
+    ],
+    benefits: [
+      "Three awards of £38,000 a year for three years (£114,000 in total)",
+      "Home-rate tuition fees, plus maintenance, research, travel and training costs where funds remain",
+      "Stipend paid quarterly",
+    ],
+    howToApply: [
+      "Check that your PhD department and topic fall under History, Literature or Languages.",
+      "Apply for your PhD place at York if you have not already, and aim to hold an offer.",
+      "Download the PDF version of the form to read the questions in advance.",
+      "Philosophy applicants: send your draft to Dr Louise Richardson by 5pm on 6 January 2027 for feedback.",
+      "Submit the online form by 5pm GMT on Wednesday 20 January 2027. You can edit your answers until then.",
+      "Send questions to the PGR Finance team at pgr-finance@york.ac.uk.",
+    ],
+    about: [
+      "The Wolfson Humanities PhD Scholarships fund three doctoral students a year at the University of York, with money from the Wolfson Foundation. Each award is worth £38,000 a year for three years, which is a serious package for a humanities PhD. You apply once, through a single online form, and strong applications go on to the relevant subject panels.",
+      "The awards cover home-rate tuition fees and, where funds remain, maintenance, travel and training. International students get only the home fee rate, so you must find the difference yourself. You also need to live in the UK throughout, so this suits students ready to relocate.",
+      "The 2027–28 call closes at 5pm GMT on Wednesday 20 January 2027, and PhD study must start in September 2027. Deferral is not permitted, so only apply if the date works for you.",
+    ],
+    aboutOrg: [
+      "The University of York is a UK university whose humanities departments include History, English, History of Art, Philosophy and Archaeology. Its Postgraduate Research funding team runs this call.",
+      "The Wolfson Foundation is the charity whose support pays for the awards. Holders must acknowledge it in their thesis and later publications.",
+    ],
+    process: "Applications open online and close at 5pm GMT on 20 January 2027. Philosophy applicants share a draft by 6 January 2027. Successful applications go to the relevant scholarship panels. The page does not give a decision date, so ask the PGR Finance team. Funded studies begin in September 2027.",
+    tips: [
+      "Hold or chase a PhD offer early, because the scholarship is tied to a place.",
+      "Read the PDF version of the form first and draft your answers separately.",
+      "Say clearly what impact your work could have in its field.",
+      "Plan for the gap between home and international fees if you are an international student.",
+      "Philosophy applicants should use the 6 January feedback offer.",
+    ],
+    selection: [
+      "An outstanding academic record, usually a first-class degree and a relevant Masters",
+      "Potential to make an impact in your field",
+    ],
+  },
+  "edinburgh-ukri-ai-cdt-in-biomedical-innovation-phd-september-2027-entry": {
+    eligibility: [
+      "Open to applicants of any nationality or domicile for the general studentships",
+      "Projects linked to Fujifilm Diosynth are open only to applicants with UK home fee status",
+      "You must show English language competence through your degree certificate or an approved test",
+      "You need a degree that meets the programme’s entry requirements; check the list of eligible international qualifications",
+      "You apply for September 2027 entry to a four-year PhD",
+    ],
+    documents: [
+      "Personal statement in four parts: motivation and career path (up to 300 words), technical and subject readiness (up to 400), collaboration, communication and ethics (up to 350), and optional additional factors (up to 150)",
+      "Details of up to two relevant degrees, with grading scales and any class ranking",
+      "Two referees (name, title, organisation, institutional email); they are contacted only if you are shortlisted",
+      "Project proposal exercise of up to two pages, excluding references",
+      "CV with no photo or personal characteristics such as age or race",
+      "Degree certificates and transcripts, plus an interim transcript if your degree is in progress",
+      "Translations of any non-English documents (certified translations are not needed at this stage)",
+      "Optional: accurate details of your outputs",
+    ],
+    benefits: [
+      "At least 12 fully funded four-year studentships",
+      "Tuition fees paid",
+      "Stipend of £21,805 (2026/27 rate)",
+      "Individual budget for travel and project costs",
+      "Allowances for sick pay, maternity leave and other purposes",
+    ],
+    howToApply: [
+      "Review the programme, attend an open day or information session and read the applicant attributes the CDT looks for.",
+      "Prepare all documents. Incomplete applications are rejected before review.",
+      "For the project exercise, choose one current AI4BI PhD project and propose an extension to it. Fujifilm projects need a separate exercise.",
+      "Submit the online application by 13:00 UK time on 20 January 2027.",
+      "Watch for shortlisting results by 12 February 2027. If shortlisted, pick your top project from the 2027 list.",
+      "Email the primary supervisor of your chosen project before your interview, with “AI4BI CDT” in the subject line and your CV attached.",
+      "Attend your interview between 1 and 5 March 2027. If offered a place, submit your documents through the University of Edinburgh applicant portal (EUCLID).",
+    ],
+    about: [
+      "The UKRI AI Centre for Doctoral Training in Biomedical Innovation (AI4BI) at the University of Edinburgh offers at least 12 fully funded four-year PhD studentships for September 2027 entry. Funding is open regardless of nationality, which is unusual for UK-funded places, though Fujifilm Diosynth projects need UK home fee status.",
+      "Each studentship covers tuition, a stipend of £21,805 (the 2026/27 rate) and a budget for travel and project costs. Your application is a single online form with a structured personal statement and a two-page project proposal exercise, so it rewards careful preparation.",
+      "The call closes at 13:00 UK time on 20 January 2027. Shortlisting follows by 12 February and interviews run from 1 to 5 March 2027. Contact your chosen supervisor before the interview.",
+    ],
+    aboutOrg: [
+      "The AI4BI CDT is a UKRI-funded doctoral training centre based at the University of Edinburgh. It trains students to apply artificial intelligence to biomedical innovation.",
+      "It works with industry partners, including Fujifilm Diosynth, which is linked to some of the advertised projects.",
+    ],
+    process: "Applications close at 13:00 UK time on 20 January 2027. Shortlisting results come by 12 February 2027 and interviews take place from 1 to 5 March 2027. Unfilled places may go to applicants who were not shortlisted first time, after the first round of interviews. If you are offered a place, you then submit documents through EUCLID for a formal offer.",
+    tips: [
+      "Send every document. Incomplete applications are rejected before anyone reads them.",
+      "Respect the word limits in each part of the personal statement.",
+      "Keep your CV free of a photo and personal details such as age.",
+      "Tailor your email to your chosen supervisor and mention the project by name.",
+      "Be ready for interview questions on your chosen project.",
+    ],
+  },
+  "live-erasmus-mundus-joint-master-in-vaccinology-2027-29-full-scholarships-with-living-allowance": {
+    eligibility: [
+      "You should be a science or engineering student, or a PharmD, DVM or MD student or graduate",
+      "You need Bachelor-level basics in cell biology, molecular biology, biochemistry, immunology, microbiology-virology and physiology",
+      "Applicants of any nationality can compete in the November–January window for merit-based scholarships",
+      "You need proof of English proficiency",
+      "If you are still waiting for your Bachelor diploma or English results, you can apply and send your last semester records by 15 July",
+      "You must not have already received an Erasmus Mundus Joint Master or Joint Doctoral scholarship from the European Commission",
+      "No more than 10 percent of scholarships go to one nationality (not applied to targeted scholarships)",
+    ],
+    documents: [
+      "MyLIVE account and online application",
+      "Essay of 2,000 to 4,500 characters on one of five proposed topics",
+      "Prerequisite questionnaire (multiple-answer survey)",
+      "One or two referees, preferably with institutional email addresses",
+      "Current photo, diplomas, transcripts and passport",
+      "Proof of English proficiency",
+      "Information on how you will finance your studies",
+      "Optional supplementary file (max 20 MB), such as a CV of up to two pages or job certificates",
+    ],
+    benefits: [
+      "Full scholarship (SHIC) covering institutional costs and monthly living costs, paid for up to 24 months for Master 1 students and up to 12 months for Master 2 students",
+      "Partial scholarship (IC) covering institutional costs only",
+      "Disability support refunds with unit costs from €3,000 to €60,000 on proof of payment",
+      "Internship allowance of up to €7,000 for the six-month internship in semester 4, depending on the host",
+      "Other mobility grants may apply, such as Erasmus mobility of €300 to €550 a month for students without Erasmus Mundus funding",
+    ],
+    howToApply: [
+      "Create an account on the MyLIVE platform with your email address.",
+      "Fill in your personal information, qualifications, English qualifications and employment history.",
+      "Write your essay on one of the five topics, within 2,000 to 4,500 characters, and complete the prerequisite questionnaire.",
+      "Add your referees and upload your photo, diplomas, transcripts, passport and English proof.",
+      "Tick the Erasmus Mundus scholarship option in the application.",
+      "Use the Review function to produce a PDF and check every section.",
+      "Submit before MyLIVE closes on 20 January 2027.",
+    ],
+    about: [
+      "The LIVE Erasmus Mundus Joint Master in Vaccinology and Biotherapies for Infectious Diseases is a joint master’s with a European Union label active until 2030. Through MyLIVE you can apply for the two-year route (2027–29) or the one-year route (2027–28).",
+      "The European Union funds 120 students for 2024–2030, 40 partial and 80 full. A full scholarship covers institutional costs and monthly living costs. Awards are based on academic excellence and potential, whatever your financial means.",
+      "The MyLIVE platform is open until 20 January 2027. Your file is scored, and shortlisted applicants have a 15-minute remote interview.",
+    ],
+    aboutOrg: [
+      "LIVE is run by a consortium led by Université Claude Bernard Lyon 1 in France, with partner universities and Associated Partners. The consortium is funded under the Erasmus+ programme.",
+      "Questions go to the LIVE team at mylive@univ-lyon1.fr.",
+    ],
+    process: "MyLIVE is open from mid-November 2026 until 20 January 2027. A joint committee checks eligibility, then two reviewers score each file. Pre-selected applicants have a 15-minute remote interview with a three-member jury. The Academic Management Board then ranks applicants, also considering gender, geographic and study-profile balance. Scholarship confirmation is expected between April and July 2027, and reserve-list applicants can be called until the first week of September.",
+    tips: [
+      "Start your MyLIVE file early; the essay has strict character limits, and the portal rejects anything outside them.",
+      "Choose the essay topic you can answer most specifically.",
+      "Ask referees for institutional email addresses.",
+      "Use the Review PDF to catch gaps before you submit.",
+      "If you have no diploma yet, apply anyway and send your records by 15 July.",
+    ],
+    selection: [
+      "Qualifications (weighted x3), statement (x2), prerequisite test (x2) and referee recommendations (x2)",
+      "Remote interview scored by a three-member jury (weighted x9)",
+      "Final ranking considers gender balance, geographic balance and diverse study profiles",
+    ],
+  },
+  "eureka-globalstars-call-with-japan-2026": {
+    eligibility: [
+      "Your project must be an international collaboration on an innovative product, process or service aimed at the market, with a civilian purpose",
+      "The consortium needs companies based in at least one Eureka country and in Japan",
+      "No single organisation or country may carry more than 70 percent of the project budget",
+      "Projects must run for 12 to 36 months",
+      "The Japanese lead must be an unlisted start-up or SME with its main development work in Japan and a Japan-resident principal investigator",
+      "The Japanese company’s development spending must be at least 5 percent of net sales, and it should generally be within about 10 years of founding",
+      "Nuclear power, pharmaceutical development and regenerative medicine product development are excluded",
+    ],
+    documents: [
+      "Central Eureka application, submitted online",
+      "Japanese partners: a national application through J-Grants",
+      "National application for each European or other partner, where its funding agency requires one (rules differ by country)",
+    ],
+    benefits: [
+      "Public funding for each partner from its own national or regional agency, under that agency’s rules",
+      "A route to build a partnership between European and Japanese companies",
+    ],
+    howToApply: [
+      "Find partners in at least one Eureka country and Japan, with a qualifying Japanese lead.",
+      "Check the rules and deadlines of each partner’s national funding agency. Austria’s national deadline is 15 December 2026 and Canada’s is 20 November 2026.",
+      "Submit the central Eureka application by 20 January 2027.",
+      "Japanese partners must also apply through J-Grants by 12:00 noon Japan time on 20 January 2027.",
+      "Complete any national application your agency requires.",
+    ],
+    about: [
+      "The Globalstars call with Japan funds joint projects between companies in Eureka countries and Japanese start-ups and SMEs. Each partner is funded by its own national agency, so you apply twice: once centrally with Eureka and once nationally.",
+      "Projects run for 12 to 36 months and aim at a market-ready product, process or service for civilian use. No single organisation or country may take more than 70 percent of the budget.",
+      "The call opened on 7 October 2026 and the central deadline is 20 January 2027. National funding procedures run from 26 April 2027, and projects are expected to start in August 2027.",
+    ],
+    aboutOrg: [
+      "Eureka is an intergovernmental network that supports international innovation partnerships between companies, universities and institutes. Globalstars is its programme for cooperation with countries outside Europe.",
+      "Funding comes from national and regional agencies in each participating country, who set their own rules.",
+    ],
+    process: "The call opened on 7 October 2026. The Eureka submission deadline is 20 January 2027, with Japan’s J-Grants deadline at 12:00 noon Japan time the same day. National funding procedures run from 26 April 2027. Projects are expected to start in August 2027.",
+    tips: [
+      "Secure a qualifying Japanese lead early, because the whole project depends on it.",
+      "Read your own country’s section carefully. Some rules, such as company size or an expression of interest, are strict.",
+      "Check national deadlines, which can fall well before 20 January 2027.",
+      "Keep the budget split under the 70 percent limit.",
+    ],
+  },
+  "hiv-science-geneva-2027-media-scholarship-programme-ias-2027-and-hivr4p-2027-fully-covered": {
+    eligibility: [
+      "You must be a journalist, media specialist or social media influencer in one of the three media categories",
+      "You must be at least 18 years old at the time of the conferences",
+      "Influencers need more than 30,000 followers across their accounts",
+      "You can apply for the Media Scholarship or the general HIV Science Geneva 2027 Scholarship, not both",
+      "Scholarships are for in-person attendance only; there are no virtual scholarships",
+      "You must attend both conferences in full",
+    ],
+    documents: [
+      "Online media scholarship application form, completed in English, on your HIV Science Geneva 2027 conference account",
+      "Description of your background, experience, motivation and the benefit to your community, as the form asks",
+    ],
+    benefits: [
+      "A media scholarship to attend HIVR4P 2027 (10 to 12 July) and IAS 2027 (12 to 15 July) in Geneva",
+      "Free media registration to both conferences",
+    ],
+    howToApply: [
+      "Create or log in to your HIV Science Geneva 2027 conference account.",
+      "Confirm that you fit one of the three media categories.",
+      "Complete the online media scholarship application form in English. An online translator is accepted.",
+      "Submit by 23:59 CET on 20 January 2027.",
+      "Wait for the email result by the end of March 2027.",
+      "If selected, plan to arrive in Geneva on 9 July and leave on 16 July 2027.",
+    ],
+    about: [
+      "The Media Scholarship Programme brings journalists, media specialists and social media influencers to HIV Science Geneva 2027, which combines HIVR4P 2027 (10 to 12 July) and IAS 2027 (12 to 15 July). It is run by the International AIDS Society, and places are limited.",
+      "You apply through an online form on your conference account, explaining your background, experience, motivation and how your audience will benefit. Applications must be in English, though machine translation is accepted.",
+      "The deadline is 23:59 CET on 20 January 2027, and results arrive by the end of March 2027. Recipients are expected to arrive on 9 July, attend both conferences in full and depart on 16 July.",
+    ],
+    aboutOrg: [
+      "The International AIDS Society (IAS) is a global association of HIV professionals. It organises the IAS Conference on HIV Science and the HIV Research for Prevention Conference.",
+      "In 2027 the two meetings are held together in Geneva as HIV Science Geneva 2027.",
+    ],
+    process: "Applications close at 23:59 CET on 20 January 2027. IAS emails all applicants by the end of March 2027. Recipients arrive in Geneva on 9 July 2027, attend HIVR4P 2027 (10 to 12 July) and IAS 2027 (12 to 15 July), and depart on 16 July.",
+    tips: [
+      "Check that your work fits one of the three media categories before you start.",
+      "Be specific about how your coverage will reach your community.",
+      "Do not apply for both the media and the general scholarship.",
+      "Confirm with IAS exactly what the scholarship covers before you plan your travel.",
+    ],
+  },
+  "ijp-federal-president-horst-kohler-fellowship-2027-southern-african-journalists": {
+    eligibility: [
+      "You must be a journalist from an SADC Member State or Kenya",
+      "You must be aged between 25 and 40",
+      "You must work regularly for a media organisation (freelancers can apply with a reference from a senior journalist)",
+      "You need a strong command of English; German is an advantage but not required",
+      "Your employer must guarantee leave for the whole programme",
+    ],
+    documents: [
+      "Comprehensive CV with a passport photograph, covering education, work experience and English and German skills, with certificates such as TOEFL or Goethe-Institut if available",
+      "800-word essay: why you want to work in Germany, your three story topics, your future role at your home media and how you plan to spend the bursary",
+      "Two representative articles (TV and radio journalists send scripts or online links)",
+      "Reference from your editor-in-chief or head of department, which must guarantee leave of absence for the programme",
+    ],
+    benefits: [
+      "Fixed bursary of €3,500, expected to cover most travel, accommodation and living costs",
+      "Introductory conference in Berlin",
+      "Placement in a German host newsroom for two months",
+    ],
+    howToApply: [
+      "Check that you are 25 to 40, from an SADC state or Kenya, and regularly working for a media outlet.",
+      "Prepare your CV, 800-word essay, two work samples and your editor’s reference letter.",
+      "Name your preferred host media. IJP makes the final placement after talking to you.",
+      "Email everything to office@ijp.org between 1 November 2026 and 20 January 2027.",
+      "Questions go to Marco Vollmar, Head of Programme, at vollmar@ijp.org.",
+    ],
+    about: [
+      "The Federal President Horst Köhler Fellowship sends up to five young journalists from Southern Africa and Kenya to Germany for two months. You work inside a German newsroom while reporting stories for your home media, which makes this practical, hands-on experience.",
+      "The programme opens with an introductory conference in Berlin. You receive a fixed bursary of €3,500 that should cover most of your costs. Host media do not pay you for your work, and you cover any extra costs yourself.",
+      "Applications are by email only, between 1 November 2026 and 20 January 2027. Southern African fellows are expected to be in Germany in July and August 2027, with dates still to be confirmed.",
+    ],
+    aboutOrg: [
+      "International Journalists’ Programmes (IJP) is a non-profit association based in Berlin. It runs exchange programmes for young journalists between Germany and countries around the world.",
+      "The Southern African programme is a multi-year initiative to build understanding between Africa and Germany.",
+    ],
+    process: "Applications are accepted by email from 1 November 2026 to 20 January 2027. The selection committee’s decision is final. Southern African fellows are expected to be in Germany in July and August 2027, to be confirmed, starting with the Berlin conference. To receive the full grant, you must write a report of at least three pages and send copies of your published work after you return.",
+    tips: [
+      "Ask your editor early for a reference that explicitly guarantees leave.",
+      "Pick work samples that show your strongest original reporting.",
+      "Give concrete story topics in your essay, not general themes.",
+      "Be realistic about how you will spend the €3,500, since no further payments are made.",
+      "Plan your post-trip report and published work, which are needed for the full grant.",
+    ],
+    selection: [
+      "Selected by the IJP selection committee; criteria beyond the eligibility rules are not published",
+    ],
+  },
+}
+
+for (const [slug, extra] of Object.entries(backfill2026Dec12b)) {
+  autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
+}
