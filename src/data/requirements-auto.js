@@ -23582,3 +23582,198 @@ const backfill2026Dec12x = {
 for (const [slug, extra] of Object.entries(backfill2026Dec12x)) {
   autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
 }
+
+// Checked 2026-12-12 against each call’s official page.
+const backfill2026Dec12g = {
+"think-big-scholarships-2027-university-of-bristol": {
+  documents: [
+    "Completed online Think Big Scholarships application form",
+    "Details of the eligible course you have applied to start in September 2027 (you do not need an offer yet)",
+  ],
+  about: [
+    "The Think Big Scholarships are the University of Bristol’s flagship funding scheme for international students. They give money toward tuition fees for overseas-fee students starting an eligible undergraduate or postgraduate course in Bristol in September 2027.",
+    "You do not need an offer before you apply, so you can enter early. Eligible courses are in-person undergraduate degrees of up to four years and in-person one-year taught master’s or master’s by research programmes. Distance, online and part-time courses are not covered.",
+    "One short online form also puts you forward for the GREAT Scholarships, the Mr. and Mrs. M S Siriwardena Memorial Scholarship and the Michael Wong Pakshong bursary, if you qualify. Applications close at 1 pm UK time on Friday 19 March 2027, and results come by the end of May 2027.",
+  ],
+  howToApply: [
+    "Check that your course is on the eligible list: in person, undergraduate up to four years, or a one-year taught or research master’s. Email international-scholarships@bristol.ac.uk if you cannot open the list.",
+    "Apply to start your chosen course at Bristol in September 2027. You can apply for the scholarship before you have an offer.",
+    "Fill in the online “Apply now” form on the Think Big Scholarships page and submit it before 1 pm UK time on 19 March 2027.",
+    "The same form automatically considers you for the other listed scholarships you are eligible for, so you do not need to apply separately.",
+    "Wait for the result. Applicants are told the outcome by the end of May 2027.",
+  ],
+  aboutOrg: [
+    "The University of Bristol runs the scheme through its international scholarships team, based at Beacon House, Queens Road, Bristol, BS8 1QU, UK. You can contact the team at international-scholarships@bristol.ac.uk.",
+  ],
+  process: [
+    "Applications close at 1 pm UK time on Friday 19 March 2027. Applicants are told the outcome by the end of May 2027, for study starting in September 2027.",
+  ],
+  tips: [
+    "Do not wait for an offer. You can apply for the scholarship before you have one.",
+    "Check your course is in person and either an undergraduate course of up to four years or a one-year postgraduate course. Online, distance and part-time courses are not eligible.",
+    "Aim to finish well before the 1 pm UK time cut-off on 19 March 2027, as the time is in the UK.",
+    "Read the Bristol International Scholarship terms and conditions, which apply to all the listed scholarships.",
+  ],
+},
+
+"nankai-university-chinese-government-scholarship-2027-type-b": {
+  documents: [
+    "Highest degree certificate, or a provisional graduation letter if you are in your final year",
+    "Complete transcripts for your highest degree",
+    "Personal statement of at least 800 characters covering your study and research plans, family finances, reasons for the scholarship, awards and skills",
+    "Two recommendation letters from professors or associate professors (or equivalent experts)",
+    "Letter of acceptance from your intended supervisor",
+    "Language proficiency proof (HSK 5 with 210 or more for Chinese-taught programs; IELTS 6.0, TOEFL 80 or Duolingo 105 for English-taught programs, unless exempt)",
+    "Passport information page, valid until at least 1 September 2027 (plus your current visa or residence permit page if you are in mainland China)",
+    "Foreigner physical examination form dated October 2026 or later",
+    "Financial guarantee certificate",
+    "Non-criminal record certificate",
+    "Chinese Government Scholarship application form completed in the CSC system (Type B, institution code 10055)",
+  ],
+  about: [
+    "Nankai University in Tianjin accepts international doctoral students and nominates them for the Chinese Government Scholarship (Type B), which you apply for through the China Scholarship Council (CSC) system. The 2027 deadline for this scholarship is 20 March 2027. Nankai has about 130 doctoral programs open to international students, three of them taught in English.",
+    "This route is for non-Chinese citizens who hold a master’s degree or equivalent and are aged 40 or under. You apply to Nankai’s online service system and to the CSC system at the same time, using Nankai’s institution code 10055 and selecting Type B, then upload the completed form to Nankai.",
+    "Doctoral programs normally last four years. Admission results come in July 2027 and registration is usually in early September. Chinese Government Scholarship holders do not pay the 600 RMB application fee. Places are limited, so apply early.",
+  ],
+  howToApply: [
+    "Register and log in to the Nankai International Student Online Service System (nankai.at0086.cn/StuApplication/Login.aspx), fill in your details and upload all documents.",
+    "Apply on the CSC system (studyinchina.csc.edu.cn) using institution code 10055 and select Type B. Complete the form there.",
+    "Upload the completed CSC scholarship form to the Nankai online portal before the scholarship deadline of 20 March 2027.",
+    "Wait for the initial review by the International Education College and your admitting school, then the department review. A professional interview usually follows within 20 working days, with notice sent by system email.",
+    "Track your status in the online system. Admission results are expected in July 2027.",
+    "If admitted, collect your admission letter and Foreigner Visa Application Form, apply for an X1 study visa and register in early September 2027.",
+  ],
+  aboutOrg: [
+    "Nankai University is in Tianjin, China. International applications are handled by the International Education College and the College of Chinese Language and Culture at the Bali Campus, 94 Weijin Road. Contact: nkadmission01@nankai.edu.cn or +86-22-23508825.",
+  ],
+  process: [
+    "The Nankai application window runs from 20 October 2026 to 31 May 2027, but the Type B scholarship deadline is 20 March 2027. Interviews are usually within 20 working days of initial approval, results come in July 2027, and registration is usually in early September 2027.",
+  ],
+  selection: [
+    "Applications are reviewed first by the International Education College and the admitting school, then by the department, followed by a professional interview. Scholarship places are limited.",
+  ],
+  tips: [
+    "Submit well before 20 March 2027. The scholarship places are limited, and early applications are recommended.",
+    "Use institution code 10055 and choose Type B in the CSC system, then upload that form to the Nankai portal.",
+    "Use the templates from Nankai’s guidance document for the personal statement, recommendation letters, supervisor acceptance letter, physical exam and financial guarantee.",
+    "Your passport must be valid until at least 1 September 2027, and its details cannot change after admission.",
+    "Documents not in Chinese or English need a notarized translation.",
+  ],
+},
+
+"chinese-government-scholarship-csc-type-b-at-xi-an-jiaotong-university-2027": {
+  documents: [
+    "CSC Chinese Government Scholarship application form, printed and signed (Program Type B, Agency No. 10698)",
+    "XJTU international application form (generated after the XJTU online application)",
+    "Foreigner physical exam record and blood test report, fully completed with physician’s signature, hospital stamp and sealed photo (valid for 6 months)",
+    "Original non-criminal record, within its validity period",
+    "Original highest diploma and notarized copies (or an official certificate from your university if you are awaiting graduation; doctoral applicants also need bachelor’s and master’s certificates)",
+    "Original notarized transcripts from undergraduate level onward, stamped by the issuing school",
+    "Two original recommendation letters from professors or associate professors",
+    "Study plan or research proposal: at least 1,000 words for a master’s, 1,500 words for a doctorate (PhD applicants use XJTU’s doctoral study plan format)",
+    "Language proficiency certificate (English-taught: IELTS 6.0, TOEFL 80 or Duolingo 110; Chinese-taught: HSK 4 with 180 or more)",
+    "Photocopy of a valid ordinary passport, valid beyond March 2028",
+    "Research achievements such as publications or awards (optional)",
+  ],
+  about: [
+    "Xi’an Jiaotong University (XJTU) in Xi’an, China, takes international master’s and doctoral students under the Chinese Government Scholarship (CSC Type B). The scholarship covers tuition, a free university dormitory, a monthly stipend and comprehensive medical insurance. The scholarship deadline is 17:00 Beijing time on 31 March 2027.",
+    "It is for non-Chinese citizens with a valid ordinary passport and good health. Master’s applicants need a bachelor’s degree and must be under 35. Doctoral applicants need a master’s degree and must be under 40. You must not hold any other type of scholarship.",
+    "You apply twice: first on the CSC website, then on XJTU’s International Student Application System. Online submission is the only accepted method, and an application fee of RMB 800 for scholarship applicants is paid after initial review. Registration is usually in September.",
+  ],
+  howToApply: [
+    "Apply on the CSC website (campuschina.org), choosing Program Type B and Agency No. 10698. Download, print and sign the Chinese Government Scholarship application form.",
+    "Apply online through the XJTU International Student Application System (isso.xjtu.edu.cn/recruit/login) and upload all documents. Hard copies are not accepted.",
+    "Submit before 17:00 Beijing time on 31 March 2027. Incomplete applications are rejected and documents are not returned.",
+    "If you pass the initial review, you receive a payment notice by system message or email. Pay the RMB 800 application fee, which is non-refundable.",
+    "Keep your email, phone and address current in the system and reply on time, as a late reply can mean automatic rejection. An interview or exam may be required.",
+    "If admitted, you receive an Admission Notice and a JW201/202 form to apply for an X visa. Register in September on the date set by the School of International Education.",
+  ],
+  aboutOrg: [
+    "Xi’an Jiaotong University’s School of International Education runs international admissions. Contact the International Student Admissions Office at No. 28 Xianning West Road, Xi’an, by email at adm-sie@xjtu.edu.cn or by phone on +86-29-82665924.",
+  ],
+  process: [
+    "The scholarship program closes at 17:00 Beijing time on 31 March 2027. Registration is usually in September, on the date set in that year’s notice. Missing registration by more than two weeks cancels admission and scholarship status.",
+  ],
+  selection: [
+    "Outstanding candidates are admitted after a comprehensive review of documents, plus any interview or examinations.",
+    "Scholarships are awarded by comprehensive ranking and the number of seats available each year.",
+  ],
+  tips: [
+    "Do both applications. The CSC form alone is not enough, and neither is the XJTU application alone.",
+    "Check whether your program needs a supervisor’s acceptance or recommendation letter in the program list before you apply.",
+    "Your physical exam record is valid for only 6 months, so time it close to your application.",
+    "Documents not in Chinese or English need notarized Chinese or English versions.",
+    "At registration, XJTU re-checks your original diploma, language certificates and physical exam. Failing this cancels admission and scholarship status.",
+  ],
+},
+
+"chinese-government-scholarship-university-program-csc-type-b-at-chang-an-university-2027": {
+  about: [
+    "Chang’an University in Xi’an, China, offers the Chinese Government Scholarship (University Program, Type B) for 2027–2028 to international students at bachelor’s, master’s and doctoral levels. The scholarship fully exempts standard tuition and accommodation fees and includes comprehensive medical insurance for international students in China.",
+    "It also pays a monthly living allowance for 12 months a year: RMB 2,500 for bachelor’s, RMB 3,000 for master’s and RMB 3,500 for doctoral students. You must have an academic average of at least 80, or 78 if your materials or published papers show strong ability, plus the language level for your program.",
+    "There are two batches. The first batch runs from 9 November 2026 to 28 February 2027, has more quotas and has no major restrictions. The second batch runs from 1 March to 31 March 2027 and is limited to five engineering majors. Apply in the first batch if you can.",
+  ],
+  howToApply: [
+    "Choose your program and major from the Chinese-taught or English-taught lists, and for master’s or doctoral study find a supervisor who can give you a conditional acceptance letter.",
+    "Apply on the CSC portal (www.csc.edu.cn/studyinchina) with Agency No. 10710 and Program Category Type B.",
+    "Apply on Chang’an University’s application system (is.chd.edu.cn) and upload all your documents. Complete the CSC form in the university system only.",
+    "Pay the RMB 600 application fee on the system homepage right after submitting. It is non-refundable.",
+    "Check the university system and your email regularly for revision requests and status updates.",
+    "Wait for results. First-batch results are emailed before 31 March 2027 (tentative), and the national CSC shortlist comes before 20 June. Admission notices and JW201 forms follow in early July.",
+  ],
+  aboutOrg: [
+    "Chang’an University’s International Education School handles these applications from Office 221, Middle-section of Nan’er Huan Road, Xi’an. Contact: apply@chd.edu.cn or +86-29-82334167. The university says it has never authorised any third party to handle its CSC applications.",
+  ],
+  process: [
+    "First batch: 9 November 2026 to 28 February 2027. Second batch: 1 to 31 March 2027. Applicants not chosen in the first batch move automatically to the second. Bachelor’s applicants must submit their CSCA scores by 31 May 2027 or lose their admission. Dates for results are tentative.",
+  ],
+  selection: [
+    "Applicants are shortlisted on their materials. The motivation letter, research proposal, recommendation letters, conditional acceptance letter and academic achievement certificates are marked as highly important. Selected candidates then go through the nationwide CSC review.",
+  ],
+  tips: [
+    "Apply in the first batch, which has more quotas and no major restrictions.",
+    "Second-batch applicants can only choose Communication and Transportation Engineering, Computer Science and Technology, Mechanical Engineering, Civil Engineering or Vehicle Engineering.",
+    "Master’s and doctoral applicants need the 2027 conditional acceptance letter from a future supervisor, so contact supervisors early.",
+    "Bachelor’s applicants must send their CSCA transcript by 31 May 2027.",
+    "Your physical exam form is valid for six months and the non-criminal record is usually issued within six months before you submit.",
+  ],
+},
+
+"ntu-mae-graduate-scholarship-msc-in-green-energy-technologies-august-2027-intake": {
+  about: [
+    "The MAE Graduate Scholarship is offered by the School of Mechanical and Aerospace Engineering (MAE) at Nanyang Technological University, Singapore. It supports applicants to the MSc in Green Energy Technologies, a coursework master’s that combines a mechanical engineering core with green energy, sustainability and policy topics.",
+    "A full scholarship covers 100% of tuition fees, excluding miscellaneous fees. The committee may instead award a partial scholarship of 50%. It does not cover the S$50 application fee or the S$5,000 acceptance deposit. Holders must keep a CGPA of 3.50 each semester.",
+    "This listing is for the August 2027 intake. Both the programme application (1 October 2026 to 31 March 2027) and the scholarship application close on 31 March 2027. Applicants are assessed on academic record, working experience, achievements and awards, and shortlisted applicants may be interviewed.",
+  ],
+  howToApply: [
+    "Check you have a good bachelor’s degree in engineering, such as aerospace, mechanical or electrical, and English proof (IELTS 6.0 or TOEFL iBT 85) if your university did not teach in English.",
+    "Apply for the MSc in Green Energy Technologies through the Coursework Programmes Admission Guide linked on the NTU programme page. Upload two reference letters, a statement of purpose and your English test scan, and pay the S$50 fee.",
+    "Fill in the MAE Graduate Scholarship Application Form and email it to mae-mscadmissions@ntu.edu.sg by 31 March 2027.",
+    "Prepare for a possible interview if you are shortlisted.",
+    "If you accept an offer, pay the S$5,000 deposit. It is offset against tuition after matriculation but is not covered by the scholarship.",
+  ],
+  aboutOrg: [
+    "The School of Mechanical and Aerospace Engineering (MAE) at NTU Singapore runs the MSc in Green Energy Technologies, a programme endorsed by the United Nations Institute for Training and Research (UNITAR) as a CIFAL-UNITAR degree. Contact the MSc admissions team at mae-mscadmissions@ntu.edu.sg.",
+  ],
+  process: [
+    "Applications for the August 2027 intake open on 1 October 2026 and close on 31 March 2027. The scholarship form is due by the same date. Study is full-time (1 to 2 years) or part-time (2 to 4 years).",
+  ],
+  selection: [
+    "The Scholarship Evaluation Committee assesses academic record, working experience, achievements and awards. Shortlisted applicants may be interviewed. Meeting the entry requirements does not guarantee admission.",
+  ],
+  tips: [
+    "Send the scholarship form to mae-mscadmissions@ntu.edu.sg separately from the programme application. Both are due on 31 March 2027.",
+    "Highlight work experience, achievements and awards as well as grades, since these are all assessed.",
+    "Plan for the costs the scholarship does not cover: the S$50 application fee and the S$5,000 acceptance deposit.",
+    "Keep your CGPA at 3.50 or above every semester to keep the award.",
+  ],
+},
+
+// SKIPPED: none
+// NEEDS_CHECKING: think-big-scholarships-2027-university-of-bristol - the application form web address contains "thinkbig2026" although the page refers to September 2027 entry; deadline 1 pm UK time 19 March 2027 matches. Award value is not stated on the page.
+
+}
+
+for (const [slug, extra] of Object.entries(backfill2026Dec12g)) {
+  autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
+}
