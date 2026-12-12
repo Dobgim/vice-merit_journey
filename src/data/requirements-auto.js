@@ -23501,3 +23501,84 @@ const backfill2026Dec12y = {
 for (const [slug, extra] of Object.entries(backfill2026Dec12y)) {
   autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
 }
+
+// Backfill 2026-12-12 (17:00 UTC run, NL scholarships)
+const backfill2026Dec12x = {
+"university-of-groningen-nl-scholarship-2027-28": {
+  aboutOrg: [
+    "The NL Scholarship is made possible by the Dutch Ministry of Education, Culture and Science together with Dutch research universities and universities of applied sciences. The University of Groningen pays the award out to its own selected students."
+  ],
+  process: [
+    "First get an admission offer letter from the University of Groningen for an eligible master’s programme. Then write a motivation letter, complete the scholarship application form linked on the official page and submit it before the 1 February deadline. Only complete applications are considered.",
+    "The €5,000 is paid in the first year of study, in instalments after you arrive in the Netherlands. It covers one year and can be received only once."
+  ],
+  selection: [
+    "Applicants are ranked by comparing their academic merit (results, academic research activities and an overall evaluation of previous education) and the motivation statement in their application."
+  ],
+  tips: [
+    "This is not a full-tuition scholarship: it is €5,000 in the first year only, so plan how you will fund the rest.",
+    "You need an admission offer for an eligible master’s programme before you apply, so check the programme list on the official page first.",
+    "Students with EEA nationality are not eligible, and students from Switzerland and Suriname are also excluded.",
+    "You cannot apply if you already hold a Dutch degree or have received the NL Scholarship before.",
+    "Incomplete applications are not considered, so submit the motivation letter and full form before 1 February."
+  ]
+},
+"utrecht-university-nl-scholarship-2027-28-master-s": {
+  aboutOrg: [
+    "The NL Scholarship is made possible by the Dutch Ministry of Education, Culture and Science and Dutch research universities and universities of applied sciences. Utrecht University awards it to selected non-EU/EEA students starting an international master’s programme there."
+  ],
+  process: [
+    "Apply to an eligible master’s programme, log in to your OSIRIS Online Application account, find “NL Scholarship” on the dashboard, click “View/Edit” for the scholarship linked to your programme, then complete and submit the form before 1 February 23:59 CET.",
+    "Selection begins only after the deadline, and results are aimed for mid-April. The amount (€5,000, €10,000 or €15,000) is paid in the first year, even for two-year programmes."
+  ],
+  selection: [
+    "Selection looks at your academic background shown in the master’s application, your motivation (how your time in the Netherlands and at Utrecht University relates to your future goals) and the quality and feasibility of your financial plan, shown through the Statement of Financial Resources."
+  ],
+  tips: [
+    "The financial plan must cover the full nominal duration of the programme, because the scholarship covers only part of the costs.",
+    "If you submit between 27 January and 1 February, incomplete or incorrect information cannot be updated or supplemented, so apply early.",
+    "Only some programmes participate: check the “Tuition fees and financial support” section of your programme page.",
+    "Applicants must never have been enrolled at a Dutch institution before (exchange participation does not count).",
+    "Your motivation should link the Netherlands and Utrecht University to your future goals."
+  ]
+},
+"um-nl-brightlands-talent-scholarship-2027-28-maastricht": {
+  aboutOrg: [
+    "The scholarship is run by the Maastricht University International Services Desk. It is linked to the Brightlands, four innovation campuses in Limburg, the Netherlands. For 2027-2028 the participating programmes are linked to the Chemelot and Maastricht Health campuses."
+  ],
+  process: [
+    "Apply to a participating master’s programme via Studielink, which gives you a UM student ID. Then log in with your UM account and submit the scholarship form with a CV (maximum two A4 pages), a motivation letter on the official template, proof of academic excellence, a personal statement of financial need, one reference letter and your referee’s contact details. Applications run from 1 October 2026 to 1 February 2027 at 23:59 CET, and your master’s application must be complete by 10 December 2026.",
+    "After 1 February the files are checked for completeness. In February the faculty ranks complete files and proposes a top five, followed by an online interview with a committee of UM and Brightlands representatives. Others may go on a reserve list. You are notified in April 2027, with final status by early May, and successful candidates must sign and return the award letter."
+  ],
+  tips: [
+    "You can submit only once, and documents cannot be added or replaced afterwards.",
+    "The reference letter must come from a professor, lecturer or employer (not family), must be dated no earlier than February 2026, and letters referencing only a personal email address are rejected.",
+    "A room is mandatory until 16 July 2028: refusing the room means the scholarship is cancelled.",
+    "Pre-Academic Training (three weeks from early August 2027) and the thesis-internship programme with a Brightlands campus company are mandatory.",
+    "You need a GPA of at least 7.5/10 and must be no older than 35 on 1 September 2027."
+  ]
+},
+"vu-fellowship-programme-vufp-2027-28": {
+  aboutOrg: [
+    "The VU Fellowship Programme is a merit-based tuition fee waiver at VU Amsterdam for non-EU/EEA students who pay the higher tuition fee. VU Amsterdam has committed approximately €1 million to the programme, and VUvereniging also supports it financially."
+  ],
+  process: [
+    "From 1 October 2026 register for a master’s in Studielink and complete it in your VU dashboard (advised deadline 1 December 2026); you must be conditionally admitted before applying. From 1 November 2026 submit the VUFP application in your dashboard by 1 February 2027, 23:59 CET.",
+    "Results are announced in mid-March 2027. You must accept or decline the offer in your dashboard by the end of March, and offers not acted on within two weeks are withdrawn."
+  ],
+  selection: [
+    "GPA is only a minimum threshold (equivalent to a Dutch 8). Ranking also considers motivation, future ambitions and extracurricular activities, and only a very small percentage of applicants receive the scholarship. Only your bachelor’s GPA counts, and the committee converts grades using grade distribution statistics."
+  ],
+  tips: [
+    "Use the current form “VUFP-NLS Application form 2027-2028”; older versions are not accepted.",
+    "Combine the form, your GPA proof or transcript and a grading scale explanation into a single PDF and upload it in the Scholarship section of your dashboard.",
+    "You can apply for only one master’s programme and submit only once, and incomplete applications are not evaluated.",
+    "In a two-year programme the scholarship continues into year two only if you earn 100% of ECTS in year one.",
+    "Recipients must act as international student ambassadors, and the scholarship cannot be postponed to another academic year."
+  ]
+},
+}
+
+for (const [slug, extra] of Object.entries(backfill2026Dec12x)) {
+  autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
+}
