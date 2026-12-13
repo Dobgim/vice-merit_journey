@@ -24723,6 +24723,35 @@ for (const [slug, extra] of Object.entries(backfill2026Dec13q)) {
   autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
 }
 
+const backfill2026Dec13r = {
+"ku-leuven-science-leuven-scholarship-2027-28-12-000-a-year-for-master-s-in-sciences-including-sustainable-development": {
+  aboutOrg: ["The Science@Leuven Fund, based at KU Leuven’s Faculty of Science, funds the scholarship. It gives €12,000 per academic year for up to two consecutive years, and non-EEA students also get a partial tuition fee waiver."],
+  process: ["Applications open on 1 October 2026 and close on 15 February 2027. Apply to your master’s through KU Leuven’s application tool, wait for the confirmation email, then complete the scholarship registration form and upload that email. You need a transcript with ECTS credits and grades, a half-to-one-page description of your most relevant courses, two reference letters from internationally renowned professors and a motivation letter. Results are expected at the beginning of May 2027."],
+  selection: ["Only admitted applicants are considered. A programme director ranks candidates mainly by academic results, then the Selection Committee ranks them on academic results, English proficiency and motivation, with the likelihood of a cum laude grade as the main criterion. About eight candidates are interviewed online, and the Fund’s Board decides how many awards to give."],
+  tips: ["You can apply for the scholarship as soon as you apply to the programme, but it is dropped if you are not admitted.", "Do not skip uploading the programme confirmation email.", "Ask your referees early, since they must be internationally renowned professors.", "You must be willing to act as a programme ambassador."],
+},
+"tu-graz-cybersecurity-scholarship-2027-28-master-s-information-security": {
+  aboutOrg: ["The Cybersecurity Scholarships at TU Graz are funded by NXP Semiconductors (gold sponsor) and Stiftung SIC (silver sponsor) in collaboration with TU Graz. The master’s scholarship pays up to €17,600 at the start of each semester over a maximum of two years."],
+  process: ["Applications are open from 15 October 2026 to 15 February 2027 through the “Apply now” link on the master’s scholarships application page. The scholarship is for new international students who completed a bachelor’s at another university and plan a Major in Information Security within the Master’s in Computer Science, Information and Computer Engineering, or Software Engineering and Management."],
+  tips: ["Scholarship holders receive individual advice from mentoring academic staff.", "Past holders describe internship opportunities, including at Stiftung SIC and the Institute of Applied Information Processing and Communications.", "The “taking off with cybersecurity” website lists other initiatives, including part-time researcher positions during the master’s."],
+},
+"ruth-first-scholarship-2027-28-durham-university-for-southern-africans": {
+  aboutOrg: ["The Ruth First Educational Trust and Durham University jointly aim to award the Ruth First Scholarship, one award for a full-time, one-year taught master’s starting September or October 2027. MBA programmes are excluded."],
+  process: ["Both your academic application and your scholarship application are due on 1 March 2027. Submit the academic application to Durham through the applicant portal and give admissions evidence of your scholarship application, then complete the online scholarship form and read the guidance on the Ruth First Educational Trust website. Outcomes are expected in late June 2027."],
+  selection: ["The panel looks for strong academic ability, personal qualities suited to postgraduate study, and active commitment to good causes. Successful candidates are expected to be positive ambassadors for their countries and to use their skills for the benefit of their home societies in Africa. The award covers full tuition, a living stipend over 12 months, a return flight, accommodation and meals at St Chad’s College, a settling-in allowance and your UK visa and health surcharge costs."],
+  tips: ["Apply only if you meet the essential eligibility criteria: citizenship or main residence in one of ten listed southern African countries, no existing master’s degree, and no prior university study outside southern Africa.", "Show voluntary work or leadership for community, youth, education, health or human rights causes.", "Complete every section and proofread carefully.", "Email ruthfirst.trust@durham.ac.uk or scholarships.advice@durham.ac.uk with questions."],
+},
+"asbs-global-impact-scholarship-2027-full-fee-waiver-university-of-glasgow": {
+  aboutOrg: ["The ASBS Global Impact Scholarship is a University of Glasgow award run through the Adam Smith Business School. It gives a full fee waiver, and five scholarships are available for one-year, full-time taught master’s programmes starting in September 2027."],
+  process: ["Applications close at 11:45 AM UK time on 31 March 2027. Click Apply, register on the Scholarship Portal and submit. Successful Stage 1 applicants are invited to Stage 2 by 2 April 2027, then submit a 2-minute video about the Business School’s mission and values by 9 April 2027. Final decisions are sent by 19 April 2027."],
+  selection: ["Stage 1 assesses your online application, and Stage 2 reviews your video. The award favours applicants who show resilience, curiosity and commitment to positive change. You need academic excellence equivalent to UK First Class Honours and an offer you accept for an eligible programme."],
+  tips: ["Apply as soon as you are eligible rather than waiting for the deadline.", "Review the School’s mission and values before recording your video; alternative formats are available if you cannot submit a video.", "Scholarships cannot be combined, and only the highest-value award is given.", "PgDips, PgCerts and MRes courses do not qualify."],
+},
+}
+for (const [slug, extra] of Object.entries(backfill2026Dec13r)) {
+  autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
+}
+
 for (const [slug, extra] of Object.entries(backfill2026Dec13a)) {
   autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
 }
