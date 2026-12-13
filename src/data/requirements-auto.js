@@ -24405,6 +24405,109 @@ for (const [slug, extra] of Object.entries(backfill2026Dec13k)) {
   autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
 }
 
+const backfill2026Dec13l = {
+"tufts-master-of-public-health-25-tuition-scholarship-fall-2027-standalone-mph": {
+  documents: [
+    "SOPHAS application with your coursework and grades, a recent résumé, a Statement of Purpose of about 750 words and three recommenders’ names",
+    "Three letters of recommendation sent through SOPHAS, at least one academic if you are in a degree or finished one within five years",
+    "Official transcripts from every institution you attended, sent directly to SOPHAS",
+    "NACES course-by-course evaluation for institutions outside the US or English-speaking Canada",
+    "Proof of English: TOEFL 100 or higher (iBT, taken before 21 January 2026) or 5.0 on the new scale, IELTS 7.0 or higher, or qualifying study or work in listed English-speaking countries",
+    "Optional GRE, MCAT, DAT or GMAT scores",
+  ],
+  about: [
+    "Tufts University School of Medicine gives a 25% tuition scholarship to every admitted student in its stand-alone Master of Public Health, on campus or online. It is awarded automatically, regardless of financial need or academic merit.",
+    "There is no separate scholarship form. You apply to the MPH through SOPHAS, and admitted students may also be considered for extra merit- or need-based awards. Dual-degree B/MPH students get 15%, which gives the same overall 25% discount. Students on Tufts Tuition Remission are not eligible.",
+    "For Fall 2027 the priority deadline is 1 February 2027 and the final deadline is 15 April 2027. No particular undergraduate major or work experience is required.",
+  ],
+  howToApply: [
+    "Create a SOPHAS application. The fee is $155 for the first programme and $65 for each additional school.",
+    "Enter your coursework and grades, résumé, and the three recommenders’ names, and write a Statement of Purpose of about 750 words.",
+    "Ask your three recommenders to submit their letters through SOPHAS, and send official transcripts directly to SOPHAS.",
+    "If you studied outside the US or English-speaking Canada, add a NACES course-by-course evaluation, and send English proof if you are a non-native speaker.",
+    "Submit a complete application by 1 February 2027 for priority or 15 April 2027 for the final deadline. Admitted students receive the 25% scholarship automatically.",
+  ],
+  aboutOrg: ["Tufts University School of Medicine runs the MPH. The Public Health Admissions Committee reviews applications."],
+  process: ["The 2027 application opened on 13 August 2026. For Fall 2027 the priority deadline is 1 February 2027 and the final deadline is 15 April 2027. International F-1 and J-1 deadlines for Fall 2027 are the same. The committee looks for strong written and verbal communication, good quantitative ability, and a mature understanding of and interest in public health."],
+  tips: ["Applicants who cannot show English proficiency are not offered admission.", "A final transcript showing your conferred undergraduate degree must arrive by the programme start.", "Scholarship questions go to ph.admissions@tufts.edu."],
+},
+"dreyfus-program-for-transformative-research": {
+  documents: [
+    "Five-page project essay covering the research and the investigator’s track record",
+    "Discussion of the research landscape and how the work differs from existing efforts",
+    "Three-year project plan",
+    "Institutional letter of support",
+    "Investigator’s CV",
+  ],
+  about: [
+    "The Camille and Henry Dreyfus Foundation’s Program for Transformative Research gives eight Development Grants of $600,000 each, paid in three annual instalments of $200,000. At the end of that period the Foundation picks one project for a $1.5 million Transformative Research Award.",
+    "It is for accomplished mid-career faculty within 15 years of tenure promotion, at a US or US-territory institution that grants a bachelor’s or higher degree in the chemical sciences. Each institution may submit only one proposal per cycle. The programme looks for bold and original ideas that open a significant new direction for the investigator.",
+    "The deadline is 27 April 2027. No detailed budget or preliminary data is required.",
+  ],
+  howToApply: [
+    "Check that you are within 15 years of tenure promotion and that your institution has not already chosen another proposal for this cycle.",
+    "Write a five-page project essay on the research and your track record, with a discussion of how the work differs from existing efforts.",
+    "Prepare a three-year project plan and your CV, and get an institutional letter of support.",
+    "Follow the application instructions on the programme’s page on the Dreyfus Foundation website and submit by 27 April 2027.",
+  ],
+  aboutOrg: ["The Camille and Henry Dreyfus Foundation runs the programme. H. Scott Walter is its President, and Milan Mrksich of Northwestern University chairs the Scientific Affairs Committee."],
+  process: ["Applications close on 27 April 2027. Proposals are judged on their potential for broad, transformative impact in the chemical sciences and on the investigator’s scientific creativity and leadership, with preference for interdisciplinary and underfunded areas. After three years the Foundation chooses one project for the $1.5 million award."],
+  tips: ["Only one proposal per institution is allowed, so check with your research office early.", "You do not need a detailed budget or preliminary data."],
+},
+}
+for (const [slug, extra] of Object.entries(backfill2026Dec13l)) {
+  autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
+}
+
+const backfill2026Dec13m = {
+"chinese-government-scholarship-csc-type-b-at-beijing-institute-of-technology-2027": {
+  about: [
+    "Beijing Institute of Technology (BIT) offers Chinese Government Scholarship Type B, the University Program, which includes the High Level Graduate Program and the Silk Road Program. You apply directly to BIT rather than through a Chinese embassy.",
+    "The scholarship covers full tuition, a free university dormitory or an accommodation subsidy, a monthly stipend of CNY 3,000 for master’s students and CNY 3,500 for PhD students, and comprehensive medical insurance of CNY 800 per person per year.",
+    "There are two application rounds: 15 October 2026 to 15 February 2027, and 16 February to 15 April 2027.",
+  ],
+  howToApply: [
+    "Register on the CSC portal (studyinchina.csc.edu.cn) and upload your documents. BIT’s agency number is 10007, and the type is B.",
+    "Register on the BIT portal (apply.isc.bit.edu.cn) and upload your documents there too. You must complete both.",
+    "Submit in the first round (15 October 2026 to 15 February 2027) or the second round (16 February to 15 April 2027).",
+    "Contact the Office of International Students at isc.bit.edu.cn for details on eligibility and documents.",
+  ],
+  aboutOrg: ["Beijing Institute of Technology’s Office of International Students handles Type B applications, which run through both the CSC portal and BIT’s own portal."],
+  process: ["First round: 15 October 2026 to 15 February 2027. Second round: 16 February to 15 April 2027. You apply on both the CSC portal and BIT’s portal."],
+  tips: ["Upload your documents to both portals, since applying on only one is not enough.", "BIT’s agency number on the CSC portal is 10007 and the type is B."],
+},
+"university-of-science-and-technology-beijing-chinese-government-scholarship-2027-type-b": {
+  documents: [
+    "Online application form",
+    "Degree certificates and transcripts",
+    "Personal statement",
+    "Two recommendation letters",
+    "Language certificate: HSK 5 (master’s) or HSK 6 (doctoral) for Chinese-taught programmes, or IELTS 6.0, TOEFL 80 or another official English certificate for English-taught programmes",
+    "Passport copy",
+    "Health certificate",
+    "Financial guarantee letter",
+    "Police clearance certificate",
+  ],
+  about: [
+    "The University of Science and Technology Beijing (USTB) offers Chinese Government Scholarship Type B, covering the High-Level Graduate Program and the Silk Road Program for the 2027 intake. You apply directly to USTB, unlike Type A, which goes through Chinese embassies or consulates.",
+    "Applicants must be non-Chinese citizens with a valid foreign passport, in good health and of good conduct. Master’s applicants should generally be 40 or younger with a degree equivalent to a Chinese bachelor’s, and doctoral applicants 45 or younger with a degree equivalent to a Chinese master’s.",
+    "The Type B application period runs from 1 November to 15 April of the following year, which for the 2027 intake means roughly 1 November 2026 to 15 April 2027.",
+  ],
+  howToApply: [
+    "Check your age, degree and language level: HSK 5 for Chinese-taught master’s, HSK 6 for doctoral, or IELTS 6.0 or TOEFL 80 for English-taught programmes.",
+    "Prepare your degree certificates, transcripts, personal statement, two recommendation letters, language certificate, passport copy, health certificate, financial guarantee letter and police clearance certificate.",
+    "Submit the graduate application on the USTB online portal (onlineapply.ustb.edu.cn), using institution code 10008, applying directly to USTB.",
+    "Apply before the Type B period ends on 15 April 2027, and see isc.ustb.edu.cn/jxj for full scholarship details.",
+  ],
+  aboutOrg: ["The University of Science and Technology Beijing runs Type B applications through its international admissions office."],
+  process: ["The Type B application period is 1 November to 15 April of the following year. Apply directly to USTB with institution code 10008 through its online portal."],
+  tips: ["The page does not list documents specific to Type B, so the general graduate application materials apply; check the scholarship page for benefits.", "Age limits follow each scholarship’s own criteria, so confirm yours before applying."],
+},
+}
+for (const [slug, extra] of Object.entries(backfill2026Dec13m)) {
+  autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
+}
+
 for (const [slug, extra] of Object.entries(backfill2026Dec13a)) {
   autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
 }
