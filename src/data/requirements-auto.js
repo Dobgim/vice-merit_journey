@@ -24508,6 +24508,83 @@ for (const [slug, extra] of Object.entries(backfill2026Dec13m)) {
   autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
 }
 
+const backfill2026Dec13n = {
+"imperial-school-of-public-health-master-s-scholarships-2027-28": {
+  documents: ["Online scholarship form covering your family finances, your interest and motivation, your achievements and how the scholarship would help you", "A programme application for an eligible School of Public Health master’s starting October 2027"],
+  about: [
+    "The Imperial School of Public Health Master’s Scholarships help students with financial need start an eligible School of Public Health master’s in October 2027. Five awards are available for 2027 entry.",
+    "On-campus programmes get a tuition award up to the Home fee rate, and the online Master of Public Health gets full tuition regardless of fee status. UK, EU and overseas applicants may apply, but only new entrants, and you must intend to start in 2027/28 without deferring.",
+    "The scholarship form closes at 23:59 UK time on 30 April 2027, and decisions are expected in June 2027.",
+  ],
+  howToApply: [
+    "Apply first for an eligible School of Public Health master’s through the admissions system. You do not need an offer to apply for the scholarship, but you need one before any award is made.",
+    "Complete the separate online scholarship form in one session. It asks about family finances, your interest and motivation, your achievements and how the scholarship would help.",
+    "Submit the form by 23:59 UK time on 30 April 2027.",
+    "Check the Master of Public Health application round you are targeting: Round 3 closes on 10 March 2027 and Round 4 on 28 April 2027.",
+    "Expect a decision in June 2027.",
+  ],
+  aboutOrg: ["Imperial College London’s School of Public Health funds the awards for its master’s students."],
+  process: ["The scholarship form closes at 23:59 UK time on 30 April 2027 and decisions are expected in June 2027."],
+  selection: ["Awards are need-based and also weigh academic potential, relevant experience, motivation and career aspirations."],
+  tips: ["The form must be completed in one session, so prepare your answers beforehand.", "Current students on the course do not qualify, but current Imperial students applying for a new eligible programme are welcome."],
+},
+"tilburg-university-waiver-2027-28-50-tuition-for-non-eea-master-s-students": {
+  documents: ["Tilburg University Waiver application form", "A master’s programme application, since only conditionally or unconditionally admitted applicants enter the draw"],
+  about: [
+    "The Tilburg University Waiver cuts the institutional tuition fee by 50% for non-EEA students on one-year, non-research master’s programmes starting in September 2027. Only 21 awards are available.",
+    "You must have non-EEA nationality and have finished, or be finishing before the programme starts, your latest degree in one of the listed eligible countries. It must be your first Tilburg master’s, and pre-master’s students and February-intake applicants are not eligible.",
+    "Submit the waiver form by 1 April 2027. If more people apply than there are awards, a random lottery among admitted applicants decides.",
+  ],
+  howToApply: [
+    "Apply for an eligible one-year master’s programme at Tilburg University starting September 2027 and aim to be conditionally or unconditionally admitted.",
+    "Check the page’s list of eligible countries for your most recent degree.",
+    "Submit the Tilburg University Waiver application form by 1 April 2027. You can do this while you submit your master’s application.",
+    "If there are more applicants than awards, wait for the lottery among admitted applicants. A reserve lottery covers unused awards for applicants who applied by 1 April 2027 and are admitted by 1 June 2027.",
+    "Show you can pay the other half of the tuition and meet the Dutch Immigration Service’s financial requirements.",
+  ],
+  aboutOrg: ["Tilburg University funds the waiver as part of its master’s tuition fee and scholarship programme."],
+  process: ["The waiver form is due on 1 April 2027. Selection is by random lottery among admitted applicants if applications exceed the 21 awards."],
+  tips: ["The waiver cannot be deferred: if you defer or withdraw, the award is cancelled.", "Apply for the programme early, because only admitted applicants enter the draw."],
+},
+"ucd-global-excellence-scholarships-2027-28-all-other-regions-round-100-and-50-tuition": {
+  documents: ["Offer or conditional offer for an eligible UCD course", "Scholarship application with the “General Questions” answered in the UCD scholarship portal"],
+  about: [
+    "The UCD Global Excellence Scholarships give 100% or 50% tuition fee scholarships to incoming international students at University College Dublin. They are for students classed as non-EU for tuition fee purposes, at undergraduate and graduate taught level.",
+    "This listing is the round for applicants from all other regions, with a deadline of 31 March 2027. You need an offer, or a conditional offer, for an eligible UCD course first.",
+    "Results are shared about seven weeks after each regional deadline through SISWeb.",
+  ],
+  howToApply: [
+    "Apply to an eligible UCD course as early as possible, because UCD cannot guarantee that every admissions application is processed before the scholarship deadline.",
+    "Wait for an offer or conditional offer and check that your programme is on the eligible list.",
+    "Log in with UCD Connect using the same details as your programme application, go to “Applications”, then “Scholarship Applications”, and choose the Global Excellence Scholarship.",
+    "Answer the “General Questions” and submit before 11:59pm Irish time on 31 March 2027.",
+    "If you hold offers for several programmes, choose the one programme you want considered, because only one can be.",
+  ],
+  aboutOrg: ["University College Dublin’s UCD Global office runs the Global Excellence Scholarships."],
+  process: ["The deadline for this round is 31 March 2027, with results about seven weeks later through SISWeb."],
+  tips: ["Read the 2027 application instructions and terms and conditions on the scholarship page before applying.", "Only one programme can be considered per application."],
+},
+"acu-graduate-research-scholarship-package-2027-round-1-international-phd-and-research-degrees": {
+  about: [
+    "The ACU Graduate Research Scholarship Package supports research higher degree students at Australian Catholic University. International applicants in Round 1 start on the first day of Research Term D in October 2027.",
+    "The 2027 international package lists a stipend of AUD $35,550 a year, a tuition fee scholarship worth about AUD $35,768 a year, and overseas student health cover with a relocation allowance of up to AUD $2,000.",
+    "Applications are open to anyone whose proposed research fits ACU’s broad areas of expertise and who is enrolled or eligible to enrol in an accredited ACU research higher degree. The Round 1 deadline is 11:59 PM AEDT on 1 April 2027.",
+  ],
+  howToApply: [
+    "Choose a research topic that aligns with one of ACU’s areas of expertise.",
+    "Apply for admission to an accredited ACU research higher degree.",
+    "Apply for the Graduate Research Scholarship Package in Round 1, which closes at 11:59 PM AEDT on 1 April 2027. Applications open twice a year, in April and October.",
+    "If you are an international applicant, plan to start on the first day of Research Term D in October.",
+  ],
+  aboutOrg: ["Australian Catholic University’s Graduate Research School runs the scholarship package."],
+  process: ["Round 1 closes at 11:59 PM AEDT on 1 April 2027. Applications open twice a year, in April and October."],
+  tips: ["Use the Graduate Research Scholarship Package page for 2027 dates, since a separate ACU Stipend Scholarship page shows the 2026 cycle."],
+},
+}
+for (const [slug, extra] of Object.entries(backfill2026Dec13n)) {
+  autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
+}
+
 for (const [slug, extra] of Object.entries(backfill2026Dec13a)) {
   autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
 }
