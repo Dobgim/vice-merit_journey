@@ -24229,6 +24229,90 @@ for (const [slug, extra] of Object.entries(backfill2026Dec13h)) {
   autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
 }
 
+const backfill2026Dec13i = {
+"university-of-guelph-vaccarino-president-s-scholarship": {
+  documents: ["Online scholarship application (Fall 2027 form)", "Reference letters, submitted by the reference deadline"],
+  about: [
+    "The Dr. Franco J. Vaccarino President’s Scholarship is a University of Guelph award for international students starting an undergraduate degree in Fall 2027. Two scholarships are given, each valued at $42,500.",
+    "The package also includes a summer research assistantship, mentorship from a leading professor and guaranteed first-choice residence in first year. It is for students with an admission average of at least 90.0% (Canadian curriculum equivalent) and strong leadership in their school and community.",
+    "You must be an international (visa) student entering the first semester of an undergraduate degree who has never attended a post-secondary institution. Canadian citizens and permanent residents are not eligible. Your form is due on 8 March 2027 and references on 15 March 2027.",
+  ],
+  howToApply: [
+    "Apply for admission to the University of Guelph so you hold a valid student ID number.",
+    "Complete the Fall 2027 online scholarship application form by 4:00 p.m. EST on 8 March 2027.",
+    "Describe your leadership contributions to your school and community, with concrete examples of change you have driven.",
+    "Ask your referees to submit their letters by 4:00 p.m. EDT on 15 March 2027.",
+    "If you win, pay your residence deposit by its deadline to keep your guaranteed first-choice place.",
+  ],
+  aboutOrg: ["The University of Guelph in Canada awards the Vaccarino President’s Scholarship to outstanding international undergraduate applicants."],
+  process: ["Your application is due on 8 March 2027 and reference letters on 15 March 2027. Selection is based on an outstanding academic record, contributions to school and community, innovative approaches to change and potential as a future leader."],
+  tips: ["The two deadlines differ by a week: your form is due 8 March and your references 15 March 2027, so brief your referees early."],
+},
+"university-of-twente-scholarship-2027": {
+  documents: ["Admission letter (conditional or unconditional) for a qualifying University of Twente master’s programme", "Your University of Twente student number", "Proof of English language ability, already submitted with your academic application", "UTS scholarship application form"],
+  about: [
+    "The University of Twente Scholarship (UTS) is a partial scholarship for top international students starting a qualifying UT master’s programme in September 2027. It pays €3,000 to €22,000 for one year and compensates study-related costs, and tuition is not paid on your behalf.",
+    "You must be among the top 5 to 10% of your graduating class at your home university. It is not open to Dutch or current UT students, EU/EEA students, ITC master’s students, pre-master students, or students who pay the statutory tuition fee.",
+    "The form opens on 15 October 2026 and closes at 16:00 CET on 1 April 2027, with results in the first week of May 2027. For a two-year programme, a second-year amount may follow if you reach an average grade of 7 and at least 50% of credits.",
+  ],
+  howToApply: [
+    "Apply for a qualifying master’s programme at the University of Twente first, with your proof of English.",
+    "Wait for a conditional or unconditional admission letter. Provisional results can take up to 8 weeks.",
+    "Use your student number to fill in the UTS application form on the university’s website before 16:00 CET on 1 April 2027.",
+    "Wait for the result in the first week of May 2027. Only one UT scholarship can be awarded per student.",
+    "If you receive it, you may also apply for the Kipaji Scholarship for programmes starting September 2027, which has extra requirements.",
+  ],
+  aboutOrg: ["The University of Twente in the Netherlands offers the UT Scholarship to excellent international master’s students."],
+  process: ["The form opens on 15 October 2026 and closes at 16:00 CET on 1 April 2027. Selection is based on academic excellence, shown by your standing in your graduating class. Results are expected in the first week of May 2027. Questions go to sgw-scholarships-ces@utwente.nl."],
+  tips: ["You must not be eligible for a Dutch study loan, and you must meet visa and English language requirements.", "Apply for the master’s programme early, since you need an admission letter before you can apply for the scholarship."],
+},
+"university-of-twente-nl-scholarship-2027-28": {
+  documents: ["Admission letter (provisional or full) for a qualifying University of Twente master’s programme", "Your University of Twente student number", "Proof of English language ability, already submitted with your academic application", "NL Scholarship application form"],
+  about: [
+    "The NL Scholarship is a €5,000 award paid for the first year only, for non-EU/EEA students starting a master’s at the University of Twente in 2027/2028. It compensates study-related costs, and the university does not pay tuition on your behalf.",
+    "You need a CGPA of at least 7.5 out of 10, placing you in roughly the top 5 to 10 percent of your graduating class, and you must not have completed a full degree in the Netherlands. You cannot be eligible for a Dutch study grant or the statutory tuition fee.",
+    "The application form opens on 15 October 2026 and closes at 16:00 CET on 1 April 2027, with results expected in the first week of May 2027.",
+  ],
+  howToApply: [
+    "Apply for a qualifying master’s programme at the University of Twente first.",
+    "Wait for provisional admission, which can take up to 8 weeks after you apply.",
+    "Use your student number to complete the NL Scholarship form through the “Apply now” link before 16:00 CET on 1 April 2027.",
+    "Check that you meet the English language requirement and the conditions for a Dutch entry visa, if you need one.",
+    "Expect the result in the first week of May 2027.",
+  ],
+  aboutOrg: ["The NL Scholarship is offered by the University of Twente for talented non-EU/EEA master’s students."],
+  process: ["The form opens on 15 October 2026 and closes at 16:00 CET on 1 April 2027. Eligible applicants are assessed on academic excellence, shown by the CGPA threshold. Results are expected in the first week of May 2027. Questions go to sgw-scholarships-ces@utwente.nl."],
+  tips: ["The award is paid for the first year only.", "You must have been at least provisionally admitted before you can apply."],
+},
+}
+for (const [slug, extra] of Object.entries(backfill2026Dec13i)) {
+  autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
+}
+
+const backfill2026Dec13j = {
+"edinburgh-llm-in-comparative-private-law-scholarship-2027-28-10-000": {
+  aboutOrg: ["The University of Edinburgh Law School offers one partial scholarship to a student on the LLM in Comparative Private Law starting in September 2027. It is worth £10,000 against tuition fees only."],
+  process: ["Apply to the LLM in Comparative Private Law first through EUCLID, and say on your programme application that you are applying for the scholarship. Then complete the Law School Scholarship Application Form and email it to pg.law.enquiries@ed.ac.uk by 30 April 2027. Results are expected by the end of June 2027."],
+  selection: ["The award is made on academic merit and the strength of your personal statement."],
+  tips: ["You must already have applied for the programme before you apply for the scholarship.", "The programme itself closes on 30 June 2027 and may close earlier if demand is high, so apply early."],
+},
+"the-bridport-prize-2027-international-writing-competition-5-000-first-prizes-for-poetry-and-short-story": {
+  aboutOrg: ["The Bridport Prize is an international writing competition with categories for poetry, short story, flash fiction and a novel award, plus a memoir award."],
+  process: ["Poetry, Short Story, Flash Fiction and Novel Award entries close at 23:59 BST on 31 May 2027. Fees are £13 per poem, £15 per short story, £12 per flash fiction piece and £26 per novel, and they are not refundable. Shortlists are announced in July and August, and results come in mid-October 2027."],
+  selection: ["Poetry first prize is £5,000, second £1,000 and third £500, with ten Highly Commended awards of £100. Short Story first prize is £5,000. The Novel Award gives £1,500 plus mentoring from The Literary Consultancy. Side awards include the Young Writer Award (£500, ages 16–25) and the Never Too Late Award (£500, ages 60+)."],
+  tips: ["Poetry and short fiction entries have no limit on how many you can send.", "Simultaneous submissions are allowed, but a work becomes ineligible if it wins a prize elsewhere or is published before prize-giving.", "The Novel Award needs a 300-word synopsis as the first page with 5,000–8,000 words of the opening.", "Check the official rules page for the Memoir Award date, since it differs from the other categories."],
+},
+"weimar-poetry-film-award-2027-12th-edition": {
+  aboutOrg: ["The Weimar Poetry Film Award is an international competition for poetry films, run by the organisers of the Poetry Film Days in Weimar. 2027 is its 12th edition."],
+  process: ["The regular submission deadline is 28 February 2027. Submit through FilmFreeway, or by email with a signed entry form. The call is open internationally."],
+  selection: ["A jury chooses the winners of the main awards: Best Animation (€1,200) and Best Video (€1,200). A New Talents prize for student work (€500) and an audience prize (€250) are also awarded."],
+  tips: ["You must disclose any use of AI tools during submission and in the credits, and you are responsible for securing all rights.", "Check the official call for entries PDF for film length limits and how many films you may enter."],
+},
+}
+for (const [slug, extra] of Object.entries(backfill2026Dec13j)) {
+  autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
+}
+
 for (const [slug, extra] of Object.entries(backfill2026Dec13a)) {
   autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
 }
