@@ -26956,3 +26956,118 @@ export const backfill2026Dec13w = {
 for (const [slug, extra] of Object.entries(backfill2026Dec13w)) {
   autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
 }
+
+export const backfill2026Dec13x = {
+  "neville-shulman-challenge-award": { about: ["The Neville Shulman Challenge Award is a Royal Geographical Society (with IBG) grant for challenging research projects and expeditions. Established in 2001 by Neville Shulman CBE, it aims to further the understanding and exploration of the planet, including its cultures, peoples and environments, while promoting personal development.", "Two awards are made each year, each worth up to £10,000, and the grant is expected to cover most of a project’s funding. Individuals and groups can apply. Proposals directly related to PhD or MSc research are not accepted.", "The closing date is 8 January 2027, with interviews scheduled for 22 February 2027. Past awards have supported journeys and expeditions in places such as Canada’s Barren Lands, Dolpo in Nepal and Guyana."], howToApply: ["Read the RGS guidance for Society grant applicants, which sets out the grants programme, its conditions, how to apply and what is expected of successful applicants.", "Check that your project is physically and intellectually challenging and is not directly tied to PhD or MSc research.", "Email your application, or any enquiries, to grants@rgs.org before the 8 January 2027 deadline.", "If shortlisted, attend an interview; the page lists interviews for 22 February 2027.", "Note that the page’s email subject line reads “Ralph Brown Expedition Award application”, so confirm the correct subject line with grants@rgs.org."], aboutOrg: ["The Royal Geographical Society (with IBG) is a registered charity (number 208791) based at 1 Kensington Gore, London. Its work spans events, schools, research, professional support, exploration and its collections.", "Through its exploration grants programme it supports expeditions and field research, and it publicises the work of recipients each year."], process: ["Applications are sent by email to the RGS grants team. Shortlisted applicants are interviewed on 22 February 2027. The page does not state a results date, so ask grants@rgs.org if you need one."], selection: ["The RGS looks for physical and intellectual challenge, including the new insights the project will generate; local and global interest; a clear purpose to advance geographical knowledge; well-outlined data collection methods; and opportunities to share findings widely."], tips: ["Show how the project is challenging both physically and in the issue studied, since this is the first selection criterion.", "Do not submit a project that is directly part of PhD or MSc research; it will not be accepted.", "Describe your data collection methods clearly and explain how you will share findings widely.", "Budget for the award to cover most of the project, but remember the maximum is £10,000.", "Confirm the email subject line with grants@rgs.org, as the page shows another award’s name."] },
+  "hfsp-research-grants-2027-round-early-career-and-program-grants-for-international-teams": {
+    "eligibility": [
+      "Teams of 2 to 4 independent group leaders; the team must be international, preferably intercontinental, normally with one member per country and no two members at the same institution",
+      "The Principal Applicant must have a primary laboratory in an HFSP member country; other team members may be based anywhere",
+      "Early Career grants: every member must direct a research group, hold a doctoral degree (PhD, MD or equivalent), be within 5 years of starting an independent position and have earned their first doctorate no more than 10 years before the letter of intent deadline",
+      "Program grants: open to independent researchers at any career stage; early-career participation is encouraged",
+      "Team members should not have collaborated before and normally should not have co-authored original research",
+      "Not eligible: teams based all in one country, current HFSP award holders (Research Grant within the last 3 years or Accelerator Grant within the last 2 years), members on another applying team, postdocs without an independent position, and applied research such as clinical, pharmaceutical or diagnostic projects"
+    ],
+    "documents": [
+      "Letter of intent (LOI) submitted online by the Principal Applicant, including a summary of each member’s disciplinary contribution",
+      "List of joint publications between team members, if any",
+      "CVs for Early Career teams, documenting any parental leave, military service or medical conditions",
+      "Full proposal (by invitation only, due around mid-September 2027)"
+    ],
+    "benefits": [
+      "Three years of research support for teams of 2 to 4 members",
+      "Fixed award sums that depend only on team size, with no detailed budget required",
+      "Funds can pay research assistant salaries or stipends for postdocs, graduate students and technicians",
+      "Funds cannot pay salaries of the applicants, other faculty or staff, or student tuition"
+    ],
+    "about": [
+      "HFSP Research Grants fund international teams of independent researchers who combine different expertise to tackle frontier questions in the life sciences. Teams of two to four members apply together, and the programme favours collaborations that span continents and disciplines.",
+      "There are two types. Early Career Grants are for new group leaders who started an independent position within the last 5 years. Program Grants are open to researchers at any career stage, with early-career participation encouraged. Both run for three years.",
+      "In the 2027 round the call is published in December 2026 and the application site opens in mid-January 2027. You must obtain a mandatory LOI ID by 16 March 2027 and submit the letter of intent by 24 March 2027 (9:00 AM Eastern US Time). Awards are announced at the end of March 2028."
+    ],
+    "howToApply": [
+      "Choose one Principal Applicant to submit the letter of intent, and check that no team member appears on another proposal as Principal Applicant or Co-Applicant.",
+      "Obtain the mandatory LOI ID on ProposalCentral by 9:00 AM Eastern US Time on 16 March 2027.",
+      "Add every team member as a Co-Applicant in the system; each one must approve their participation before submission.",
+      "Submit the letter of intent by 9:00 AM Eastern US Time on 24 March 2027; no changes are possible after final submission.",
+      "Wait for the LOI outcome in July 2027; if invited, submit a full proposal around mid-September 2027.",
+      "Send eligibility questions before the deadline to grant@hfsp.org."
+    ],
+    "aboutOrg": [
+      "The Human Frontier Science Program supports frontier basic research in the life sciences through international collaboration. It is run by the International Human Frontier Science Program Organization, based at 12 quai Saint-Jean, Strasbourg, France, and governed by a Board of Trustees and a Council of Scientists.",
+      "Besides Research Grants, HFSP offers Accelerator Grants and Postdoctoral Fellowships, and holds events such as the Awardees Meeting and Frontier Workshops. It is a signatory of DORA and evaluates proposals on content rather than journal impact factors."
+    ],
+    "process": [
+      "At the letter of intent stage a small committee of three HFSP Scientific Directors and two Review Committee members screens for eligibility and scope. The Review Committee then scores the remaining letters and a Selection Committee invites full proposals. About 700 LOIs are received each year and roughly 80 to 90 teams are invited to submit full proposals.",
+      "Each full proposal is reviewed by at least two Review Committee members plus external experts, aiming for at least three external reviews. The Council of Scientists and Board of Trustees approve the final recommendations, and about 30 teams are funded each year."
+    ],
+    "selection": [
+      "Reviewers look for novelty, interdisciplinarity and real integration of the team. They also expect a credible risk assessment and a plan B for the riskiest parts of the project."
+    ],
+    "tips": [
+      "Obtain the LOI ID by 16 March 2027, a week before the LOI deadline; missing it blocks submission.",
+      "Make sure each member is an independent group leader and that no two members share an institution or country, or the team is screened out.",
+      "Violations of the one-team rule lead to withdrawal of all affected applications, so confirm with every collaborator that they are on only one proposal.",
+      "Show in the LOI what each member’s discipline contributes, and list any joint publications, since the call asks for both.",
+      "Keep the project basic research; applied, clinical, pharmaceutical or diagnostic projects are ineligible."
+    ]
+  },
+  "student-design-sustainability-competition-2027-the-concrete-centre": {
+    "eligibility": [
+      "Open to undergraduate and postgraduate students enrolled in UK schools of architecture, landscape architecture and the built environment",
+      "Entries can be individual, joint, or from teams of up to four students",
+      "Aimed at students in the second and third years of undergraduate study or above; other course structures are eligible if agreed in advance",
+      "Independent students whose university does not run the brief must provide proof of an active university email address",
+      "An entry cannot be submitted through both the university and the independent route",
+      "Free to enter"
+    ],
+    "documents": [
+      "Online registration form completed by 30 January 2027",
+      "Up to three A1 digital presentation boards as PDF files, anonymous apart from the unique entry reference number",
+      "Scaled annotated drawings: site plan, floor plans of all levels, sections, elevations, construction details and a timeline series of sections (during construction, 5 years and 50 years after completion)",
+      "3D model images showing the design in its context",
+      "Separate contact details form, with details of every student for team entries",
+      "Written narrative on concrete manufacture, construction and formwork"
+    ],
+    "benefits": [
+      "Prize fund of £1,500 for the undergraduate category and £1,500 for the postgraduate category (£3,000 in total)",
+      "Signed certificate for every winning and shortlisted student, and for each prize-winning university",
+      "Prizes presented at an event organised by The Concrete Centre",
+      "Extracts of winning and shortlisted entries exhibited and publicised on The Concrete Centre’s website and social media with credits"
+    ],
+    "about": [
+      "The Student Design & Sustainability Competition is a national contest run by The Concrete Centre and sponsored by Cordek. It encourages students of architecture and the built environment to explore how designing with concrete can be sustainable and climate resilient.",
+      "The 2027 brief asks for a climate-resilient seed bank, research and education centre at the Heidelberg Ketton Cement works quarry site in Rutland. Concrete must be a significant part of the design and must give resilience against flooding, drought, overheating and wildfire, using thermal mass and natural ventilation.",
+      "Register by 30 January 2027 and upload your entry before 5pm on 9 April 2027. Late or incomplete submissions are not accepted."
+    ],
+    "howToApply": [
+      "Fill in the online registration form at concretecentre.com/designconcrete by 30 January 2027 (universities and independent students both register this way).",
+      "Receive your unique entry reference number and upload instructions from The Concrete Centre; universities get three finalist reference numbers.",
+      "Download the site information pack and the brief from the competition page and design your entry.",
+      "Prepare up to three A1 digital PDF boards marked only with your reference number, plus the separate contact details form.",
+      "Upload the anonymous boards and contact form to the online storage platform before 5pm on 9 April 2027."
+    ],
+    "aboutOrg": [
+      "The Concrete Centre is the central development organisation for the UK cement and concrete industry, part of the Mineral Products Association. It helps designers and builders realise the full potential of concrete as an adaptable and sustainable material, through guidance, case studies and Concrete Quarterly magazine.",
+      "The competition is sponsored by Cordek, which supplies formwork solutions for creating architectural features, finishes and shapes in concrete."
+    ],
+    "process": [
+      "Universities select a maximum of three students’ work for submission. Independent submissions from students whose universities do not run the brief are also reviewed, but only ten are shortlisted for national judging alongside university entries.",
+      "A shortlist is chosen, from which the national winners are selected in each of the undergraduate and postgraduate categories. The judges’ interpretation of the criteria is final and formal feedback is not provided."
+    ],
+    "selection": [
+      "Entries are judged on four design deliverables: sustainability (material efficiency, lower carbon cements, circular economy, biodiversity), climate change resilience, creativity (colour, texture, pattern, form) and manufacturing and construction, including a reflective narrative on methods and formwork."
+    ],
+    "tips": [
+      "Keep every board and file name anonymous; showing your identity is grounds for exclusion.",
+      "Meet all four deliverables, since entries that do not sufficiently address them can be excluded.",
+      "Include a critical written narrative on why you chose particular concrete manufacture and formwork methods, not just a description.",
+      "Remember the building can sit anywhere in the red line area, but the quarry is a working site and cannot be visited.",
+      "Include the required timeline sections (construction, 5 years, 50 years) and keep annotations at least 11pt equivalent at A1."
+    ]
+  },
+
+}
+for (const [slug, extra] of Object.entries(backfill2026Dec13x)) {
+  autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
+}

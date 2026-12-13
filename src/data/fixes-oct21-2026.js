@@ -152,6 +152,10 @@ export const directLinks = {
  * discontinued, or no official page at all) — taken off the site.
  */
 export const retiredSlugs = new Set([
+  'us-embassy-self-help-funding-in-kenya', // only registered Kenyan self-help groups, CBOs and local institutions can apply; not open to international applicants (ke.usembassy.gov)
+  'pavilion-atlas-2027-buildner-conceptual-pavilion-architecture-competition-25-000-first-prize', // fee-based: paid registration €45–55; listed date is only registration close (architecturecompetitions.com)
+  'buildner-unbuilt-award-2027-50-000-prize-fund-for-unbuilt-architecture', // fee-based: paid registration €75–140; listed date is only registration close (architecturecompetitions.com)
+  'university-of-macau-type-a-international-student-scholarship-2027-28-master-s-full-tuition-waiver-housing-and-mop-4-000-a-month', // fee-based: MOP 200 application fee for the required master’s admission application (um.edu.mo)
   'rothblatt-space-settlement-in-our-lifetime-business-plan-competition-2027', // official page says the competition will be announced soon; no deadline, eligibility or rules (spacebizplan.nss.org)
   'tianjin-foreign-studies-university-chinese-government-scholarship-2027-28-type-b', // link is only an application login page; no official call, eligibility or deadline found (tfsu.at0086.cn)
   'ikea-foundation-switzerland-scholarships', // requires Swiss residence or a Swiss bachelor’s degree; not open to international applicants (ikea-stiftung.ch)
