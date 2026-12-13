@@ -152,6 +152,11 @@ export const directLinks = {
  * discontinued, or no official page at all) — taken off the site.
  */
 export const retiredSlugs = new Set([
+  'rothblatt-space-settlement-in-our-lifetime-business-plan-competition-2027', // official page says the competition will be announced soon; no deadline, eligibility or rules (spacebizplan.nss.org)
+  'tianjin-foreign-studies-university-chinese-government-scholarship-2027-28-type-b', // link is only an application login page; no official call, eligibility or deadline found (tfsu.at0086.cn)
+  'ikea-foundation-switzerland-scholarships', // requires Swiss residence or a Swiss bachelor’s degree; not open to international applicants (ikea-stiftung.ch)
+  'swe-golden-gate-section-scholarships', // only for people living or studying in the SWE Golden Gate Section (California); no international eligibility (swe.org)
+  'dean-of-southampton-business-school-mba-global-talent-award-round-1', // Round 1 closed 28 Nov 2026, listed 2027-03-01 does not match the official page (southampton.ac.uk)
   'science-without-borders-challenge-2027-international-student-ocean-art-contest', // official rules page says the 2027 contest is closed; school students only (livingoceansfoundation.org)
   'ncku-distinguished-international-student-scholarship-2027-national-cheng-kung-university-taiwan', // official page gives no closing date and no separate application (oia.ncku.edu.tw)
   'international-composition-competition-2027-graz-5-000-for-piano-duo-and-string-quartet', // fee-based: EUR 30 application fee (schubert.kug.ac.at)
