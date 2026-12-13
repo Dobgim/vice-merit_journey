@@ -24181,6 +24181,41 @@ for (const [slug, extra] of Object.entries(backfill2026Dec13f)) {
   autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
 }
 
+const backfill2026Dec13g = {
+"bridge-postdoctoral-fellowships-in-translational-medicine-2027-university-of-copenhagen": {
+  aboutOrg: ["The BRIDGE – Translational Excellence Programme is run by the Faculty of Health and Medical Sciences (SUND) at the University of Copenhagen and financed by the Novo Nordisk Foundation. The third cohort, BRIDGE III, offers 14 postdoctoral fellowships."],
+  process: ["Applications close at 23:59 CET on 9 February 2027 through HR Manager. First match with a mentor team and download the templates. Write Part 1 (project description) and a budget with your mentor team, and write Part 2 on your own. Upload Parts 1–3 in HR Manager. Committees evaluate in March and April, shortlisted candidates are interviewed at the end of April, appointment interviews are in mid-May, and offers follow the week after. The programme starts on 1 September 2027."],
+  selection: ["Appointment and assessment committees evaluate the applications, and the 14 best candidates are offered a fellowship. Fellows get a two-year appointment and an annual sum of DKK 40,000 for a computer, travel, conferences, workshops, language courses and other activities."],
+  tips: ["Contact possible mentors early, because mentor pre-approval is needed before the deadline: email the mentor’s CV to bridge@sund.ku.dk.", "Staff from the Department of Clinical Medicine cannot be basic mentors but can serve as clinical mentors.", "PhD students must have submitted and defended their thesis before 1 September 2027 and attach a supervisor declaration."],
+},
+"issf-erasmus-mundus-joint-master-in-insects-as-solutions-for-a-sustainable-future-2027-29": {
+  aboutOrg: ["The ISSF Erasmus Mundus Joint Master in Insects as Solutions for a Sustainable Future is a joint master’s run by a university consortium. The KU Leuven Admissions Office handles applications, and the ISSF Admission Board decides on admission and scholarship status together."],
+  process: ["Submit your application through the KU Leuven online portal by 10 February 2027, with your two recommendation letters sent to admissions@kuleuven.be by 1 February 2027. Interviews for shortlisted candidates are online in March–April 2027, and admission decisions are emailed at the end of April. ISSF applicants do not pay an application fee."],
+  selection: ["Candidates are told their admission and scholarship status together, and those awarded a consortium scholarship also receive a Scholarship Letter. Applications missing any required document are rejected with no exceptions."],
+  tips: ["Upload your ID, bachelor’s diploma and transcript, English proof, CV (Europass preferred), two recommendation letters with at least one academic, the course template, the specialisation template and the video template.", "The video pitch is at most 120 seconds, and anything after that is not considered. Files cannot be changed after upload.", "Use the official ISSF templates and name each letter as the page instructs.", "Ask referees early so their letters arrive by 1 February."],
+},
+"heidelberg-laureate-forum-2027-young-researcher-places-14th-hlf-hotel-and-meals-covered": {
+  aboutOrg: ["The Heidelberg Laureate Forum Foundation, founded and funded by the Klaus Tschira Stiftung, organises the forum. It does not choose participants: reviewers are appointed by the ACM, the Norwegian Academy of Science and Letters and the International Mathematical Union."],
+  process: ["The application phase runs from 11 November 2026 to 11:59 p.m. Berlin time on 11 February 2027, through the online portal. Provide a CV, a motivational statement, any awards or achievements, and a reference’s name and email so your professor or supervisor can send the letter directly. PhD and postdoc applicants also add a thesis summary, transcripts and publications. Review runs from mid-February to mid-April, and results come at the end of April. The forum week runs 11 to 18 September 2027."],
+  selection: ["At least three reviewers rate each application and the average score is used. The top 100 applicants in each discipline are invited. Accepted applicants get hotel accommodation with breakfast, meals during the forum week, airport shuttles, a visa invitation letter and travel health insurance."],
+  tips: ["You must study mathematics or computer science (or a close field) at undergraduate or pre-master, PhD or postdoc level, and you can take part only once at each level.", "Postdocs must have earned the PhD within the past five years.", "Travel is not covered automatically. An HLFF travel grant applies only after you have asked your institution and national agency and received a rejection letter.", "Check visa rules early and book a visa appointment right after online registration."],
+},
+"4th-rebecca-h-rhodes-african-inclusive-literacy-research-prize-2027": {
+  aboutOrg: ["The Association for the Development of Education in Africa (ADEA) and the Comparative and International Education Society (CIES) run this prize. It is a USD 5,000 research grant for work on literacy for children and youth with disabilities and special education needs."],
+  process: ["The call was published on 25 November 2026 and closes at midnight Pacific Time on 14 February 2027. Download the criteria and guidelines in English or French, then submit the online application form or email africaninclusiveliteracyaward@gmail.com. Applications may be in English or French."],
+  tips: ["Research must focus on children and youth aged 0 to 21 with disabilities or special education needs, in West, Central, East or Southern Africa. Ongoing and new projects are both eligible.", "Applicants must be African citizens who meet the residency and research criteria.", "Early-career researchers, practitioners and persons with disabilities are specifically encouraged to apply.", "Read the full guidelines for eligibility rules and submission instructions before applying."],
+},
+"radmep-erasmus-mundus-joint-master-in-radiation-and-its-effects-on-microelectronics-and-photonics-2027-29-up-to-33-600": {
+  aboutOrg: ["The RADMEP+ Erasmus Mundus Joint Master is run by a consortium of six universities: Jyväskylä, KU Leuven, Ghent, the Vrije Universiteit Brussel, Jean Monnet and Montpellier. It is co-funded by the European Union, and the programme’s academic and management board selects the students."],
+  process: ["The call runs from 16 October 2026, and the scholarship application deadline is 9 February 2027 at 12:00 UTC. Eligibility checks and shortlist notices go out between 15 February and 15 March 2027. Shortlisted candidates may be invited to a remote interview. Selection outcome emails go out on 22 March 2027, and appeals are accepted until 12 April 2027. Accepted students must confirm by 14 May 2027, and induction week in Jyväskylä is at the end of August 2027."],
+  selection: ["The board makes the final selection, and successful applicants may be placed on the main list or the reserve list for scholarships and fee waivers."],
+  tips: ["Apply before 9 February 2027 to be considered directly for the scholarship.", "Keep track of the appeal window, because appeals after 12 April 2027 are not considered.", "Confirm your place by 14 May 2027, then start planning your stay and immigration steps."],
+},
+}
+for (const [slug, extra] of Object.entries(backfill2026Dec13g)) {
+  autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
+}
+
 for (const [slug, extra] of Object.entries(backfill2026Dec13a)) {
   autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
 }
