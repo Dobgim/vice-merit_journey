@@ -152,6 +152,11 @@ export const directLinks = {
  * discontinued, or no official page at all) — taken off the site.
  */
 export const retiredSlugs = new Set([
+  'fulbright-teaching-excellence-and-achievement-tea-program-2027-28-romania-six-weeks-in-the-usa', // Romanian citizens living and working in Romania only; not open to international applicants (fulbright.ro)
+  'eea-civil-society-fund-greece-organisational-grants-call-3', // only civil society organisations legally established in Greece; closes 15 Dec 2026 (eeagrants.org)
+  'eea-civil-society-fund-greece-advancing-human-rights-social-justice-and-anti-discrimination-call-2', // only civil society organisations legally established in Greece; closes 15 Dec 2026 (eeagrants.org)
+  'wwf-russell-e-train-fellowship-2027-uganda-master-s-fellowship-on-human-elephant-conflict-murchison-falls', // limited to Ugandan nationals; not open to international applicants (worldwildlife.org)
+  'edinburgh-ai4bi-cdt-phd-studentships-2027-at-least-12-fully-funded-places-ai-for-biomedical-innovation', // same call as edinburgh-ukri-ai-cdt-in-biomedical-innovation-phd-september-2027-entry (same page and deadline, ai4bi-cdt.ed.ac.uk)
   'us-embassy-self-help-funding-in-kenya', // only registered Kenyan self-help groups, CBOs and local institutions can apply; not open to international applicants (ke.usembassy.gov)
   'pavilion-atlas-2027-buildner-conceptual-pavilion-architecture-competition-25-000-first-prize', // fee-based: paid registration €45–55; listed date is only registration close (architecturecompetitions.com)
   'buildner-unbuilt-award-2027-50-000-prize-fund-for-unbuilt-architecture', // fee-based: paid registration €75–140; listed date is only registration close (architecturecompetitions.com)
