@@ -24776,6 +24776,22 @@ for (const [slug, extra] of Object.entries(backfill2026Dec13s)) {
   autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
 }
 
+const backfill2026Dec13t = {
+"mcmaster-university-award-of-excellence-2027-international-undergraduates-incl-social-sciences": {
+  aboutOrg: ["McMaster University’s Award of Excellence is worth up to $200,000 over four years for international fee-paying undergraduates. It is open to the Faculties of Business, Engineering, Humanities, Science and Social Sciences, and MELD applicants use a separate form. The Faculty sets the final amount from your enrolled course load, confirmed after enrolment."],
+  process: ["Applications open on 15 November 2026 and close at 11:59 p.m. ET on 19 February 2027. Apply through AwardSpring. You do not need an offer of admission to apply. Decisions are expected in mid-March, and only successful applicants are notified."],
+  selection: ["Applicants are assessed on personal growth and achievement, including what you gained from a meaningful learning experience; community engagement and the positive impact of helping others; and self-reflection on your values, choices or goals."],
+  tips: ["Give specific examples of learning experiences and what you took from them.", "Describe concrete ways you have helped others, not just your involvement.", "To keep the award each year, stay in your admitted faculty, remain full-time and keep paying international tuition."],
+},
+"hebrew-university-international-school-of-agricultural-sciences-scholarships-2027-28-msc-animal-sciences-and-msc-nutritional-sciences": {
+  process: ["Scholarship applications are accepted from 15 December 2026 to 31 March 2027. Self-funding applicants have until 31 July 2027 and should contact Ms. Keren Ohayon (kerenoha@savion.huji.ac.il) or Ms. Edit Hakim (editha@savion.huji.ac.il) for guidelines. The programme runs from October 2027 to September 2028."],
+  tips: ["The deadlines are firm, so contact the programme coordinators early.", "The linked Academic Requirements pages cover eligibility."],
+},
+}
+for (const [slug, extra] of Object.entries(backfill2026Dec13t)) {
+  autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
+}
+
 for (const [slug, extra] of Object.entries(backfill2026Dec13a)) {
   autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
 }
