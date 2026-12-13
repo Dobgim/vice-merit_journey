@@ -152,6 +152,14 @@ export const directLinks = {
  * discontinued, or no official page at all) — taken off the site.
  */
 export const retiredSlugs = new Set([
+  'science-without-borders-challenge-2027-international-student-ocean-art-contest', // official rules page says the 2027 contest is closed; school students only (livingoceansfoundation.org)
+  'ncku-distinguished-international-student-scholarship-2027-national-cheng-kung-university-taiwan', // official page gives no closing date and no separate application (oia.ncku.edu.tw)
+  'international-composition-competition-2027-graz-5-000-for-piano-duo-and-string-quartet', // fee-based: EUR 30 application fee (schubert.kug.ac.at)
+  'taiwanicdf-higher-education-scholarship', // official link returns 404; replacement page gives no deadline or eligibility (icdf.org.tw)
+  'unesco-equatorial-guinea-fellowship-programme-for-young-women-scientists-in-africa-2027-us-25-000-research-grants', // nominations by African governments only, no self-nomination (unesco.org)
+  'tggs-daad-full-scholarship-2027-two-year-engineering-master-s-in-thailand-and-at-rwth-aachen-for-southeast-asians', // official page gives no 2027 closing date (tggs.kmutnb.ac.th)
+  'arso-continental-essay-competition', // official page gives no deadline, prizes or submission details (arso-oran.org)
+  'npu-freshman-scholarships-for-international-undergraduates-2027-presidential-and-xi-an-belt-and-road', // fee-based: non-refundable 600 RMB application fee; no single closing date (studyat.nwpu.edu.cn)
   'cuhk-master-of-public-health-admission-scholarships-2027-28', // official page (mph.cuhk.edu.hk) gives deadline 30 April 2027, not 28 Feb; no confirmed date for this call
 'taipei-medical-university-master-s-scholarship-2027-28-full-tuition-waiver-and-monthly-stipend', // official page lists only 2025/26 amounts and no 2027-28 application deadline, so 2027-01-27 cannot be confirmed (oge.tmu.edu.tw)
 'istanbul-photo-awards-2027-us-6-000-photo-of-the-year', // official pages give no 2027 closing date or prize amounts (istanbulphotoawards.com)

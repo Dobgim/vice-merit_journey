@@ -26721,3 +26721,191 @@ const backfill2026Dec13u = {
 for (const [slug, extra] of Object.entries(backfill2026Dec13u)) {
   autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
 }
+
+// Listing details backfill 2026-12-13 (second batch), written from each official page.
+const backfill2026Dec13v = {
+  "university-of-guelph-vaccarino-president-s-scholarship": { eligibility: ["Open to international (visa) students only; Canadian citizens and permanent residents are not eligible", "Have submitted an application for admission and hold a valid University of Guelph student ID number", "Entering the first semester of an undergraduate degree program", "Have not previously attended a post-secondary institution", "Admission average equivalent to at least 90.0% in the Canadian curriculum", "Significant leadership contributions to your school and community"], documents: ["Online scholarship application", "Reference letters, submitted by your referees by the separate reference deadline"], benefits: ["$42,500 scholarship", "Summer research assistantship", "Mentorship from a leading University of Guelph professor", "Guaranteed first-choice residence for first year (residence deposit must be paid by its deadline)"], about: ["The Dr. Franco J. Vaccarino President’s Scholarship is a University of Guelph award for outstanding incoming international undergraduates. Two awards are offered for Fall 2027, each worth $42,500.", "It is meant for first-time post-secondary students with an admission average of at least 90.0% (Canadian curriculum equivalent) and a record of leadership in their school and community. Recipients also receive a summer research assistantship and mentorship from a leading professor.", "Students apply by 8 March 2027 (4:00 p.m. EST), and reference letters are due by 15 March 2027 (4:00 p.m. EDT)."], howToApply: ["Apply for admission to an undergraduate program at the University of Guelph and obtain your student ID number.", "Complete the Vaccarino scholarship application through the link on the University of Guelph scholarship page by 8 March 2027, 4:00 p.m. EST.", "Ask your referees to submit your reference letters by 15 March 2027, 4:00 p.m. EDT.", "If you receive the award, pay your residence deposit by its deadline to secure the guaranteed first-choice residence."], aboutOrg: ["The University of Guelph is a public research university in Ontario, Canada. Its Registrar’s Office runs the university’s undergraduate admission and scholarship programs, including awards for international students."], selection: ["Applicants are judged on an outstanding academic record, contributions to their school and community, innovative approaches to change, and potential to be a future leader."], tips: ["Only international (visa) students qualify: Canadian citizens and permanent residents are excluded wherever they live or study.", "There are two separate deadlines: 8 March 2027 for your application and 15 March 2027 for reference letters, so give referees plenty of notice.", "You must already have applied for admission and hold a student ID number before you can apply for the scholarship.", "Only students who have never attended a post-secondary institution are eligible."] },
+  "chinese-government-scholarship-2027-at-shanxi-university-of-chinese-medicine-master-s-type-b": {
+    eligibility: [
+      "Non-Chinese citizen in good physical and mental health",
+      "Bachelor’s degree (or equivalent recognised by the home country’s education ministry) with an excellent academic record",
+      "Generally no older than 35",
+      "Chinese-taught programmes: generally HSK Level 4 or above; not needed if you earned a Chinese-taught degree in China",
+      "Must meet the university’s academic and other admission requirements"
+    ],
+    documents: [
+      "CSC application form (in Chinese or English)",
+      "Passport biographical page, valid beyond September 2027",
+      "Notarised highest degree certificate, or an expected graduation or enrolment certificate for current students",
+      "Transcripts from undergraduate level onward, certified by the registrar",
+      "HSK report (where applicable)",
+      "Study plan of at least 1,000 characters, in Chinese or English",
+      "Two recommendation letters from professors or associate professors",
+      "Legal guardian documents (applicants under 18)",
+      "Foreigner physical examination form in the official English format, valid 6 months",
+      "Police criminal record certificate, generally issued within 6 months of applying"
+    ],
+    benefits: [
+      "Full tuition",
+      "Accommodation",
+      "Living allowance",
+      "Comprehensive medical insurance",
+      "About one year of Chinese-language preparatory study, then the professional study period"
+    ],
+    about: [
+      "Shanxi University of Chinese Medicine offers the 2027 China Government Scholarship (CSC) “High-Level Graduate” category, Type B, for master’s study. Majors are three-year programmes in Chinese Medicine (for example acupuncture and tuina, paediatrics, internal medicine) and Chinese Materia Medica (for example pharmacology and toxicology, quality analysis).",
+      "The award is full: tuition, accommodation, a living allowance and medical insurance. Programmes are taught in Chinese, so about a year of language preparation comes first. Applications close on 15 March 2027."
+    ],
+    howToApply: [
+      "Register on the Study in China site (campuschina.org) and log in to the CSC management system.",
+      "Complete your personal profile and start a new application.",
+      "Select category “B” and enter the university code 10809.",
+      "Fill in the application information, language ability, study plan and supplementary uploads, then submit.",
+      "Print the application form and follow the university’s submission instructions.",
+      "Also submit your application online at gjzx.sxtcm.edu.cn before 15 March 2027."
+    ],
+    aboutOrg: [
+      "Shanxi University of Chinese Medicine is based in Jinzhong, Shanxi, China. Its International Education College handles international student recruitment and management."
+    ],
+    process: [
+      "You cannot apply directly to the China Scholarship Council; the university processes applications first. It reviews documents, then holds a written exam or interview and recommends top candidates to the CSC.",
+      "Preliminary admits must pass CSC expert review. The CSC notifies the university of final results and the university informs applicants. Applicants who cannot arrive by the admission deadline forfeit the scholarship."
+    ],
+    tips: [
+      "Choose category B and code 10809 exactly; applications to the CSC cannot be made directly.",
+      "Your passport must be valid beyond September 2027.",
+      "The study plan must be at least 1,000 characters.",
+      "The medical form must be the official English format and the police certificate generally issued within 6 months.",
+      "Scholarship holders cannot change university, major or study period after arrival, and cannot hold other government or university scholarships."
+    ]
+  },
+  "burdett-fellows-studentship-2027-msc-by-research-in-nursing-university-of-edinburgh": {
+    eligibility: [
+      "You must be a registered nurse",
+      "You need a nursing degree at First-Class or Upper Second-Class Honours, or the international equivalent",
+      "You must have applied, or plan to apply, for the MSc by Research (Nursing) at the University of Edinburgh",
+      "One place is for a UK (Home) student and one for an International student",
+      "International applicants need a letter of support from one or two named academics at their home higher education or health institution who will support the research in their country, for example by giving access to study sites",
+      "Desirable: empirical research experience, experience of working in a research team and publications",
+    ],
+    documents: [
+      "CV (maximum two pages)",
+      "Research proposal of 2–3 pages, on the official template",
+      "Personal statement of 500 words on how the scholarship would affect you and your local or professional communities",
+      "Covering letter explaining your interest and how you meet the essential and desirable attributes",
+      "Degree certificates, transcripts, references and the other documents required for the programme application",
+      "International applicants: letter of support from one or two named academics at your home institution",
+    ],
+    benefits: [
+      "Full-time MSc by Research (Nursing) tuition fees for one year",
+      "A stipend for one year (the amount will be confirmed by the University)",
+    ],
+    about: [
+      "The Burdett Fellows Studentship funds one year of full-time study for the MSc by Research in Nursing at the University of Edinburgh, starting in September 2027. It is offered with the Burdett Trust for Nursing and covers a stipend and University fees. One place is reserved for a UK student and one for an international student.",
+      "It suits registered nurses with a strong first degree who want to build research capacity. The scholarship application closes on 19 April 2027 at 11:59pm UK time. Funding ends after the first year.",
+    ],
+    howToApply: [
+      "Apply for the MSc by Research (Nursing) through the University of Edinburgh Degree Finder by 9 November 2026 or 19 April 2027 (11:59pm UK time).",
+      "After applying for admission, wait for access to EUCLID through MyEd. This can take up to five working days.",
+      "Submit the scholarship application in EUCLID by 19 April 2027, 11:59pm UK time.",
+      "Upload your CV, research proposal, personal statement and covering letter, and, if you are an international applicant, your letter of support.",
+      "If shortlisted, prepare for an interview of about 30 minutes that includes a 10-minute presentation on your research idea.",
+      "Send application queries to PGRAdmissions.Health@ed.ac.uk before 19 April 2027.",
+    ],
+    aboutOrg: [
+      "The Burdett Trust for Nursing was established in 2002 and makes charitable grants that support the nursing contribution to healthcare, with a focus on research capacity and leadership. It supports similar studentships at other UK universities.",
+    ],
+    process: [
+      "You first apply for the programme, then submit the scholarship application in the University’s EUCLID system. Shortlisted applicants are interviewed for about 30 minutes, with a 10-minute presentation on their research idea and how they would carry it out.",
+      "Successful candidates must submit a personal statement at the end of their studies on the impact of the scholarship. Attending Burdett Trust events is optional.",
+    ],
+    tips: [
+      "Use the official research proposal template from the admissions pages.",
+      "Make your covering letter address each essential and desirable attribute one by one.",
+      "Allow up to five working days after applying for admission before the scholarship system opens to you.",
+      "International applicants must secure the letter of support from named academics at their home institution before the deadline.",
+      "Prepare a clear 10-minute presentation on your research idea and how you would carry it out.",
+    ],
+  },
+  "aru-great-scholarship-2027-10-000-off-tuition-master-s-students-from-egypt-mexico-and-nigeria": {
+    eligibility: [
+      "You must hold a passport from Egypt, Mexico or Nigeria",
+      "You must be starting a course at ARU in September 2027",
+      "You must hold a conditional or unconditional offer from ARU",
+      "Nigerian applicants must have an offer for MSc Clinical Nursing or MSc Applied Data Science (Conversion)",
+      "One scholarship is available per country",
+      "It cannot be combined with other scholarships or the Full Payment Discount",
+    ],
+    documents: [
+      "GREAT Scholarship 2027 online application form",
+      "Your ARU offer (conditional or unconditional)",
+    ],
+    benefits: [
+      "£10,000 off tuition fees, applied as a fee deduction",
+    ],
+    about: [
+      "The GREAT Scholarship gives one master’s student from each of Egypt, Mexico and Nigeria £10,000 off tuition fees at Anglia Ruskin University. It is funded by ARU, the UK Government’s GREAT Britain campaign and the British Council.",
+      "You must hold an ARU offer for a September 2027 start. Nigerian applicants are limited to two courses: MSc Clinical Nursing and MSc Applied Data Science (Conversion). The application closes on 30 April 2027.",
+    ],
+    howToApply: [
+      "Apply for your master’s course and secure a conditional or unconditional offer from ARU.",
+      "Complete the GREAT Scholarship 2027 online application form linked from the ARU scholarship page.",
+      "Submit it by 30 April 2027.",
+      "Contact the ARU international team on +44 1245 683680 with questions.",
+    ],
+    aboutOrg: [
+      "Anglia Ruskin University has campuses in Cambridge, Chelmsford, Peterborough and Writtle. The GREAT Scholarships are part of its international scholarships, run with the UK Government’s GREAT Britain campaign and the British Council.",
+    ],
+    tips: [
+      "Nigerian applicants must hold an offer for MSc Clinical Nursing or MSc Applied Data Science (Conversion) to qualify.",
+      "Only one student per country receives the award, so submit the form well before 30 April 2027.",
+      "The award is a fee deduction and cannot be combined with other scholarships or the Full Payment Discount.",
+      "Criteria may change each year, so check the ARU page for the current version.",
+    ],
+  },
+  "dean-of-faculty-of-social-sciences-global-talent-award-law-southampton-law-school-india-and-malaysia-2027": {
+    eligibility: [
+      "You must be a permanent resident of India or Malaysia",
+      "You must be a self-funded student paying overseas tuition fees",
+      "You need a conditional or unconditional offer for a full-time, on-campus, one-year Southampton Law School master’s programme",
+      "You must exceed the entry requirements of the course",
+    ],
+    documents: [
+      "Scholarship application form",
+      "Supporting statement of up to 250 words",
+      "Your postgraduate application form listing your academic qualifications",
+    ],
+    benefits: [
+      "£10,000 reduction in tuition fees",
+    ],
+    about: [
+      "The Dean of Faculty of Social Sciences Global Talent Award gives a £10,000 tuition fee reduction to self-funded master’s students from India and Malaysia joining a one-year taught programme at Southampton Law School.",
+      "Applications close on 30 April 2027 at 5pm UK time, and late applications are not accepted. The process is competitive and the panel’s decision is final.",
+    ],
+    howToApply: [
+      "Apply for an eligible Southampton Law School postgraduate taught programme.",
+      "Complete the scholarship application form.",
+      "Write a supporting statement of up to 250 words covering why you chose the course, how it relates to your past academic or professional experience, how it fits your future goals, and how those goals will support a more sustainable and inclusive world.",
+      "Submit by 30 April 2027, 5pm UK time.",
+    ],
+    aboutOrg: [
+      "The award is offered by the Faculty of Social Sciences at the University of Southampton, through Southampton Law School.",
+    ],
+    process: [
+      "There are five stages: an eligibility check, scoring and ranking of academic qualifications, shortlisting for global talent, scoring and ranking of the supporting statement, and a final decision by a panel chaired by the Dean of Social Sciences or a nominee. No feedback is given. If you win more than one University of Southampton scholarship, you automatically receive the highest-value award.",
+    ],
+    selection: [
+      "Applicants are scored on their academic qualifications and their supporting statement, and the university shortlists candidates to recognise global talent.",
+    ],
+    tips: [
+      "Keep the supporting statement within 250 words and answer all four prompts: course choice, past experience, future goals and a more sustainable and inclusive world.",
+      "Late applications are not accepted, so submit before 5pm UK time on 30 April 2027.",
+      "You must exceed the course entry requirements, so a strong academic record counts.",
+      "Check the university’s general English language requirements, as the scholarship page sets none of its own.",
+    ],
+  },
+  "edinburgh-llm-european-and-transnational-law-scholarship-2027-28": { eligibility: ["You must apply for the full-time LLM in European Law at the University of Edinburgh, starting in 2027–28.", "You must have applied for the LLM before you apply for the scholarship; you should have been offered a place and accepted it or intend to.", "Open to Home (UK) and International/EU fee-status applicants; the page lists no nationality restriction beyond admission requirements.", "Applicants who have never studied at master’s level get priority."], documents: ["Online application for the LLM in European Law, stating that you are applying for this scholarship", "Edinburgh Law School Scholarship Application Form (Word document, 2027–28 entry)", "Personal statement"], benefits: ["One award covering the full Home (UK) or International/EU tuition fee rate for 2027–28", "Covers tuition fees only"], about: ["The Edinburgh Law School offers one scholarship for the LLM in European Law, covering the full tuition fee at the rate that applies to you (Home or International/EU) for the 2027–28 year.", "Awards are based on academic merit and your personal statement, and applicants who have never studied at master’s level get priority. The deadline is 30 April 2027."], howToApply: ["Apply online for the full-time LLM in European Law and state on your application that you are applying for this scholarship.", "Complete the Edinburgh Law School Scholarship Application Form (2027–28 entry) from the scholarships page.", "Email the completed form, with your personal statement, to pg.law.enquiries@ed.ac.uk by 30 April 2027.", "Wait for the email confirming receipt; you will hear nothing further until after the deadline."], aboutOrg: ["Edinburgh Law School is part of the University of Edinburgh and runs a range of postgraduate taught LLM programmes, including European Law, with its own scholarships for master’s students."], process: ["After the deadline the school reviews applications on academic merit and the personal statement. You receive an email confirming receipt of your form and are notified of the outcome later; the page gives the notification date as the end of June (check the year with the school at pg.law.enquiries@ed.ac.uk)."], selection: ["Awards are based on academic merit and your personal statement. Applicants who have never studied at master’s level get priority."], tips: ["Apply for the LLM first: the scholarship is only considered once you have applied for the programme.", "In the personal statement, explain what drew you to the programme and to Edinburgh, and why it matters to you.", "Also explain how the programme will benefit your career, personal development, or contribution to your community, region or country.", "The award covers tuition only, so plan living costs separately.", "Email the form to pg.law.enquiries@ed.ac.uk and make sure you get the receipt confirmation."] },
+}
+for (const [slug, extra] of Object.entries(backfill2026Dec13v)) {
+  autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
+}
