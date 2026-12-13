@@ -23867,3 +23867,178 @@ const backfill2026Dec12w = {
 for (const [slug, extra] of Object.entries(backfill2026Dec12w)) {
   autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
 }
+
+// Backfill 2026-12-13 (part 1)
+// Checked 2026-12-13 against each call’s official page.
+const backfill2026Dec13a = {
+"mopga-visiting-fellowship-program": {
+  about: [
+    "MOPGA (Make Our Planet Great Again) is run by Campus France for the French Ministry for Europe and Foreign Affairs, with the Ministry of Higher Education, Research and Space. The tenth call funds young international researchers to carry out projects in France that strengthen scientific work on the issues discussed at the COP climate conferences.",
+    "It is for early-career researchers with a PhD defended between December 2021 and December 2026 who live outside France and are not French nationals. Projects must fall under Earth system sciences, climate change and sustainability, energy transition, environmental societal challenges or One Health.",
+    "Applications open on 15 September 2026 and close on 15 December 2026. Results come in May–June 2027, and fellows start their 12-month stay in France between September and December 2027.",
+  ],
+  howToApply: [
+    "Read the 2027 call and check that your project fits one of the five research themes before you start.",
+    "Find a host laboratory in France and a supervisor. Ask the supervisor for a support letter co-signed by the lab director, or sent with the director’s letter of commitment.",
+    "Create an account on the Campus France SMApply portal and complete the online form in English or French. Each section has a character limit. Email applications are not accepted.",
+    "Upload your CV with publication list (4 pages maximum), proof of PhD, the host supervisor’s CV (2 pages maximum), the support letter, 1 to 3 recommendation letters and your passport or ID copy.",
+    "Submit before 23:59 (CET) on 15 December 2026. Experts appointed by the ministry review applications first, then a scientific committee makes the final selection.",
+    "Wait for results in May–June 2027. Fellows arrive in France between September and December 2027.",
+  ],
+},
+"green-climate-fund-internship-2027-songdo-south-korea-us-1-600-a-month-applications-close-3-january-2027": {
+  documents: [
+    "CV or résumé attached to your online application",
+    "Personal details, education history and work history completed in the GCF careers portal form",
+    "Application written in English",
+    "Recorded video interview or written assessment, only if the role asks for one",
+  ],
+},
+"neville-shulman-challenge-award": {
+  about: [
+    "The Neville Shulman Challenge Award is run by the Royal Geographical Society (with IBG). Neville Shulman CBE established it in 2001 to support research projects and expeditions that deepen understanding of the planet’s cultures, peoples and environments.",
+    "Two awards of up to £10,000 are given each year, and the grant is expected to cover most of a project’s funding. Individuals and groups can apply. The project should be challenging in its physical demands and in the issue it studies. Proposals directly related to PhD or MSc research are not accepted.",
+    "Applications close on 8 January 2027, and interviews take place on 22 February 2027.",
+  ],
+  howToApply: [
+    "Read the Society’s guidance for grant applicants, which covers the grants programme, its conditions and what is expected if you succeed.",
+    "Make sure your project is challenging, has a clear purpose to advance geographical knowledge, has well-outlined data collection methods and plans to share the findings widely. Do not submit work that is directly part of a PhD or MSc.",
+    "Prepare your application and email it to grants@rgs.org before 8 January 2027.",
+    "If you are shortlisted, attend the interview on 22 February 2027.",
+  ],
+},
+"margaret-mcnamara-educational-grants-usa-canada": {
+  howToApply: [
+    "Check the basics: you are a self-identifying woman aged 25 or over at the deadline, from an eligible country, registered (not only accepted) at an accredited in-person institution, and not a US or Canadian citizen or resident for the US-Canada programme.",
+    "Read the Application Checklist and FAQs. Every document on the checklist is required.",
+    "Write your essays yourself. AI-generated applications are disqualified, and you must certify that you did not use generative AI.",
+    "Apply online through the MMEG application portal, choosing the correct program in the first question. Applications are open from 15 September to 15 January, 11:59pm EST.",
+    "Upload your photo ID, proof of university registration, latest transcripts, visa or study permit page, and two reference letters (one from a faculty member, one from a non-family member; at least one referee must have known you a year).",
+    "Submit a complete application before the deadline, because incomplete ones are excluded. Finalists are interviewed in English, and results come in April.",
+  ],
+},
+"cleantech-challenge-2027-40-000-in-prizes-for-student-climate-and-cleantech-teams-london-finals": {
+  documents: [
+    "Stage 1: answers about your business idea",
+    "Résumés for every team member",
+    "Details of any company already formed (name and date) and any funding secured (amounts and sources)",
+    "Stage 2, if invited: a pitch deck of no more than 10 slides",
+    "Finals: a final pitch",
+  ],
+  about: [
+    "The Cleantech Challenge is a free, student-run competition with volunteer organisers and judges. Its aim is to take cleantech and climate ideas through to the proof-of-concept stage.",
+    "It is open to students on any full-time degree: undergraduate, master’s, MBA or PhD. Teams must be at least 50% students and every member must be 18 or over. You can enter alone or in a team, and a mix of business and technical skills is encouraged. Students who graduate before the finals still qualify if they are enrolled in January 2027.",
+    "Individual applications close on 30 November, and individuals can contact each other to form teams from 7 December. Complete team applications are due on 15 January. The bootcamp finals run over two days, on 27–28 April 2027.",
+  ],
+},
+}
+
+const backfill2026Dec13a2 = {
+"mopga-visiting-fellowship-program": {
+  process: ["Applications open on 15 September 2026 and close at 23:59 (CET) on 15 December 2026, through the Campus France SMApply portal. Experts appointed by the ministry assess applications first, then a scientific committee makes the final selection. Results are announced in May–June 2027."],
+  tips: ["Line up your host lab, supervisor letter and the lab director’s co-signature early, because the call needs them with your application.", "One Health projects must show a real environmental or animal health side; purely medical projects do not qualify.", "Each form section has a character limit, so write to length."],
+},
+"green-climate-fund-internship-2027-songdo-south-korea-us-1-600-a-month-applications-close-3-january-2027": {
+  process: ["Recruitment runs from December to early January, and these postings close on 3 January 2027. Selection usually takes place from February to May: a review of applications and CVs, sometimes a recorded video interview or written assessment, then a 30-minute online panel interview for shortlisted candidates. Internships usually start around June–July and last six months, with a possible six-month extension."],
+},
+"neville-shulman-challenge-award": {
+  aboutOrg: ["The Royal Geographical Society (with IBG) supports geographical research and exploration. Its expedition grants programme includes this award, which Neville Shulman CBE established in 2001."],
+  process: ["Applications close on 8 January 2027 and are sent by email to grants@rgs.org. Interviews take place on 22 February 2027."],
+},
+"margaret-mcnamara-educational-grants-usa-canada": {
+  aboutOrg: ["Margaret McNamara Educational Grants (MMEG) gives grants to women from developing countries who are studying and plan to return to improve the lives of women and children."],
+  process: ["The US-Canada application window runs from 15 September to 15 January (11:59pm EST). Finalists are interviewed in English, and results are announced in April."],
+  tips: ["A registration letter matters: an acceptance letter does not count as proof of registration.", "AI-generated applications are disqualified, so write your essays yourself.", "Incomplete applications are excluded automatically, so check the checklist before you submit."],
+},
+"cleantech-challenge-2027-40-000-in-prizes-for-student-climate-and-cleantech-teams-london-finals": {
+  process: ["Stage 1 is an idea and team submission judged by the organisers; Stage 2 is a pitch deck judged by a panel with cleantech expertise; the finals are a two-day bootcamp with mentoring and final pitches on 27–28 April 2027. Stage 1 results are sent by email."],
+  tips: ["Individuals can apply alone by 30 November, then find teammates from 7 December, but complete teams must apply by 15 January.", "Your team must be at least 50% students, and every member must be 18 or over."],
+},
+}
+for (const [slug, extra] of Object.entries(backfill2026Dec13a2)) {
+  autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
+}
+
+const backfill2026Dec13b = {
+"gijc27-fellowships-global-investigative-journalism-conference-rotterdam": {
+  aboutOrg: ["The Global Investigative Journalism Network (GIJN) runs the Global Investigative Journalism Conference, and its fellowships bring working journalists to the conference in Rotterdam, The Netherlands. Panels and workshops are in English."],
+  process: ["Apply with the “Apply for a Fellowship” Google Form by 31 January 2027, in English. The form asks whether you want to be considered for a partial fellowship and has an “Additional Notes” field. The conference runs 20–23 October 2027, with a reception on 19 October. GIJN does not send individual status updates."],
+  tips: ["Priority goes to journalists from the Global South and historically underrepresented groups.", "If your country is not on the eligible list but you cannot pay for the conference, apply anyway and explain in “Additional Notes”.", "Fellows must produce a story related to the conference or give a presentation to colleagues afterwards.", "Per diem, visa fees and transport to and from your home airport are not covered."],
+},
+"ibsa-foundation-fellowships-2026-call-projects-start-2027": {
+  aboutOrg: ["The IBSA Foundation for scientific research funds young biomedical researchers. Its fellowships support a year of research at a non-profit host institution, such as a university, hospital or research centre."],
+  process: ["Apply only through the online platform (ibsafoundation.poliresearch.com) before 31 January 2027. The IBSA Foundation Scientific Board reviews applications by peer review. Decisions are normally sent within three months of the deadline and are final. The award is confirmed once the host institution’s acceptance letter arrives within one week of notification. Projects must start in 2027."],
+  selection: ["Judges look at project quality (feasibility, originality and scientific value), your CV with emphasis on research experience, and how suitable the host laboratory is. Candidates moving to a different institution get a note of merit."],
+  tips: ["Upload a CV, a list of your 1 to 3 best peer-reviewed publications and a short cover letter as separate files.", "You must be under 40 on the deadline and hold a degree in medicine, biology, pharmacy, biotechnology or bioengineering.", "The start date cannot be postponed to the next year, so confirm your host’s start date in writing."],
+},
+"bevisioneers-the-mercedes-benz-fellowship-2027-28": {
+  aboutOrg: ["The beVisioneers Mercedes-Benz Fellowship is run by The DO School Fellowships gGmbH in Hamburg, Germany, and funded by Mercedes-Benz. Launched in 2023, it supports young people building environmental projects through a 24-month hybrid e-learning programme taught in English."],
+  process: ["Apply through the “Apply now” button for the 2027/28 fellowship year before 23:59:59 CET on 31 January 2027. The application includes written answers and a recorded interview or motivation video, which are also used to assess your English. Year 1 is a 12-month intensive needing at least 24 hours a month, followed by an Acceleration Year."],
+  tips: ["You must be 18 to 28 on the closing date.", "Project scholarships of up to €15,000 become available at the end of Year 1.", "Read the separate “Application Steps and Required Documents” page before you start."],
+},
+"jsps-unu-postdoctoral-fellowship-programme-2027-unu-ias-tokyo": {
+  aboutOrg: ["The programme is run by the United Nations University Institute for the Advanced Study of Sustainability (UNU-IAS) in Tokyo, which nominates candidates to the Japan Society for the Promotion of Science (JSPS). JSPS makes the final award decision."],
+  process: ["Submit the online application form in English by 23:59 JST on 31 January 2027. Shortlisted candidates are invited to an online interview, and the committee then reconfirms that your host researcher is willing to supervise you. UNU-IAS nominates successful candidates to JSPS. You are notified by May 2027, and the fellowship must begin by 30 November 2027."],
+  selection: ["Nomination is based on your research proposal and academic merit."],
+  tips: ["Arrange your host researcher at an eligible Japanese institution yourself before you apply. UNU-IAS does not do this for you, and UNU-IAS researchers cannot be hosts.", "You need a completed PhD, not “all but dissertation”, and Japanese nationals and permanent residents of Japan are not eligible.", "The fellowship lasts 24 months with continuous residence in Japan."],
+},
+"cambridge-digital-minds-fellowship-2027-1-000-a-week": {
+  aboutOrg: ["Cambridge Digital Minds, at the University of Cambridge’s Leverhulme Centre for the Future of Intelligence and supported by PRISM, runs this 12-week fellowship on digital minds, led by Lucius Caviola."],
+  process: ["Applications close on 31 January 2027 and are reviewed as they arrive. The online form takes about 45 to 60 minutes. Shortlisted applicants have a short call, and some also have an interview or work test. Final decisions come by 15 March 2027. The programme runs 17 May to 8 August 2027, full time in Cambridge, and ends with a two-day workshop."],
+  tips: ["Apply early, because applications are reviewed on a rolling basis.", "You do not need a PhD, and students are welcome. The call looks for rigorous reasoning, independent research ability, relevant skills and long-term motivation.", "Attending in Cambridge from outside the UK needs an ETA or visitor visa, and the programme provides a supporting letter once you have an offer.", "The programme does not arrange housing."],
+},
+}
+for (const [slug, extra] of Object.entries(backfill2026Dec13b)) {
+  autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
+}
+
+const backfill2026Dec13c = {
+"cfsei-2027-student-competition-on-cold-formed-steel-design": {
+  aboutOrg: ["The Cold-Formed Steel Engineers Institute (CFSEI) runs this competition to build undergraduate and graduate interest in cold-formed steel design and to get students thinking creatively about engineering problems."],
+  process: ["Teams submit an Intent to Participate on the CFSEI website by 1 November 2026, which is required to get a mentor. The competition package is emailed by 31 January 2027. It has a design narrative, fully dimensioned 2D shop drawings in PDF and a PDF calculation package with at least one hand calculation. The first-place winner can present at the CFSEI Expo in Milwaukee on 24 May 2027."],
+  selection: ["Entries are judged on technical correctness, constructability, presentation and attention to detail. First place wins $2,000, second $1,500 and third $1,000, each with a plaque and 2027 Expo registration. CFSEI may award fewer prizes if entries do not meet an acceptable standard."],
+  tips: ["The design must use cold-formed steel as the primary structural system for three occupants, with a shell, one door, one floor opening and a minimum lateral system.", "It must fit on an open 8 ft by 10 ft flatbed trailer, with a maximum transported weight of 3,000 lb.", "Mentors only advise. The student team must do all the design work and write the submission."],
+},
+"pan-african-re-insurance-journalism-awards-2027-12th-edition": {
+  aboutOrg: ["Continental Reinsurance sponsors the Pan African Re/Insurance Journalism Awards, which it describes as the continent’s longest-running awards for insurance and reinsurance reporting. They recognise journalism that improves public understanding of insurance and its role in economic resilience, financial inclusion and sustainable development in Africa."],
+  process: ["Entries opened on 29 October 2026 and close on 31 January 2027, through the official Awards webpage on the Continental Re site. Work must have been published or broadcast between 1 February 2026 and 31 January 2027. Entries can be in English, French or Arabic. An independent panel of judges from the media, business and insurance sectors evaluates all submissions."],
+  selection: ["Prizes in US dollars: Overall Winner 2,000; each category winner 1,500; each first runner-up 1,000; each second runner-up 500. Winners also receive certificates and trophies. The Dr. Femi Oyetunji Future Talent Award (1,500) is chosen by the judges and is not open for entry."],
+  tips: ["Pick the right category: Broadcast, Print, Online or Social Media in English, or one French and one Arabic category covering all formats.", "Check that your piece was published inside the 1 February 2026 to 31 January 2027 window before you enter.", "Read the full guidelines on the Awards webpage, since they hold the detailed entry rules."],
+},
+"archdaily-student-project-awards-2027-making-the-city": {
+  aboutOrg: ["ArchDaily runs the Student Project Awards 2027 with Dropcity, Milan’s centre for architecture and design. The 2027 theme is “Making the City”, and the central question is what architecture can enable in the city."],
+  process: ["Submissions opened on 2 November 2026 and close at 11:59 p.m. CET on 31 January 2027. Use the online form to upload plans, sections, drawings, models, 3D views or renderings, and a statement of intent. Confirmation is sent by email. The longlist is announced in mid-February 2027, the shortlist in early March and the winners in mid-March."],
+  selection: ["A jury of practitioners judges the shortlisted projects. It looks for work that addresses the Making the City challenge with tangible, buildable interventions. The prize is $1,500, a showcase across ArchDaily’s channels and a remote mentorship with the SO? founders for the three winning teams. Winners may also have a prototype partly built at Dropcity, with travel to Milan and a presentation during Milan Design Week."],
+  tips: ["You must be an ArchDaily Campus subscriber and a current undergraduate or master’s student in architecture, urban planning, landscape architecture, interior design or product design.", "Each student may submit one project. Group projects must be submitted by one person through their own account.", "You can enter an existing project if it fits the theme."],
+},
+"kurzfilm-festival-hamburg-2027-competitions": {
+  aboutOrg: ["The Kurzfilm Festival Hamburg is a short film festival whose 43rd edition runs from 1 to 6 June 2027. It also includes the Junges Kurzfilm Festival Hamburg MO&FRIESE, a festival for young audiences devoted only to short film."],
+  process: ["Submissions opened on 1 October 2026 and close on 31 January 2027. Send films through Shortfilmdepot or FilmFreeway. The International and German Competitions take films up to 30 minutes released no earlier than January 2026. Mo&Friese and Triple Axel take films made after January 2025, and Triple Axel films must be three minutes or less and fit the theme “POP”. The full guidelines are in a PDF on the submissions page."],
+  selection: ["The International Jury awards the Hamburg Short Film Award (€3,000) and the Deframed Award (€2,000) and nominates a European short for the European Film Awards. The German Competition’s Semra Ertan Short Film Award is €1,500, and the audience picks the Triple Axel winner (€1,000). Other prizes include the Kodak Short Film Award and the ARTE Short Film Award."],
+  tips: ["Choose the competition that matches your film’s length and release date.", "Check the guidelines PDF for fees and regulations, since the submissions page does not state them.", "Contact submission@shortfilm.com with questions about submissions and film logistics."],
+},
+"monaco-ocean-protection-challenge-2027": {
+  aboutOrg: ["The Monaco Ocean Protection Challenge is organised by the Prince Albert II of Monaco Foundation, the International University of Monaco, the Oceanographic Institute Prince Albert I Foundation and Monaco Impact. It finds and supports entrepreneurial solutions to major ocean challenges. 2027 is its 10th anniversary edition."],
+  process: ["Applications close at 23:59 Monaco time on 31 January 2027 and are made through the Challenge website, monaco-opc.com. Shortlisted candidates are announced in February 2027 and finalists in late April. The Grand Finale is on 10 June 2027 at the Oceanographic Museum of Monaco, where finalists present to the jury. Selected teams are invited to Monaco for mentoring, expert exchanges and networking."],
+  tips: ["Pick your category: Business Concepts is for students and recent graduates with an idea or early project and no registered company; Start-ups is for companies legally established for less than three years.", "Topics include marine biodiversity, ecosystem restoration, sustainable aquaculture, pollution reduction, maritime decarbonisation and blue technologies.", "Prize amounts are announced during the competition, so check the Challenge website for them."],
+},
+"hong-kong-photobook-dummy-award-2027": {
+  aboutOrg: ["The Hong Kong Photobook Festival runs the award to support emerging artists and give them a chance to show their work at international festivals. It also runs the Photozine Award, launched in 2025 for a wider audience, especially young people."],
+  process: ["Applications opened on 1 October 2026 and close at 18:00 Hong Kong time on 31 January 2027, with physical copies required to arrive by then. First complete the online registration form in Chinese or English and upload a PDF of the full book plus cover images. Then post or hand-deliver the sealed physical copy with your registration proof. Finalists are announced in April 2027 and winners in May 2027. Shortlisted applicants send a second physical copy within 21 days."],
+  selection: ["The jury shortlists up to 15 Photobook Dummy finalists, then picks three winners. All finalists’ works are shown at the 2027 festival. The Photobook Dummy First Prize is a subsidy of up to HKD 20,000 toward visiting an international photobook festival or self-publishing a photobook."],
+  tips: ["There is no application fee, but shipping costs are not refunded.", "Dummies must be original, self-published or unpublished, not committed to any publisher, and created on or after 1 January 2024.", "Each work can enter only one award, and each applicant can send one entry per award.", "Student Category entrants must be full-time students and upload proof such as a student ID."],
+},
+"the-masters-review-winter-short-story-award-for-new-writers-2027-us-3-000-first-prize": {
+  aboutOrg: ["The Masters Review is a literary publication that supports emerging writers. Its Winter Short Story Award recognises strong fiction and creative nonfiction, and connects winners with literary agents."],
+  process: ["Submissions open on 1 December 2026 and close at 11:59 p.m. PST on 31 January 2027, through Submittable. Each entry costs $20. Every submission gets a reply by the end of May 2027, and winners are announced by the end of June 2027."],
+  selection: ["The editorial team picks a shortlist, and guest judge Lori Ostlund chooses the top three. First place wins $3,000, second $300 and third $200, each with online publication and agency review. Honorable mentions also get agency review from six partner agencies."],
+  tips: ["Send fiction or creative nonfiction of up to 6,000 words, double-spaced, in 12-point Times New Roman or Garamond.", "Work must be unpublished, including on blogs and social media, and written primarily in English; translations are not accepted.", "Writers with a book-length single-author work published or under contract with a major press are not eligible. Self-published authors may enter.", "AI-generated or AI-assisted work is disqualified."],
+},
+}
+for (const [slug, extra] of Object.entries(backfill2026Dec13c)) {
+  autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
+}
+
+for (const [slug, extra] of Object.entries(backfill2026Dec13a)) {
+  autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
+}
