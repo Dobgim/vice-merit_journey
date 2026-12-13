@@ -24585,6 +24585,62 @@ for (const [slug, extra] of Object.entries(backfill2026Dec13n)) {
   autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
 }
 
+const backfill2026Dec13o = {
+"mauritius-africa-scholarship-scheme-mass-2027": {
+  about: [
+    "The Mauritius Africa Scholarship Scheme (MASS) is run by the Ministry of Tertiary Education, Science and Research of Mauritius. It supports students from Africa who want to study at public higher education institutions in Mauritius.",
+    "Applicants must be resident citizens of active African Union member states or African Commonwealth countries. Mauritian nationals are not eligible, and self-financing African students already studying in Mauritius cannot apply for the same programme level. For undergraduate study you must be under 26 on 1 January 2028, and for MPhil and PhD under 40.",
+    "The call for 2027 sets 17 March 2027 for soft copies and 31 March 2027 for hard copies. Selection is on merit among applicants who meet every condition and have been offered a seat.",
+  ],
+  howToApply: [
+    "Secure a seat at a public institution in Mauritius by the end of January 2027. The institution gives you a receipt showing you applied for a seat.",
+    "Fill in the scholarship application form, which is the only accepted way to apply, and gather the supporting documents listed in the 2027 guidelines.",
+    "Send your application through your nominating agency or an authorised institution, who set their own earlier deadline for you.",
+    "Applications and all supporting documents are forwarded to the Ministry of Tertiary Education, Science and Research. The soft-copy deadline is 17 March 2027 and hard copies must arrive by 31 March 2027.",
+    "Selection is based on merit and on confirmation from the institution that you were offered a seat.",
+  ],
+  aboutOrg: ["The Ministry of Tertiary Education, Science and Research of the Republic of Mauritius runs the scheme and makes the final selection."],
+  process: ["Secure a seat by end January 2027, apply through your nominating agency, and meet the 17 March 2027 soft-copy and 31 March 2027 hard-copy deadlines. Selection is based on merit among applicants who satisfy all conditions and hold a seat offer."],
+  tips: ["Check your nominating agency’s own earlier deadline.", "Read the 2027 guidelines PDF and call for application on the Ministry website before you apply."],
+},
+"queens-ai-scholarship-cambridge-mphil-in-advanced-computer-science-2027-28": {
+  about: [
+    "The Queens’ AI Scholarship is offered by Queens’ College, Cambridge, to students starting the MPhil in Advanced Computer Science at the University of Cambridge in October 2027. It is open to UK and overseas students.",
+    "The college announced the scholarship earlier as funded by an alumnus, covering full fees for a home student or £25,000 of fees for an overseas student. The 2027 terms may differ, so confirm the value with the graduate office.",
+    "Apply through the college’s online application form by 3 pm on 30 April 2027. The award depends on being accepted by the relevant University Department.",
+  ],
+  howToApply: [
+    "Apply for the MPhil in Advanced Computer Science through the University of Cambridge postgraduate admissions process.",
+    "Complete the Queens’ College online scholarship application form by 3 pm on 30 April 2027.",
+    "Make sure you are accepted by the University Department, because the award is conditional on that.",
+    "Email graduate.office@queens.cam.ac.uk with any questions, including the exact value of the 2027 award.",
+  ],
+  aboutOrg: ["Queens’ College, Cambridge, runs the scholarship through its postgraduate admissions office."],
+  process: ["The college’s online application form closes at 3 pm on 30 April 2027, and the award is conditional on acceptance by the relevant University Department."],
+  tips: ["Confirm the 2027 value and terms with the graduate office, since earlier terms may not carry over."],
+},
+"taiwanicdf-higher-education-scholarship": {
+  about: [
+    "The TaiwanICDF International Higher Education Scholarship is a full scholarship for students from partner countries to study in Taiwan. The 2027 catalogue lists 35 programmes across bachelor’s, master’s and PhD levels. It covers return airfare, housing, tuition and credit fees, insurance, textbooks and a monthly allowance.",
+    "Monthly allowances are NT$15,000 for bachelor’s, NT$18,000 for master’s and NT$20,000 for PhD programmes. There is no separate relocation allowance and no support for spouses or children. Admission is for the fall semester only, and deferral is not allowed.",
+    "You must be a national of an eligible country on the TaiwanICDF list, and Taiwan nationals and overseas compatriots are excluded. Bachelor’s programmes are only for applicants from countries with diplomatic relations with Taiwan. The 2027 application window runs from 1 December 2026 to 15 March 2027, though university deadlines can differ.",
+  ],
+  howToApply: [
+    "Check the list of eligible countries and the 2027 programme catalogue, and pick a programme that fits your level.",
+    "Apply to the host university and to TaiwanICDF through its application system. An admission letter alone does not give you the scholarship.",
+    "Meet the university’s deadline, which can be earlier than TaiwanICDF’s: programme dates in the catalogue run from late January to 31 March 2027.",
+    "Submit before the TaiwanICDF window closes on 15 March 2027.",
+    "Provide your highest-level diploma by 31 July 2027, the enrolment year.",
+  ],
+  aboutOrg: ["The Taiwan International Cooperation and Development Fund (TaiwanICDF) runs the scholarship with partner universities in Taiwan."],
+  process: ["The 2027 window runs from 1 December 2026 to 15 March 2027, and individual university deadlines can differ and may be earlier. Admission is for the fall semester only."],
+  tips: ["Confirm the current guidebook version and each programme’s own deadline on the TaiwanICDF site.", "Deferral of the scholarship is not allowed."],
+},
+}
+for (const [slug, extra] of Object.entries(backfill2026Dec13o)) {
+  autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
+}
+
 for (const [slug, extra] of Object.entries(backfill2026Dec13a)) {
   autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
 }
