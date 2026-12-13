@@ -24752,6 +24752,30 @@ for (const [slug, extra] of Object.entries(backfill2026Dec13r)) {
   autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
 }
 
+const backfill2026Dec13s = {
+"ictp-postgraduate-diploma-programme-2027-28-physics-mathematics-earth-system-physics-quantitative-life-sciences": {
+  aboutOrg: ["The Abdus Salam International Centre for Theoretical Physics (ICTP) in Trieste, Italy, runs the Postgraduate Diploma Programme. ICTP is governed by the IAEA, Italy and UNESCO, and each field has its own coordinator."],
+  process: ["Applications close on 28 February 2027 through the online form. Upload transcripts and degree certificates in English, documents showing you can follow advanced courses and write scientific English, and two recommendation letters from senior scientists who know your work. The one-year programme runs from 1 September to 31 August and ends with a dissertation you submit and defend. Selected students must give originals or certified copies with official English translations before admission."],
+  selection: ["Selection is based on your university record and academic recommendations. The committee looks for the most academically qualified candidates while aiming for gender balance and geographic distribution. Tuition is free, and selected students from developing countries get a scholarship for travel and living expenses plus a travel grant."],
+  tips: ["You are generally under 28 and hold a degree equivalent to an MSc (or an exceptionally strong BSc) in physics, mathematics or a related field, from a UN, UNESCO or IAEA member country.", "Check your field’s prerequisites, such as classical and quantum mechanics for High Energy Physics.", "Start early on translations and recommendation letters. Email diploma@ictp.it for online application problems.", "The page gives two different scholarship numbers, so check with the Diploma Office."],
+},
+"ictp-step-fellowship-2027-phd-sandwich-stays-in-italy-1-400-a-month": {
+  aboutOrg: ["ICTP and its UN partner, the International Atomic Energy Agency (IAEA), jointly run the Sandwich Training Educational Programme (STEP). Your PhD is still awarded by your home institute."],
+  process: ["The online window runs from 8 November to 28 February, and the deadline is 28 February 2027. Complete Part I, the student application, in the ICTP portal and enter your home supervisor’s email. Your supervisor then completes Part II through a link. Only applications with both parts submitted by the deadline are considered, and email or post is not accepted."],
+  selection: ["Fellowships are awarded on the merit of the thesis project, judged by the STEP selection committee. ICTP then assigns a host institute and co-advisor. The award gives €1,400 a month during each stay, plus travel and medical insurance, for a stay of about three months a year for up to three years."],
+  tips: ["Part I needs your thesis title, a research proposal of at least one page with a timeline, a suggested co-supervisor and host, and an English proficiency certificate.", "Include an acceptance letter from the host lab if you can.", "Make sure your supervisor completes Part II, with their recommendation and information on your research plan.", "IAEA-funded fellowships need a candidate from an IAEA member state with official endorsement from their country."],
+},
+"indiana-tech-global-scholar-of-excellence-2027-28-full-tuition-for-international-undergraduates-including-engineering": {
+  aboutOrg: ["Indiana Tech’s Global Scholar of Excellence is a full tuition scholarship for international undergraduates, valid for eight consecutive semesters or until the first bachelor’s degree is complete. It covers full-time day undergraduate block rates but not room and board or summer classes."],
+  process: ["Submit your application materials through the student portal by 30 April 2027, and pay your tuition deposit by 16 July 2027. The application needs the scholarship form, an essay of no more than two double-spaced pages on a time you showed character or leadership, a professional résumé, and a recommendation from a non-relative on one core value: respect, commitment, honesty, passion or integrity."],
+  selection: ["Selection favours concrete leadership in your community, a commitment to continuous improvement and a willingness to help others. The recommended criteria are a 3.75 or higher GPA and a 26 ACT or 1240 SAT (preferred, not required this year)."],
+  tips: ["Keep a cumulative GPA of at least 3.0, since two consecutive semesters below that ends the scholarship.", "Complete an annual leadership project.", "Do not commit to an athletic program before the application deadline.", "Make the essay concrete: the situation, your role, the effect on others and what you learned."],
+},
+}
+for (const [slug, extra] of Object.entries(backfill2026Dec13s)) {
+  autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
+}
+
 for (const [slug, extra] of Object.entries(backfill2026Dec13a)) {
   autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
 }
