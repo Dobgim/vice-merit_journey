@@ -24641,6 +24641,65 @@ for (const [slug, extra] of Object.entries(backfill2026Dec13o)) {
   autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
 }
 
+const backfill2026Dec13p = {
+"xiamen-university-new-international-student-scholarships-2027": {
+  documents: ["Scanned Application Form for Xiamen University Scholarships, completed in Chinese or English and signed by you", "The complete set of application materials listed in the programme application guide (incomplete or forged materials are rejected)"],
+  about: [
+    "Xiamen University’s New International Student Scholarships fund new bachelor’s, master’s and doctoral students. First-class awards cover tuition plus a monthly living allowance of RMB 2,500 (bachelor’s), RMB 3,000 (master’s) or RMB 3,500 (doctoral). Second-class awards cover tuition, and third-class awards cover 50% of tuition.",
+    "Quotas are 5, 20 and 70 places for bachelor’s and master’s first, second and third class, and 5, 10 and 10 for doctoral. Bachelor’s awards last 4 or 5 years, master’s 2 or 3 and doctoral 4, and recipients must pass an annual review.",
+    "You must apply to and be admitted by Xiamen University first. Ages are counted on 1 September: bachelor’s under 25, master’s under 40 and doctoral under 45. Scholarship applications run from 1 December 2026 to 30 April 2027.",
+  ],
+  howToApply: [
+    "Apply to Xiamen University and receive admission first. Scholarship applications are considered only after admission.",
+    "Submit your application online at application.xmu.edu.cn between 1 December 2026 and 30 April 2027.",
+    "Upload the scanned, signed scholarship application form with the rest of your materials. You do not need to mail paper copies.",
+    "Keep your phone on and check your email and online account regularly, since the Admissions Office may contact you.",
+    "Funding is allocated based on admission results, after shortlisted candidates are approved by university authorities.",
+  ],
+  aboutOrg: ["The Xiamen University Admissions Office runs the scholarship for newly admitted international students."],
+  process: ["Applications run from 1 December 2026 to 30 April 2027 through application.xmu.edu.cn, after you have been admitted."],
+  selection: ["Applicants are reviewed on academic record, language proficiency, overall merits, research achievements and the prospective supervisor’s comments. Shortlisted candidates go to the university authorities for final approval."],
+  tips: ["The page does not list every required document, so check the programme application guide linked in the notice.", "Third-class awards cover only half of tuition."],
+},
+"chinese-government-scholarship-silk-road-program-csc-type-b-at-east-china-normal-university-2027": {
+  about: [
+    "East China Normal University (ECNU) offers Chinese Government Scholarship Type B, the Silk Road Program, to full-time degree applicants from Russia, Indonesia, Thailand, Vietnam, Kazakhstan, Myanmar, Mongolia, Pakistan, Türkiye and Poland.",
+    "The scholarship gives tuition exemption, on-campus accommodation, a monthly stipend of RMB 3,000 for master’s and RMB 3,500 for doctoral students, and international student medical insurance of RMB 800 a year. Eligible programmes include a bachelor’s in Business Administration, English-taught master’s in Political Science, International Business and Education, and Chinese-taught master’s and PhD in Corporate Management.",
+    "The deadline is 30 April 2027. Age limits are under 25 for bachelor’s, under 35 for master’s and under 40 for PhD.",
+  ],
+  howToApply: [
+    "Register and submit the ECNU online application at lxsapply.ecnu.edu.cn and pay the RMB 800 application fee, which is not refundable.",
+    "Apply through the CSC portal at studyinchina.csc.edu.cn, using ECNU’s institutional code 10269 and scholarship type B.",
+    "Prove your language level: HSK or Chinese-medium study for Chinese-taught programmes, or IELTS 6.0, TOEFL, Cambridge English or English-medium study for English-taught ones.",
+    "Check your email and application account for updates and interview notices. The school may arrange interviews.",
+    "Wait for the separate scholarship result after the pre-admission decision, and bring original graduation certificates at registration. Enrolment is cancelled if required certificates are not provided by 1 September 2027.",
+  ],
+  aboutOrg: ["East China Normal University’s International Students Office handles Type B applications alongside the CSC portal."],
+  process: ["The deadline is 30 April 2027. The university checks eligibility, the relevant school evaluates applicants and may interview them, and a comprehensive evaluation decides. Scholarship applicants wait for a separate scholarship result after the pre-admission decision."],
+  tips: ["The ECNU fee is not refundable.", "A foreigner physical examination form is available for download, and the full document list is on the Graduate Programs admission page."],
+},
+"central-south-university-silk-road-scholarship-2027-chinese-government-scholarship": {
+  about: [
+    "Central South University’s Silk Road Scholarship, part of the Chinese Government Scholarship, is a full scholarship covering tuition, on-campus accommodation, medical insurance and a monthly living allowance for master’s and doctoral students.",
+    "It targets non-Chinese graduates from Pakistan, Bangladesh, Nigeria, Yemen, Ethiopia, Afghanistan, Indonesia, Turkmenistan, Tanzania and Russia. Master’s applicants must be under 35 and doctoral applicants under 40. Majors include Computer Science and Technology, Mining and Mineral Engineering, Transportation Engineering, Civil Engineering, and Geological Resources and Geological Engineering.",
+    "Applications are open until 20 May 2027, with admission letters normally sent before 31 July 2027.",
+  ],
+  howToApply: [
+    "Register and apply through the CSU International Student Service System and select the Chinese Government Scholarship. This is mandatory.",
+    "Apply through the CSC online system, choosing Type B and entering CSU’s agency number 10533. Upload the same materials to CSU, since CSC does not accept materials directly.",
+    "Upload your passport copy, notarized degree certificates and transcripts, language certificate, study plan of at least 1,000 words, acceptance letter, physical exam form and blood test, non-criminal record, two recommendation letters, non-funding statement and a one-minute MP4 personal statement video.",
+    "If you pass the primary review, pay the CNY 500 fee within 7 days through the CSU payment platform, or your application is withdrawn.",
+    "After academic and final review, CSU recommends candidates to CSC, which makes the final decision.",
+  ],
+  aboutOrg: ["Central South University’s School of International Education runs the scholarship applications and recommends candidates to the China Scholarship Council (CSC)."],
+  process: ["Applications are open until 20 May 2027. After the primary review and fee, the relevant school does an academic review, then a final review. CSU recommends candidates to CSC, which decides. Admission letters are normally sent before 31 July 2027, and registration is in early September."],
+  tips: ["You cannot apply to both CSC and CSU scholarship programmes at the same time.", "Medical, blood test, non-criminal record and recommendation documents must be dated after 1 October 2026.", "Language needs: IELTS 6.0 or TOEFL 85 for English-taught programmes, or HSK 4 with 180 or more for Chinese-taught ones.", "Scholarship holders cannot change their university, major or study duration."],
+},
+}
+for (const [slug, extra] of Object.entries(backfill2026Dec13p)) {
+  autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
+}
+
 for (const [slug, extra] of Object.entries(backfill2026Dec13a)) {
   autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
 }
