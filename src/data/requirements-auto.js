@@ -24313,6 +24313,98 @@ for (const [slug, extra] of Object.entries(backfill2026Dec13j)) {
   autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
 }
 
+const backfill2026Dec13k = {
+"dean-of-faculty-of-medicine-global-talent-award-2027-university-of-southampton": {
+  about: [
+    "The Dean of Faculty of Medicine Global Talent Award is a University of Southampton scholarship worth £10,000 off tuition fees. Up to five are available for students starting an eligible one-year, on-campus master’s programme in the Faculty of Medicine.",
+    "It is for self-funded students paying overseas fees who are permanent residents of an eligible country, hold a conditional or unconditional offer and exceed the course entry requirements. Distance learning, PGR, PGCert, PGDip, the Malaysia and Delhi campuses and partner courses are not eligible.",
+    "There are two rounds and you can apply in only one. Round 1 closes at 5pm UK time on 8 January 2027 (2 awards) and Round 2 on 16 April 2027 (3 awards).",
+  ],
+  howToApply: [
+    "Apply for an eligible Faculty of Medicine postgraduate taught programme through the university’s application process.",
+    "Complete the scholarship application form, which has three questions of up to 125 words each: your experience and programme choice, your contribution and impact, and your future impact, including how you will help build a more inclusive or sustainable world.",
+    "Submit by 5pm UK time on 8 January 2027 (Round 1) or 16 April 2027 (Round 2). Late applications are not accepted.",
+    "If shortlisted, attend an online interview: 1–12 February 2027 for Round 1 or 10–21 May 2027 for Round 2. Interview invitations go out on 29 January or 7 May.",
+    "Wait for the outcome on 26 February 2027 (Round 1) or 28 May 2027 (Round 2).",
+  ],
+  aboutOrg: ["The University of Southampton Faculty of Medicine funds the award. A panel chaired by the Dean of the Faculty, or a nominee, makes the final decision."],
+  process: ["Round 1 closes on 8 January 2027 with interviews on 1–12 February and results on 26 February 2027. Round 2 closes on 16 April 2027 with interviews on 10–21 May and results on 28 May 2027."],
+  selection: ["Selection runs in stages: an eligibility check, scoring of your academic qualifications, scoring of your three answers, an online interview for shortlisted candidates, and a decision by the Dean’s panel. The decision is final and no feedback is given."],
+  tips: ["Use examples from your studies, work, research or volunteering.", "Being shortlisted does not guarantee an award.", "If you win more than one University of Southampton scholarship you automatically get the highest-value one.", "Questions go to international-scholarships@soton.ac.uk."],
+},
+"dean-of-faculty-of-social-sciences-global-talent-award-2027-university-of-southampton": {
+  about: [
+    "The Dean of Faculty of Social Sciences Global Talent Award is a University of Southampton scholarship worth £10,000 off tuition fees. Up to four are available: one each for Southampton Education School and the School of Mathematical Sciences, and two for the School of Economic, Social and Political Sciences.",
+    "It is for self-funded students paying overseas fees who are permanent residents of an eligible country, hold a conditional or unconditional offer for a full-time, on-campus Faculty of Social Sciences taught master’s, and exceed the entry requirements.",
+    "There is a single deadline of 5pm UK time on 30 April 2027, and late applications are not accepted. A panel chaired by the Dean makes the final decision.",
+  ],
+  howToApply: [
+    "Apply for an eligible Faculty of Social Sciences postgraduate taught programme.",
+    "Check your fee status with the university’s status checker before you apply.",
+    "Complete the scholarship application form and add a supporting statement of up to 250 words: why you chose the course, how it relates to your past experience, how it relates to your future goals, and how those goals will contribute to a more sustainable and inclusive world.",
+    "Submit by 5pm UK time on 30 April 2027.",
+    "Successful applicants receive a confirmation email and an award letter.",
+  ],
+  aboutOrg: ["The University of Southampton Faculty of Social Sciences funds the award."],
+  process: ["The deadline is 5pm UK time on 30 April 2027. Candidates go through an eligibility check, scoring of academic qualifications and of the supporting statement, shortlisting to recognise global talent, and a final decision by a panel chaired by the Dean or a nominee."],
+  selection: ["The process is competitive, the panel’s decision is final and no feedback is given."],
+  tips: ["Answer all the statement prompts within the 250-word limit.", "Exceeding your entry requirements counts in your favour.", "If you win more than one University of Southampton scholarship you automatically get the highest-value one.", "Questions go to international-scholarships@soton.ac.uk."],
+},
+"loughborough-ferguson-trust-african-scholarship-2027-28-master-s": {
+  about: [
+    "The Loughborough Ferguson Trust African Scholarship pays 100% of course fees for one year of postgraduate taught study at Loughborough University, and also covers living expenses. It replaces any departmental or University scholarships or bursaries you already hold.",
+    "It is for people currently living in Africa with exceptional academic achievement, normally a first-class honours degree, who commit to return home and contribute to their country. You need an offer to study at Loughborough when you apply.",
+    "The scholarship is funded through external funding and University funds. Applications close on 3 May 2027 and outcomes are expected by 1 July 2027.",
+  ],
+  howToApply: [
+    "Apply for a Loughborough master’s programme and get a conditional or unconditional offer, since applications are not considered without one.",
+    "Complete the scholarship application form linked from the scholarship page.",
+    "Show your academic record, your plans to return home and contribute there, and that you understand the cost of studying and living in the UK.",
+    "Explain how you will cover any costs the scholarship does not.",
+    "Submit by 3 May 2027 and expect the outcome by 1 July 2027.",
+  ],
+  aboutOrg: ["Loughborough University awards the scholarship with external funding and University funds."],
+  process: ["The deadline is 3 May 2027 and outcomes are expected by 1 July 2027. A limited number of scholarships are awarded and the standard is very high."],
+  tips: ["You cannot combine this award with any other University award.", "Questions go to global.engagement@mailbox.lboro.ac.uk or +44 (0)1509 222201."],
+},
+"robert-gordon-university-vice-chancellor-s-undergraduate-scholarship-september-2027-entry": {
+  about: [
+    "The Robert Gordon University Vice-Chancellor’s Undergraduate Scholarship covers the full first-year tuition fee for self-funding international and European fee payers. It is open to applicants from all countries and to any full-time, on-campus undergraduate course.",
+    "You must hold an RGU offer, apply to enter Year 1 or Year 2 directly, start in September 2027 and be willing to take part in extra-curricular activities and act as an RGU ambassador.",
+    "Awards are based on academic merit, community engagement and extra-curricular activities. Applications close on 1 June 2027, and all conditions except the deposit must be met by then.",
+  ],
+  howToApply: [
+    "Apply for a full-time, on-campus undergraduate course at RGU for September 2027 entry and get an offer.",
+    "Make sure you are self-funding and classed as an international or European fee payer.",
+    "Complete the scholarship application form on the RGU website before 1 June 2027.",
+    "Meet every condition by the deadline, except paying your deposit.",
+    "Contact the International Team at international@rgu.ac.uk with any questions.",
+  ],
+  aboutOrg: ["Robert Gordon University (RGU) funds the scholarship as part of its Scholarships and Awards."],
+  process: ["Applications close on 1 June 2027. Awards are based on academic merit, community engagement and extra-curricular activities."],
+  tips: ["Only one award can be held per offer; if several apply, the most beneficial one is used.", "Awards are given on enrolment, and part-time students get a pro-rata amount.", "Students on the January fast-track programme can apply when they begin their second year, but shorter January-start programmes are not eligible."],
+},
+"entrepreneurship-world-cup-2027": {
+  about: [
+    "The Entrepreneurship World Cup is a global startup competition held in Riyadh, Saudi Arabia, with the Global Entrepreneurship Network (GEN) and Monshaat as global hosts. Startups at any stage can apply across Idea, Early, Growth and Artificial Intelligence tracks.",
+    "Prizes are equity-free cash awards across 12 winners, totalling $1 million. Early Stage grand prize is $200,000, Growth Stage $160,000 and Idea Stage $30,000, with $50,000 for each of four AI sub-tracks.",
+    "Applications are open globally until 31 May 2027. The top startups are announced in July, the top 250 join a virtual bootcamp in August, the top 100 are named in September, and the Global Finals take place in Riyadh in November 2027.",
+  ],
+  howToApply: [
+    "Pick the track that fits your startup: Idea (a concept or prototype), Early (a product in market with early revenue), Growth (scaling or expanding) or one of the AI sub-tracks.",
+    "Fill in the “Apply Now” form on the Entrepreneurship World Cup website before 31 May 2027.",
+    "If selected in July 2027 on innovation, scalability and impact, join the virtual bootcamp in August for mentorship, pitch training and investor preparation.",
+    "If you reach the top 100 in September, prepare to pitch live at the Global Finals in Riyadh in November 2027.",
+  ],
+  aboutOrg: ["The Global Entrepreneurship Network (GEN) and Monshaat host the competition, with MISK as founding partner and NEOM, MISA and Microsoft as partners."],
+  process: ["Applications close on 31 May 2027. The top startups are chosen on innovation, scalability and impact and announced in July 2027, the top 250 attend a virtual bootcamp in August, the top 100 are announced in September, and the Global Finals are in Riyadh in November 2027."],
+  tips: ["The site mentions an extended registration window but gives no new date, so confirm the closing date on the application page."],
+},
+}
+for (const [slug, extra] of Object.entries(backfill2026Dec13k)) {
+  autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
+}
+
 for (const [slug, extra] of Object.entries(backfill2026Dec13a)) {
   autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
 }
