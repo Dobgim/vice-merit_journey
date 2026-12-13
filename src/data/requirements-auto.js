@@ -24216,6 +24216,19 @@ for (const [slug, extra] of Object.entries(backfill2026Dec13g)) {
   autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
 }
 
+const backfill2026Dec13h = {
+"jerzy-giedroyc-junior-visiting-fellowship-2027-28-iwm-vienna-four-months": {
+  about: [
+    "The Jerzy Giedroyc Junior Visiting Fellowship is run by the IWM (Institute for Human Sciences) in Vienna. It gives scholars in the humanities and social sciences four months of research time at the Institute, between September 2027 and June 2028.",
+    "Projects must deal with Polish-Ukrainian, Polish-Belarusian or Polish-Lithuanian relations, in history, politics or literature, or with the legacy of Jerzy Giedroyc and the journal and publisher Kultura. You must be enrolled in a doctoral programme or hold a PhD awarded no earlier than 10 February 2023.",
+    "Postdoctoral fellows receive €3,400 a month and doctoral fellows €2,750 a month, covering all living and research costs, and the IWM provides an office, internet and lunch on workdays. Applications close at 23:59 CET on 10 February 2027, and you are notified by 30 April 2027.",
+  ],
+},
+}
+for (const [slug, extra] of Object.entries(backfill2026Dec13h)) {
+  autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
+}
+
 for (const [slug, extra] of Object.entries(backfill2026Dec13a)) {
   autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
 }
