@@ -24700,6 +24700,29 @@ for (const [slug, extra] of Object.entries(backfill2026Dec13p)) {
   autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
 }
 
+const backfill2026Dec13q = {
+"njust-lanshan-scholarship-2027-nanjing-university-of-science-and-technology-international-bachelor-s-and-master-s": {
+  about: [
+    "The NJUST Lanshan Scholarship is offered by Nanjing University of Science and Technology to international students starting undergraduate, master’s or doctoral study in September 2027. The master’s full scholarship covers tuition and accommodation plus a monthly stipend of CNY 1,500, and scholarship holders also get comprehensive medical insurance.",
+    "Undergraduate awards range from full tuition and accommodation waiver with a CNY 1,000 monthly stipend down to a 50% tuition reduction or an accommodation waiver. Undergraduate applicants must be non-Chinese nationals and take the CSCA, with HSK 5 or above for Chinese-taught programmes, or IELTS 6.0, TOEFL 85, Duolingo 105 or equivalent for English-taught ones.",
+    "Master’s applicants need a bachelor’s degree and are normally no older than 35, and doctoral applicants need a master’s degree and are normally no older than 40. Applications run from 20 October 2026 to 15 May 2027, with reviews from January to June 2027.",
+  ],
+  howToApply: [
+    "Read the 2027 NJUST Lanshan Scholarship Admission Guide and choose your level and programme.",
+    "For a master’s or doctoral place, secure a supervisor’s acceptance letter in advance if you can.",
+    "Apply through NJUST’s online service platform for international students between 20 October 2026 and 15 May 2027 and pay the non-refundable CNY 500 application fee.",
+    "Upload proof of language ability and, for undergraduate applicants, your CSCA result.",
+    "Wait for the review from January to June 2027. If the guide and your official admission notice differ, the admission notice prevails.",
+  ],
+  aboutOrg: ["Nanjing University of Science and Technology’s international education office runs the Lanshan Scholarship."],
+  process: ["Applications run from 20 October 2026 to 15 May 2027, with reviews running from January to June 2027. Awards are reviewed every year on academic performance, research progress for postgraduates, attendance and conduct."],
+  tips: ["The CNY 500 application fee is not refundable.", "The official admission notice prevails if it conflicts with the brochure.", "Get a supervisor’s acceptance letter early if you apply for a master’s or doctorate."],
+},
+}
+for (const [slug, extra] of Object.entries(backfill2026Dec13q)) {
+  autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
+}
+
 for (const [slug, extra] of Object.entries(backfill2026Dec13a)) {
   autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
 }
