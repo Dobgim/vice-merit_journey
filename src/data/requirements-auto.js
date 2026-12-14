@@ -27071,3 +27071,124 @@ export const backfill2026Dec13x = {
 for (const [slug, extra] of Object.entries(backfill2026Dec13x)) {
   autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
 }
+
+// Checked 2026-12-14 against each call’s official page.
+export const backfill2026Dec14 = {
+  "core-mh-african-migration-and-health-policy-dialogue-and-training-workshop-2027-addis-ababa-fully-funded": {
+    eligibility: [
+      "Hold an African passport or have long-term residence in Africa, with a passport valid for at least six months after the workshop ends.",
+      "Be under 36 years old. The age limit is strict.",
+      "Be based at an African institution, such as a university, research centre, NGO, international organisation or regional body. African citizens studying outside Africa are not eligible.",
+      "Be an early career researcher, doctoral candidate, postdoctoral fellow or junior faculty member, with the doctoral training or research experience the call sets out.",
+      "Be actively researching migration and health in Africa. Work on migration alone, or health alone, does not qualify.",
+      "Be fluent in English.",
+      "A small number of places are open to EU citizens or long-term EU residents working in Europe, who pay their own costs.",
+    ],
+    documents: [
+      "Completed online application form (hosted by Uppsala University). Incomplete applications are screened out automatically.",
+      "A passport valid for at least six months after the workshop ends.",
+    ],
+    benefits: [
+      "Return flights to Addis Ababa from within Africa, booked and paid by CoRE-MH",
+      "Accommodation for the workshop",
+      "Travel insurance",
+      "Airport transfers",
+      "All meals",
+      "Selected EU applicants receive meals only and cover their own other costs",
+    ],
+    howToApply: [
+      "Read the concept note on the call page, then send any questions to the organisers by 15 December 2026.",
+      "Check that you meet every rule: African base, under 36, current research on migration and health, and the required research or doctoral experience.",
+      "Complete the online application form through the link on the call page before 30 December 2026. Late applications are not considered.",
+      "Apply early. Applications are reviewed on a rolling basis and the call may close once all funded places are filled.",
+      "If selected, plan to arrive on 14 March 2027, attend all five days (15–19 March 2027) and complete the required reading beforehand.",
+      "After the workshop, write a blog post for the CoRE-MH website and join the early career researcher network.",
+    ],
+    about: [
+      "The African Migration and Health Policy Dialogue and Training Workshop, titled Bridging Research and Policy, is a five-day in-person event at Addis Ababa University, Ethiopia. It is led by Wits and Uppsala Universities as part of CoRE-MH, the Cluster of Research Excellence in Migration and Health.",
+      "It is for early career researchers who already work on migration and health in Africa. About 20 are chosen. The programme mixes expert lectures, seminars, case studies, skills training, policy dialogues with policymakers and international organisations, mentorship, and a group project that produces evidence-informed policy recommendations.",
+      "The workshop runs from 15 to 19 March 2027. Applications close on 30 December 2026 and are reviewed on a rolling basis, so a strong early application is safer.",
+    ],
+    aboutOrg: [
+      "The workshop is organised with Uppsala University and Addis Ababa University, and co-hosted by the WHO Collaborating Centre on Migration and Health Data and Evidence and the United Nations University International Institute for Global Health.",
+      "Partners include the African Union’s African Centre for the Study and Research on Migration, the International Organization for Migration, the African Centre for Migration & Society at Wits, and the World Health Organization. It is supported by ARUA and The Guild.",
+    ],
+    process: [
+      "Questions to the organisers close on 15 December 2026 and applications close on 30 December 2026. Applications are reviewed on a rolling basis and the call may close early once all funded places are filled. The workshop runs from 15 to 19 March 2027, with arrival on 14 March.",
+    ],
+    selection: [
+      "Selection looks at academic excellence and fit with CoRE-MH research interests, commitment to evidence-informed policymaking or knowledge translation, the potential to apply the learning in your institution or network, and diversity in geography, gender, discipline and institution.",
+    ],
+    tips: [
+      "The age limit and the African-institution rule are strict, so check them before you apply.",
+      "Your own research must cover both migration and health. Interest in the field is not enough.",
+      "Medical doctors without a PhD may apply if they meet every other condition.",
+      "The call page shows 30 December 2026 as the deadline in most places but 31 December in one notice. Aim to submit by 30 December.",
+    ],
+  },
+
+  "asean-monash-malaysia-postgraduate-coursework-scholarship-2027-100-tuition-waiver": {
+    eligibility: [
+      "Be a national of an ASEAN country: Brunei, Cambodia, Indonesia, Laos, Malaysia, Myanmar, the Philippines, Singapore, Thailand, Timor-Leste or Vietnam.",
+      "Hold a formal offer of study that meets the admission requirements of a postgraduate coursework programme at Monash University Malaysia.",
+      "Be starting full-time study.",
+      "Have a strong academic record.",
+      "Show involvement in extracurricular activities.",
+      "Show financial need.",
+    ],
+    documents: [
+      "Passport or other identity document",
+      "Academic certificates and transcripts, with the grading scale",
+      "Pre-university results, if applicable",
+      "Most recent income statement of your parent or guardian (a certified income declaration letter if they have no income)",
+      "Certificates for extracurricular activities",
+    ],
+    benefits: [
+      "100% tuition fee waiver for a postgraduate coursework programme at Monash University Malaysia",
+    ],
+    howToApply: [
+      "Apply for your postgraduate coursework programme at Monash University Malaysia and hold a formal offer.",
+      "Check that your nationality is on the ASEAN list.",
+      "Gather your passport, certificates, transcripts with grading scales, pre-university results, parent or guardian income statement and extracurricular certificates.",
+      "Submit the scholarship application online by 29 March 2027 for the July 2027 intake. Late or incomplete applications are not considered.",
+      "If you are shortlisted you will be invited to an interview. The scholarship goes to those who succeed at interview.",
+    ],
+    about: [
+      "The ASEAN Monash Malaysia Scholarship gives a full tuition waiver to high-achieving students from the ASEAN region who show financial need. This listing covers postgraduate coursework programmes at Monash University Malaysia.",
+      "It is aimed at students with a strong academic record and real involvement outside the classroom. You need a formal offer of study before you can be considered.",
+      "For the July 2027 intake the closing date is 29 March 2027. Awards are competitive and made at the sole discretion of Monash University Malaysia.",
+    ],
+    process: [
+      "Applications are made online by the closing date for your intake, which is 29 March 2027 for July 2027. Only shortlisted candidates are interviewed, and awards are at the sole discretion of Monash University Malaysia.",
+    ],
+    tips: [
+      "Late applications and applications with missing documents are not considered, so upload everything at once.",
+      "If your parent or guardian has no income, prepare a certified income declaration letter.",
+      "The scholarship page also lists other closing dates, 2 November 2026 for February 2027 and 21 June 2027 for October 2027, so make sure you use the date for your own intake.",
+    ],
+  },
+
+  "idoh-erasmus-mundus-joint-master-in-infectious-diseases-and-one-health-2027-29-scholarship-for-september-2027-intake": {
+    eligibility: [
+      "Hold at least a three-year bachelor’s degree worth 180 ECTS from an accredited university.",
+      "Have a background in biological sciences, biotechnology, veterinary, medical or pharmaceutical sciences.",
+      "Have a minimum grade equal to French “Assez Bien”, Spanish “Notable”, German “Gut” or UK upper second-class honours (2:1).",
+      "Show English at CEFR level B2.",
+    ],
+    documents: [
+      "Europass CV",
+      "Motivation letter",
+      "At least one letter of recommendation",
+    ],
+    howToApply: [
+      "Read the Application Guideline PDF on the application portal page before you start.",
+      "Apply through the IDOH application portal, which is open from 1 December 2026 to 15 January 2027.",
+      "Upload your Europass CV, motivation letter, degree documents and proof of English with your application.",
+      "Arrange at least one letter of recommendation.",
+      "Send questions to the programme office at master-emjmd-idoh@univ-tours.fr.",
+    ],
+  },
+}
+for (const [slug, extra] of Object.entries(backfill2026Dec14)) {
+  autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
+}
