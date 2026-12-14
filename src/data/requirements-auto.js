@@ -27192,3 +27192,114 @@ export const backfill2026Dec14 = {
 for (const [slug, extra] of Object.entries(backfill2026Dec14)) {
   autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
 }
+
+// Checked 2026-12-14 against each call’s official page.
+export const backfill2026Dec14b = {
+  "polyu-entrance-scholarships-for-non-local-undergraduates-2027-28-hong-kong-polytechnic-university": {
+    eligibility: [
+      "Be an outstanding applicant admitted to a full-time undergraduate scheme or programme at PolyU.",
+      "Have a non-local qualification, such as the IB Diploma or GCE A-Level.",
+      "Show academic merit and multi-faceted excellence, such as prizes in internationally recognised competitions.",
+      "Have enough funds for tuition, housing and living costs before you accept an offer. Non-local students are not eligible for Hong Kong government or PolyU financial aid schemes.",
+    ],
+    benefits: [
+      "Entry scholarships funded by the University, the HKSAR Government or donors. The amount depends on the award.",
+      "Cultural Ambassador Scholarship: up to HK$40,000 per year, subject to change, for selected non-local students who help promote the programmes to international applicants",
+      "Scholarships usually cover the normal duration of the scheme or programme, subject to renewal conditions",
+    ],
+    howToApply: [
+      "Apply for admission to your PolyU undergraduate programme through the eAdmission system. There is no separate scholarship form for entry scholarships.",
+      "Apply before the Early Consideration Round deadline if you can. Awards are made on a rolling, competitive basis.",
+      "Prepare for an interview, because interview performance is part of the selection.",
+      "Check your online Notice of Offer. Outstanding applicants are told of any scholarship when they receive their offer.",
+      "Make sure you can pay tuition, housing and living costs before you accept the offer.",
+    ],
+    about: [
+      "PolyU considers outstanding full-time undergraduate applicants for entry scholarships without a separate application. Awards come from the University, the HKSAR Government or donors, and are given on a rolling, competitive basis.",
+      "Selection looks at academic merit, wider excellence such as prizes in internationally recognised competitions, and interview performance. Winners are told in the online Notice of Offer.",
+      "PolyU also offers the Cultural Ambassador Scholarship, worth up to HK$40,000 a year, to selected non-local students who promote PolyU to international prospective students and parents.",
+    ],
+    process: [
+      "You apply for admission through PolyU’s eAdmission system. Scholarships are awarded on a rolling, competitive basis, so applying before the Early Consideration Round deadline helps. Awards are announced in the online Notice of Offer.",
+    ],
+    selection: [
+      "Entry scholarships go to outstanding admitted applicants. PolyU weighs academic merit, multi-faceted excellence (for example prizes in internationally recognised competitions) and performance at interview.",
+    ],
+    tips: [
+      "Do not look for a scholarship form. Awards are decided from your admission application.",
+      "A student can hold more than one University scholarship in a year, as long as the total stays within the annual tuition fee plus HK$60,000, unless stated otherwise.",
+      "PolyU may change or withdraw scholarships, and its decision is final.",
+    ],
+  },
+
+  "university-of-leicester-africa-development-scholarship-2027-postgraduate-taught": {
+    eligibility: [
+      "Be an international fee-paying student permanently based in a country in Sub-Saharan Africa.",
+      "Hold a first-class or upper second-class (2:1) degree.",
+      "Hold an offer for a full-time, campus-based master’s programme starting in September 2027. PGCE, postgraduate certificates and postgraduate diplomas are excluded.",
+    ],
+    documents: [
+      "Scholarship application form (a Microsoft form) with a written essay of 500 words",
+    ],
+    benefits: [
+      "Full tuition fee waiver. The University offers up to 2 awards for September 2027.",
+    ],
+    howToApply: [
+      "Apply for your master’s programme at Leicester and get an offer. You can only apply for University scholarships once you hold a place.",
+      "Complete the scholarship application, which includes a 500-word essay, before 21 May 2027.",
+      "In the essay, show that you understand the challenges facing your community, describe your past contributions to your community or society, and explain how you will build on them after your master’s.",
+      "Be ready to prove you have enough funds for living costs, accommodation, visa and other expenses, because the waiver covers tuition only.",
+    ],
+    about: [
+      "The Africa Development Scholarship is a full tuition fee waiver from the University of Leicester for postgraduate taught students from Sub-Saharan Africa. The University offers up to two awards for September 2027 entry.",
+      "It is for graduates who want to use their master’s to serve their community. Your 500-word essay is how you show that: your understanding of local challenges, what you have already contributed, and your plans after the degree.",
+      "The deadline is 21 May 2027. The waiver covers tuition only, and it cannot be combined with other University scholarships or discounts unless stated.",
+    ],
+    process: [
+      "You need an offer for a full-time, campus-based master’s first. The scholarship application is a Microsoft form with a 500-word essay, and the deadline is 21 May 2027.",
+    ],
+    tips: [
+      "The waiver covers tuition only. You still need to show funds for living costs, accommodation and your visa.",
+      "It cannot be combined with other University scholarships or discounts unless stated.",
+      "Deferring to a later year is not valid for this scholarship.",
+    ],
+  },
+
+  "ihe-delft-blue-water-leader-scholarship-2027-50-tuition-reduction-msc-water-and-sustainable-development": {
+    eligibility: [
+      "Be a self-paying applicant, with no other funding for your study costs.",
+      "Be academically admitted to the IHE Delft MSc in Water and Sustainable Development first.",
+      "Have an excellent academic background, such as a high BSc or MSc GPA and a relevant major.",
+      "Do not have enough financial means to cover your study costs.",
+    ],
+    benefits: [
+      "50% reduction of the tuition fee for the MSc in Water and Sustainable Development",
+    ],
+    howToApply: [
+      "Apply to the MSc in Water and Sustainable Development through the IHE Delft online application. Step 1 covers personal data, prior education and work experience, then course selection.",
+      "Answer the motivation questions, upload the required attachments, and explain in the financial section how you intend to cover the cost of your study.",
+      "Fill in the separate form “Application form Delft Blue – Water Leader Scholarship 2027–2028”, available on the scholarship page.",
+      "Apply by 1 July 2027. Scholarship deadlines are usually earlier than the general admission deadline, so apply early.",
+      "Wait for the academic admission decision. The scholarship is open only to applicants who have been academically admitted.",
+    ],
+    about: [
+      "The Delft Blue Water Leader Scholarship is a 50% tuition reduction from IHE Delft Institute for Water Education. It is for self-paying students with strong academic backgrounds who cannot afford the full cost of the MSc in Water and Sustainable Development.",
+      "You must be academically admitted before the scholarship can be awarded, so the admission application comes first. Selection can weigh your BSc or MSc grades and major, relevant work experience, motivation and recommendations.",
+      "The application deadline is 1 July 2027. A separate Delft Blue Water Leader application form goes with your online application.",
+    ],
+    process: [
+      "Apply for the MSc through the IHE Delft online application and submit the separate Delft Blue Water Leader form. The scholarship deadline is 1 July 2027. Only academically admitted applicants can receive the award.",
+    ],
+    selection: [
+      "A combination of criteria may apply: an excellent academic background (high BSc or MSc GPA, relevant major for the chosen track), relevant work experience, strong motivation and good recommendations.",
+    ],
+    tips: [
+      "Apply early if you need financial aid, because scholarship deadlines are usually earlier than the admission deadline.",
+      "The general Delft Blue scholarship is a 35% reduction awarded first come, first served. This Water Leader award is a 50% reduction.",
+      "The scholarship page gives 1 July 2027 but a tuition page gives 1 June 2027. Confirm the date on the application form.",
+    ],
+  },
+}
+for (const [slug, extra] of Object.entries(backfill2026Dec14b)) {
+  autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
+}
