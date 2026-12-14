@@ -27303,3 +27303,70 @@ export const backfill2026Dec14b = {
 for (const [slug, extra] of Object.entries(backfill2026Dec14b)) {
   autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
 }
+
+// Checked 2026-12-14 against each call’s official page.
+export const backfill2026Dec14c = {
+  "stipendium-hungaricum-2027-28": {
+    eligibility: [
+      "You must be a citizen of a country or territory that has a Stipendium Hungaricum agreement with Hungary, and apply through that country’s Sending Partner.",
+      "You must be nominated by your Sending Partner. Applications that are not nominated are not considered.",
+      "You cannot be a Hungarian citizen (dual citizens included), a refugee, an asylum-seeker or a long-term resident of Hungary.",
+      "You must be born on or before 31 August 2009 (at least 18 by 31 August 2027), except for dance programmes.",
+      "You need a secondary school certificate for bachelor’s or one-tier master’s, or a bachelor’s degree for master’s. Final-year students can upload it later.",
+      "You must meet the minimum language level set by your chosen host university. Hungarian-taught programmes need B2 Hungarian, or you can take a one-year preparatory course.",
+      "You cannot apply for a doctoral programme in the same round, and self-financed students in Hungary can only apply for the same level at their own university.",
+    ],
+    documents: [
+      "Online application form in English, with a photo taken in the last 2 years",
+      "Motivation letter: at least 1 page, Times New Roman 12 point, in the language of your programme or Hungarian",
+      "Proof of language proficiency (and translation if needed)",
+      "School certificate: secondary school graduation certificate for bachelor’s, bachelor’s degree for master’s (and translation if needed)",
+      "Transcript of records for all semesters or school years of your last level of study (and translation if needed)",
+      "Passport data page, or a national ID card if you have no passport yet",
+      "Acceptance of the Statement for Application in the online system (do not upload a signed copy)",
+      "Art and music applicants: extra portfolio documents listed in the call",
+      "Medical certificate: only if you win. Issued after 1 November 2026, signed by a physician, and brought to Hungary, not uploaded",
+      "Each file must be 4 MB or smaller. Some missing documents can be uploaded by 1 August 2027 with a signed declaration.",
+    ],
+    benefits: [
+      "Free tuition",
+      "HUF 43,700 a month (about EUR 120) towards living costs, paid 12 months a year until you finish",
+      "A free dormitory place (depending on capacity) or HUF 40,000 a month (about EUR 110) towards housing",
+      "Hungarian health care, plus supplementary medical insurance up to HUF 65,000 (about EUR 178) a year",
+    ],
+    howToApply: [
+      "Register and apply in the Tempus Public Foundation online system (apply.stipendiumhungaricum.hu) by 15 January 2027, 2 p.m. Central European Time. Saved forms are not counted; you must submit.",
+      "Choose up to two study programmes in order of preference. You cannot change them, the study language or the study mode after the deadline.",
+      "Upload all required documents, each under 4 MB, and accept the Statement for Application online.",
+      "Also apply to your country’s Sending Partner, which has its own deadline and rules. It nominates candidates and sends the list to Tempus by the end of February 2027.",
+      "Wait for your host universities’ exam or interview invitations and results (first choices around the end of April, second choices up to mid-May).",
+      "Check your result on 15 July 2027, accept the scholarship in the system within the time given, and upload any missing documents by 1 August 2027.",
+      "Applying is free. Do not pay agencies.",
+    ],
+    about: [
+      "Stipendium Hungaricum is the Hungarian government’s scholarship programme for students from partner countries. It is run by the Tempus Public Foundation and lets you study a full bachelor’s, master’s or one-tier master’s degree, a non-degree course, or one or two semesters of exchange studies at a Hungarian university.",
+      "It is for students nominated by their own country’s Sending Partner. You pick up to two programmes from the online list, and universities test you against their entry requirements. Applicants in science, technology, engineering, maths, agriculture and health get priority when places are allocated.",
+      "Applications for 2027/28 close on 15 January 2027 at 2 p.m. Central European Time, with only one deadline a year. Nominations reach Tempus by the end of February, universities decide in April and May, and results come on 15 July 2027. You arrive in Hungary around 30 September.",
+    ],
+    aboutOrg: [
+      "Stipendium Hungaricum is the Hungarian government’s international scholarship programme, run by the Tempus Public Foundation. It covers tuition and a monthly contribution to living costs at Hungarian universities for students from partner countries.",
+    ],
+    process: [
+      "Apply in the Tempus online system and to your Sending Partner. Tempus checks eligibility and documents, then your chosen universities run their own admission exams or interviews.",
+      "Tempus allocates places in May and June, and results are sent on 15 July 2027. Visa applications begin on 31 August.",
+    ],
+    selection: [
+      "Your Sending Partner must nominate you. Universities then score you on a 100-point scale and you need at least 56 points. Places are allocated using the bilateral agreement, programme capacity, your order of preference, exam points and your nomination rank, with priority for STEM fields.",
+    ],
+    tips: [
+      "Start early with your Sending Partner: its deadline and rules differ from Tempus’s and nomination is compulsory.",
+      "Check each programme’s language and entry requirements in the online system before choosing, and list a first choice carefully, since you cannot change the order.",
+      "Applying for two programmes improves your chances. Medical programmes rarely admit second-choice applicants.",
+      "Use an email address you check often and avoid Hotmail or Yahoo, whose messages can land in spam.",
+      "Your stipend is only a contribution: budget your own money for rent and living costs. In the first year you must take the Hungarian course or lose the stipend; failing the exam cuts it to HUF 30,000 a month.",
+    ],
+  },
+}
+for (const [slug, extra] of Object.entries(backfill2026Dec14c)) {
+  autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
+}
