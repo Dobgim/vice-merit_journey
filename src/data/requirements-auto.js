@@ -20179,6 +20179,58 @@ const backfill2026Dec12c = {
   ],
 },
 
+// Checked 2026-12-15 against each call’s official page.
+"the-met-summer-internships-for-undergraduate-and-graduate-students-2027-new-york-26-an-hour-plus-1-500-for-housing-and-travel": {
+  eligibility: [
+    "You must be a current undergraduate sophomore, junior or senior, a current graduate student, or have graduated from an undergraduate or master’s programme within 12 months of the application deadline",
+    "You must have valid US work authorisation; the Museum does not sponsor visas for interns",
+    "You must be able to start on 4 June 2027, with no exceptions for students on the quarter system",
+    "Former Met interns can reapply only if they have not completed twelve months or three semesters as an intern",
+  ],
+  documents: [
+    "Short essay responses in the online application",
+    "A résumé describing your work or extracurricular experience",
+    "An unofficial academic transcript (with English translation if needed) from each institution you have attended; graduate applicants also include undergraduate transcripts",
+    "Two letters of recommendation, at least one from someone who knows you in an academic setting, submitted directly by your recommenders through the online system",
+  ],
+  benefits: [
+    "$26 an hour for 35 hours a week over 10 weeks (4 June to 13 August 2027)",
+    "$1,500 towards housing and travel to New York City, less applicable taxes",
+    "A part-time option of 14 hours a week is also offered",
+  ],
+  howToApply: [
+    "Apply through the Met’s online internship application, which opens in mid-November 2026 and closes on 13 January 2027 at 5 pm ET. The application is free.",
+    "Complete the essays and upload your résumé and unofficial transcripts.",
+    "Ask two recommenders, at least one academic, to submit their letters through the online system before the deadline. Nothing is accepted after it.",
+    "Do not contact Met staff directly. If you are unsure about eligibility, email collegeprograms@metmuseum.org.",
+    "Arrange your own housing if you are accepted; the Met helps incoming interns connect with each other.",
+  ],
+},
+
+"microscom-erasmus-mundus-joint-master-in-advanced-microscopy-with-artificial-intelligence-2027-29": {
+  aboutOrg: [
+    "MICROSCOM is run by University College Dublin, Universidad de Castilla-La Mancha and the University of Glasgow. Students start with advanced microscopy at UCD, move to UCLM for artificial intelligence, and finish at Glasgow with customised optics design, before a Master’s Final Project with external institutions.",
+  ],
+  process: [
+    "Download and complete the MICROSCOM application form, sign it and save it as SURNAME_Name_MICROSCOM_ApplicationForm.pdf. Put it with your documents in one ZIP named SURNAME_Name_MICROSCOM_Application.zip (15 MB maximum) and upload it through the online submission form.",
+    "Applications open on 15 December 2026. Scholarship applicants must apply by 15 March 2027; self-funded applicants have until 15 May 2027. Scholarship applicants can also ask to be considered for self-funded admission if they do not win a scholarship.",
+    "Preselected candidates are announced at the end of May 2027, and selected candidates are told in the first week of June. Enrolment instructions follow no later than mid-June.",
+  ],
+  selection: [
+    "Preselection checks every application against the minimum requirements, including academic qualifications and English. Applicants who do not meet them are excluded.",
+    "The consortium then assesses eligible applications on academic performance, relevance of your background, motivation, reference letters and professional or research experience.",
+    "The top 40 to 60 candidates are invited to an English-language video interview on communication skills, career aspirations, fit with the programme and motivation.",
+    "Meeting the minimum requirements does not guarantee admission or a scholarship.",
+  ],
+  tips: [
+    "Apply by 15 March 2027 if you want a scholarship; the 15 May deadline is for self-funded places only.",
+    "Get two recommendation letters early: they must be dated within six months of submission, signed, on letterhead or stamped, and at least one must be academic.",
+    "Send official transcripts showing subjects, grades and the grading scale, in English or with an official translation.",
+    "If you do not yet have your English test result you can still apply, but any offer will be conditional on it.",
+    "Name your files exactly as required and keep the ZIP under 15 MB.",
+  ],
+},
+
 // SKIPPED: padi-foundation-grants-2027 - official guides-and-deadlines page returned HTTP 503 and the required-documents list could not be found on padifoundation.org
 // NEEDS_CHECKING: planet-forward-storyfest-awards - official page says the deadline to enter is January 31, 2027 at 11:59 pm ET (rules updated 2 Dec 2026 for the extended deadline), not 2027-01-15; finalists 23 Feb 2027, winners 16 Mar 2027
 
