@@ -27471,6 +27471,12 @@ export const backfill2026Dec16 = {
     ],
   },
 }
+backfill2026Dec16["padi-foundation-grants-2027"] = {
+  documents: [
+    "Grant proposal completed online in the Common Grant Application system",
+    "Project budget of up to USD 12,000, with no overhead, salaries, dive training or standard diving equipment",
+  ],
+}
 for (const [slug, extra] of Object.entries(backfill2026Dec16)) {
   autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
 }
