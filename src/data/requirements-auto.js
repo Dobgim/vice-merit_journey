@@ -27422,3 +27422,55 @@ export const backfill2026Dec14c = {
 for (const [slug, extra] of Object.entries(backfill2026Dec14c)) {
   autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
 }
+
+// Checked 2026-12-16 against each call’s official page.
+export const backfill2026Dec16 = {
+  "minder-erasmus-mundus-joint-master-in-nuclear-decommissioning-and-environmental-remediation-2027-29-eu-scholarship-of-1-400-a-month": {
+    eligibility: [
+      "Open to applicants from any country, EU or non-EU, with no nationality restriction.",
+      "You need a first-cycle (Bachelor-level) degree, or an equivalent qualification, in engineering, geosciences, physics, chemistry, biology, mathematics, environmental science or health sciences. Other fields may be accepted by the Scientific Committee.",
+      "If English is not your first language, you need TOEFL iBT 80 or IELTS 6.5 overall. Other proof of at least B2 English may be accepted with the consortium’s prior approval.",
+      "You are exempt from the English test if you completed your whole education in English, or your degree or secondary schooling up to year twelve in a country on the UKBA list.",
+      "You cannot get a scholarship if you already hold an Erasmus Mundus Joint Master scholarship.",
+      "No more than 10% of scholarships go to students of the same nationality.",
+    ],
+    documents: [
+      "Bachelor’s degree certificate and official transcripts, with your final grade on a 0–100 scale",
+      "Official document from your university showing the 0–100 equivalent grade, if your institution uses another scale",
+      "Proof of English language proficiency",
+      "Curriculum Vitae (CV)",
+      "Documents about professional experience or practical training",
+      "Two recommendation letters",
+      "Passport identification page (name, date and place of birth, expiry date)",
+      "Motivation letter that names your preferred track for the 3rd semester",
+      "Official English translation of any document not in English, uploaded together with the original",
+    ],
+    benefits: [
+      "Erasmus Mundus grant of €1,400 a month for 24 months, to cover travel, living costs and visa or residence permits",
+      "Health and accident insurance for the whole programme",
+      "Tuition fees and registration as a regular student at the partner universities",
+      "Language courses at each university, online or in person",
+      "Access to libraries and laboratories",
+      "Support with visa applications and student services",
+      "Welcome Week for all MINDER students and the programme’s events",
+      "Final diploma, Diploma Supplement and other academic and administrative fees",
+    ],
+    howToApply: [
+      "Open the Apply page on the MINDER website (up.pt/minder) between 14 December 2026 (12:00 CET) and 15 January 2027 (23:59 CET).",
+      "Fill in the online application form. Enter your final degree grade on a 0–100 scale, matching your transcripts.",
+      "Upload all required documents in the formats asked for. Add an official English translation next to any original that is not in English.",
+      "Name your preferred 3rd-semester track in your motivation letter and upload two recommendation letters.",
+      "Choose scholarship or self-funded. Only complete applications are assessed.",
+      "Stage 1 ranks applicants on academic background and experience. The top 45, or 30% of applicants if that is fewer, are shortlisted.",
+      "Shortlisted applicants have a video interview that tests motivation and English. Results are published as a provisional list, then a final list after a 10-working-day hearing.",
+    ],
+    about: [
+      "MINDER is a two-year, 120 ECTS Erasmus Mundus Joint Master in Nuclear Decommissioning and Environmental Remediation. It is run by a consortium led by the University of Porto, with the Norwegian University of Life Sciences, the Institute of Radiation Protection and Dosimetry in Brazil, Hasselt University and the Czech Technical University in Prague.",
+      "The programme is for graduates in engineering, geosciences, physics, chemistry, biology, mathematics, environmental science or health sciences who want a career in cleaning up and closing nuclear sites. It offers 22 places in this first edition, shared between scholarship holders and self-funded students.",
+      "Scholarship holders receive €1,400 a month for 24 months, plus tuition and insurance. Applications are open from 14 December 2026 to 15 January 2027 at 23:59 CET, and selection has three stages ending with a video interview.",
+    ],
+  },
+}
+for (const [slug, extra] of Object.entries(backfill2026Dec16)) {
+  autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
+}
