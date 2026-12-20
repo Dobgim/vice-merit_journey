@@ -27480,3 +27480,13 @@ backfill2026Dec16["padi-foundation-grants-2027"] = {
 for (const [slug, extra] of Object.entries(backfill2026Dec16)) {
   autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
 }
+
+// Written 20 Dec 2026 from VinUniversity's official key-dates and scholarship pages (search summary; the pages block automated readers). Only confirmed facts: dates, rounds, add-ons.
+autoRequirements["vinuniversity-undergraduate-scholarships-2027-28-up-to-100-tuition-plus-living-expenses-early-round-closes-15-january-2027"] = {
+  ...autoRequirements["vinuniversity-undergraduate-scholarships-2027-28-up-to-100-tuition-plus-living-expenses-early-round-closes-15-january-2027"],
+  about: [
+    "VinUniversity runs its 2027–28 undergraduate scholarship programme in three rounds: an Early Admission Round from 15 October 2026 to 15 January 2027, a Regular Round from 15 February to 15 May 2027, and a Rolling Round from 15 June to 15 August 2027. This listing covers the Early Round, which closes on 15 January 2027.",
+    "Merit scholarships can reach up to 100% of tuition. Extra awards can be added on top, including a Special Academic Scholarship (5% of tuition for bachelor’s programmes), a scholarship for women in technology and science fields, and the Dean Choi Grant by Soosan (10% of tuition). Scholarship results come about one and a half months after you apply.",
+    "Need-based financial aid is a separate application with its own monthly cut-offs at 11:59 PM on the 15th, and its results take about two months. Check the official scholarship page for the final 2027–28 tiers and criteria before you apply.",
+  ],
+}
