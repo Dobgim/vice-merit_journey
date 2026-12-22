@@ -21,27 +21,27 @@ Scholarships come first. They are the owner's top priority.
 
 | Type | At least per day |
 |---|---|
-| Scholarships | 25 (only strong ones; see "Strong listings only" below) |
+| Scholarships | 12 (10 to 15; only strong ones; see "Strong listings only" below) |
 | Fellowships | 5 |
 | Grants | 5 |
 | Internships | 5 |
 | Competitions | 5 |
 
 **Scholarship level mix per day:**
-- **At least 8 master's.**
-- **At least 5 bachelor's / undergraduate.**
+- **At least 4 master's.**
+- **At least 3 bachelor's / undergraduate.**
 - **At most 6 that are PhD only.**
 
 A scholarship open to several levels counts for each of them.
 
-**Fully funded first:** at least **10 of the day's scholarships must be fully funded**. Search for
+**Fully funded first:** at least **6 of the day's scholarships must be fully funded**. Search for
 fully funded calls first (government scholarships, Erasmus Mundus, foundation and named university
 scholarships that cover tuition and living costs) and add partly funded ones only after that. Mark a
 call `Fully Funded` only if the official page says it covers full tuition and a living allowance or
-stipend. If you can't find 10 real ones, don't relabel partial awards; say so in the final report.
+stipend. If you can't find 6 real ones, don't relabel partial awards; say so in the final report.
 
 **Strong listings only.** The owner wants powerful listings, not weak ones. Fewer strong listings
-are better than many weak ones, so the 25 is a goal, never a reason to add a weak call.
+are better than many weak ones, so the 12 is a goal, never a reason to add a weak call.
 - **At most 5 partially funded scholarships per day**, across all runs.
 - A partially funded scholarship qualifies only if it gives **at least one** of:
   - a **full tuition waiver**;
@@ -137,9 +137,9 @@ country by country, faculty and department awards, government scholarships of sm
 and calls closing in January–March 2027.
 
 **Minimum effort per run:**
-- **Daily run:** at least 90 WebSearch queries: at least 50 for scholarships (including the
-  coverage check, and at least 20 aimed at fully funded calls) and **at least 8 for each** of
-  fellowships, grants, internships and competitions. At least 35 candidate calls checked on the
+- **Daily run:** at least 60 WebSearch queries: at least 30 for scholarships (including the
+  coverage check, and at least 12 aimed at fully funded calls) and **at least 8 for each** of
+  fellowships, grants, internships and competitions. At least 25 candidate calls checked on the
   funder's own site.
 - **Subject run:** at least 70 queries: at least half for scholarships, and **at least 6 across the night
   for each** of fellowships, grants, internships and competitions. At least 20 candidates checked.

@@ -27,7 +27,7 @@ const LISTINGS = new URL('src/data/listings-auto.js', root)
 const SEARCH_BUDGET = 195
 
 const KINDS = {
-  daily: { minutes: 50, searches: 90, newRows: 0 },
+  daily: { minutes: 50, searches: 60, newRows: 0 },
   subject: { minutes: 45, searches: 70, newRows: 8 },
   // Listing-details backfill: write the call-specific `about` for 40 listings per run.
   backfill: { minutes: 45, searches: 0, details: 40 },
@@ -45,7 +45,7 @@ function details() {
   return n
 }
 // Whole-day targets from routines/listing-rules.md (all runs together, UTC).
-const DAY = { scholarship: 25, fellowship: 5, grant: 5, internship: 5, competition: 5 }
+const DAY = { scholarship: 12, fellowship: 5, grant: 5, internship: 5, competition: 5 }
 
 const today = () => new Date().toISOString().slice(0, 10)
 

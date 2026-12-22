@@ -11,11 +11,11 @@ Read `routines/listing-rules.md` first and follow it.
 4. **Coverage check first:** go through the newest posts on the scholarship sites listed in the
    rules file and add every qualifying scholarship we don't have.
 5. **Fully funded scholarships next:** search all regions for fully funded calls until today has at
-   least 10 (see the rules file). Commit and push.
+   least 6 (see the rules file). Commit and push.
 6. **Then the other types:** bring fellowships, grants, internships and competitions up to 5 each,
    with at least 8 queries for each type even if it is already at 5. Start with the one that is
    furthest behind, and commit and push after each type.
-7. **Then top up the scholarships** to the targets: 25 in total, at least 8 master's and 5
+7. **Then top up the scholarships** to the targets: 12 in total (10 to 15), at least 4 master's and 3
    bachelor's, with at most 6 PhD-only. Respect the country limits. Commit and push.
 
 **Commit message:** `Daily update YYYY-MM-DD (<type>): add N open calls with fixed deadlines`, plus
