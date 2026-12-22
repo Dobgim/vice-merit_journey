@@ -27490,3 +27490,29 @@ autoRequirements["vinuniversity-undergraduate-scholarships-2027-28-up-to-100-tui
     "Need-based financial aid is a separate application with its own monthly cut-offs at 11:59 PM on the 15th, and its results take about two months. Check the official scholarship page for the final 2027–28 tiers and criteria before you apply.",
   ],
 }
+
+// Checked 2026-12-22 against each call’s official page.
+autoRequirements["the-photojournalism-prize-2027-5-000-james-nachtwey-prize-and-5-000-first-prize-entries-close-30-april-2027"] = {
+  ...autoRequirements["the-photojournalism-prize-2027-5-000-james-nachtwey-prize-and-5-000-first-prize-entries-close-30-april-2027"],
+  documents: [
+    "Your name as you want it credited",
+    "A series title and a short description of your story",
+    "Your chosen category (you can enter more than one category, and make more than one entry)",
+    "1 to 10 photographs taken within the past year; entries with two or more images should form one cohesive story",
+    "Image files in JPG, RGB, up to 4 MB each, with a short side of at least 1000 px and a long side of at most 2000 px",
+    "File names made of your last name and the image title, with no symbols or spaces (number series files by importance)",
+    "The entry fee: €25 for professionals or €20 for amateurs",
+  ],
+}
+
+// Checked 2026-12-22 against Griffith’s official scholarship pages (search summary; the pages block automated readers).
+autoRequirements["griffith-university-vice-chancellor-s-international-scholarship-2027-50-tuition-bachelor-s-and-master-s-coursework-trimester-2-closes-10-april-2027"] = {
+  ...autoRequirements["griffith-university-vice-chancellor-s-international-scholarship-2027-50-tuition-bachelor-s-and-master-s-coursework-trimester-2-closes-10-april-2027"],
+  documents: [
+    "Scholarship application form, listing up to three of your qualifications",
+    "Certified true copies of your educational certificates and academic transcripts",
+    "A personal statement of 250 to 500 words: why you are applying, your chosen program and how you plan to use the degree",
+    "Your Griffith conditional or unconditional offer letter for your program",
+    "Copy of your passport and proof of English proficiency, if your program requires it (needed for the Griffith admission application)",
+  ],
+}
