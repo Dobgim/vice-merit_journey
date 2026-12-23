@@ -27516,3 +27516,17 @@ autoRequirements["griffith-university-vice-chancellor-s-international-scholarshi
     "Copy of your passport and proof of English proficiency, if your program requires it (needed for the Griffith admission application)",
   ],
 }
+
+// Checked 2026-12-23 against the STRI official fellowship pages and guidelines (search summary; the pages block automated readers).
+autoRequirements["nomis-stri-three-year-postdoctoral-fellowship-in-animal-behavior-2027-smithsonian-tropical-research-institute-us-62-000-a-year-closes-1-april-2027"] = {
+  ...autoRequirements["nomis-stri-three-year-postdoctoral-fellowship-in-animal-behavior-2027-smithsonian-tropical-research-institute-us-62-000-a-year-closes-1-april-2027"],
+  documents: [
+    "A one-page summary of your proposed research",
+    "A detailed research proposal of up to five pages, written for scientists outside your field: objectives, methods, and milestones for mid-fellowship and completion",
+    "A detailed annual budget (research and travel costs are capped at US$13,000 a year)",
+    "References cited",
+    "Your curriculum vitae",
+    "Three letters of support from your references",
+    "The names of at least three advisors, including at least one STRI staff scientist",
+  ],
+}
