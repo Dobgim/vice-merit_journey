@@ -27530,3 +27530,14 @@ autoRequirements["nomis-stri-three-year-postdoctoral-fellowship-in-animal-behavi
     "The names of at least three advisors, including at least one STRI staff scientist",
   ],
 }
+
+// Checked 2026-12-23 against the AYCF official funding page (search summary; the pages block automated readers).
+autoRequirements["africa-youth-climate-fund-2027-first-call-grants-of-us-5-000-us-10-000-or-us-20-000-for-youth-led-climate-action-in-africa-closes-15-january-2027"] = {
+  ...autoRequirements["africa-youth-climate-fund-2027-first-call-grants-of-us-5-000-us-10-000-or-us-20-000-for-youth-led-climate-action-in-africa-closes-15-january-2027"],
+  documents: [
+    "A short Grant Concept Note: three sentences on what you will do, with whom, and what will change",
+    "Information about your group, entered in the concept note",
+    "The full application form for your grant category (US$5,000, US$10,000 or US$20,000) and your chosen pillar, completed on the AYCF application portal",
+    "If your group is not registered: the details of the registered fiscal sponsor that will receive and manage the grant",
+  ],
+}
