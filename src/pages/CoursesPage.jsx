@@ -13,7 +13,7 @@ import { SITE_URL } from '../data/site'
 import { formatDate } from '../lib/deadline'
 
 const LEDE =
-  'Courses where the learning, the assessment and the proof of completion are all free, from technology and health to law, farming and languages. A few useful courses without a free certificate are clearly marked. No free trials and no card needed.'
+  'Courses where the learning, the assessment and the proof of completion are all free, from technology and health to law, farming and languages. Useful courses without a free certificate are clearly marked. No free trials and no card needed.'
 
 const jsonLd = {
   '@context': 'https://schema.org',
