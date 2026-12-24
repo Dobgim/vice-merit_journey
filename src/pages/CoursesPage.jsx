@@ -87,6 +87,8 @@ function Pills({ label, options, value, counts, onChange }) {
   )
 }
 
+const SOFTWARE = 'Essential software'
+
 const countBy = (list, key) => {
   const counts = { All: list.length }
   for (const c of list) counts[c[key]] = (counts[c[key]] ?? 0) + 1
@@ -98,6 +100,7 @@ export default function CoursesPage() {
   const [params, setParams] = useSearchParams()
   const field = courseFields.includes(params.get('field')) ? params.get('field') : 'All'
   const level = courseLevels.includes(params.get('level')) ? params.get('level') : 'All'
+  const type = params.get('type') === SOFTWARE ? SOFTWARE : 'All'
   const [text, setText, query] = useSearchText()
 
   const setParam = (key, value) => {
@@ -107,15 +110,18 @@ export default function CoursesPage() {
     setParams(next, { replace: true })
   }
 
-  const searched = useMemo(() => {
+  const matched = useMemo(() => {
     const q = query.trim().toLowerCase()
     if (!q) return courses
     return courses.filter((c) => [c.name, c.provider, c.field, c.specialty, c.summary].join(' ').toLowerCase().includes(q))
   }, [query])
 
+  const searched = type === 'All' ? matched : matched.filter((c) => c.software)
   const inLevel = level === 'All' ? searched : searched.filter((c) => c.level === level)
   const inField = field === 'All' ? searched : searched.filter((c) => c.field === field)
   const list = field === 'All' ? inLevel : inLevel.filter((c) => c.field === field)
+  const inFieldAndLevel = matched.filter((c) => (field === 'All' || c.field === field) && (level === 'All' || c.level === level))
+  const typeCounts = { All: inFieldAndLevel.length, [SOFTWARE]: inFieldAndLevel.filter((c) => c.software).length }
 
   return (
     <>
@@ -140,13 +146,14 @@ export default function CoursesPage() {
             />
           </label>
 
+          <Pills label="Show" options={['All', SOFTWARE]} value={type} counts={typeCounts} onChange={(v) => setParam('type', v)} />
           <Pills label="Field" options={['All', ...courseFields]} value={field} counts={countBy(inLevel, 'field')} onChange={(v) => setParam('field', v)} />
           <Pills label="Level" options={['All', ...courseLevels]} value={level} counts={countBy(inField, 'level')} onChange={(v) => setParam('level', v)} />
 
           {list.length ? (
             <div className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
               {list.map((course) => (
-                <CourseCard key={course.url} course={course} />
+                <CourseCard key={course.url + course.name} course={course} />
               ))}
             </div>
           ) : (
