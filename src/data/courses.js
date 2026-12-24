@@ -33,6 +33,8 @@ export const courses = [
   { name: 'Intro to Programming', provider: 'Kaggle', field: 'Technology & Computing', level: 'Beginner', time: 'About 5 hours', certificate: 'Certificate', earn: 'Finish the course exercises.', summary: 'A first step into coding with Python, with no experience needed.', url: 'https://www.kaggle.com/learn/intro-to-programming' },
   { name: 'Introduction to Cybersecurity', provider: 'Cisco Networking Academy', field: 'Technology & Computing', level: 'Beginner', time: 'About 6 hours', certificate: 'Digital badge', earn: 'Complete the course.', summary: 'How online threats work and how people and organisations protect themselves.', url: 'https://www.netacad.com/courses/introduction-to-cybersecurity?courseLang=en-US' },
   { name: 'SkillsBuild courses', provider: 'IBM', field: 'Technology & Computing', level: 'Any level', time: 'Varies by course', certificate: 'Digital badge', earn: 'Complete a course that offers a credential.', summary: 'Free learning in AI, cybersecurity, data and cloud computing.', url: 'https://skillsbuild.org/' },
+  { ...SAYLOR, name: 'Introduction to Programming I', field: 'Technology & Computing', time: '26 hours', summary: 'The building blocks of programming, taught with Java.', url: 'https://learn.saylor.org/course/CS101' },
+  { ...SAYLOR, name: 'Introduction to Python', field: 'Technology & Computing', time: '41 hours', summary: 'Write programs in Python, from the basics to working with data.', url: 'https://learn.saylor.org/course/CS105' },
 
   /* Data and AI */
   { name: 'Elements of AI', provider: 'University of Helsinki', field: 'Data & AI', level: 'Beginner', time: 'Self-paced', certificate: 'Certificate', earn: 'Finish the course. The certificate carries no university credit.', summary: 'What artificial intelligence is and what it can do, written for non-experts.', url: 'https://www.elementsofai.com/' },
@@ -43,14 +45,18 @@ export const courses = [
   { name: 'Starting a Small Business', provider: 'HP LIFE', field: 'Business & Entrepreneurship', level: 'Beginner', time: 'Up to 1 hour', certificate: 'Certificate', earn: 'Complete the course.', summary: 'Write a business plan and set measures of success for a new venture.', url: 'https://www.life-global.org/course/17-starting-a-small-business' },
   { ...OPENLEARN, name: 'Money and business courses', field: 'Business & Entrepreneurship', summary: 'Free Open University courses on business, management and personal finance.', url: 'https://www.open.edu/openlearn/money-business' },
   { ...SAYLOR_SUBJECT, name: 'Business administration courses', field: 'Business & Entrepreneurship', summary: 'University-style courses covering management, strategy and leadership.', url: 'https://learn.saylor.org/course/index.php?categoryid=6' },
+  { ...SAYLOR, name: 'Introduction to Financial Accounting', field: 'Finance & Economics', time: '63 hours', summary: 'Record transactions and read the main financial statements.', url: 'https://learn.saylor.org/course/BUS103' },
+  { ...SAYLOR, name: 'Business Law', field: 'Law & Human Rights', time: '39 hours', summary: 'Contracts and the other legal rules that businesses work under.', url: 'https://learn.saylor.org/course/BUS205' },
 
   /* Marketing */
   { name: 'Inbound Marketing Certification', provider: 'HubSpot Academy', field: 'Marketing & Sales', level: 'Beginner', time: 'About 5 hours', certificate: 'Certificate', earn: 'Pass the certification exam. A free account is needed.', summary: 'Attract customers with content, buyer personas, automation and reporting.', url: 'https://academy.hubspot.com/courses/inbound-marketing' },
   { name: 'Google Ads and Analytics certifications', provider: 'Google Skillshop', field: 'Marketing & Sales', level: 'Beginner', time: 'Varies by course', certificate: 'Certificate', earn: 'Pass the assessment. Foundational certifications are free; Google has said professional ones will charge a fee.', summary: 'Self-paced training on Google’s advertising and measurement tools.', url: 'https://skillshop.withgoogle.com/' },
+  { ...SAYLOR, name: 'Principles of Marketing', field: 'Marketing & Sales', time: '30 hours', summary: 'How organisations understand customers, price products and promote them.', url: 'https://learn.saylor.org/course/BUS203' },
 
   /* Finance */
   { ...SAYLOR, name: 'Principles of Finance', field: 'Finance & Economics', time: '33 hours', summary: 'How companies manage money and make investment and funding decisions.', url: 'https://learn.saylor.org/course/BUS202' },
   { ...SAYLOR, name: 'Principles of Microeconomics', field: 'Finance & Economics', time: '32 hours', summary: 'How people and businesses make choices, and how markets set prices.', url: 'https://learn.saylor.org/course/ECON101' },
+  { ...SAYLOR, name: 'Principles of Macroeconomics', field: 'Finance & Economics', time: '27 hours', summary: 'Growth, inflation, unemployment and government economic policy.', url: 'https://learn.saylor.org/course/ECON102' },
 
   /* Project management */
   { name: 'KICKOFF', provider: 'Project Management Institute', field: 'Project Management', level: 'Beginner', time: 'About 45 minutes', certificate: 'Digital badge', earn: 'Complete the course.', summary: 'The basics of planning and running a project, from the body behind the PMP.', url: 'https://www.pmi.org/kickoff' },
@@ -107,6 +113,7 @@ export const courses = [
   /* Science */
   { ...SAYLOR, name: 'Introduction to Molecular and Cellular Biology', field: 'Science & Maths', time: '36 hours', summary: 'How cells work, from molecules and genetics to energy and growth.', url: 'https://learn.saylor.org/course/BIO101' },
   { ...OPENLEARN, name: 'Science, maths and technology courses', field: 'Science & Maths', summary: 'Free Open University courses across the sciences, maths, engineering and technology.', url: 'https://www.open.edu/openlearn/science-maths-technology' },
+  { ...SAYLOR, name: 'Introduction to Critical Thinking and Logic', field: 'Arts, Design & History', time: '29 hours', summary: 'Build sound arguments and spot faulty reasoning.', url: 'https://learn.saylor.org/course/PHIL102' },
 
   /* Law */
   { name: 'General Course on Intellectual Property (DL-101)', provider: 'World Intellectual Property Organization', field: 'Law & Human Rights', level: 'Beginner', time: 'About 55 hours', certificate: 'Certificate', earn: 'Pass the final multiple-choice exam. The course runs in sessions, so register for the next open one.', summary: 'Copyright, patents, trademarks and other forms of intellectual property.', url: 'https://www.wipo.int/en/web/wipo-academy/programs/ip-elearning/index' },
@@ -129,6 +136,9 @@ export const courses = [
   /* Society */
   { name: 'I Know Gender 1-2-3', provider: 'UN Women Training Centre', field: 'Society & Gender', level: 'Beginner', time: 'About 2.5 hours', certificate: 'Certificate', earn: 'Complete the three core modules.', summary: 'Gender concepts, international frameworks and gender equality in practice. English, French or Spanish.', url: 'https://trainingcentre.unwomen.org/local/unwcoursecatalogue/coursedetails.php?id=98' },
   { ...SAYLOR_SUBJECT, name: 'Social science courses', field: 'Society & Gender', summary: 'University-style courses in the social sciences.', url: 'https://learn.saylor.org/course/index.php?categoryid=85' },
+  { ...SAYLOR, name: 'Introduction to Psychology', field: 'Society & Gender', time: '46 hours', summary: 'How people think, learn, feel and behave.', url: 'https://learn.saylor.org/course/PSYCH101' },
+  { ...SAYLOR, name: 'Introduction to Sociology', field: 'Society & Gender', time: '34 hours', summary: 'How societies, groups and institutions shape our lives.', url: 'https://learn.saylor.org/course/SOC101' },
+  { ...SAYLOR, name: 'Introduction to Political Science', field: 'Society & Gender', time: '111 hours', summary: 'Power, government, political ideas and international relations.', url: 'https://learn.saylor.org/course/POLSC101' },
 
   /* Humanitarian */
   { name: 'Personal Safety and Security Certificate', provider: 'DisasterReady and Save the Children', field: 'Humanitarian & Development', level: 'Beginner', time: 'Ten short courses', certificate: 'Certificate', earn: 'Pass the 30-question test. A free account is needed.', summary: 'Stay safe when working in humanitarian settings.', url: 'https://www.disasterready.org/certificate-safety-security' },
