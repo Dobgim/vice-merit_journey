@@ -167,7 +167,7 @@ export const staticSeo = {
   },
   courses: {
     title: 'Free Courses with Free Certificates',
-    description: 'Free courses with free certificates, from technology and health to law, farming and languages. The learning, assessment and proof are all free.',
+    description: 'Free courses with free certificates, from technology and health to law, farming and languages. Courses without a free certificate are marked.',
   },
   countries: {
     title: 'Study Destinations',

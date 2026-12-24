@@ -13,7 +13,7 @@ import { SITE_URL } from '../data/site'
 import { formatDate } from '../lib/deadline'
 
 const LEDE =
-  'Courses where the learning, the assessment and the proof of completion are all free, from technology and health to law, farming and languages. No free trials and no card needed.'
+  'Courses where the learning, the assessment and the proof of completion are all free, from technology and health to law, farming and languages. A few useful courses without a free certificate are clearly marked. No free trials and no card needed.'
 
 const jsonLd = {
   '@context': 'https://schema.org',
@@ -47,11 +47,11 @@ function CourseCard({ course }) {
         </li>
         <li className="inline-flex items-center gap-1.5 rounded-full bg-gold-300/30 px-3 py-1 font-medium text-navy-900">
           <Icon name="award" className="h-3.5 w-3.5" />
-          Free {course.certificate.toLowerCase()}
+          {course.certificate ? `Free ${course.certificate.toLowerCase()}` : 'No free certificate'}
         </li>
       </ul>
       <p className="mt-4 mb-5 text-sm leading-relaxed text-navy-600">
-        <span className="font-semibold text-navy-800">To earn it: </span>
+        <span className="font-semibold text-navy-800">{course.certificate ? 'To earn it: ' : 'How it works: '}</span>
         {course.earn}
       </p>
       <Button href={course.url} target="_blank" rel="noopener noreferrer" variant="primary" size="sm" icon="external" className="mt-auto self-start">
