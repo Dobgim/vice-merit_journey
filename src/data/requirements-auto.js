@@ -27541,3 +27541,28 @@ autoRequirements["africa-youth-climate-fund-2027-first-call-grants-of-us-5-000-u
     "If your group is not registered: the details of the registered fiscal sponsor that will receive and manage the grant",
   ],
 }
+
+// Checked 2026-12-25 against each call’s official page.
+const backfill2026Dec25 = {
+  "ucl-institute-of-archaeology-international-masters-student-award-2027-28-up-to-26-000": {
+    eligibility: [
+      "You must be an overseas (international) fee-paying student",
+      "You must hold an offer, or have submitted a complete application with both references, for a 2027-28 master’s at the UCL Institute of Archaeology",
+      "Eligible programmes: MA Archaeology, MA Archaeology and Heritage of Asia, MA Archaeology of the Mediterranean and Middle East, MSc Archaeological Science: Technology and Materials, MSc Bioarchaeology and Forensic Archaeology, MSc Environmental Archaeology, MSc Palaeoanthropology and Palaeolithic Archaeology",
+      "You must study full time",
+      "The award goes to the applicant with the strongest academic promise and a clear commitment to world archaeology or to scientific approaches to archaeological materials",
+    ],
+    documents: [
+      "A scholarship statement, uploaded with your UCL admissions application",
+      "Your CV",
+      "Two references, submitted through the UCL admissions application",
+      "Your academic transcripts",
+    ],
+    benefits: [
+      "Up to £26,000 over the degree, used for tuition fees and/or living costs at your choice",
+    ],
+  },
+}
+for (const [slug, extra] of Object.entries(backfill2026Dec25)) {
+  autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
+}
