@@ -27566,3 +27566,42 @@ const backfill2026Dec25 = {
 for (const [slug, extra] of Object.entries(backfill2026Dec25)) {
   autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
 }
+
+// Checked 2026-12-27 against each call’s official page.
+const backfill2026Dec27 = {
+  "erasmus-school-of-law-3-salaried-phd-positions-in-the-law-of-economic-statecraft-in-the-eu-erc-project-2027": {
+    eligibility: [
+      "You need a master’s degree in law or a closely related field (political economy, political science or socio-legal studies), with a clear interest in legal research",
+      "You need a strong interest in EU law and economic governance, and expertise that fits one of the three projects",
+      "You should be able to engage critically with theoretical and interdisciplinary work, and be interested in combining legal research with empirical methods",
+      "Excellent academic writing and communication skills in English are required",
+      "Current master’s students can apply if they finish their degree at least three weeks before the start date",
+      "People who already hold a PhD, or are doing one elsewhere, generally cannot be admitted",
+    ],
+    documents: [
+      "Motivation letter (maximum 2 pages)",
+      "CV",
+      "Research statement (maximum 1,000 words), preferably on the EGSL application form",
+      "Master’s diploma and transcripts, or your expected graduation date",
+      "Evidence of English proficiency, where applicable",
+    ],
+    benefits: [
+      "A paid 4-year PhD position (1.0 FTE) in Rotterdam, starting with an 18-month contract that is extended after a positive one-year evaluation",
+      "Gross salary of €3,204 to €4,051 a month under the Dutch universities’ collective labour agreement",
+      "8% holiday pay, an 8.3% end-of-year bonus and 29 days of paid leave",
+      "Pension through ABP, with the employer paying two-thirds",
+      "A personal career budget, development days and exchange opportunities with most costs covered",
+      "Travel and home-working compensation, plus partly paid parental leave and on-campus daycare",
+    ],
+    howToApply: [
+      "Read the admission requirements and download the EGSL application form on the Erasmus Graduate School of Law website.",
+      "Write your motivation letter (2 pages at most), CV and research statement (1,000 words at most), all in English.",
+      "Upload these files, with your master’s diploma and transcripts and any English proof, through the Erasmus University application portal by 14 March 2027.",
+      "If you cannot attend interviews in the first half of April 2027, tell egsl@law.eur.nl before the deadline.",
+      "The position starts on 1 September 2027.",
+    ],
+  },
+}
+for (const [slug, extra] of Object.entries(backfill2026Dec27)) {
+  autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
+}
