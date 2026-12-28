@@ -27601,6 +27601,14 @@ const backfill2026Dec27 = {
       "The position starts on 1 September 2027.",
     ],
   },
+  // Checked 2026-12-28 against each call’s official page.
+  "inceif-chancellor-s-scholarship-2027-for-phd-in-islamic-finance-full-tuition-and-rm2-500-monthly-stipend-for-3-years-malaysia": {
+    documents: [
+      "Scholarship request made inside the INCEIF online application, under “Applying for Scholarship” in the Financial Particulars section",
+      "Research proposal of no more than 15 pages, double-spaced, Times New Roman size 12 (for the PhD by research; it can be in English, Malay or Arabic)",
+      "Proof of English: MUET Band 4, IELTS 6.0 or TOEFL iBT 79, unless you are exempt (for example, a native speaker or a graduate of an English-medium university)",
+    ],
+  },
 }
 for (const [slug, extra] of Object.entries(backfill2026Dec27)) {
   autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
