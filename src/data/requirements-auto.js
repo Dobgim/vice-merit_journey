@@ -27791,6 +27791,21 @@ const backfill2026Dec29 = {
     ],
   },
 }
+// Checked 2026-12-29 against the NLnet GeoCommons pages (documents only; the call’s dates are still to be confirmed).
+backfill2026Dec29["nlnet-geocommons-grants-2027-up-to-50-000-for-a-first-open-source-geospatial-proposal-up-to-150-000-later-next-deadline-3-january-2027"] = {
+  eligibility: [
+    "Your project must have research and development as its main goal and fit the GeoCommons call",
+    "Your proposal must be written in English by a person; AI-written proposals are not allowed",
+    "A first proposal can ask for €5,000 to €50,000; larger requests need an earlier finished smaller project in GeoCommons or a similar programme",
+    "Software and hardware results must be released under a recognised free and open source licence",
+    "Staff of the consortium partners and NLnet, their close relatives, review committee members and companies NLnet has invested in cannot apply",
+  ],
+  documents: [
+    "Proposal text in English, written by you, describing the project and how it fits GeoCommons",
+    "Project plan split into milestones, with an amount of money for each",
+    "Disclosure of any patents assigned or pending on your idea",
+  ],
+}
 for (const [slug, extra] of Object.entries(backfill2026Dec29)) {
   autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
 }
