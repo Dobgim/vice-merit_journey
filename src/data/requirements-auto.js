@@ -27613,3 +27613,184 @@ const backfill2026Dec27 = {
 for (const [slug, extra] of Object.entries(backfill2026Dec27)) {
   autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
 }
+
+// Checked 2026-12-29 against each call’s official page.
+const backfill2026Dec29 = {
+  "idea-vila-d-amer-international-visual-arts-prize-2027-5-000-in-prizes-free-entry-artists-over-18-of-any-nationality-entries-close-10-january-2027": {
+    eligibility: [
+      "You must be over 18, of any nationality and living in any country",
+      "No formal art education is needed; the call is open whatever your background",
+      "Each artist can enter one work only",
+      "The work must be original, unique, signed by you and finished, not a copy, a serial work or a limited-edition print",
+      "It must not have won a prize in another competition",
+      "It must be at least 40 cm on its shorter side, no more than 120 cm on its longer side (and in depth), and no heavier than 12 kg",
+      "Works made entirely or mostly with generative AI are not accepted",
+    ],
+    documents: [
+      "Personal details: full name, date of birth, nationality, country of residence and email",
+      "One to three JPG photos of the work showing its composition and details",
+      "Technical sheet: title, year, technique and materials, support, exact size in cm, weight, declared value and any installation needs",
+      "Artistic statement of up to 1,200 characters, including spaces",
+      "A short artistic CV and, if you wish, a portfolio PDF of up to 5 MB",
+      "Signed declaration that you are the author, the work is original, and any use of AI tools is declared",
+    ],
+    benefits: [
+      "First prize: €3,500 (the work is bought into the IDEA – Vila d’Amer collection)",
+      "Second prize: €1,500 (the work is bought into the collection)",
+      "Twenty finalists show their work in an exhibition at Ca les Hermanes d’Amer in March 2027",
+      "Entry is free",
+    ],
+    howToApply: [
+      "Register on the MundoArti platform (mundoarti.com) and open the entry form for this prize. Entry is free.",
+      "Fill in your details, the technical sheet and your artistic statement. Documents can be in Catalan, Spanish or English.",
+      "Upload one to three JPG photos of your work, your short CV, an optional portfolio PDF (up to 5 MB) and the signed declaration.",
+      "Submit before 11:59 p.m. Spanish mainland time on 10 January 2027. Late entries are not accepted.",
+      "You send the real artwork only if you are chosen as one of twenty finalists in January 2027. Deliver it to Amer between 1 and 22 February 2027, at your own cost, with no glass.",
+      "The winners are announced at the awards ceremony on Friday 2 April 2027 at Teatre El Casal d’Amer.",
+    ],
+    about: [
+      "The IDEA – Vila d’Amer International Visual Arts Prize is a new competition run by IDEA Associació Cultural with the Ajuntament d’Amer and the Catalan Department of Culture. Its aim is to show contemporary artists from many backgrounds and to build a permanent art collection in Amer, Catalonia.",
+      "Any artist over 18, of any nationality, can enter one original, unique work for free through MundoArti. Both prizes are acquisition awards: the first is €3,500 and the second €1,500, and the winning works join the new collection. Photography must be a single 1/1 print, and fully AI-generated work is not allowed.",
+      "Entries close on 10 January 2027. A preselection and a jury of four international artists and one art critic choose twenty finalists, who show their work in March 2027. The winners are announced on 2 April 2027.",
+    ],
+  },
+
+  "tfl-audience-design-fund-2027-two-grants-of-45-000-for-international-co-productions-in-post-production-apply-by-13-january-2027": {
+    eligibility: [
+      "The applicant must be a production company or sales agency based in a Creative Europe MEDIA country and owned by nationals of such countries",
+      "National distributors cannot apply",
+      "The film must be a feature of at least 60 minutes: fiction, animation or creative documentary",
+      "It must be a co-production: MEDIA-country producers hold 20–70% and non-MEDIA producers hold 30–80%, in both finance and copyright",
+      "The film must be in post-production (or already scheduled for a 2027 A-list festival)",
+      "It must be released commercially at least twice, one release being in cinemas, and the releases reported to TFL by 31 October 2028",
+      "Films that already got distribution support from another Creative Europe MEDIA programme are not eligible",
+    ],
+    documents: [
+      "Long synopsis",
+      "Rough cut in English or with English subtitles (streaming link available until March 2027)",
+      "Director’s intention notes, including who the film speaks to and why",
+      "Director’s bio and links to previous work",
+      "Profiles of the producer and co-producers (max 2 pages each)",
+      "Long-form co-production agreement (shares, budget, treaty, joint ownership of rights, revenue share)",
+      "Detailed production budget in euros, financing plan on template form A and proof of financing",
+      "Trade register of the applicant company",
+      "Signed copyright declaration with the chain of rights contracts",
+      "World sales and local distributor profiles with agreement, deal memo or letter of intent, if you have them",
+      "Marketing and distribution plan, its budget and financing plan, and a timeline of the releases",
+    ],
+    benefits: [
+      "Two grants of €45,000 each, paid in three parts: 30%, 40% and 30%",
+      "Mandatory Audience Design Consultancy: 10 hours of online one-to-one sessions with TFL Audience Designers",
+      "Online workshop with sales and distribution experts, a press agent and digital marketing experts",
+      "Up to 10% of the fund can pay a strategy coordinator, and up to 7.5% can cover the company’s general costs",
+    ],
+    howToApply: [
+      "Read the call for applications for the Audience Design Fund 2027 and check the film and company both qualify.",
+      "Put all required materials, in English, into one single PDF of up to 10 MB. The list includes the co-production agreement, budgets, proof of financing and the rough cut link.",
+      "Add your marketing and distribution plan, with a detailed budget for each release you want the fund to cover. Basic costs such as DCP, KDM, main trailer and poster are not covered.",
+      "Submit the PDF through the dedicated form on the TorinoFilmLab platform by 3:00 p.m. CET on 13 January 2027.",
+      "TorinoFilmLab checks eligibility, then a selection committee reviews projects. Shortlisted applicants may have an online interview in early March 2027.",
+      "The two winning projects are announced in April 2027. The director, producer and any sales agent or distributor must join the consultancy and workshop.",
+    ],
+    about: [
+      "The TFL Audience Design Fund is run by TorinoFilmLab, part of the Museo Nazionale del Cinema in Turin. It backs films at the distribution stage with new ways to reach audiences, and it is supported by Creative Europe MEDIA.",
+      "In 2027 two grants of €45,000 go to companies with an eligible film: an international feature co-production in post-production that will have at least two commercial releases, one in cinemas. The money comes with a compulsory Audience Design Consultancy and expert workshop, and it can fund ideas that go beyond standard marketing.",
+      "Applications close on 13 January 2027 at 3:00 p.m. CET. Winners are announced in April 2027, consultancy runs from March to June 2027, and the final report on the releases is due by 31 October 2028.",
+    ],
+  },
+
+  "chang-gung-university-scholarships-for-international-master-s-students-2027-taiwan": {
+    aboutOrg: [
+      "Chang Gung University is a university in Taiwan with an international admissions office that runs master’s, doctoral and undergraduate programmes for students from abroad.",
+    ],
+    process: [
+      "Applications for the fall 2027 round run from 29 December 2026 to 20 February 2027 on the university’s online application system. Departments then review applications, and results are posted on the university website with admission letters. Scholarships are reviewed and awarded each semester, and they end if you pass the normal two-year study period or suspend, defer or drop your studies.",
+    ],
+    selection: [
+      "The scholarship is tied to admission to a master’s programme. The university does not publish scoring criteria. Under Scheme 2, the tuition waiver is only offered after your potential advisor agrees to provide the research assistantship.",
+    ],
+    tips: [
+      "Contact a potential advisor before the deadline if you want the research assistantship scheme.",
+      "Pay the US$100 reservation fee by the deadline, or the dormitory and scholarship benefits are not held for you.",
+      "Scholarship payments are not made at the start of the semester, so budget for your first weeks.",
+      "Keep your overall average at 80% or above and take Basic Chinese in year one.",
+    ],
+    eligibility: [
+      "You apply for a master’s programme at Chang Gung University and need a bachelor’s degree",
+      "You need an English test taken within five years: TOEFL iBT 61+, TOEFL ITP 500+, IELTS 5.0+, TOEIC 650+, FLPT-English average 65+ or Linguaskill 145+",
+      "The English test can be waived if your last degree is from an English-speaking country, was taught in English, or you come from a country where English is official",
+      "Each semester you must pass your advisor’s evaluation and keep an overall average of 80% or above",
+      "You must take one Basic Chinese course in your first year",
+      "For the CGU and supervisor-funded scheme, a potential advisor must agree to employ you as a research assistant",
+    ],
+    documents: [
+      "Printed and signed application form with a 2x2-inch photo, uploaded as a scan",
+      "Passport copy (first two pages) or nationality certificate",
+      "Copy of your highest degree certificate, or a certificate of expected graduation and student ID if you have not graduated yet",
+      "Transcripts of your highest degree",
+      "Two letters of recommendation (as each department requires)",
+      "Bank statements or remittance records showing enough money for six months of living costs (about US$3,300)",
+      "English test certificate, unless waived",
+      "Receipt for the application fee of TWD 1,600 (about US$50)",
+      "Other merits such as awards or thesis, if you have them",
+    ],
+    benefits: [
+      "Tuition and fee waiver for up to two years (four semesters)",
+      "Dormitory fee waiver for up to four semesters, if you pay the US$100 reservation fee by the deadline",
+      "Scheme 1: NTD 6,000 a month stipend funded by the university",
+      "Scheme 2: NTD 6,000 a month from a part-time research assistantship paid by your supervisor",
+      "An extra monthly stipend of NTD 2,000 to 12,000 for a GRE Quantitative score of 160 to 170",
+    ],
+    howToApply: [
+      "Choose your master’s programme and check its own requirements on the Chang Gung University international admissions site.",
+      "If you want Scheme 2, contact a potential advisor before the deadline. The tuition waiver is only given once the advisor agrees to the research assistantship.",
+      "Create an account on the online application system and fill in the form. You can save and edit it before submitting.",
+      "Upload every document and pay the TWD 1,600 application fee by transfer, then upload the receipt. Unpaid applications are not processed and the fee is not refundable.",
+      "Apply by 20 February 2027 for the fall 2027 round. You can apply to two programmes at most.",
+      "If admitted, pay the US$100 reservation fee by the deadline to keep your scholarship. Payments are made twice a semester, not at the start, so plan for early living costs.",
+    ],
+    about: [
+      "Chang Gung University in Taiwan offers scholarships to international master’s students as part of admission. There is no separate scholarship form: you apply to a master’s programme and choose a funding scheme. Awards last up to two years, and they are reviewed each semester.",
+      "Scheme 1 is funded by the university and gives NTD 6,000 a month plus tuition and dormitory waivers. Scheme 2 pairs the same waivers with a NTD 6,000 monthly research assistantship from your supervisor. Strong GRE Quantitative scores can add NTD 2,000 to 12,000 a month.",
+      "The fall 2027 application round closes on 20 February 2027. To keep the award you need an 80% average, a pass in your advisor’s evaluation each semester and one Basic Chinese course in year one.",
+    ],
+  },
+
+  "qs-impact-awards-2027-5-000-prize-pool-for-youth-organisations-and-universities-driving-sustainability-apply-by-15-august-2027": {
+    eligibility: [
+      "Young people aged 18–35 can apply for the youth awards",
+      "Organisations such as enterprises and NGOs can apply for the organisation awards",
+      "Higher education institutions can apply for the university awards",
+      "Each award category has its own criteria, so check the one you choose; the Woman SDG Leader of the Year Award is for women aged 18–35",
+      "Applications from a team, university or organisation must come from an authorised representative",
+      "Work at any stage is welcome, from new projects to established ones with measurable impact",
+    ],
+    documents: [
+      "Completed application form for your chosen award category",
+      "Supporting evidence: qualitative data, metrics, verified impact results and links that back up your claims",
+      "Proof that you are authorised, if you apply for a team, university or organisation",
+    ],
+    benefits: [
+      "£5,000 prize pool shared across the categories to help winners scale their impact",
+      "Global visibility across the QS ImpACT youth community of 15,000+ people and its social channels",
+      "Digital badges and certificates",
+      "A featured spotlight on QS ImpACT channels and in QS Insights Magazine",
+    ],
+    howToApply: [
+      "Pick the award category that best fits your work. There are nine, for organisations and universities, or for youth aged 18–35.",
+      "Check the eligibility rules for your category and, if applying for a group, make sure you are authorised to do so.",
+      "Gather your evidence: data, metrics, verified outcomes and links.",
+      "Fill in the Award Application form on the QS ImpACT site. Applying is free, and you can save a draft and return later.",
+      "Submit before the deadline of 15 August 2027. Applications open on 5 December 2026.",
+      "Finalists are told in September 2027 and send extra details. Winners are announced at the QS ImpACT Youth Summit in November 2027.",
+    ],
+    about: [
+      "The QS ImpACT Awards recognise individuals, universities and organisations driving progress on the United Nations Sustainable Development Goals. The 2027 cycle has nine categories, from climate action and sustainability education to youth leadership and innovation.",
+      "Three groups can apply: young people aged 18–35, organisations (enterprises and NGOs) and higher education institutions. Applying is free, and early-stage projects are welcome as long as you can show evidence of your impact. A £5,000 prize pool is shared across the categories, with global visibility and digital badges.",
+      "Applications open on 5 December 2026 and close on 15 August 2027. Judging runs from August to September, finalists are told in September 2027, and winners are named at the QS ImpACT Youth Summit in November 2027.",
+    ],
+  },
+}
+for (const [slug, extra] of Object.entries(backfill2026Dec29)) {
+  autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
+}
