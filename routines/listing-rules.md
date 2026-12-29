@@ -34,15 +34,23 @@ Scholarships come first. They are the owner's top priority.
 
 A scholarship open to several levels counts for each of them.
 
-**Fully funded first:** at least **10 of the day's 12 scholarships must be fully funded**. Search for
-fully funded calls first (government scholarships, Erasmus Mundus, foundation and named university
-scholarships that cover tuition and living costs) and add partly funded ones only after that. Mark a
+**Fully funded:** aim for **all 12 of the day's scholarships to be fully funded**, and never fewer than
+10 of 12. Search for government scholarships, Erasmus Mundus, foundation and named university
+scholarships that cover tuition and living costs. A day with no partly funded scholarship is a good
+day. Partly funded ones are a last resort (see "Strong listings only"). Mark a
 call `Fully Funded` only if the official page says it covers full tuition and a living allowance or
 stipend. If you can't find 10 real ones, don't relabel partial awards; say so in the final report.
 
 **Strong listings only.** The owner wants powerful listings, not weak ones. Fewer strong listings
 are better than many weak ones, so the 12 is a goal, never a reason to add a weak call.
-- **At most 5 partially funded scholarships per day**, across all runs.
+- **Partially funded scholarships are a last resort: 0 is the aim, 1 or 2 a day at most**, across all
+  runs. Add one only when all of these are true:
+  - this is the **daily run**, at its last step (subject runs never add them; they name good
+    candidates in their final report instead);
+  - the run has made at least 20 searches aimed at fully funded calls, in every region, and has
+    read the fully funded list pages in "Sources for each type";
+  - today still has fewer than 12 scholarships.
+  Then add the strongest one or two (a full tuition waiver or a monthly stipend first).
 - A partially funded scholarship qualifies only if it gives **at least one** of:
   - a **full tuition waiver**;
   - **at least 50% of tuition**;
@@ -105,6 +113,27 @@ Search **all regions in every run**, not one region per day:
   - Oxford, Cambridge and other UK named scholarships.
 - **PhD:** funded PhD positions and doctoral schools, after the master's and bachelor's minimums.
 
+## Sources for each type
+
+These list pages opened and were current on 29 December 2026. Read them with WebFetch to find calls,
+then check and link the funder's own page. Read page 2 and 3 of a list when page 1 has nothing new.
+
+| Type | List pages |
+|---|---|
+| Grants | `https://fundsforindividuals.fundsforngos.org/`, `https://www.globalsouthopportunities.com/`, `https://opportunitydesk.org/category/grants/`, `https://opportunitiesforyouth.org/` |
+| Internships | `https://opportunitiescorners.com/category/internships/`, `https://www.opportunitiesforafricans.com/category/internships/`, `https://opportunitydesk.org/category/internships/`, `https://opportunitiesforyouth.org/` |
+| Fellowships | `https://www.opportunitiesforafricans.com/category/fellowships/`, `https://opportunitydesk.org/category/fellowships/`, `https://www.globalsouthopportunities.com/`, `https://euraxess.ec.europa.eu/jobs/search` |
+| Competitions | `https://www.contestwatchers.com/`, `https://opportunitiesforyouth.org/`, `https://www.globalsouthopportunities.com/` |
+| Fully funded scholarships | `https://opportunitiescorners.com/`, `https://scholarshiproar.com/`, `https://www.scholarshipregion.com/`, `https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en` |
+
+Also search the funders themselves (WebSearch with `allowed_domains`), a few different ones each run:
+- **Internships:** UN agencies, World Bank, regional development banks, central banks, OECD, CERN,
+  ESA, EMBL, Max Planck and other research institutes, large companies' international programmes.
+- **Grants:** national research councils, embassies' small-grant funds, conservation funds,
+  journalism funds, arts councils, learned societies, university seed funds open to outsiders.
+
+If a site blocks reading, move on to the next one. Don't retry it.
+
 ## Coverage check against other scholarship sites (every daily run)
 
 Look at the newest posts on these sites and add every qualifying call we don't have yet:
@@ -129,6 +158,11 @@ scholarships 2027". For each scholarship they list:
 Earlier runs stopped after about 4 minutes and 40 searches. That is not acceptable. Every listing
 run now starts `scripts/routine-guard.mjs` (see the run files), which sends the run back to work if
 it tries to finish before the targets below are met or its time limit is reached.
+
+**When there is really nothing left:** each time the guard sends the run back it names a different
+source group to try. Work through that group, then try to finish again. Once every group has been
+tried with no new listing, the guard lets the run end. Don't answer the guard with only a repeat of
+your last report.
 
 **Stop re-checking famous programmes.** Most well-known scholarships (Chevening, Swedish Institute,
 KTH, EPFL, Pearson, Commonwealth, Erasmus Mundus flagships) are already listed. `grep` first, and

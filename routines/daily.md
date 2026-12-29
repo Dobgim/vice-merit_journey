@@ -8,15 +8,20 @@ Read `routines/listing-rules.md` first and follow it.
 2. Note today's UTC date with `date -u +%Y-%m-%d`. Keep using it for the whole run.
 3. Run `node scripts/today-counts.mjs`. This is what today's earlier runs (the subject searches)
    already added.
-4. **Coverage check first:** go through the newest posts on the scholarship sites listed in the
-   rules file and add every qualifying scholarship we don't have.
-5. **Fully funded scholarships next:** search all regions for fully funded calls until today has at
-   least 10 (see the rules file). Commit and push.
-6. **Then the other types:** bring fellowships, grants, internships and competitions up to 5 each,
-   with at least 8 queries for each type even if it is already at 5. Start with the one that is
-   furthest behind, and commit and push after each type.
-7. **Then top up the scholarships** to the targets: 12 in total (10 to 15), at least 6 master's and 3
-   bachelor's, with at most 6 PhD-only. Respect the country limits. Commit and push.
+4. **Start with the type that is furthest behind.** `today-counts.mjs` prints the order on its
+   "Work in this order" line. Take the types in that order, and commit and push after each one. For
+   each type, read its list pages from "Sources for each type" in the rules file before searching.
+   - **Fellowships, grants, internships, competitions:** bring each up to 5, with at least 8 queries
+     for each type even if it is already at 5.
+   - **Scholarships:** go through the newest posts on the scholarship sites in the rules file, then
+     search all regions for fully funded calls until today has 12 (10 at the very least). The day needs 12 in total
+     (10 to 15), all fully funded if possible, at least 6 master's and 3 bachelor's, and at most 6
+     PhD-only.
+5. Respect the country limits throughout. Run `today-counts.mjs` again after each type.
+6. **Last step, only if needed:** if today still has fewer than 12 scholarships after the long search
+   for fully funded calls set out in "Strong listings only" in the rules file, add the strongest 1
+   or 2 partially funded ones (at most 2 today, all runs together). Otherwise add none. In the
+   final report, say what you searched before adding any.
 
 **Commit message:** `Daily update YYYY-MM-DD (<type>): add N open calls with fixed deadlines`, plus
 a list of the names and deadlines.

@@ -39,6 +39,8 @@ On a second-pass night, look for calls that the first pass of the week missed.
      prize").
    - Use each field's specialisms too. For example, for building and civil engineering also search
      structural, geotechnical, transport, construction and water.
+   - Add only **fully funded** scholarships. Name any strong partially funded one in the final report;
+     the daily run decides whether it is needed.
    - Respect the country limits in the rules file.
 5. Commit and push after each field group of 3 or 4 fields, so nothing is lost.
 

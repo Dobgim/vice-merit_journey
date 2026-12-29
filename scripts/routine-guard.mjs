@@ -44,6 +44,17 @@ function details() {
   }
   return n
 }
+// Each time a run tries to finish short of its targets it is sent to the next of these source
+// groups. A new listing starts the list again; once all have been tried without one, the run may
+// end. Claude Code itself ends a run after 9 blocked stops in a row, so keep this list shorter.
+const ANGLES = [
+  'the list pages for the types that are furthest behind, in "Sources for each type" in routines/listing-rules.md (pages 1 to 3)',
+  'the newest posts on the scholarship sites in the coverage check in routines/listing-rules.md, fully funded calls first',
+  'funders searched directly with allowed_domains: UN agencies, development banks, research institutes, research councils, foundations',
+  'government and university scholarships of smaller countries that have few listings on the site so far',
+  'calls that close in the next one to three months, by type and region',
+]
+
 // Whole-day targets from routines/listing-rules.md (all runs together, UTC).
 const DAY = { scholarship: 12, fellowship: 5, grant: 5, internship: 5, competition: 5 }
 
@@ -118,7 +129,7 @@ if (cmd === 'start') {
     process.exit(1)
   }
   const day = today()
-  const marker = { kind: arg, day, started: Date.now(), baseline: total(counts(day)), detailsBase: details() }
+  const marker = { kind: arg, day, started: Date.now(), baseline: total(counts(day)), detailsBase: details(), tried: 0, lastRows: total(counts(day)), lastDetails: details() }
   fs.writeFileSync(MARKER, JSON.stringify(marker))
   console.log(`Routine guard on: ${arg} run, ${KINDS[arg].minutes}-minute limit. You cannot finish before the targets are met or the limit is reached.`)
   process.exit(0)
@@ -175,6 +186,18 @@ if (cmd === 'stop') {
     process.exit(0)
   }
 
+  // Count the attempts to finish since the last new listing (or listing detail).
+  const rows = total(counts(marker.day))
+  const written = details()
+  const progress = marker.kind === 'backfill' ? written > (marker.lastDetails ?? written) : rows > (marker.lastRows ?? rows)
+  const tried = progress ? 0 : (marker.tried ?? 0)
+  const searchedEnough = used === null || used >= KINDS[marker.kind].searches
+  if (searchedEnough && tried >= (marker.kind === 'backfill' ? 2 : ANGLES.length)) {
+    fs.rmSync(MARKER, { force: true })
+    process.exit(0)
+  }
+  fs.writeFileSync(MARKER, JSON.stringify({ ...marker, tried: tried + 1, lastRows: rows, lastDetails: written }))
+
   if (marker.kind === 'backfill') {
     block(
       `Do not finish yet: ${Math.round(limit - minutes)} minutes of this run remain and the target is not met (${owed.join('; ')}). ` +
@@ -186,9 +209,8 @@ if (cmd === 'stop') {
 
   block(
     `Do not finish yet: ${Math.round(limit - minutes)} minutes of this run remain and the targets are not met (${owed.join('; ')}). ` +
-      'Keep working. Change your search angle instead of repeating famous programmes that are already listed: ' +
-      'newest posts on the aggregator sites in routines/listing-rules.md, named university scholarships country by country, ' +
-      'government scholarships, Erasmus Mundus programmes, and calls closing in January–March 2027. ' +
-      'Add every call that meets the rules, commit and push after each type, then try to finish again.'
+      `Work through this source group next (${(tried % ANGLES.length) + 1} of ${ANGLES.length}): ${ANGLES[tried % ANGLES.length]}. ` +
+      'Skip programmes that are already listed. Add every call that meets the rules, commit and push after each type, ' +
+      'then try to finish again. Do not reply with only a repeat of your last report.'
   )
 }
