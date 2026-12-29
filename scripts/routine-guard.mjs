@@ -9,11 +9,12 @@
 // It does nothing unless the run has started it, so ordinary sessions in this repo are
 // never affected:
 //   node scripts/routine-guard.mjs start daily     (first step of the daily run)
-//   node scripts/routine-guard.mjs start subject   (first step of each subject run)
+//   node scripts/routine-guard.mjs start subject A|B   (first step of each subject run)
 //   node scripts/routine-guard.mjs status          (prints what is still missing)
 // The hook itself runs `node scripts/routine-guard.mjs stop`.
 import fs from 'fs'
 import { execSync } from 'child_process'
+import { tonight, perField } from './timetable.mjs'
 
 const root = new URL('..', import.meta.url)
 const MARKER = new URL('.routine-run.json', root)
@@ -55,6 +56,17 @@ const ANGLES = [
   'calls that close in the next one to three months, by type and region',
 ]
 
+// The same for the subject runs, which stay on the day's fields of study.
+const FIELD_ANGLES = [
+  'master’s and bachelor’s scholarships and Erasmus Mundus programmes in each field named above',
+  'fellowships, grants, paid internships and competitions in each field named above',
+  'the learned societies, professional bodies and specialist institutes of each field named above, searched directly',
+  'named university and faculty awards in each field named above, country by country',
+  'narrower specialisms and other names for each field named above',
+]
+// A field with no listing today counts as searched after this many WebSearch queries about it.
+const FIELD_SEARCHES = 3
+
 // Whole-day targets from routines/listing-rules.md (all runs together, UTC).
 const DAY = { scholarship: 12, fellowship: 5, grant: 5, internship: 5, competition: 5 }
 
@@ -81,6 +93,39 @@ function searches(transcriptPath) {
     return (text.match(/"type":"tool_use"[^{}]{0,80}"name":"WebSearch"/g) ?? []).length
   } catch {
     return null
+  }
+}
+
+// The WebSearch queries of this session, to see which fields of study were really searched.
+function queries(transcriptPath) {
+  try {
+    const out = []
+    for (const line of fs.readFileSync(transcriptPath, 'utf8').split('\n')) {
+      if (!line.includes('"WebSearch"')) continue
+      try {
+        for (const part of [].concat(JSON.parse(line).message?.content ?? [])) {
+          if (part?.type === 'tool_use' && part.name === 'WebSearch') out.push(String(part.input?.query ?? ''))
+        }
+      } catch {}
+    }
+    return out
+  } catch {
+    return null
+  }
+}
+
+/** How the day's fields stand: listings today, and searches in this run (null when unknown). */
+function fieldState(marker, transcriptPath) {
+  const plan = tonight(marker.day, marker.run)
+  const today = perField(fs.readFileSync(LISTINGS, 'utf8'), marker.day, plan.fields)
+  const asked = queries(transcriptPath)
+  const rows = plan.fields.map(({ name, words }) => ({ name, listed: today[name], searched: asked && asked.filter((q) => words.test(q)).length }))
+  return {
+    plan,
+    rows,
+    onField: Object.values(today).reduce((a, b) => a + b, 0),
+    empty: rows.filter((r) => !r.listed).map((r) => r.name),
+    unsearched: rows.filter((r) => !r.listed && r.searched !== null && r.searched < FIELD_SEARCHES).map((r) => r.name),
   }
 }
 
@@ -113,23 +158,35 @@ function missing(marker, transcriptPath) {
     const written = details() - (marker.detailsBase ?? 0)
     if (written < kind.details) out.push(`this run has written details for ${written} listings, target ${kind.details}`)
   } else {
-    const added = total(c) - marker.baseline
-    if (added < kind.newRows) out.push(`this run has added ${added} listings, target ${kind.newRows}`)
+    const state = fieldState(marker, transcriptPath)
+    const added = state.onField - marker.fieldBase
+    if (added < kind.newRows) out.push(`this run has added ${added} listings in today’s fields (${state.plan.field}), target ${kind.newRows}`)
+    if (state.unsearched.length) out.push(`fields with no listing today and fewer than ${FIELD_SEARCHES} searches: ${state.unsearched.join(', ')}`)
   }
   const n = searches(transcriptPath)
   if (n !== null && n < kind.searches) out.push(`${n} WebSearch queries so far, minimum ${kind.searches}`)
   return out
 }
 
-const [cmd, arg] = process.argv.slice(2)
+const [cmd, arg, letter] = process.argv.slice(2)
 
 if (cmd === 'start') {
   if (!KINDS[arg]) {
-    console.error('Usage: node scripts/routine-guard.mjs start daily|subject|backfill')
+    console.error('Usage: node scripts/routine-guard.mjs start daily|subject A|subject B|backfill')
     process.exit(1)
   }
   const day = today()
   const marker = { kind: arg, day, started: Date.now(), baseline: total(counts(day)), detailsBase: details(), tried: 0, lastRows: total(counts(day)), lastDetails: details() }
+  if (arg === 'subject') {
+    // Without a letter, go by the start time: run B starts at 03:00 and 20:00 UTC, run A an hour earlier.
+    const given = /^[AB]$/i.test(letter ?? '')
+    marker.run = given ? letter.toUpperCase() : [3, 4, 20, 21].includes(new Date().getUTCHours()) ? 'B' : 'A'
+    const state = fieldState(marker, null)
+    marker.fieldBase = state.onField
+    console.log(`Run ${marker.run}, ${state.plan.field}. Today’s fields: ${state.plan.fields.map((x) => x.name).join('; ')}.`)
+    console.log(`No listing yet today, start with these: ${state.empty.join('; ') || 'none'}.`)
+    if (!given) console.log(`The run letter was worked out from the time. If your prompt says run ${marker.run === 'A' ? 'B' : 'A'}, start again with \`start subject ${marker.run === 'A' ? 'B' : 'A'}\`.`)
+  }
   fs.writeFileSync(MARKER, JSON.stringify(marker))
   console.log(`Routine guard on: ${arg} run, ${KINDS[arg].minutes}-minute limit. You cannot finish before the targets are met or the limit is reached.`)
   process.exit(0)
@@ -144,6 +201,9 @@ if (cmd === 'status') {
   const left = Math.max(0, KINDS[marker.kind].minutes - (Date.now() - marker.started) / 60000)
   const owed = missing(marker, null)
   console.log(`${marker.kind} run, ${left.toFixed(0)} minutes left.`)
+  if (marker.kind === 'subject') {
+    console.log('Listings today by field:', fieldState(marker, null).rows.map((r) => `${r.name} ${r.listed}`).join('; '))
+  }
   console.log(owed.length ? `Still missing: ${owed.join('; ')}.` : 'Listing targets met.')
   process.exit(0)
 }
@@ -192,7 +252,8 @@ if (cmd === 'stop') {
   const progress = marker.kind === 'backfill' ? written > (marker.lastDetails ?? written) : rows > (marker.lastRows ?? rows)
   const tried = progress ? 0 : (marker.tried ?? 0)
   const searchedEnough = used === null || used >= KINDS[marker.kind].searches
-  if (searchedEnough && tried >= (marker.kind === 'backfill' ? 2 : ANGLES.length)) {
+  const state = marker.kind === 'subject' ? fieldState(marker, input.transcript_path) : null
+  if (searchedEnough && !state?.unsearched.length && tried >= (marker.kind === 'backfill' ? 2 : ANGLES.length)) {
     fs.rmSync(MARKER, { force: true })
     process.exit(0)
   }
@@ -204,6 +265,18 @@ if (cmd === 'stop') {
         'Take the next listings from `node scripts/missing-requirements.mjs 60`, read each official page with WebFetch and write its entry. ' +
         'Skip a listing only if its official page cannot be found. Commit and push every 10 listings, then try to finish again. ' +
         'If the script prints no listings at all, the backfill is complete: say so and finish.'
+    )
+  }
+
+  if (state) {
+    const first = state.unsearched.length ? state.unsearched : state.empty.length ? state.empty : state.plan.fields.map((x) => x.name)
+    block(
+      `Do not finish yet: ${Math.round(limit - minutes)} minutes of this run remain (${owed.join('; ')}). ` +
+        `Stay on today’s fields. Listings today / searches in this run: ${state.rows.map((r) => `${r.name} ${r.listed}/${r.searched ?? '?'}`).join('; ')}. ` +
+        `Work on these fields next: ${first.join(', ')}. ` +
+        `Look for ${FIELD_ANGLES[tried % FIELD_ANGLES.length]}. ` +
+        'Tag each listing with the field it is really about; one from another field does not count towards the target. ' +
+        'Add only calls that meet the rules, commit and push, then try to finish again. Do not reply with only a repeat of your last report.'
     )
   }
 
