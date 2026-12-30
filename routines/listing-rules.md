@@ -21,36 +21,29 @@ Scholarships come first. They are the owner's top priority.
 
 | Type | At least per day |
 |---|---|
-| Scholarships | 12 (10 to 15; only strong ones; see "Strong listings only" below) |
+| Scholarships | 25 (mostly fully funded; only strong ones; see "Strong listings only" below) |
 | Fellowships | 5 |
 | Grants | 5 |
 | Internships | 5 |
 | Competitions | 5 |
 
 **Scholarship level mix per day:**
-- **At least 6 master's.**
-- **At least 3 bachelor's / undergraduate.**
+- **At least 8 master's.**
+- **At least 5 bachelor's / undergraduate.**
 - **At most 6 that are PhD only.**
 
 A scholarship open to several levels counts for each of them.
 
-**Fully funded:** aim for **all 12 of the day's scholarships to be fully funded**, and never fewer than
-10 of 12. Search for government scholarships, Erasmus Mundus, foundation and named university
-scholarships that cover tuition and living costs. A day with no partly funded scholarship is a good
-day. Partly funded ones are a last resort (see "Strong listings only"). Mark a
+**Mostly fully funded:** aim for **at least 20 of the day's 25 scholarships to be fully funded**. Search
+for fully funded calls first (government scholarships, Erasmus Mundus, foundation and named university
+scholarships that cover tuition and living costs) and add partly funded ones only after that. Mark a
 call `Fully Funded` only if the official page says it covers full tuition and a living allowance or
-stipend. If you can't find 10 real ones, don't relabel partial awards; say so in the final report.
+stipend. If you can't find 20 real ones, don't relabel partial awards; say so in the final report.
 
 **Strong listings only.** The owner wants powerful listings, not weak ones. Fewer strong listings
-are better than many weak ones, so the 12 is a goal, never a reason to add a weak call.
-- **Partially funded scholarships are a last resort: 0 is the aim, 1 or 2 a day at most**, across all
-  runs. Add one only when all of these are true:
-  - this is the **daily run**, at its last step (subject runs never add them; they name good
-    candidates in their final report instead);
-  - the run has made at least 20 searches aimed at fully funded calls, in every region, and has
-    read the fully funded list pages in "Sources for each type";
-  - today still has fewer than 12 scholarships.
-  Then add the strongest one or two (a full tuition waiver or a monthly stipend first).
+are better than many weak ones, so the 25 is a goal, never a reason to add a weak call.
+- **At most 5 partially funded scholarships per day**, across all runs. Any run may add one, after its
+  fully funded searches, choosing the strongest first (a full tuition waiver or a monthly stipend).
 - A partially funded scholarship qualifies only if it gives **at least one** of:
   - a **full tuition waiver**;
   - **at least 50% of tuition**;
@@ -159,10 +152,11 @@ Earlier runs stopped after about 4 minutes and 40 searches. That is not acceptab
 run now starts `scripts/routine-guard.mjs` (see the run files), which sends the run back to work if
 it tries to finish before the targets below are met or its time limit is reached.
 
-**When there is really nothing left:** each time the guard sends the run back it names a different
-source group to try. Work through that group, then try to finish again. Once every group has been
-tried with no new listing, the guard lets the run end. Don't answer the guard with only a repeat of
-your last report.
+**When a search round finds nothing:** each time the guard sends the run back it names a different
+source group to try. Work through that group properly, with **at least 10 new searches or pages opened**,
+then try to finish again. A shorter round does not count and the same group is given again. Once every
+group has been worked through with no new listing, the guard lets the run end. Don't answer the guard
+with only a repeat of your last report.
 
 **Stop re-checking famous programmes.** Most well-known scholarships (Chevening, Swedish Institute,
 KTH, EPFL, Pearson, Commonwealth, Erasmus Mundus flagships) are already listed. `grep` first, and
@@ -171,9 +165,9 @@ country by country, faculty and department awards, government scholarships of sm
 and calls closing in January–March 2027.
 
 **Minimum effort per run:**
-- **Daily run:** at least 60 WebSearch queries: at least 30 for scholarships (including the
+- **Daily run:** at least 90 WebSearch queries: at least 50 for scholarships (including the
   coverage check, and at least 20 aimed at fully funded calls) and **at least 8 for each** of
-  fellowships, grants, internships and competitions. At least 25 candidate calls checked on the
+  fellowships, grants, internships and competitions. At least 35 candidate calls checked on the
   funder's own site.
 - **Subject run:** at least 70 queries: at least half for scholarships, and **at least 6 across the night
   for each** of fellowships, grants, internships and competitions. At least 20 candidates checked.

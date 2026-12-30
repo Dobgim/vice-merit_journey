@@ -28,7 +28,7 @@ const LISTINGS = new URL('src/data/listings-auto.js', root)
 const SEARCH_BUDGET = 195
 
 const KINDS = {
-  daily: { minutes: 50, searches: 60, newRows: 0 },
+  daily: { minutes: 50, searches: 90, newRows: 0 },
   subject: { minutes: 45, searches: 70, newRows: 8 },
   // Listing-details backfill: write the call-specific `about` for 40 listings per run.
   backfill: { minutes: 45, searches: 0, details: 40 },
@@ -46,14 +46,20 @@ function details() {
   return n
 }
 // Each time a run tries to finish short of its targets it is sent to the next of these source
-// groups. A new listing starts the list again; once all have been tried without one, the run may
-// end. Claude Code itself ends a run after 9 blocked stops in a row, so keep this list shorter.
+// groups. A new listing starts the list again; once all have been worked through without one, the
+// run may end. A round with fewer than ROUND_WORK new searches or pages opened does not count, and
+// the same group is given again. Claude Code itself ends a run after 9 blocked stops in a row, so
+// keep both lists at 8 or fewer, and the same length.
+const ROUND_WORK = 10
 const ANGLES = [
   'the list pages for the types that are furthest behind, in "Sources for each type" in routines/listing-rules.md (pages 1 to 3)',
   'the newest posts on the scholarship sites in the coverage check in routines/listing-rules.md, fully funded calls first',
   'funders searched directly with allowed_domains: UN agencies, development banks, research institutes, research councils, foundations',
   'government and university scholarships of smaller countries that have few listings on the site so far',
   'calls that close in the next one to three months, by type and region',
+  'the Erasmus Mundus catalogue, DAAD, and Asian and Middle Eastern government and university scholarships, page by page',
+  'bachelor’s scholarships and full-ride awards at universities in the USA, Canada, Asia and Europe',
+  'pages 2 to 5 of the aggregator lists already read, for older posts whose deadline is still open',
 ]
 
 // The same for the subject runs, which stay on the day's fields of study.
@@ -61,14 +67,17 @@ const FIELD_ANGLES = [
   'master’s and bachelor’s scholarships and Erasmus Mundus programmes in each field named above',
   'fellowships, grants, paid internships and competitions in each field named above',
   'the learned societies, professional bodies and specialist institutes of each field named above, searched directly',
+  'good open calls in ANY field: the newest posts on the scholarship sites in routines/listing-rules.md, fully funded first',
+  'good open calls in ANY field: government and university scholarships, fellowships, grants, paid internships and competitions closing in the next three months',
   'named university and faculty awards in each field named above, country by country',
   'narrower specialisms and other names for each field named above',
+  'funded PhD positions, doctoral schools and research institutes in each field named above',
 ]
 // A field with no listing today counts as searched after this many WebSearch queries about it.
 const FIELD_SEARCHES = 3
 
 // Whole-day targets from routines/listing-rules.md (all runs together, UTC).
-const DAY = { scholarship: 12, fellowship: 5, grant: 5, internship: 5, competition: 5 }
+const DAY = { scholarship: 25, fellowship: 5, grant: 5, internship: 5, competition: 5 }
 
 const today = () => new Date().toISOString().slice(0, 10)
 
@@ -91,6 +100,16 @@ function searches(transcriptPath) {
   try {
     const text = fs.readFileSync(transcriptPath, 'utf8')
     return (text.match(/"type":"tool_use"[^{}]{0,80}"name":"WebSearch"/g) ?? []).length
+  } catch {
+    return null
+  }
+}
+
+// Searches plus pages opened in this session: how much real work a round did.
+function lookups(transcriptPath) {
+  try {
+    const text = fs.readFileSync(transcriptPath, 'utf8')
+    return (text.match(/"type":"tool_use"[^{}]{0,80}"name":"Web(Search|Fetch)"/g) ?? []).length
   } catch {
     return null
   }
@@ -123,7 +142,6 @@ function fieldState(marker, transcriptPath) {
   return {
     plan,
     rows,
-    onField: Object.values(today).reduce((a, b) => a + b, 0),
     empty: rows.filter((r) => !r.listed).map((r) => r.name),
     unsearched: rows.filter((r) => !r.listed && r.searched !== null && r.searched < FIELD_SEARCHES).map((r) => r.name),
   }
@@ -159,8 +177,8 @@ function missing(marker, transcriptPath) {
     if (written < kind.details) out.push(`this run has written details for ${written} listings, target ${kind.details}`)
   } else {
     const state = fieldState(marker, transcriptPath)
-    const added = state.onField - marker.fieldBase
-    if (added < kind.newRows) out.push(`this run has added ${added} listings in today’s fields (${state.plan.field}), target ${kind.newRows}`)
+    const added = total(c) - marker.baseline
+    if (added < kind.newRows) out.push(`this run has added ${added} listings, target ${kind.newRows}`)
     if (state.unsearched.length) out.push(`fields with no listing today and fewer than ${FIELD_SEARCHES} searches: ${state.unsearched.join(', ')}`)
   }
   const n = searches(transcriptPath)
@@ -182,7 +200,6 @@ if (cmd === 'start') {
     const given = /^[AB]$/i.test(letter ?? '')
     marker.run = given ? letter.toUpperCase() : [3, 4, 20, 21].includes(new Date().getUTCHours()) ? 'B' : 'A'
     const state = fieldState(marker, null)
-    marker.fieldBase = state.onField
     console.log(`Run ${marker.run}, ${state.plan.field}. Today’s fields: ${state.plan.fields.map((x) => x.name).join('; ')}.`)
     console.log(`No listing yet today, start with these: ${state.empty.join('; ') || 'none'}.`)
     if (!given) console.log(`The run letter was worked out from the time. If your prompt says run ${marker.run === 'A' ? 'B' : 'A'}, start again with \`start subject ${marker.run === 'A' ? 'B' : 'A'}\`.`)
@@ -250,14 +267,17 @@ if (cmd === 'stop') {
   const rows = total(counts(marker.day))
   const written = details()
   const progress = marker.kind === 'backfill' ? written > (marker.lastDetails ?? written) : rows > (marker.lastRows ?? rows)
-  const tried = progress ? 0 : (marker.tried ?? 0)
+  // `tried` counts the groups worked through; a round that did too little is given its group again.
+  const looked = lookups(input.transcript_path)
+  const thin = !progress && marker.kind !== 'backfill' && marker.tried > 0 && looked !== null && looked - (marker.lastLooked ?? 0) < ROUND_WORK
+  const tried = progress ? 0 : (marker.tried ?? 0) - (thin ? 1 : 0)
   const searchedEnough = used === null || used >= KINDS[marker.kind].searches
   const state = marker.kind === 'subject' ? fieldState(marker, input.transcript_path) : null
   if (searchedEnough && !state?.unsearched.length && tried >= (marker.kind === 'backfill' ? 2 : ANGLES.length)) {
     fs.rmSync(MARKER, { force: true })
     process.exit(0)
   }
-  fs.writeFileSync(MARKER, JSON.stringify({ ...marker, tried: tried + 1, lastRows: rows, lastDetails: written }))
+  fs.writeFileSync(MARKER, JSON.stringify({ ...marker, tried: tried + 1, lastLooked: looked ?? 0, lastRows: rows, lastDetails: written }))
 
   if (marker.kind === 'backfill') {
     block(
@@ -269,13 +289,15 @@ if (cmd === 'stop') {
   }
 
   if (state) {
+    const anyField = !state.unsearched.length && tried >= 3
     const first = state.unsearched.length ? state.unsearched : state.empty.length ? state.empty : state.plan.fields.map((x) => x.name)
     block(
       `Do not finish yet: ${Math.round(limit - minutes)} minutes of this run remain (${owed.join('; ')}). ` +
-        `Stay on today’s fields. Listings today / searches in this run: ${state.rows.map((r) => `${r.name} ${r.listed}/${r.searched ?? '?'}`).join('; ')}. ` +
-        `Work on these fields next: ${first.join(', ')}. ` +
+        `${anyField ? 'Today’s fields have been searched, so calls from any field are welcome now.' : 'Stay on today’s fields.'} Listings today / searches in this run: ${state.rows.map((r) => `${r.name} ${r.listed}/${r.searched ?? '?'}`).join('; ')}. ` +
+        (anyField ? '' : `Work on these fields next: ${first.join(', ')}. `) +
         `Look for ${FIELD_ANGLES[tried % FIELD_ANGLES.length]}. ` +
-        'Tag each listing with the field it is really about; one from another field does not count towards the target. ' +
+        'Tag each listing with the field it is really about; one from another field keeps its own field name. ' +
+        `Make at least ${ROUND_WORK} new searches or page reads in this round; a shorter round does not count. ` +
         'Add only calls that meet the rules, commit and push, then try to finish again. Do not reply with only a repeat of your last report.'
     )
   }
@@ -283,6 +305,7 @@ if (cmd === 'stop') {
   block(
     `Do not finish yet: ${Math.round(limit - minutes)} minutes of this run remain and the targets are not met (${owed.join('; ')}). ` +
       `Work through this source group next (${(tried % ANGLES.length) + 1} of ${ANGLES.length}): ${ANGLES[tried % ANGLES.length]}. ` +
+      `Make at least ${ROUND_WORK} new searches or page reads in this round; a shorter round does not count. ` +
       'Skip programmes that are already listed. Add every call that meets the rules, commit and push after each type, ' +
       'then try to finish again. Do not reply with only a repeat of your last report.'
   )

@@ -23,8 +23,7 @@ guard; change both together.) Runs A and B start at 02:00 and 03:00 UTC, and aga
 On a second-pass night, look for calls that the first pass of the week missed.
 
 1. `git pull --rebase origin main`, then **`node scripts/routine-guard.mjs start subject A`** (or
-   `B`). This is required: it holds the run open until it has added at least 8 listings in the day's
-   fields, searched every field that has no listing yet and run 70 searches, or 45 minutes have
+   `B`). This is required: it holds the run open until it has added at least 8 listings, searched every field that has no listing yet and run 70 searches, or 45 minutes have
    passed. It prints the day's fields and which have no listing yet. `node scripts/routine-guard.mjs status` shows what is still missing.
 2. Note today's UTC date with `date -u +%Y-%m-%d`.
 3. Run `node scripts/today-counts.mjs`.
@@ -47,9 +46,11 @@ On a second-pass night, look for calls that the first pass of the week missed.
      prize").
    - Use each field's specialisms too. For example, for building and civil engineering also search
      structural, geotechnical, transport, construction and water.
-   - Add only **fully funded** scholarships. Name any strong partially funded one in the final report;
-     the daily run decides whether it is needed.
+   - Search for **fully funded** scholarships first. Strong partially funded ones are allowed after
+     that, up to 5 a day for all runs together (see the rules file).
    - Respect the country limits in the rules file.
+   - **When the day's fields are used up:** once every field has had its 3 searches and the run still
+     has fewer than 8 new listings, add good calls from any other field too.
 5. Commit and push after each field group of 3 or 4 fields, so nothing is lost.
 
 **Commit message:** `Subject search A|B YYYY-MM-DD (<broad field>): add N open calls`, plus a list of names,
@@ -57,9 +58,8 @@ fields, levels and deadlines.
 
 **First tag of each row:** the detailed field, spelled exactly as in the table (for example `'Dentistry'`),
 never a code. Use it only when the call is really for that field, or its official page names that field
-among those it funds. A good call from another field may be added, but its first tag is its own real
-field (or 'Any subject'), it does not count towards the 8, and its commit message names its real field,
-not the day's.
+among those it funds. A good call from another field counts towards the 8, but its first tag is its own
+real field (or 'Any subject') and its commit message names its real field, not the day's.
 
 **Final report**, grouped by field:
 - each added call (name, type, level, country, deadline, link);

@@ -71,21 +71,20 @@ for (const line of text.split('\n')) {
   if (hit) duplicates.push(`  "${name}"\n    already listed as "${hit.name}" (${hit.at})`)
 }
 
-const MAX_PARTIAL = 2 // partially funded scholarships per day, all runs together
+const MAX_PARTIAL = 5 // partially funded scholarships per day, all runs together
 const count = (o, k) => o[k] ?? 0
 const sum = (pred) => Object.entries(levels).filter(([k]) => pred(k)).reduce((n, [, v]) => n + v, 0)
 console.log(`Added on ${day} (UTC)`)
 console.log('By type:', ['scholarship', 'fellowship', 'grant', 'internship', 'competition'].map((t) => `${t} ${count(types, t)}`).join(', '))
 console.log('Scholarships by level:', JSON.stringify(levels))
-console.log(`  master's: ${sum((k) => k.includes('Master'))} (need 6+), bachelor's: ${sum((k) => k.includes('Bachelor'))} (need 3+), PhD only: ${count(levels, 'PhD only')} (max 6)`)
+console.log(`  master's: ${sum((k) => k.includes('Master'))} (need 8+), bachelor's: ${sum((k) => k.includes('Bachelor'))} (need 5+), PhD only: ${count(levels, 'PhD only')} (max 6)`)
 const full = Object.entries(countries).filter(([c, n]) => n >= (c === 'United Kingdom' ? 4 : 5)).map(([c]) => c)
-console.log(`Scholarships fully funded: ${count(funding, 'Fully Funded')} (aim for 12, need 10+), partially funded: ${count(funding, 'Partially Funded')} (aim for 0, max ${MAX_PARTIAL})`)
+console.log(`Scholarships fully funded: ${count(funding, 'Fully Funded')} (need 20+), partially funded: ${count(funding, 'Partially Funded')} (max ${MAX_PARTIAL})`)
 if (count(funding, 'Partially Funded') >= MAX_PARTIAL) console.log('Partially funded limit reached for today: add only fully funded scholarships now.')
-else console.log('Partially funded: last resort only, at the end of the daily run after a full search for fully funded calls.')
 const short = ['fellowship', 'grant', 'internship', 'competition'].filter((t) => count(types, t) < 5)
 console.log('Other types still under 5:', short.length ? short.join(', ') : 'none')
 // Furthest behind first, as a share of the day's target.
-const TARGETS = { internship: 5, grant: 5, fellowship: 5, competition: 5, scholarship: 12 }
+const TARGETS = { internship: 5, grant: 5, fellowship: 5, competition: 5, scholarship: 25 }
 const share = (t) => Math.min(1, count(types, t) / TARGETS[t])
 const order = Object.keys(TARGETS).sort((a, b) => share(a) - share(b))
 console.log('Work in this order:', order.map((t) => `${t} (${count(types, t)}/${TARGETS[t]})`).join(', '))

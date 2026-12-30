@@ -14,14 +14,11 @@ Read `routines/listing-rules.md` first and follow it.
    - **Fellowships, grants, internships, competitions:** bring each up to 5, with at least 8 queries
      for each type even if it is already at 5.
    - **Scholarships:** go through the newest posts on the scholarship sites in the rules file, then
-     search all regions for fully funded calls until today has 12 (10 at the very least). The day needs 12 in total
-     (10 to 15), all fully funded if possible, at least 6 master's and 3 bachelor's, and at most 6
-     PhD-only.
+     search all regions until today has 25: at least 20 fully funded, at least 8 master's and 5
+     bachelor's, and at most 6 PhD-only.
 5. Respect the country limits throughout. Run `today-counts.mjs` again after each type.
-6. **Last step, only if needed:** if today still has fewer than 12 scholarships after the long search
-   for fully funded calls set out in "Strong listings only" in the rules file, add the strongest 1
-   or 2 partially funded ones (at most 2 today, all runs together). Otherwise add none. In the
-   final report, say what you searched before adding any.
+6. **Partially funded scholarships:** at most 5 today, all runs together, and only after the searches
+   for fully funded calls. See "Strong listings only" in the rules file.
 
 **Commit message:** `Daily update YYYY-MM-DD (<type>): add N open calls with fixed deadlines`, plus
 a list of the names and deadlines.
