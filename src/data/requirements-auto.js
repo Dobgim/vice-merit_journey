@@ -27837,3 +27837,45 @@ const backfill2026Dec31 = {
 for (const [slug, extra] of Object.entries(backfill2026Dec31)) {
   autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
 }
+
+// Checked 2026-12-31 against each call’s official page.
+const backfill2026Dec31b = {
+  "streaming-innovation-transfer-grant-2027-up-to-50-000-per-proposal-for-eu-africa-sustainable-food-system-solutions-closes-9-february-2027": {
+    eligibility: [
+      "Universities and other higher education institutions can apply",
+      "Research centres can apply",
+      "Public and private research funding organisations can apply",
+      "National or regional authorities and agencies can apply",
+      "NGOs and civil society organisations can apply",
+      "Companies can apply",
+      "Your project must not be submitted for any other EU grant, including EU regional or agricultural funds, unless you explain and give details",
+    ],
+    documents: [
+      "Proposal as one PDF (maximum 2 MB) on the call’s template",
+      "Consortium agreement as a PDF (maximum 2 MB) on the template, only if you apply as a consortium of 2 or 3 partners",
+      "Organisation details: legal status, country, VAT or registration number, contact person, legal representative and address",
+      "Project title, acronym and topic",
+      "Budget for personnel, subcontracting, travel, equipment and other costs (indirect costs are 25% of direct costs, excluding subcontracting)",
+      "Declarations: ethics, honour and conflict of interest, no double funding from other EU grants, and data protection",
+    ],
+    benefits: [
+      "Up to €50,000 per proposal, from a total call budget of €600,000",
+      "Projects run for 8 to 15 months",
+    ],
+    howToApply: [
+      "Email streaming.project@hswt.de with your full name, institution name and country to request your unique registration code. You cannot submit without it.",
+      "Download the proposal template, the consortium agreement template (if applying as a consortium) and the honour declaration form.",
+      "Open the application portal at fsiws.com/streaming and enter your registration code to start.",
+      "Fill in your organisation details, project information and budget, and tick the declarations.",
+      "Upload your proposal PDF (and consortium agreement PDF if needed), each under 2 MB, and submit before the call deadline.",
+    ],
+    about: [
+      "The Innovation Transfer Grant is the second open call of STREAMING, an EU–Africa project on sustainable food systems. It is run by Hochschule Weihenstephan-Triesdorf, University of Applied Sciences, on behalf of the STREAMING consortium.",
+      "It supports transferring, validating and scaling innovative solutions for sustainable food systems and EU–Africa cooperation. Each proposal can receive up to €50,000 for 8 to 15 months, from a total budget of €600,000.",
+      "Universities, research centres, funding organisations, public authorities, NGOs and companies can apply. You must request a registration code by email before you can submit, so start early.",
+    ],
+  },
+}
+for (const [slug, extra] of Object.entries(backfill2026Dec31b)) {
+  autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
+}
