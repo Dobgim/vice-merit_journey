@@ -78,6 +78,8 @@ const FIELD_SEARCHES = 3
 
 // Whole-day targets from routines/listing-rules.md (all runs together, UTC).
 const DAY = { scholarship: 25, fellowship: 5, grant: 5, internship: 5, competition: 5 }
+// One-off scholarship targets set by the owner for a single day. Keep in step with today-counts.mjs.
+const SCHOLARSHIP_TARGET = { '2026-12-31': 50 }
 
 const today = () => new Date().toISOString().slice(0, 10)
 
@@ -171,7 +173,8 @@ function missing(marker, transcriptPath) {
   const c = counts(marker.day)
   const out = []
   if (marker.kind === 'daily') {
-    for (const [t, need] of Object.entries(DAY)) if (c[t] < need) out.push(`${t}s: ${c[t]} today, target ${need}`)
+    const day = { ...DAY, scholarship: SCHOLARSHIP_TARGET[marker.day] ?? DAY.scholarship }
+    for (const [t, need] of Object.entries(day)) if (c[t] < need) out.push(`${t}s: ${c[t]} today, target ${need}`)
   } else if (marker.kind === 'backfill') {
     const written = details() - (marker.detailsBase ?? 0)
     if (written < kind.details) out.push(`this run has written details for ${written} listings, target ${kind.details}`)

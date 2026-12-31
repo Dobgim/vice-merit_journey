@@ -6,6 +6,11 @@ import fs from 'fs'
 const day = process.argv[2] ?? new Date().toISOString().slice(0, 10)
 const text = fs.readFileSync(new URL('../src/data/listings-auto.js', import.meta.url), 'utf8')
 
+// Days on which the owner lifted the scholarship limits (country, PhD-only, partial), with that
+// day's scholarship target. Other types keep their limits. Keep in step with routine-guard.mjs.
+const LIFTED = { '2026-12-31': 50 }
+const lifted = LIFTED[day]
+
 const field = (line, name) => (line.match(new RegExp(`${name}: (['"])(.*?)\\1`)) ?? [])[2] ?? ''
 const levelOf = (level) => {
   const l = level.toLowerCase()
@@ -77,14 +82,14 @@ const sum = (pred) => Object.entries(levels).filter(([k]) => pred(k)).reduce((n,
 console.log(`Added on ${day} (UTC)`)
 console.log('By type:', ['scholarship', 'fellowship', 'grant', 'internship', 'competition'].map((t) => `${t} ${count(types, t)}`).join(', '))
 console.log('Scholarships by level:', JSON.stringify(levels))
-console.log(`  master's: ${sum((k) => k.includes('Master'))} (need 8+), bachelor's: ${sum((k) => k.includes('Bachelor'))} (need 5+), PhD only: ${count(levels, 'PhD only')} (max 6)`)
+console.log(`  master's: ${sum((k) => k.includes('Master'))} (need 8+), bachelor's: ${sum((k) => k.includes('Bachelor'))} (need 5+), PhD only: ${count(levels, 'PhD only')} (${lifted ? 'no limit today' : 'max 6'})`)
 const full = Object.entries(countries).filter(([c, n]) => n >= (c === 'United Kingdom' ? 4 : 5)).map(([c]) => c)
-console.log(`Scholarships fully funded: ${count(funding, 'Fully Funded')} (need 20+), partially funded: ${count(funding, 'Partially Funded')} (max ${MAX_PARTIAL})`)
-if (count(funding, 'Partially Funded') >= MAX_PARTIAL) console.log('Partially funded limit reached for today: add only fully funded scholarships now.')
+console.log(`Scholarships fully funded: ${count(funding, 'Fully Funded')} (need 20+), partially funded: ${count(funding, 'Partially Funded')} (${lifted ? 'no limit today' : `max ${MAX_PARTIAL}`})`)
+if (!lifted && count(funding, 'Partially Funded') >= MAX_PARTIAL) console.log('Partially funded limit reached for today: add only fully funded scholarships now.')
 const short = ['fellowship', 'grant', 'internship', 'competition'].filter((t) => count(types, t) < 5)
 console.log('Other types still under 5:', short.length ? short.join(', ') : 'none')
 // Furthest behind first, as a share of the day's target.
-const TARGETS = { internship: 5, grant: 5, fellowship: 5, competition: 5, scholarship: 25 }
+const TARGETS = { internship: 5, grant: 5, fellowship: 5, competition: 5, scholarship: lifted ?? 25 }
 const share = (t) => Math.min(1, count(types, t) / TARGETS[t])
 const order = Object.keys(TARGETS).sort((a, b) => share(a) - share(b))
 console.log('Work in this order:', order.map((t) => `${t} (${count(types, t)}/${TARGETS[t]})`).join(', '))
@@ -110,7 +115,8 @@ if (duplicates.length) {
   console.log(duplicates.join('\n'))
 }
 console.log('By country:', JSON.stringify(countries))
-console.log('Countries already full for today (skip them):', full.length ? full.join(', ') : 'none')
+if (lifted) console.log(`TODAY ONLY: no country, PhD-only or partial limit for scholarships; target ${lifted}. Quality rules still apply.`)
+console.log(`Countries already full for today (skip them${lifted ? ' for fellowships, grants, internships and competitions only' : ''}):`, full.length ? full.join(', ') : 'none')
 
 // `added` must be the real UTC time from `date -u`; a future time hides the row from "Last 24 hours".
 {
