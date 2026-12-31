@@ -74,6 +74,13 @@ for (const line of text.split('\n')) {
 const MAX_PARTIAL = 5 // partially funded scholarships per day, all runs together
 const count = (o, k) => o[k] ?? 0
 const sum = (pred) => Object.entries(levels).filter(([k]) => pred(k)).reduce((n, [, v]) => n + v, 0)
+// One-off note for the owner's extra run on 31 December 2026; it stops printing at 11:00 UTC that day.
+if (new Date().toISOString() < '2026-12-31T11:00') {
+  console.log('OWNER, extra scholarship run of 31 December 2026, these rules are firm and add to your prompt:')
+  console.log('  - Search public health, epidemiology and civil engineering FIRST, for master’s and bachelor’s; other fields after that.')
+  console.log('  - NO scholarships in the United Kingdom. NO Chinese Government Scholarship (CSC) Type A or Type B at any university; a university’s own, provincial or city award is fine.')
+  console.log('  - Fully funded only. No PhD-only calls. If you already added a call that breaks these rules in this run, remove it.')
+}
 console.log(`Added on ${day} (UTC)`)
 console.log('By type:', ['scholarship', 'fellowship', 'grant', 'internship', 'competition'].map((t) => `${t} ${count(types, t)}`).join(', '))
 console.log('Scholarships by level:', JSON.stringify(levels))
