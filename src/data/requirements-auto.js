@@ -27809,3 +27809,31 @@ backfill2026Dec29["nlnet-geocommons-grants-2027-up-to-50-000-for-a-first-open-so
 for (const [slug, extra] of Object.entries(backfill2026Dec29)) {
   autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
 }
+
+// Checked 2026-12-31 against each call’s official page.
+const backfill2026Dec31 = {
+  "university-of-york-department-of-mathematics-phd-scholarships-2027-28-full-fees-and-21-805-tax-free-stipend-for-3-5-years-closes-18-january-2027": {
+    documents: [
+      "Academic transcripts and degree certificates (an interim transcript if you are still studying)",
+      "A short statement of the area or areas of mathematics you want to work in, or an outline of your research interests (a formal research proposal is not needed)",
+      "Personal statement explaining why you want to do a research degree and your relevant experience",
+      "Two academic references (referees are contacted by email after you submit; if you graduated in the last five years, one should be academic)",
+      "Evidence of English language ability, if English is not your first language",
+    ],
+    howToApply: [
+      "Pick a prospective supervisor from the research group staff lists on the Department of Mathematics website. You can contact them informally first.",
+      "Apply online for the PhD in Mathematics with September 2027 entry. No separate scholarship application is needed: you are considered automatically.",
+      "Submit your application, with your transcripts, research statement and personal statement, before 9am on Monday 18 January 2027.",
+      "Give your two referees’ details when you submit. The university emails them to request the references.",
+      "If invited, attend an interview, usually held online, where a panel of academics asks about your research area and mathematical background.",
+    ],
+    about: [
+      "The Department of Mathematics at the University of York offers two PhD scholarships for September 2027 entry. Each covers full tuition fees and a tax-free stipend at the UKRI rate, currently £21,805 a year, for three and a half years. Funding comes from the department or its EPSRC Doctoral Landscape Award.",
+      "One award is reserved for a student paying Home fees. The other is open to a student paying either Home or Overseas fees, so international and EU applicants can compete for it. You do not fill in a separate scholarship form: applying for the PhD is enough to be considered.",
+      "The deadline for scholarship consideration is Monday 18 January 2027. Applicants usually have an online interview. You should hold, or expect to hold, a 2:1 or first-class degree (or overseas equivalent) in which mathematics was a substantial part.",
+    ],
+  },
+}
+for (const [slug, extra] of Object.entries(backfill2026Dec31)) {
+  autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
+}
