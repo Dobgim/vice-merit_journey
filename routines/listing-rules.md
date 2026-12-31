@@ -27,10 +27,6 @@ Scholarships come first. They are the owner's top priority.
 | Internships | 5 |
 | Competitions | 5 |
 
-**31 December 2026 (UTC) only, set by the owner:** the scholarship target is 50, and the country,
-PhD-only and partially funded limits below do not apply to scholarships. The other types keep their
-targets and limits, and every quality rule still applies. Ignore this note on any other date.
-
 **Scholarship level mix per day:**
 - **At least 8 master's.**
 - **At least 5 bachelor's / undergraduate.**
