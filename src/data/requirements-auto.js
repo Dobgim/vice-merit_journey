@@ -27879,3 +27879,115 @@ const backfill2026Dec31b = {
 for (const [slug, extra] of Object.entries(backfill2026Dec31b)) {
   autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
 }
+
+// Checked 2027-01-01 against each call’s official page.
+const backfill2027Jan01 = {
+  "maypole-fund-small-grants": {
+    eligibility: [
+      "Your project or activity must fit the Maypole Fund’s aims (feminist anti-militarism work)",
+      "It must be non-violent",
+      "You must show how a feminist perspective shapes the project or activity",
+      "Individuals and groups can apply",
+      "You must not start the activity before the decision is made",
+    ],
+    benefits: [
+      "A grant of up to £1,000 for your activism",
+    ],
+    howToApply: [
+      "Read the Fund’s Aims and Grant Conditions pages on maypolefund.org before you start.",
+      "Open the application form on the Fund’s Apply page once the January 2027 session opens on 1 January.",
+      "Explain your project, what it will do, and how a feminist perspective informs it. The Fund looks for imaginative and politically expressive projects.",
+      "Submit the form by 31 January 2027. There are two sessions a year (January and June).",
+      "Wait for the answer in February. If you have not heard by the end of February, your application was not successful.",
+      "If you win a grant, spend it only on the approved project, credit the Fund where possible and report back within six months of the project ending.",
+    ],
+    about: [
+      "The Maypole Fund is a small UK-based grant-maker that supports feminist anti-militarism work. It gives grants of up to £1,000 to individuals and groups whose projects are non-violent and are shaped by a feminist perspective.",
+      "The Fund receives far more applications than it can support and funds on average 5 to 10 percent of them. It is especially interested in imaginative and politically expressive projects, so show clearly what is new and what you will do.",
+      "There are two application sessions a year. The January 2027 session runs from 1 to 31 January, with results in February. The next session runs in June, with results in July.",
+    ],
+  },
+  "university-of-geneva-excellence-master-fellowships-2027": {
+    eligibility: [
+      "You must meet the admission requirements of the Master’s programme you choose at the Faculty of Science",
+      "You must not have already started a Master’s programme at the Faculty of Science",
+      "Selection is based on academic excellence",
+    ],
+    documents: [
+      "Scan of your national ID or passport (if you are not yet a UNIGE student, the email confirming you have started matriculation can be used)",
+      "CV, two pages at most",
+      "Bachelor transcript with all grades",
+      "Motivation letter about your scientific interests and why you want to study in Geneva",
+      "Two reference letters from professors (optional on the last form, preferably sent directly to the Faculty)",
+      "Other relevant results, such as GRE or TOEFL scores",
+      "All documents combined into a single PDF",
+    ],
+    benefits: [
+      "CHF 10,000 to CHF 15,000 per year",
+      "No teaching duties",
+      "Awarded for one year, then extended for the normal length of the Master’s if you do well after the first semester",
+    ],
+    howToApply: [
+      "Apply for admission to your chosen Master’s at the University of Geneva, as the fellowship needs you to meet its admission criteria.",
+      "Fill in the Excellence Master Fellowships online form on the Faculty of Science website, which opens in early January.",
+      "Combine your ID, CV, transcript, motivation letter and other results into one PDF and upload it.",
+      "Ask your two professors to send their reference letters directly to the Faculty.",
+      "Ask the Master’s coordinator or academic adviser if you have questions about your programme.",
+    ],
+    aboutOrg: [
+      "The Faculty of Science at the University of Geneva runs the Excellence Master Fellowships for students joining one of its Master’s programmes.",
+    ],
+    selection: [
+      "Selection is merit-based and made from your application file. You must also meet the admission criteria of your chosen Master’s.",
+    ],
+    about: [
+      "The Faculty of Science at the University of Geneva offers Excellence Master Fellowships to strong students starting a Master’s degree in Geneva. The fellowship is merit-based and comes with no teaching duties, so you can focus on your studies.",
+      "Each fellowship is worth CHF 10,000 to CHF 15,000 a year. It is given for one year and extended for the regular length of your programme if you do well after the first semester.",
+      "You can only apply before you start a Master’s at the Faculty of Science. The application form opens in early January, so prepare your transcript, CV and motivation letter now.",
+    ],
+  },
+  "visegrad-scholarship-program-2027": {
+    eligibility: [
+      "You are a Master’s or post-Master’s (doctoral or postdoc) student or researcher, in any discipline",
+      "Your citizenship must differ from the country of the host institution",
+      "Citizens of Czechia, Hungary, Poland or Slovakia can study in another Visegrad country or in an Eastern Partnership or Western Balkans country",
+      "Citizens of Eastern Partnership and Western Balkans countries can study in the Visegrad countries",
+      "Your current employer or university, or your permanent residence, must be more than 150 km from the host institution",
+      "Your previous university studies must have been completed outside the country where you apply",
+      "You plan one or two semesters of full-time study or research; already being enrolled at the host university is allowed",
+    ],
+    documents: [
+      "Scan of a valid ID",
+      "Master’s level: transcript covering at least your last two completed semesters, or a diploma supplement",
+      "Letter of acceptance from the host university (or proof that you have applied, if not yet accepted)",
+      "Post-Master’s level: letter of acceptance together with a detailed working plan",
+      "Documents in English, or with a translation certified by a sworn translator or a university official",
+    ],
+    benefits: [
+      "€3,500 per semester for the scholar",
+      "€2,000 per semester paid to the host institution",
+    ],
+    howToApply: [
+      "Find a host institution in a Visegrad country, or an Eastern Partnership or Western Balkans country, and ask for a letter of acceptance.",
+      "Create an account on My Visegrad (my.visegradfund.org).",
+      "Fill in the online application and upload your documents between 1 March 2027 (12:00 noon) and 15 April 2027 (12:00 noon).",
+      "Post-Master’s applicants must upload a detailed working plan with the acceptance letter.",
+      "Read the Visegrad Scholarship Instructions and Rules, and the scholarship FAQ, before you submit.",
+      "Results are announced on 31 May 2027.",
+    ],
+    aboutOrg: [
+      "The International Visegrad Fund supports cooperation between Czechia, Hungary, Poland and Slovakia and their neighbours, including through study and research scholarships.",
+    ],
+    selection: [
+      "Preference goes to applicants the Fund has not supported before and to topics relevant to the Visegrad region. Results are announced on 31 May 2027.",
+    ],
+    about: [
+      "The International Visegrad Fund supports Master’s and post-Master’s students and researchers who spend one or two semesters at an accredited higher-education institution in Central and Eastern Europe. All disciplines are welcome.",
+      "The scholarship pays €3,500 per semester to you, and €2,000 per semester to your host institution. Preference goes to applicants the Fund has not supported before and to topics relevant to the Visegrad region.",
+      "The call opens on 1 March 2027 and closes on 15 April 2027 at 12:00 noon. Results are announced on 31 May 2027. Apply online through My Visegrad.",
+    ],
+  },
+}
+for (const [slug, extra] of Object.entries(backfill2027Jan01)) {
+  autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
+}
