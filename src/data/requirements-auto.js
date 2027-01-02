@@ -27991,3 +27991,51 @@ const backfill2027Jan01 = {
 for (const [slug, extra] of Object.entries(backfill2027Jan01)) {
   autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
 }
+
+// Checked 2027-01-02 against each call’s official page.
+const backfill2027Jan02 = {
+  "beijing-university-of-chemical-technology-csc-type-b-high-level-scholarship-2027-chinese-government-scholarship-for-master-s-tuition-free-dormitory-and-cny-3-000-a-month-closes-28-february-2027": {
+    eligibility: [
+      "You must be a non-Chinese citizen with a valid private passport",
+      "You need a bachelor’s degree or equivalent, with excellent grades",
+      "You must be under 35 years old",
+      "If you study in Chinese: HSK Level 4 with a score of 180 or higher",
+      "If you study in English: TOEFL 85 or higher or IELTS 6.0 or higher (not needed for native English speakers)",
+      "If you study in French: a B2 certificate or an equivalent the university accepts",
+      "You must have an acceptance letter from a BUCT supervisor",
+    ],
+    documents: [
+      "CV, personal statement and study proposal (templates are in the Download section of the BUCT portal)",
+      "Passport photocopy (photo page and any China visa page)",
+      "Certified or notarized highest diploma and transcript, in Chinese or English",
+      "Two recommendation letters from professors or associate professors",
+      "Acceptance letter from a BUCT supervisor, uploaded online",
+      "Physical examination form for foreigners",
+      "Proof of language proficiency",
+      "Non-criminal record certificate, in Chinese or English",
+      "Academic publications, patents or other achievements (optional, given priority)",
+    ],
+    benefits: [
+      "Tuition covered",
+      "Free university dormitory",
+      "Monthly stipend of CNY 3,000",
+      "Comprehensive medical insurance of CNY 800 a year",
+      "Three years of support, renewed each year after you pass the annual review",
+    ],
+    howToApply: [
+      "Apply in two systems: the BUCT online application system at study.buct.edu.cn and the CSC system at studyinchina.csc.edu.cn.",
+      "In the CSC system, use BUCT’s institution code, 10010.",
+      "In the BUCT portal, register and activate your account, fill in the form and upload every required document. Missing documents mean the application is not considered.",
+      "Make sure your name, date of birth and passport number match your passport ID page exactly, and that your passport stays valid until at least September 2027.",
+      "Submit both applications by 28 February 2027, then take part in the interview if you pass the first review.",
+    ],
+    about: [
+      "The CSC Type B High Level scholarship is the Chinese Government Scholarship for master’s students at Beijing University of Chemical Technology (BUCT). Type B covers BUCT’s High-Level Postgraduate Program and its Silk Road Program.",
+      "It covers tuition, a free dormitory, a CNY 3,000 monthly stipend and CNY 800 a year of medical insurance for three years. You keep the award each year by passing the annual review.",
+      "The High-Level deadline is 28 February 2027 (the Silk Road deadline is 15 May 2027). Places are very competitive, so apply early and line up a BUCT supervisor’s acceptance letter first.",
+    ],
+  },
+}
+for (const [slug, extra] of Object.entries(backfill2027Jan02)) {
+  autoRequirements[slug] = { ...autoRequirements[slug], ...extra }
+}
